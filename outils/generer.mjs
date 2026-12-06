@@ -13,7 +13,10 @@ const empreinteFichier = f => createHash("sha256").update(lire(f)).digest("hex")
 
 // 1. Exécuter le script du site sans navigateur pour obtenir les pages
 const impact = existsSync(join(RACINE, "content/impact.json")) ? JSON.parse(lire("content/impact.json")) : { recits: [] };
-const ctx = { console, __PRERENDER: true, __IMPACT: impact, document: {}, location: { pathname: "/", search: "", hash: "" }, history: {} };
+// Équipe : content/equipe.json est recopié dans assets/equipe.js, que le navigateur charge avant site.js
+const equipe = JSON.parse(lire("content/equipe.json"));
+writeFileSync(join(RACINE, "assets/equipe.js"), "window.__EQUIPE = " + JSON.stringify(equipe).replace(/</g, "\\u003c") + ";\n");
+const ctx = { console, __PRERENDER: true, __IMPACT: impact, __EQUIPE: equipe, document: {}, location: { pathname: "/", search: "", hash: "" }, history: {} };
 ctx.window = ctx;
 vm.createContext(ctx);
 vm.runInContext(lire("assets/site.js"), ctx, { filename: "site.js" });
@@ -89,6 +92,7 @@ function construire(k, page) {
     .replace(/<nav class="footer-nav"([^>]*)>[\s\S]*?<\/nav>/, (m, a) => `<nav class="footer-nav"${a}>\n${piedNav}\n</nav>`)
     .replace(/href="\/assets\/site\.css(\?v=[^"]*)?"/, `href="/assets/site.css?v=${vCss}"`)
     .replace(/src="\/assets\/site\.js(\?v=[^"]*)?"/, `src="/assets/site.js?v=${vJs}"`)
+    .replace(/src="\/assets\/equipe\.js(\?v=[^"]*)?"/, `src="/assets/equipe.js?v=${empreinteFichier("assets/equipe.js")}"`)
     .replace(/ aria-current="page"/g, "");
   if (page.nav !== null) h = h.replace(new RegExp(`(data-nav="${page.nav}")`, "g"), '$1 aria-current="page"');
   return h;
