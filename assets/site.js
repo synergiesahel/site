@@ -223,6 +223,7 @@ function pageHome() {
 </div>
 <p class="note">Chiffres tirés de nos rapports de fin de mission.</p>
 </section>
+${blocImpactAccueil()}
 <section class="sec pb-xl">
 <div class="head"><div><div class="eyebrow">Références</div><h2 class="h2">Quatre mandats en cours ou récents.</h2></div><a class="link-arrow" href="/projets/">Toutes les références ${ARR}</a></div>
 <div class="rows">${f.map(p => ligneProjet(p, true)).join("")}</div>
@@ -355,10 +356,70 @@ ${zones.length ? `<p class="note">Provinces concernées : ${zones.map(esc).join
 ${bande(`Un besoin en ${esc(e.k.toLowerCase())} au Tchad ?`, "Nous contacter", "/contact/")}`;
 }
 
+/* Impact : récits de mission lus dans /content/impact.json, modifiables depuis /admin/.
+   Les espaces insécables du français sont ajoutés ici : le fichier garde des espaces ordinaires. */
+let IMPACT = [], impactIndispo = false;
+const typo = t => String(t == null ? "" : t)
+  .replace(/(\d) (?=\d{3}(?!\d))/g, "$1 ")
+  .replace(/ ([:;?!%»])/g, " $1")
+  .replace(/« /g, "« ");
+const typoTout = x => typeof x === "string" ? typo(x) : Array.isArray(x) ? x.map(typoTout) : (x && typeof x === "object") ? Object.fromEntries(Object.entries(x).map(([k, v]) => [k, k === "slug" ? v : typoTout(v)])) : x;
+const recitComplet = a => ({ programme: "", partenaires: "", zone: "", periode: "", chapo: "", source: "", ...a,
+  une: a.une || { n: "", l: "" }, chiffres: Array.isArray(a.chiffres) ? a.chiffres : [], sections: Array.isArray(a.sections) ? a.sections : [] });
+function preparerImpact(d) {
+  IMPACT = ((d && d.recits) || []).filter(a => a && a.publie !== false && a.titre && /^[a-z0-9-]+$/.test(a.slug || "")).map(a => typoTout(recitComplet(a)));
+}
+const resume = t => { t = String(t || ""); if (t.length <= 158) return t; const c = t.slice(0, 156); return c.slice(0, c.lastIndexOf(" ")).replace(/[\s,;:.]+$/, "") + "…"; };
+const lecture = a => Math.max(2, Math.round([a.chapo].concat(...a.sections.map(s => s.p || [])).join(" ").split(/\s+/).length / 200));
+function chiffresImpact(list, cls) {
+  return `<div class="im-figs${cls ? " " + cls : ""}">${(list || []).filter(c => c && c.n).map(c => `<div class="im-fig"><p class="im-num">${esc(c.n)}</p><p class="im-lab">${esc(c.l || "")}</p>${c.d ? `<p class="im-det">${esc(c.d)}</p>` : ""}${c.href ? `<a class="im-more" href="${c.href}">Lire le récit</a>` : ""}</div>`).join("")}</div>`;
+}
+function listeImpact(list) {
+  return `<div class="rows">${list.map(a => `<a class="row" href="/impact/${a.slug}/"><div><div class="im-meta">${[a.programme, a.zone, lecture(a) + " min de lecture"].filter(Boolean).map(esc).join(" · ")}</div><div class="row-title">${esc(a.titre)}</div><div class="row-desc">${esc(a.chapo)}</div></div><span class="row-arrow" aria-hidden="true">&#8594;</span></a>`).join("")}</div>`;
+}
+const unes = () => IMPACT.filter(a => a.une.n).slice(0, 4).map(a => ({ n: a.une.n, l: a.une.l, href: "/impact/" + a.slug + "/" }));
+const blocImpactAccueil = () => IMPACT.length ? `<section class="sec pb-xl">
+<div class="head"><div><div class="eyebrow">Impact</div><h2 class="h2">Ce que nos dernières missions ont mesuré.</h2></div><a class="link-arrow" href="/impact/">Tous les récits ${ARR}</a></div>
+${chiffresImpact(unes(), "im-figs--4")}
+</section>` : "";
+function pageImpact() {
+  return tete("Résultats de nos missions.", "Chaque récit part d'un chiffre mesuré sur le terrain, explique comment il a été obtenu et ce qu'il change pour les personnes et les institutions concernées. Le document source figure au bas de chaque récit.", 18) + (IMPACT.length ? `
+<section class="sec pb-xl">${chiffresImpact(unes(), "im-figs--4")}</section>
+<section class="sec pb-xl"><div class="eyebrow eyebrow--sec">Tous les récits</div>${listeImpact(IMPACT)}</section>` : `
+<section class="sec pb-xl"><p class="page-lede">Les récits sont en cours de mise à jour.</p></section>`) + `
+${bande("Faire mesurer les résultats d'un programme au Tchad.", "Nous contacter", "/contact/")}`;
+}
+function pageArticle(a) {
+  const autres = IMPACT.filter(x => x !== a);
+  const faits = [["Programme", a.programme], ["Partenaires", a.partenaires], ["Zone", a.zone], ["Période", a.periode]].filter(f => f[1]);
+  const table = t => t && Array.isArray(t.head) && Array.isArray(t.rows) ? `<table class="im-table"><thead><tr>${t.head.map(h => `<th scope="col">${esc(h)}</th>`).join("")}</tr></thead><tbody>${t.rows.map(r => `<tr>${r.map(c => `<td>${esc(c)}</td>`).join("")}</tr>`).join("")}</tbody></table>` : "";
+  return `<article class="sec pt-page pb-xl im-art">
+<p class="im-crumb"><a href="/impact/">Impact</a></p>
+<h1 class="im-art-title page-title-anchor" tabindex="-1">${esc(a.titre)}</h1>
+${a.chapo ? `<p class="im-art-chapo">${esc(a.chapo)}</p>` : ""}
+${faits.length ? `<dl class="im-facts">${faits.map(f => `<div><dt>${f[0]}</dt><dd>${esc(f[1])}</dd></div>`).join("")}</dl>` : ""}
+${chiffresImpact(a.chiffres)}
+<div class="im-body">${a.sections.map(s => `${s.h ? `<h2>${esc(s.h)}</h2>` : ""}${(s.p || []).map(t => `<p>${esc(t)}</p>`).join("")}${table(s.table)}`).join("")}</div>
+${a.source ? `<p class="im-source">Source : ${esc(a.source)}</p>` : ""}
+</article>
+${autres.length ? `<section class="sec pb-xl"><div class="eyebrow eyebrow--sec">Autres récits</div>${listeImpact(autres)}</section>` : ""}
+${bande("Faire mesurer les résultats d'un programme au Tchad.", "Nous contacter", "/contact/")}`;
+}
+function ajouterPagesImpact() {
+  Object.keys(PAGES).forEach(k => { if (k.indexOf("impact/") === 0) delete PAGES[k]; });
+  IMPACT.forEach(a => { PAGES["impact/" + a.slug] = { r: () => pageArticle(a), nav: "impact", nom: a.titre, parent: "impact", t: a.titre + " · Synergie Sahel", d: resume(a.chapo) }; });
+}
+function chargerImpact() {
+  return fetch("/content/impact.json?v=" + Date.now(), { cache: "no-store" })
+    .then(r => { if (!r.ok) throw new Error(String(r.status)); return r.json(); })
+    .then(d => { preparerImpact(d); ajouterPagesImpact(); })
+    .catch(() => { impactIndispo = true; });
+}
+
 /* Page introuvable */
 function page404() {
   return tete("Page introuvable.", "Cette adresse ne correspond à aucune page du site. Les rubriques restent accessibles depuis le menu.", 16) + `
-<section class="sec pb-xxl"><div class="rows">${[["Accueil", "/"], ["Expertises", "/expertises/"], ["Projets", "/projets/"], ["Plateformes", "/plateformes/"], ["Équipe", "/equipe/"], ["Contact", "/contact/"]].map(([n, h]) => `<a class="row row--compact" href="${h}"><div><div class="row-title">${n}</div></div><span class="row-arrow" aria-hidden="true">&#8594;</span></a>`).join("")}</div></section>`;
+<section class="sec pb-xxl"><div class="rows">${[["Accueil", "/"], ["Expertises", "/expertises/"], ["Projets", "/projets/"], ["Impact", "/impact/"], ["Plateformes", "/plateformes/"], ["Équipe", "/equipe/"], ["Contact", "/contact/"]].map(([n, h]) => `<a class="row row--compact" href="${h}"><div><div class="row-title">${n}</div></div><span class="row-arrow" aria-hidden="true">&#8594;</span></a>`).join("")}</div></section>`;
 }
 
 /* Pages : adresse, titre et description lus par les moteurs de recherche.
@@ -374,6 +435,9 @@ const PAGES = {
   "projets": { r: pageProjets, b: lieProjets, nav: "projets", nom: "Projets",
     t: `${DATA.projets.length} références au Tchad · Synergie Sahel`,
     d: "Mandats conduits au Tchad pour le FIDA, la Banque mondiale, l'Union européenne, le PNUD et la DDC : entrepreneuriat, enquêtes, assistance technique, genre." },
+  "impact": { r: pageImpact, nav: "impact", nom: "Impact",
+    t: "Impact · Résultats mesurés de nos missions au Tchad",
+    d: "Résultats mesurés de nos missions au Tchad, récit par récit : le chiffre obtenu sur le terrain, la méthode suivie, ce qu'il change et le document source." },
   "plateformes": { r: pagePlateformes, nav: "plateformes", nom: "Plateformes",
     t: "Plateformes de données et de collecte au Tchad · Synergie Sahel",
     d: "La Console, Zottle (compatible ODK, interopérable DHIS2), HUB JEUNE et Synex : collecte hors ligne, tableaux de bord et e-learning conçus à N'Djaména." },
@@ -385,6 +449,8 @@ const PAGES = {
     d: "Écrivez à Synergie Sahel pour une étude, une enquête, un suivi-évaluation ou un programme d'incubation au Tchad. Réponse sous 48 heures, siège à N'Djaména." }
 };
 DATA.expertises.forEach(e => { PAGES["expertises/" + e.s] = { r: () => pageExpertise(e), nav: "expertises", nom: e.k, parent: "expertises", t: e.st, d: e.sd, expertise: e }; });
+/* Pages des récits : contenu fourni par outils/generer.mjs au moment de la génération, puis par chargerImpact() dans le navigateur. */
+if (window.__IMPACT) { preparerImpact(window.__IMPACT); ajouterPagesImpact(); }
 const P404 = { r: page404, nav: null, nom: "Page introuvable", t: "Page introuvable · Synergie Sahel", d: "" };
 
 /* Routeur : vraies adresses, navigation sans rechargement */
@@ -394,6 +460,9 @@ function aller(url) { history.pushState(null, "", url); route(); }
 let premier = true;
 function route() {
   const k = cle(), page = k === null ? P404 : PAGES[k], q = location.search.slice(1), app = $("#app");
+  /* Fichier des récits illisible : la page déjà écrite en HTML reste affichée telle quelle. */
+  const r0 = app.dataset.route;
+  if (premier && impactIndispo && r0 !== undefined && /^(impact(\/.*)?)?$/.test(r0)) { const p0 = PAGES[r0]; if (p0 && p0.b) p0.b(q); premier = false; return; }
   const html = page.r(q), id = k === null ? "404" : k;
   /* Au premier affichage, le HTML déjà présent est conservé s'il correspond à la version du script. */
   if (!(premier && app.dataset.route === id && app.dataset.h === empreinte(html))) app.innerHTML = html;
@@ -428,4 +497,4 @@ function demarrer() {
   route();
 }
 if (window.__PRERENDER) window.__SITE = { PAGES, P404, DATA, SITE, empreinte };
-else demarrer();
+else chargerImpact().then(demarrer);

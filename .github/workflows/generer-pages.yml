@@ -3,7 +3,7 @@ name: Pages du site
 on:
   push:
     branches: [main]
-    paths: ["index.html", "assets/**", "outils/**"]
+    paths: ["index.html", "assets/**", "outils/**", "content/**"]
   workflow_dispatch:
 permissions:
   contents: write

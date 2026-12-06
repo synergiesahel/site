@@ -1,7 +1,7 @@
 // Génère les pages statiques du site à partir de index.html (gabarit) et assets/site.js (contenu).
 // Usage : node outils/generer.mjs   (Node 18 ou plus, aucune dépendance)
-// Produit : une page index.html par rubrique et par expertise, 404.html, sitemap.xml, robots.txt.
-import { readFileSync, writeFileSync, mkdirSync, existsSync } from "node:fs";
+// Produit : une page index.html par rubrique, par expertise et par récit (content/impact.json), 404.html, sitemap.xml, robots.txt.
+import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync, rmSync } from "node:fs";
 import { createHash } from "node:crypto";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -12,7 +12,8 @@ const lire = f => readFileSync(join(RACINE, f), "utf8");
 const empreinteFichier = f => createHash("sha256").update(lire(f)).digest("hex").slice(0, 10);
 
 // 1. Exécuter le script du site sans navigateur pour obtenir les pages
-const ctx = { console, __PRERENDER: true, document: {}, location: { pathname: "/", search: "", hash: "" }, history: {} };
+const impact = existsSync(join(RACINE, "content/impact.json")) ? JSON.parse(lire("content/impact.json")) : { recits: [] };
+const ctx = { console, __PRERENDER: true, __IMPACT: impact, document: {}, location: { pathname: "/", search: "", hash: "" }, history: {} };
 ctx.window = ctx;
 vm.createContext(ctx);
 vm.runInContext(lire("assets/site.js"), ctx, { filename: "site.js" });
@@ -110,6 +111,12 @@ for (const [k, page] of Object.entries(PAGES)) {
   entrees.push({ loc: url(k), lastmod: inchange && anciennesDates[url(k)] ? anciennesDates[url(k)] : aujourdhui, k });
 }
 writeFileSync(join(RACINE, "404.html"), construire(null, P404));
+
+// Récits retirés ou masqués : supprimer leurs anciennes pages
+const dossierImpact = join(RACINE, "impact");
+if (existsSync(dossierImpact)) for (const d of readdirSync(dossierImpact, { withFileTypes: true })) {
+  if (d.isDirectory() && !(("impact/" + d.name) in PAGES)) rmSync(join(dossierImpact, d.name), { recursive: true, force: true });
+}
 
 const priorite = k => k === "" ? "1.0" : k.includes("/") ? "0.8" : "0.9";
 writeFileSync(join(RACINE, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>
