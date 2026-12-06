@@ -651,6 +651,14 @@ const PAGES = {
     d: "Écrivez à Synergie Sahel pour une étude, une enquête, un suivi-évaluation ou un programme d'incubation au Tchad. Réponse sous 48 heures, siège à N'Djaména." }
 };
 DATA.expertises.forEach(e => { PAGES["expertises/" + e.s] = { r: () => pageExpertise(e), nav: "expertises", nom: e.k, parent: "expertises", t: e.st, d: e.sd, expertise: e }; });
+/* Photos d'action : deux au plus par page. Clé : adresse de la page ("" pour l'accueil).
+   Chaque photo : fichier dans assets/photos/, texte alternatif, légende, crédit. */
+const PHOTOS = {
+  "": [{ f: "suivi-maraicher.jpg", alt: "Un conseiller de Synergie Sahel, carnet en main, auprès d'un jeune maraîcher penché sur ses planches de laitue", l: "Suivi de terrain d'un jeune maraîcher accompagné, carnet de relevés en main.", c: "Photo Synergie Sahel", w: 750, h: 1000 }],
+  "expertises/entrepreneuriat-et-incubation": [{ f: "suivi-maraicher.jpg", alt: "Un conseiller de Synergie Sahel, carnet en main, auprès d'un jeune maraîcher penché sur ses planches de laitue", l: "Coaching de proximité : le conseiller relève les pratiques sur la parcelle.", c: "Photo Synergie Sahel", w: 750, h: 1000 }]
+};
+const blocPhotos = k => { const l = (PHOTOS[k] || []).slice(0, 2); return l.length ? `<section class="sec pb-lg"><div class="shots shots--${l.length}">${l.map(x => `<figure class="shot"><img src="/assets/photos/${esc(x.f)}" alt="${esc(x.alt)}" width="${x.w}" height="${x.h}" loading="lazy" decoding="async"><figcaption>${esc(typo(x.l))} <span>${esc(x.c)}</span></figcaption></figure>`).join("")}</div></section>` : ""; };
+Object.keys(PAGES).forEach(k => { if (!PHOTOS[k]) return; const r0 = PAGES[k].r; PAGES[k].r = q => { const h = r0(q), n = h.indexOf("</section>") + 10; return h.slice(0, n) + blocPhotos(k) + h.slice(n); }; });
 /* Pages des récits : contenu fourni par outils/generer.mjs au moment de la génération, puis par chargerImpact() dans le navigateur. */
 if (window.__IMPACT) { preparerImpact(window.__IMPACT); ajouterPagesImpact(); }
 const P404 = { r: page404, nav: null, nom: "Page introuvable", t: "Page introuvable · Synergie Sahel", d: "" };

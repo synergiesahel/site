@@ -351,3 +351,13 @@ a.news-row:hover .news-arrow{transform:translate(3px,-3px)}
 .checks legend{font-size:13.5px;font-weight:600;margin-bottom:10px;padding:0}
 .form .checks label{display:inline-flex;align-items:center;gap:8px;font-weight:500;font-size:15px}
 .form .checks input{width:18px;height:18px;padding:0;accent-color:var(--accent)}
+
+/* Photos d'action, deux au plus par page */
+.shots{display:grid;gap:clamp(16px,2.5vw,28px);grid-template-columns:repeat(2,minmax(0,1fr))}
+.shots--1{grid-template-columns:minmax(0,560px)}
+.shot{margin:0}
+.shot img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:50% 38%;border-radius:var(--r-lg);background:var(--tint)}
+.shot figcaption{font-size:13.5px;line-height:1.5;color:var(--text-muted);margin-top:10px}
+.shot figcaption span{white-space:nowrap}
+.shot figcaption span::before{content:"· "}
+@media (max-width:620px){.shots{grid-template-columns:1fr}}

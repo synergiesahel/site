@@ -8,6 +8,8 @@ Site statique publié sur https://www.synergiesahel.org par GitHub Pages (branch
 - Titre et description de chaque page pour les moteurs de recherche : objet `PAGES` dans `assets/site.js`, et champs `h1`, `st`, `sd` de chaque expertise dans `DATA.expertises`.
 - Plateformes : tableau `PLATS` dans `assets/site.js`.
 - CORDIS Entrepreneuriat (`/cordis-entrepreneuriat/`) : tableau `CORDIS` dans `assets/site.js`, une fiche par projet avec ses sources ; date de mise à jour dans `CORDIS_MAJ`. Ne renseigner un champ que si une source publique le donne.
+- Photos d'action (deux au plus par page) : objet `PHOTOS` dans `assets/site.js`, fichiers dans `assets/photos/`.
+- Formulaire de candidature au vivier : fonction `pageCandidature` dans `assets/site.js`.
 - Encart Zottle (lien vers https://zottle.org/) : fonction `pubZottle` dans `assets/site.js`.
 - Carte : contours des 23 provinces dans la constante `MAP` de `assets/site.js`.
 - Mise en forme : `assets/site.css`.
