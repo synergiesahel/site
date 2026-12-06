@@ -274,3 +274,9 @@ a.news-row:hover .news-arrow{transform:translate(3px,-3px)}
 .im-source{margin-top:36px;padding-top:16px;border-top:1px solid var(--border);font-size:14px;line-height:1.6;color:var(--text-muted);max-width:72ch}
 @media (max-width:900px){.im-figs--4{grid-template-columns:repeat(2,minmax(0,1fr))}.im-facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:620px){.im-figs,.im-figs--4{grid-template-columns:1fr}}
+/* Menu mobile : toutes les rubriques visibles, sur deux lignes si besoin, sans défilement caché */
+@media (max-width:760px){.nav{flex-wrap:wrap;overflow-x:visible;row-gap:2px}}
+/* En-tête : le bouton de contact reste sur la ligne du menu jusqu'à la mise en page mobile */
+@media (max-width:1180px){.brand-sub{display:none}}
+@media (min-width:761px) and (max-width:960px){.nav-link{padding:8px 10px}}
+@media (min-width:761px) and (max-width:899px){.header-inner{row-gap:10px}.nav-cta{order:2}.nav{order:3;width:100%;margin-left:-10px}}
