@@ -327,3 +327,21 @@ a.news-row:hover .news-arrow{transform:translate(3px,-3px)}
 .zottle:focus-visible{outline-color:#2FD39A}
 @media (max-width:900px){.side{display:contents}.proj .side .map-card{order:-1}.proj .map-fig{max-width:300px;margin-inline:auto}.zottle-by{margin-top:56px}}
 @media (max-width:620px){.cx-stats{grid-template-columns:1fr}.cx-filters{grid-template-columns:1fr}.news-row.cx{grid-template-columns:1fr}.cx-dl>div{grid-template-columns:1fr;gap:0}}
+
+/* Équipe : fonction, nom, parcours en deux ou trois phrases, lien LinkedIn */
+.people{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:clamp(24px,3vw,44px) clamp(24px,3vw,40px)}
+.person{border-top:1px solid var(--border);padding-top:18px;display:flex;flex-direction:column}
+.person-role{font-size:13px;font-weight:600;color:var(--accent);margin-bottom:8px}
+.person-name{font-size:19px;font-weight:700;letter-spacing:-.02em;line-height:1.25;margin-bottom:10px}
+.person-bio{font-size:14.5px;line-height:1.6;color:var(--text-muted)}
+.person-li{align-self:flex-start;margin-top:14px;font-size:13.5px;font-weight:600;color:var(--text);border-bottom:1px solid var(--border-strong);padding-bottom:1px}
+.person-li:hover{color:var(--accent);border-color:var(--accent)}
+.assoc{columns:2;column-gap:clamp(28px,4vw,56px)}
+.assoc-g{break-inside:avoid;margin-bottom:clamp(24px,3vw,36px)}
+.assoc-t{font-size:15px;font-weight:700;color:var(--accent);padding-bottom:10px;border-bottom:2px solid var(--accent)}
+.assoc ul{list-style:none;margin:0;padding:0}
+.assoc li{display:grid;gap:2px;padding:11px 0;border-bottom:1px solid var(--border);font-size:14px;line-height:1.5}
+.assoc li b{font-weight:600}
+.assoc li span{color:var(--text-muted)}
+.assoc li i{font-style:normal;font-size:12.5px;font-weight:600;color:var(--accent)}
+@media (max-width:760px){.assoc{columns:1}}
