@@ -159,12 +159,9 @@ const PLATS = [
   { ic: "target", k: "Synex · veille des conflits", t: "Le conflit, lisible avant la crise.", d: "Synex cartographie les incidents du Tchad méridional recensés par le Centre de recherches en anthropologie et sciences humaines (CRASH), géolocalisés au village et qualifiés par leurs acteurs. Synergie Sahel en assure la visualisation. Les violences basées sur le genre y sont suivies au même rang que les autres conflits, avec la cartographie des services de prise en charge.",
     pts: ["Logone Oriental, Mandoul et Moyen-Chari sous veille continue", "Neuf modules : filtres croisés, cartes, tendances, matrice des acteurs, journal", "Cartographie des CISM et des structures relais", "Export Excel intégral du journal des événements"],
     ctx: "Veille du Tchad méridional", kpi: [["378", "événements recensés depuis novembre 2021"], ["135", "localités géolocalisées au village"], ["3", "provinces sous veille continue"]], l: ["Ouvrir Synex", SYNEX, 1] },
-  { ic: "dashboard", k: "La Console · console.synergiesahel.org", t: "Le terrain, visible chaque semaine.", d: "La Console centralise les données de collecte, contrôle leur qualité et livre des tableaux de bord hebdomadaires aux décideurs. Elle a été déployée pour le FIDA, la Banque mondiale et Expertise France.",
-    pts: ["Check-in et check-out des agents de terrain, géolocalisés", "Triangulation des données et alertes sur les anomalies", "Rapports automatiques livrés aux comités de pilotage", "Fonctionnement en zones à faible connectivité"],
-    ctx: "Suivi des séances de coaching, FIDA", kpi: [["316", "points de données"], ["8", "enquêteurs actifs"], ["96,5 %", "séances complètes"]], l: ["Ouvrir La Console", "https://console.synergiesahel.org", 1] },
-  { ic: "phone", k: "Zottle · collecte et tableaux de bord", t: "Collecter hors ligne, synchroniser avec le système national.", d: "Zottle est un module de collecte compatible ODK et interopérable avec DHIS2. Les formulaires fonctionnent sans réseau, la synchronisation se fait dès que la connexion revient et les données alimentent les tableaux de bord.",
-    pts: ["Compatible ODK et KoboCollect, interopérable DHIS2", "Déployé au Salamat et dans plusieurs provinces", "Contrôles de cohérence intégrés aux formulaires", "Suivi GPS des équipes, pilote avec les vaccinateurs"],
-    ctx: "Enquête vaccinale, Salamat et Sila", kpi: [["259", "grappes"], ["1 813", "entretiens prévus"], ["7", "équipes terrain"]], l: ["Ouvrir zottle.org", "https://zottle.org/", 1] },
+  { ic: "phone", k: "Zottle · collecte, validation et tableaux de bord", t: "Collecter hors ligne, suivre le terrain chaque semaine.", d: "Zottle réunit la collecte et le suivi : les formulaires fonctionnent sans réseau, les soumissions sont validées, et les tableaux de bord hebdomadaires arrivent aux décideurs. La plateforme est compatible ODK et interopérable avec DHIS2. Elle reprend les fonctions de l'ancienne Console.",
+    pts: ["Compatible ODK et KoboCollect, interopérable DHIS2", "Contrôles de cohérence à la saisie et alertes sur les anomalies", "Check-in et check-out géolocalisés des agents de terrain", "Tableaux de bord et rapports livrés aux comités de pilotage"],
+    ctx: "Enquête vaccinale, Salamat et Sila", kpi: [["259", "grappes"], ["1 813", "entretiens prévus"], ["7", "équipes terrain"]], l: ["Ouvrir zottle.org", "https://zottle.org/", 1] },
   { ic: "book", k: "HUB JEUNE · apprentissage à grande échelle", t: "23 modules, 17 provinces, 40 000 apprenantes.", d: "Plateforme de renforcement thématique financée par SWEDD+ et la Banque mondiale. Ses contenus multimédias portent sur l'alphabétisation, les violences basées sur le genre, la formation professionnelle et la gestion des AVEC, relayés par 50 relais communautaires.",
     pts: ["Pédagogie active et apprentissage par les pairs", "Contenus accessibles à faible débit et en langues locales", "Suivi de la progression des apprenantes par province", "Série animée Karima en complément, 1,1 million de vues"],
     ctx: "Plateforme SWEDD+", kpi: [["23", "modules"], ["17", "provinces"], ["50", "relais communautaires"]], l: ["Demander une présentation", "/contact/", 0] }
@@ -288,7 +285,7 @@ function lieProjets(q) {
 
 /* Plateformes */
 function pagePlateformes() {
-  return tete("Des outils construits à N'Djaména, pour les provinces.", "Des plateformes conçues à N'Djaména. La Console, Zottle et HUB JEUNE ont été développées par notre équipe Données et IA et testées sur nos propres mandats avant d'être proposées à nos partenaires. Synex met en forme les données du CRASH sur les conflits et les services de prise en charge des VBG dans le Tchad méridional.", 18) +
+  return tete("Des outils construits à N'Djaména, pour les provinces.", "Des plateformes conçues à N'Djaména. Zottle et HUB JEUNE ont été développées par notre équipe Données et IA et testées sur nos propres mandats avant d'être proposées à nos partenaires. Synex met en forme les données du CRASH sur les conflits et les services de prise en charge des VBG dans le Tchad méridional.", 18) +
   PLATS.map(p => `<section class="sec"><div class="plat split">
 <div><div class="plat-head">${ICO[p.ic]}<div class="eyebrow">${esc(p.k)}</div></div><h2 class="split-title" style="max-width:20ch">${esc(p.t)}</h2><p class="split-lede">${esc(p.d)}</p>
 <ul class="pts">${p.pts.map(x => `<li>${esc(x)}</li>`).join("")}</ul>
@@ -637,7 +634,7 @@ const PAGES = {
     d: "Résultats mesurés de nos missions au Tchad, récit par récit : le chiffre obtenu sur le terrain, la méthode suivie, ce qu'il change et le document source." },
   "plateformes": { r: pagePlateformes, nav: "plateformes", nom: "Plateformes",
     t: "Plateformes de données et de collecte au Tchad · Synergie Sahel",
-    d: "La Console, Zottle (compatible ODK, interopérable DHIS2), HUB JEUNE et Synex : collecte hors ligne, tableaux de bord et e-learning conçus à N'Djaména." },
+    d: "Zottle (compatible ODK, interopérable DHIS2), HUB JEUNE, Synex et CORDIS Entrepreneuriat : collecte hors ligne, tableaux de bord et e-learning conçus à N'Djaména." },
   "cordis-entrepreneuriat": { r: pageCordis, b: lieCordis, nav: "plateformes", nom: "CORDIS Entrepreneuriat", parent: "plateformes",
     t: "CORDIS Entrepreneuriat · Projets d'appui à l'entrepreneuriat au Tchad",
     d: "Registre des projets d'appui à l'entrepreneuriat au Tchad : bailleurs, montants publiés, périodes, provinces et sources, avec une carte filtrable par projet." },
