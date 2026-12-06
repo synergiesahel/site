@@ -171,7 +171,7 @@ function ligneProjet(p, lien) {
 ${lien ? '<span class="news-arrow" aria-hidden="true">&#8594;</span>' : "<span></span>"}</${tag}>`;
 }
 const PLATS = [
-  { ic: "target", k: "Synex · veille des conflits", t: "Le conflit, lisible avant la crise.", d: "Synex recense chaque incident du Tchad méridional, géolocalisé au village et qualifié par ses acteurs. Les violences basées sur le genre y sont suivies au même rang que les autres conflits, avec la cartographie des services de prise en charge.",
+  { ic: "target", k: "Synex · veille des conflits", t: "Le conflit, lisible avant la crise.", d: "Synex cartographie les incidents du Tchad méridional recensés par le Centre de recherches en anthropologie et sciences humaines (CRASH), géolocalisés au village et qualifiés par leurs acteurs. Synergie Sahel en assure la visualisation. Les violences basées sur le genre y sont suivies au même rang que les autres conflits, avec la cartographie des services de prise en charge.",
     pts: ["Logone Oriental, Mandoul et Moyen-Chari sous veille continue", "Neuf modules : filtres croisés, cartes, tendances, matrice des acteurs, journal", "Cartographie des CISM et des structures relais", "Export Excel intégral du journal des événements"],
     ctx: "Veille du Tchad méridional", kpi: [["378", "événements recensés depuis novembre 2021"], ["135", "localités géolocalisées au village"], ["3", "provinces sous veille continue"]], l: ["Ouvrir Synex", SYNEX, 1] },
   { ic: "dashboard", k: "La Console · console.synergiesahel.org", t: "Le terrain, visible chaque semaine.", d: "La Console centralise les données de collecte, contrôle leur qualité et livre des tableaux de bord hebdomadaires aux décideurs. Elle a été déployée pour le FIDA, la Banque mondiale et Expertise France.",
@@ -229,7 +229,7 @@ function pageHome() {
 </section>
 <section class="sec pb-xl">
 <div class="head"><div><div class="eyebrow">Plateformes</div><h2 class="h2">Quatre outils conçus à N'Djaména.</h2></div><a class="link-arrow" href="/plateformes/">Les plateformes ${ARR}</a></div>
-<a class="row row--lead has-ico" href="${SYNEX}">${ICO.target}<div><div class="row-title">Synex, la veille des conflits</div><div class="row-desc">Logone Oriental, Mandoul et Moyen-Chari sous veille continue : 378 événements recensés depuis novembre 2021, géolocalisés au village, avec la cartographie des services de prise en charge des VBG.</div></div><span class="arrow-circle" aria-hidden="true">&#8594;</span></a>
+<a class="row row--lead has-ico" href="${SYNEX}">${ICO.target}<div><div class="row-title">Synex, la veille des conflits</div><div class="row-desc">Logone Oriental, Mandoul et Moyen-Chari sous veille continue : 378 événements recensés par le CRASH depuis novembre 2021, géolocalisés au village, avec la cartographie des services de prise en charge des VBG.</div></div><span class="arrow-circle" aria-hidden="true">&#8594;</span></a>
 <div class="rows">${PLATS.slice(1).map(p => `<a class="row row--compact has-ico" href="${p.l[2] ? p.l[1] : "/plateformes/"}">${ICO[p.ic]}<div><div class="row-title">${esc(p.k.split(" · ")[0])}</div><div class="row-desc">${esc(p.t)}</div></div><span class="row-arrow" aria-hidden="true">&#8594;</span></a>`).join("")}</div>
 </section>
 <section class="sec pb-xxl">
@@ -291,7 +291,7 @@ function lieProjets(q) {
 
 /* Plateformes */
 function pagePlateformes() {
-  return tete("Des outils construits à N'Djaména, pour les provinces.", "Quatre plateformes conçues à N'Djaména. La Console, Zottle et HUB JEUNE ont été développées par notre équipe Données et IA et testées sur nos propres mandats avant d'être proposées à nos partenaires. Synex suit les conflits et les services de prise en charge des VBG dans le Tchad méridional.", 18) +
+  return tete("Des outils construits à N'Djaména, pour les provinces.", "Quatre plateformes conçues à N'Djaména. La Console, Zottle et HUB JEUNE ont été développées par notre équipe Données et IA et testées sur nos propres mandats avant d'être proposées à nos partenaires. Synex met en forme les données du CRASH sur les conflits et les services de prise en charge des VBG dans le Tchad méridional.", 18) +
   PLATS.map(p => `<section class="sec"><div class="plat split">
 <div><div class="plat-head">${ICO[p.ic]}<div class="eyebrow">${esc(p.k)}</div></div><h2 class="split-title" style="max-width:20ch">${esc(p.t)}</h2><p class="split-lede">${esc(p.d)}</p>
 <ul class="pts">${p.pts.map(x => `<li>${esc(x)}</li>`).join("")}</ul>
@@ -314,7 +314,7 @@ function pageContact() {
 <div><div class="contacts">
 <div class="contact"><div><div class="contact-name">Courriel</div><div class="contact-desc"><a href="mailto:salamat@synergiesahel.org">salamat@synergiesahel.org</a></div></div></div>
 <div class="contact"><div><div class="contact-name">Siège</div><div class="contact-desc">N'Djaména, Tchad</div></div></div>
-<div class="contact"><div><div class="contact-name">Société</div><div class="contact-desc">Synergie Sahel SARL · RCCM TC-MOU-2024/A-0282 · NIF 9052382V</div></div></div>
+<div class="contact"><div><div class="contact-name">Statut</div><div class="contact-desc">Organisation tchadienne · RCCM TC-MOU-2024/A-0282 · NIF 9052382V</div></div></div>
 </div>
 <div class="offices">${DATA.offices.map(o => `<div><b>${esc(o.c)}</b><span>${esc(o.p)}</span></div>`).join("")}</div></div>
 <div class="form" id="cform">
