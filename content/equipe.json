@@ -1,0 +1,300 @@
+{
+  "_aide": "Équipe du site. sections : Direction, Board consultatif, Équipe. Chaque profil : fonction, nom, parcours (deux ou trois phrases), linkedin (adresse, facultatif), photo (fichier dans assets/equipe/, facultatif). consultants : par domaine, nom, specialite, mission (facultatif).",
+  "sections": [
+    {
+      "titre": "Direction",
+      "profils": [
+        {
+          "fonction": "CEO",
+          "nom": "Kadidja Kadi Kriga",
+          "parcours": "Juriste, titulaire d'un master 2 en gestion globale des risques et des crises de l'Université Senghor. À Synergie Sahel depuis octobre 2024, elle a supervisé l'enquête « Genre et conflits » du SWEDD+ auprès de 2 701 femmes dans dix provinces et la cartographie des organisations du projet LAPIA.",
+          "linkedin": "https://www.linkedin.com/in/kadidja-kadi-kriga-46375b16b/",
+          "photo": "kadidja-kadi-kriga.jpg"
+        },
+        {
+          "fonction": "Directeur des programmes",
+          "nom": "Ibrahim Kabo Gari Togbao",
+          "parcours": "Économiste-statisticien, diplômé de l'Université Cheikh Anta Diop de Dakar en économétrie et en banque et finance. Il a coordonné la Politique nationale de l'entrepreneuriat des jeunes et dirige en 2026 l'étude des marchés de produits locaux à N'Djaména pour la Coopération suisse.",
+          "linkedin": "https://www.linkedin.com/in/ibrahim-kabo-b36235108/",
+          "photo": "ibrahim-kabo-gari.jpg"
+        }
+      ]
+    },
+    {
+      "titre": "Board consultatif",
+      "profils": [
+        {
+          "fonction": "Membre du board consultatif",
+          "nom": "Dr Kanika Djam Nargaye",
+          "parcours": "Médecin de santé publique, docteur en médecine (Donetsk, 1987) et titulaire d'une maîtrise en santé publique de l'Institut de médecine tropicale d'Anvers (1993). Trente-huit ans d'expérience, du district sanitaire à l'administration centrale. Spécialiste en santé publique du programme Sécurité alimentaire et nutritionnelle du 11e FED de 2020 à 2025."
+        },
+        {
+          "fonction": "Membre du board consultatif",
+          "nom": "Walendom Koulamnodji Abel",
+          "parcours": "Architecte-urbaniste, plus de trente ans en planification urbaine et en infrastructures. Ancien secrétaire général du ministère chargé de l'urbanisme, ancien directeur de programme-pays d'ONU-Habitat en RDC. Expert en aménagement urbain de l'étude des marchés de N'Djaména pour la Coopération suisse."
+        },
+        {
+          "fonction": "Membre du board consultatif",
+          "nom": "Dr Djibrine Kiram",
+          "parcours": "Docteur vétérinaire, formé à Kiev. Ancien secrétaire général du ministère de l'Élevage et des Productions animales (2018), directeur général du développement de l'élevage de 2011 à 2013 et conseiller technique au cabinet du ministre de 2020 à 2022. Santé animale, pastoralisme et hydraulique pastorale."
+        }
+      ]
+    },
+    {
+      "titre": "Équipe",
+      "profils": [
+        {
+          "fonction": "Responsable qualité des données",
+          "nom": "Rakya Atchala Ogueye",
+          "parcours": "Contrôle qualité des enquêtes, triangulation des données et supervision des équipes de collecte."
+        },
+        {
+          "fonction": "Consultant senior",
+          "nom": "Hamid Kiram Kou",
+          "parcours": "Ingénieur d'État en agronomie de l'École nationale d'agriculture de Meknès. Plus de dix ans de projets financés par le FIDA et la Banque mondiale au Tchad : PRAPS, PARSAT, RePER, RENFORT et ProAGRI.",
+          "linkedin": "https://www.linkedin.com/in/kiram-hamid-961176101/",
+          "photo": "hamid-kiram-kou.jpg"
+        },
+        {
+          "fonction": "Consultante en gestion de projets",
+          "nom": "Ronel Nathalie Ngueita",
+          "parcours": "Titulaire d'un master en management des organisations et des projets du CERAP, Université jésuite d'Abidjan. À Synergie Sahel depuis avril 2026 : termes de référence, cadres logiques, rapports d'évaluation et formations en gestion de projets.",
+          "linkedin": "https://www.linkedin.com/in/nathalie-ngueita-ronel-4a0520233/"
+        },
+        {
+          "fonction": "Consultant en gestion de projets",
+          "nom": "Hassane Kaingui Dari",
+          "parcours": "Formé à l'Institut des relations internationales du Cameroun. Notes conceptuelles, offres techniques et financières, suivi des indicateurs et contrôle qualité des livrables.",
+          "linkedin": "https://www.linkedin.com/in/hassane-kaingui-dari-323265161/",
+          "photo": "hassane-kaingui-dari.jpg"
+        },
+        {
+          "fonction": "Contrôle de gestion et finances",
+          "nom": "Hapsita Kabo Gari",
+          "parcours": "Titulaire d'un master en audit et contrôle de gestion du CESAG de Dakar. Chargée du contrôle interne et du budget d'Inclusive World de 2022 à 2024.",
+          "linkedin": "https://www.linkedin.com/in/hapsita-kabo-gari-aa5459336/"
+        },
+        {
+          "fonction": "Consultant en données",
+          "nom": "Mitterand Mbayamnoudji",
+          "parcours": "Consultant du cabinet, formé à l'Université Toulouse 1 Capitole.",
+          "linkedin": "https://www.linkedin.com/in/mitterand-mbayamnoudji-5748111b4/",
+          "photo": "mitterand-mbayamnoudji.jpg"
+        },
+        {
+          "fonction": "Consultant",
+          "nom": "Papin Miantom",
+          "parcours": "Agronome, douze ans d'expérience en développement agricole et rural. Il a encadré plus de 10 000 producteurs de coton pour CotonTchad et formé les leaders de 216 associations villageoises pour Solidaridad et OLAM."
+        },
+        {
+          "fonction": "Sarh, Abéché, Am-Timan",
+          "nom": "Équipe provinciale",
+          "parcours": "Enquêteurs, coachs et superviseurs formés à nos outils, mobilisables dans chaque province."
+        }
+      ]
+    }
+  ],
+  "consultants": [
+    {
+      "domaine": "Agronomie, élevage et agroalimentaire",
+      "profils": [
+        {
+          "nom": "Seid Ahmat Djarma",
+          "specialite": "Ingénieur du développement rural et économiste agricole, vingt ans dans les filières agricoles",
+          "mission": "Étude DDC 2026"
+        },
+        {
+          "nom": "Sylvain Adembeye",
+          "specialite": "Biologiste, conseiller national ISO 22000 en sécurité sanitaire des aliments",
+          "mission": "Étude DDC 2026"
+        },
+        {
+          "nom": "Damba Todou",
+          "specialite": "Ingénieur agronome en protection des végétaux, formateur en agroécologie",
+          "mission": "Étude DDC 2026"
+        },
+        {
+          "nom": "Dr Herbert Chingnabé Deudibé",
+          "specialite": "Docteur vétérinaire, aviculture et santé animale",
+          "mission": "RENFORT"
+        },
+        {
+          "nom": "Manemon Mapouki",
+          "specialite": "Ingénieur des techniques agricoles, agro-élevage et entrepreneuriat rural"
+        },
+        {
+          "nom": "Innocent Akonyang Boulmon",
+          "specialite": "Conseiller d'entreprise, entrepreneuriat agropastoral, formateur GERME"
+        }
+      ]
+    },
+    {
+      "domaine": "Business coachs, Salamat",
+      "profils": [
+        {
+          "nom": "Djimet Garang Oueddo",
+          "specialite": "Organisations de producteurs et formalisation des agro-entreprises",
+          "mission": "RENFORT"
+        },
+        {
+          "nom": "Abdelkerim Hissein Sabre",
+          "specialite": "Ingénieur des techniques d'élevage",
+          "mission": "RENFORT"
+        },
+        {
+          "nom": "Ali Abakar Abbazene",
+          "specialite": "Spécialiste en productions avicoles",
+          "mission": "RENFORT"
+        },
+        {
+          "nom": "Babakar Ousman Ahmat",
+          "specialite": "Technicien agricole et animateur communautaire",
+          "mission": "RENFORT"
+        }
+      ]
+    },
+    {
+      "domaine": "Entrepreneuriat, économie et finances",
+      "profils": [
+        {
+          "nom": "Parfait Djimnadé",
+          "specialite": "Agribusiness, entrepreneuriat des jeunes et accompagnement des MPME"
+        },
+        {
+          "nom": "Todonane Lorangué",
+          "specialite": "Entrepreneuriat et gestion de projets"
+        },
+        {
+          "nom": "Marius Doual Ribar",
+          "specialite": "Économiste du développement : agribusiness, chaînes de valeur et appui aux MPME"
+        },
+        {
+          "nom": "Windvinningdo Ahmed Louis Armel Sedgo",
+          "specialite": "Économiste, stratégies RSE et développement durable"
+        }
+      ]
+    },
+    {
+      "domaine": "Données, statistique et SIG",
+      "profils": [
+        {
+          "nom": "Kriga Ouagal Kadi",
+          "specialite": "Ingénieur informaticien, bases de données et applications de collecte"
+        },
+        {
+          "nom": "Saleh Djomgoun",
+          "specialite": "Enquêtes de terrain, SIG, cartographie et planification urbaine"
+        },
+        {
+          "nom": "Philippe Mogombaye",
+          "specialite": "Spécialiste SIG et hydrogéologue"
+        },
+        {
+          "nom": "Lazaki Ouassalbé",
+          "specialite": "Ingénieur en hydrogéologie et SIG"
+        },
+        {
+          "nom": "Hubert Nadjingar",
+          "specialite": "Ingénieur hydrologue-hydrogéologue, cartographie des risques hydrologiques"
+        },
+        {
+          "nom": "Hounsala Djonmbe",
+          "specialite": "Ingénieur en hydrogéologie, SIG et environnement"
+        },
+        {
+          "nom": "Eliav Mbaiadoum",
+          "specialite": "Technicien supérieur en informatique"
+        }
+      ]
+    },
+    {
+      "domaine": "Urbanisme, eau et infrastructures",
+      "profils": [
+        {
+          "nom": "Benjamin Morbé",
+          "specialite": "Urbaniste, aménagement urbain et infrastructures de marché"
+        },
+        {
+          "nom": "Josué Kidwang",
+          "specialite": "Urbaniste, planification territoriale et réduction des risques d'inondation"
+        },
+        {
+          "nom": "Ramadan Marne",
+          "specialite": "Ingénieur hydraulicien, eau potable, irrigation et assainissement"
+        },
+        {
+          "nom": "Oumar Diar",
+          "specialite": "Ingénieur en génie civil et hydraulique"
+        },
+        {
+          "nom": "Alifa Kadi Kriga",
+          "specialite": "Ingénieur en génie mécanique, chaîne du froid et coordination de terrain"
+        }
+      ]
+    },
+    {
+      "domaine": "Genre, protection, santé et sciences sociales",
+      "profils": [
+        {
+          "nom": "Pascale Laoukounda Milamem",
+          "specialite": "Juriste, genre, normes sociales et enquête qualitative"
+        },
+        {
+          "nom": "Koussei Ramata Katchiri",
+          "specialite": "Juriste spécialisée dans la protection"
+        },
+        {
+          "nom": "Solange Mandekode",
+          "specialite": "Géographe, protection et redevabilité"
+        },
+        {
+          "nom": "Dr Nadine Tamkimadji",
+          "specialite": "Médecin épidémiologiste"
+        },
+        {
+          "nom": "Pascal Peurngar Kouladoum",
+          "specialite": "Socio-anthropologue, évaluateur de projets et de politiques publiques"
+        }
+      ]
+    },
+    {
+      "domaine": "Éducation et formation",
+      "profils": [
+        {
+          "nom": "Sakine Ramat",
+          "specialite": "Alphabétisation et éducation non formelle"
+        },
+        {
+          "nom": "Noël Ouaimane",
+          "specialite": "Éducation et formation de formateurs"
+        },
+        {
+          "nom": "Hoinathy Rimingaye",
+          "specialite": "Formation professionnelle et insertion des jeunes"
+        }
+      ]
+    },
+    {
+      "domaine": "Contenus, audiovisuel et communication",
+      "profils": [
+        {
+          "nom": "Némonguel Thierry Djakingabeye",
+          "specialite": "Projets numériques et communication digitale"
+        },
+        {
+          "nom": "Sioudina Mandibaye",
+          "specialite": "Traducteur-interprète, enseignant-chercheur"
+        }
+      ]
+    },
+    {
+      "domaine": "Appui aux programmes",
+      "profils": [
+        {
+          "nom": "Haoua Garba Mounkaila",
+          "specialite": "Assistante de programme, administration et finances de projets"
+        }
+      ]
+    }
+  ]
+}

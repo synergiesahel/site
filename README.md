@@ -8,6 +8,7 @@ Site statique publié sur https://www.synergiesahel.org par GitHub Pages (branch
 - Titre et description de chaque page pour les moteurs de recherche : objet `PAGES` dans `assets/site.js`, et champs `h1`, `st`, `sd` de chaque expertise dans `DATA.expertises`.
 - Plateformes : tableau `PLATS` dans `assets/site.js`.
 - CORDIS Entrepreneuriat (`/cordis-entrepreneuriat/`) : tableau `CORDIS` dans `assets/site.js`, une fiche par projet avec ses sources ; date de mise à jour dans `CORDIS_MAJ`. Ne renseigner un champ que si une source publique le donne.
+- Équipe (direction, board consultatif, équipe, consultants associés) : fichier `content/equipe.json`, un profil par bloc ; portraits dans `assets/equipe/`. Le générateur en tire `assets/equipe.js`, à ne pas modifier à la main.
 - Photos d'action (deux au plus par page) : objet `PHOTOS` dans `assets/site.js`, fichiers dans `assets/photos/`.
 - Formulaire de candidature au vivier : fonction `pageCandidature` dans `assets/site.js`.
 - Encart Zottle (lien vers https://zottle.org/) : fonction `pubZottle` dans `assets/site.js`.
@@ -63,3 +64,12 @@ Logos sans mention de province dans `assets/` : `logo-horizontal.svg`, `logo-ver
 ## Synex
 
 Synex dispose de son propre site, https://www.synex.synergiesahel.org (dépôt `synergiesahel/synex`). Le dossier `synex/` de ce dépôt ne contient plus qu'une redirection vers cette adresse, pour les anciens liens.
+
+## Publier une modification
+
+1. Créer une branche à partir de `main` et y faire la modification (un sujet par branche).
+2. Ajouter une ligne dans `CHANGELOG.md`, sous la date du jour.
+3. Ouvrir une demande de fusion (pull request) vers `main` : GitHub y montre, fichier par fichier, ce qui change.
+4. Fusionner : GitHub Pages publie `main`, et le workflow régénère les pages.
+
+Pour annuler une publication, utiliser le bouton Revert de la demande de fusion concernée. Le contenu courant se modifie dans trois fichiers : `content/equipe.json` (équipe), `content/impact.json` (récits) et `assets/site.js` (projets, plateformes, CORDIS).

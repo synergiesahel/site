@@ -1,0 +1,14 @@
+# Journal des modifications
+
+Une ligne par changement visible sur le site, la plus récente en haut.
+
+## 6 décembre 2026
+
+- Page Projets : choix d'un projet au-dessus de la carte et bouton « Voir sur la carte » sur chaque mandat.
+- Page Projets : ajout de l'étude des marchés de produits locaux à N'Djaména (Coopération suisse), 25 références.
+- Nouvelle page CORDIS Entrepreneuriat (`/cordis-entrepreneuriat/`) : 24 projets et dispositifs sourcés, filtres par bailleur, type d'appui, statut, province et projet.
+- Encart Zottle avec lien vers zottle.org sur les pages Projets et CORDIS.
+- Plateformes : La Console est intégrée à Zottle et n'a plus de fiche ; ajout de la fiche CORDIS Entrepreneuriat.
+- Page Équipe : direction (CEO, directeur des programmes), board consultatif à trois membres, équipe de sept profils avec portraits, 37 consultants associés par domaine. Les données sont dans `content/equipe.json`.
+- Nouvelle page de candidature au vivier (`/candidature/`), ouverte par le bouton « Rejoindre le vivier ».
+- Photos d'action : deux emplacements au plus par page ; première photo sur l'accueil et sur la page Entrepreneuriat et incubation.
