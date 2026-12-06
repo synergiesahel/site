@@ -1,0 +1,27 @@
+# Régénère les pages statiques, le plan du site et robots.txt à chaque modification du contenu.
+name: Pages du site
+on:
+  push:
+    branches: [main]
+    paths: ["index.html", "assets/**", "outils/**"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  generer:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node outils/generer.mjs
+      - name: Enregistrer les pages régénérées
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add -A
+            git commit -m "Régénération des pages et du plan du site"
+            git push
+          fi
