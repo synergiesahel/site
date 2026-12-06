@@ -9,6 +9,7 @@ Site statique publié sur https://www.synergiesahel.org par GitHub Pages (branch
 - Plateformes : tableau `PLATS` dans `assets/site.js`.
 - Carte : contours des 23 provinces dans la constante `MAP` de `assets/site.js`.
 - Mise en forme : `assets/site.css`.
+- Récits de la rubrique Impact : fichier `content/impact.json`, modifiable depuis la page d'administration `/admin/` (voir plus bas).
 - En-tête, pied de page et balises communes : `index.html`, qui sert de gabarit à toutes les pages.
 
 ## Génération des pages
@@ -19,9 +20,32 @@ Chaque rubrique a sa propre adresse (`/expertises/`, `/projets/`, `/expertises/s
 node outils/generer.mjs
 ```
 
-Le workflow `.github/workflows/generer-pages.yml` lance cette commande à chaque modification de `index.html`, de `assets/` ou de `outils/` sur `main`, puis enregistre les fichiers produits. Si le workflow est désactivé, lancer la commande à la main avant de publier.
+Le workflow `.github/workflows/generer-pages.yml` lance cette commande à chaque modification de `index.html`, de `assets/`, de `outils/` ou de `content/` sur `main`, puis enregistre les fichiers produits. Si le workflow est désactivé, lancer la commande à la main avant de publier.
 
 Les anciennes adresses en `#/rubrique` sont converties automatiquement vers `/rubrique/`.
+
+## Rubrique Impact et administration
+
+Les récits de la rubrique Impact (`/impact/` et `/impact/<adresse-du-récit>/`) viennent de `content/impact.json`. L'ordre du fichier est l'ordre d'affichage ; les quatre premiers récits fournissent les chiffres affichés en tête de la rubrique et sur l'accueil. Un récit marqué `"publie": false` reste dans le fichier sans apparaître sur le site. Les espaces insécables du français sont ajoutés à l'affichage : le fichier garde des espaces ordinaires.
+
+Le générateur écrit une page HTML par récit publié et supprime celles des récits retirés. Le navigateur relit aussi `content/impact.json` à chaque visite, si bien qu'une modification apparaît dès que GitHub Pages a publié le fichier, avant même la régénération des pages.
+
+La page https://www.synergiesahel.org/admin/ permet aux administrateurs de créer, modifier, réordonner, masquer et supprimer les récits sans toucher au code. Chaque publication enregistre `content/impact.json` sur `main` par l'API GitHub, avec un message de commit ; le workflow régénère ensuite les pages. Toutes les versions restent dans l'historique du dépôt et peuvent être restaurées.
+
+### Accès d'un administrateur
+
+L'administrateur doit avoir le droit d'écriture sur le dépôt `synergiesahel/site`, puis créer un jeton d'accès personnel à granularité fine :
+
+1. Sur GitHub, ouvrir Settings, Developer settings, Personal access tokens, Fine-grained tokens, puis Generate new token.
+2. Resource owner : `synergiesahel`. Repository access : Only select repositories, puis `site`.
+3. Repository permissions : Contents en Read and write, toutes les autres permissions en No access.
+4. Fixer une date d'expiration (90 jours par exemple), générer le jeton et le coller sur la page d'administration.
+
+Si `synergiesahel` est un compte personnel et non une organisation, le jeton doit être créé depuis ce compte. Si l'organisation impose l'approbation des jetons, un propriétaire l'approuve dans les paramètres de l'organisation avant la première connexion.
+
+Le jeton reste dans le navigateur de l'administrateur : dans l'onglet seulement par défaut, ou sur l'ordinateur si la case « Rester connecté » est cochée. Il n'est envoyé qu'à `api.github.com`. En cas de perte ou de départ d'un administrateur, révoquer le jeton dans les réglages GitHub du compte concerné.
+
+Si deux personnes publient en même temps, la seconde publication est refusée et la page demande de recharger avant de refaire les changements. Une modification faite directement dans le dépôt est traitée de la même manière.
 
 ## Charte graphique
 
