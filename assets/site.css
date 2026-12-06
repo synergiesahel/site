@@ -345,3 +345,9 @@ a.news-row:hover .news-arrow{transform:translate(3px,-3px)}
 .assoc li span{color:var(--text-muted)}
 .assoc li i{font-style:normal;font-size:12.5px;font-weight:600;color:var(--accent)}
 @media (max-width:760px){.assoc{columns:1}}
+
+/* Formulaire de candidature */
+.checks{border:0;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:10px 20px}
+.checks legend{font-size:13.5px;font-weight:600;margin-bottom:10px;padding:0}
+.form .checks label{display:inline-flex;align-items:center;gap:8px;font-weight:500;font-size:15px}
+.form .checks input{width:18px;height:18px;padding:0;accent-color:var(--accent)}

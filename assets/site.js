@@ -304,7 +304,7 @@ function pageEquipe() {
   DATA.team.map(g => `<section class="sec pb-lg"><h2 class="eyebrow eyebrow--sec">${esc(g.g)}</h2><div class="people">${g.p.map(m => `<article class="person"><div class="person-role">${esc(m.r)}</div><h3 class="person-name">${esc(m.n)}</h3><p class="person-bio">${esc(typo(m.bio))}</p>${m.li ? `<a class="person-li" href="${esc(m.li)}" target="_blank" rel="noopener" aria-label="Profil LinkedIn de ${esc(m.n)}">LinkedIn <span aria-hidden="true">&#8599;</span></a>` : ""}</article>`).join("")}</div></section>`).join("") +
   `<section class="sec pb-lg"><div class="head"><div><h2 class="eyebrow">Consultants associés</h2><p class="h2">${nA} spécialistes, par domaine.</p></div></div>
 <div class="assoc">${DATA.assoc.map(g => `<div class="assoc-g"><h3 class="assoc-t">${esc(g[0])}</h3><ul>${g[1].map(c => `<li><b>${esc(c[0])}</b><span>${esc(typo(c[1]))}</span>${c[2] ? `<i>${esc(c[2])}</i>` : ""}</li>`).join("")}</ul></div>`).join("")}</div></section>` +
-  '<div class="pb-md"></div>' + bande("Enquêteur, coach ou analyste dans une province du Tchad ?", "Rejoindre le vivier", "mailto:salamat@synergiesahel.org?subject=Candidature%20vivier%20provincial");
+  '<div class="pb-md"></div>' + bande("Enquêteur, coach ou analyste dans une province du Tchad ?", "Rejoindre le vivier", "/candidature/");
 }
 
 /* Contact */
@@ -332,6 +332,41 @@ function lieContact() {
     const v = id => (document.getElementById(id) || {}).value || "";
     const body = `Nom : ${v("c-n")}\nOrganisation : ${v("c-o")}\nCourriel : ${v("c-e")}\nBesoin : ${v("c-t")}\n\n${v("c-m")}`;
     location.href = `mailto:salamat@synergiesahel.org?subject=${encodeURIComponent("Demande de mandat : " + v("c-t"))}&body=${encodeURIComponent(body)}`;
+  });
+}
+
+/* Candidature au vivier : même principe que le formulaire de contact, le bouton prépare un courriel */
+function pageCandidature() {
+  const provs = Object.keys(MAP.paths).sort((a, b) => a.localeCompare(b, "fr"));
+  const profils = ["Enquêteur ou enquêtrice", "Superviseur ou superviseuse", "Coach d'entrepreneurs", "Analyste de données", "Consultant thématique"];
+  const langues = ["Français", "Arabe tchadien", "Ngambaye", "Sara", "Anglais"];
+  return tete("Rejoindre le vivier.", "Enquêteurs, superviseurs, coachs, analystes et consultants : indiquez votre profil et votre province. Nous vous contactons quand un mandat correspond.", 14) + `
+<section class="sec pb-xxl"><div class="split">
+<div><div class="contacts">
+<div class="contact"><div><div class="contact-name">Qui peut candidater</div><div class="contact-desc">Toute personne qui réside dans l'une des 23 provinces et a une expérience de collecte, de supervision, de coaching ou d'analyse.</div></div></div>
+<div class="contact"><div><div class="contact-name">Pièce à joindre</div><div class="contact-desc">Votre CV, à ajouter en pièce jointe au courriel avant l'envoi.</div></div></div>
+<div class="contact"><div><div class="contact-name">Suite donnée</div><div class="contact-desc">Votre profil est enregistré dans la base des consultants et des enquêteurs. Vous êtes contacté à l'ouverture d'un mandat dans votre province ou votre domaine.</div></div></div>
+</div></div>
+<div class="form" id="kform">
+<div class="two"><label>Nom et prénom<input id="k-n" type="text" autocomplete="name"></label><label>Téléphone<input id="k-tel" type="tel" autocomplete="tel"></label></div>
+<div class="two"><label>Courriel<input id="k-e" type="email" autocomplete="email"></label><label>Province de résidence<select id="k-p">${provs.map(x => `<option>${esc(x)}</option>`).join("")}</select></label></div>
+<div class="two"><label>Profil<select id="k-pr">${profils.map(x => `<option>${esc(x)}</option>`).join("")}</select></label><label>Années d'expérience<input id="k-a" type="number" min="0" max="50" inputmode="numeric"></label></div>
+<label>Diplôme le plus élevé et spécialité<input id="k-d" type="text"></label>
+<fieldset class="checks"><legend>Langues parlées</legend>${langues.map(x => `<label><input type="checkbox" name="k-l" value="${esc(x)}">${esc(x)}</label>`).join("")}</fieldset>
+<label>Autres langues<input id="k-la" type="text"></label>
+<label>Outils maîtrisés<input id="k-o" type="text" placeholder="KoboCollect, ODK, Excel, Stata, QGIS"></label>
+<label>Expériences récentes<textarea id="k-m" placeholder="Enquêtes, projets, employeurs, années"></textarea></label>
+<div><button class="btn btn-primary" id="k-send" type="button">Préparer ma candidature ${ARR}</button></div>
+<p class="note">Le bouton ouvre votre messagerie avec la candidature préremplie ; joignez-y votre CV. Aucune donnée n'est stockée sur ce site.</p>
+</div>
+</div></section>`;
+}
+function lieCandidature() {
+  $("#k-send").addEventListener("click", () => {
+    const v = id => ((document.getElementById(id) || {}).value || "").trim();
+    const lg = [...document.querySelectorAll('input[name="k-l"]:checked')].map(x => x.value).concat(v("k-la") ? [v("k-la")] : []).join(", ");
+    const body = `Nom et prénom : ${v("k-n")}\nTéléphone : ${v("k-tel")}\nCourriel : ${v("k-e")}\nProvince de résidence : ${v("k-p")}\nProfil : ${v("k-pr")}\nAnnées d'expérience : ${v("k-a")}\nDiplôme : ${v("k-d")}\nLangues : ${lg}\nOutils : ${v("k-o")}\n\nExpériences récentes :\n${v("k-m")}\n\nCV en pièce jointe.`;
+    location.href = `mailto:salamat@synergiesahel.org?subject=${encodeURIComponent("Candidature au vivier : " + v("k-pr") + ", " + v("k-p"))}&body=${encodeURIComponent(body)}`;
   });
 }
 
@@ -608,6 +643,9 @@ const PAGES = {
   "equipe": { r: pageEquipe, nav: "equipe", nom: "Équipe",
     t: "Équipe · Économistes, data scientists et enquêteurs au Tchad",
     d: "Une équipe à N'Djaména et trois bureaux provinciaux (Sarh, Abéché, Am-Timan), avec un vivier d'enquêteurs, de coachs et de superviseurs dans les 23 provinces." },
+  "candidature": { r: pageCandidature, b: lieCandidature, nav: "equipe", nom: "Candidature", parent: "equipe",
+    t: "Rejoindre le vivier · Enquêteurs, coachs et consultants au Tchad",
+    d: "Formulaire de candidature au vivier de Synergie Sahel : enquêteurs, superviseurs, coachs, analystes et consultants dans les 23 provinces du Tchad." },
   "contact": { r: pageContact, b: lieContact, nav: "contact", nom: "Contact",
     t: "Contact · Synergie Sahel, cabinet de conseil à N'Djaména",
     d: "Écrivez à Synergie Sahel pour une étude, une enquête, un suivi-évaluation ou un programme d'incubation au Tchad. Réponse sous 48 heures, siège à N'Djaména." }
