@@ -125,28 +125,26 @@ const local = n => DATA.projets.filter(p => !p.nat && (p.prov || []).includes(n
 const natN = DATA.projets.filter(p => p.nat).length;
 
 function carte(id) {
-  let g = "", o = "";
-  Object.entries(MAP.paths).forEach(([n, d]) => {
-    const c = local(n).length;
-    g += `<path class="pv hot${c ? " on" : ""}" data-p="${esc(n)}" d="${d}"><title>${esc(n)}</title></path>`;
-  });
+  let o = "";
   DATA.offices.forEach(of => {
     const c = MAP.cent[of.prov]; if (!c) return;
     o += `<circle class="office" cx="${c[0]}" cy="${c[1]}" r="7"/><text class="olbl" x="${c[0] + 13}" y="${c[1] + 6}">${esc(of.c)}</text>`;
   });
+  let g = "";
+  Object.entries(MAP.paths).forEach(([n, d]) => { g += `<path class="pv hot${local(n).length ? " on" : ""}" data-p="${esc(n)}" d="${d}"><title>${esc(n)}</title></path>`; });
   return `<div class="map-fig nat" id="${id}">
 <svg viewBox="-10 -10 ${MAP.w + 20} ${MAP.h + 20}" role="img" aria-label="Carte des 23 provinces du Tchad avec les zones d'intervention et les bureaux de Synergie Sahel"><g>${g}</g><g>${o}</g></svg>
 <div class="tip" id="${id}-tip" role="status"></div></div>
 <div class="map-legend"><span><span class="ld" style="background:rgba(122,59,23,.12);border:1px solid var(--accent)"></span>Mandats provinciaux</span><span><span class="ld" style="background:#F2EEEA;border:1px solid var(--border-strong)"></span>Programmes nationaux</span><span><span class="ld" style="background:var(--accent)"></span>Bureaux</span></div>`;
 }
-function lieCarte(id, clic) {
+function lieCarte(id, clic, info) {
   const box = document.getElementById(id); if (!box) return;
   const tip = document.getElementById(id + "-tip");
   box.querySelectorAll(".pv").forEach(p => {
     const n = p.dataset.p;
     p.addEventListener("mouseenter", () => {
       const l = local(n), tot = l.length + natN;
-      tip.innerHTML = `<b>${esc(n)}</b><span class="n">${tot} mandat${tot > 1 ? "s" : ""}</span>` +
+      tip.innerHTML = info ? info(n) : `<b>${esc(n)}</b><span class="n">${tot} mandat${tot > 1 ? "s" : ""}</span>` +
         (l.length ? `<ul>${l.slice(0, 4).map(x => `<li>${esc(x.t)}</li>`).join("")}</ul>` : "") +
         `<ul><li>${natN} programmes à couverture nationale</li></ul>`;
       tip.classList.add("on");
@@ -161,13 +159,13 @@ function lieCarte(id, clic) {
     p.addEventListener("click", () => clic ? clic(n) : aller("/projets/?p=" + encodeURIComponent(n)));
   });
 }
-function ligneProjet(p, lien) {
+function ligneProjet(p, lien, i) {
   const tag = lien ? "a" : "article";
   return `<${tag} class="news-row${lien ? "" : " pr"}"${lien ? ' href="/projets/"' : ""}>
 <div class="news-date">${esc(p.an)}</div>
 <div><h3 class="news-title">${esc(p.t)}</h3>${lien ? "" : `<p class="news-desc">${esc(p.d)}</p>`}
 <p class="news-res">${esc(p.re)}</p>
-<div class="news-meta"><b>${esc(p.th)}</b> · ${esc(p.cl)} · ${esc(p.zo)}</div></div>
+<div class="news-meta"><b>${esc(p.th)}</b> · ${esc(p.cl)} · ${esc(p.zo)}</div>${i === undefined ? "" : `<button class="row-map" type="button" data-i="${i}">Voir sur la carte</button>`}</div>
 ${lien ? '<span class="news-arrow" aria-hidden="true">&#8594;</span>' : "<span></span>"}</${tag}>`;
 }
 const PLATS = [
@@ -179,7 +177,7 @@ const PLATS = [
     ctx: "Suivi des séances de coaching, FIDA", kpi: [["316", "points de données"], ["8", "enquêteurs actifs"], ["96,5 %", "séances complètes"]], l: ["Ouvrir La Console", "https://console.synergiesahel.org", 1] },
   { ic: "phone", k: "Zottle · collecte et tableaux de bord", t: "Collecter hors ligne, synchroniser avec le système national.", d: "Zottle est un module de collecte compatible ODK et interopérable avec DHIS2. Les formulaires fonctionnent sans réseau, la synchronisation se fait dès que la connexion revient et les données alimentent les tableaux de bord.",
     pts: ["Compatible ODK et KoboCollect, interopérable DHIS2", "Déployé au Salamat et dans plusieurs provinces", "Contrôles de cohérence intégrés aux formulaires", "Suivi GPS des équipes, pilote avec les vaccinateurs"],
-    ctx: "Enquête vaccinale, Salamat et Sila", kpi: [["259", "grappes"], ["1 813", "entretiens prévus"], ["7", "équipes terrain"]], l: ["Demander une démonstration", "/contact/", 0] },
+    ctx: "Enquête vaccinale, Salamat et Sila", kpi: [["259", "grappes"], ["1 813", "entretiens prévus"], ["7", "équipes terrain"]], l: ["Ouvrir zottle.org", "https://zottle.org/", 1] },
   { ic: "book", k: "HUB JEUNE · apprentissage à grande échelle", t: "23 modules, 17 provinces, 40 000 apprenantes.", d: "Plateforme de renforcement thématique financée par SWEDD+ et la Banque mondiale. Ses contenus multimédias portent sur l'alphabétisation, les violences basées sur le genre, la formation professionnelle et la gestion des AVEC, relayés par 50 relais communautaires.",
     pts: ["Pédagogie active et apprentissage par les pairs", "Contenus accessibles à faible débit et en langues locales", "Suivi de la progression des apprenantes par province", "Série animée Karima en complément, 1,1 million de vues"],
     ctx: "Plateforme SWEDD+", kpi: [["23", "modules"], ["17", "provinces"], ["50", "relais communautaires"]], l: ["Demander une présentation", "/contact/", 0] }
@@ -264,35 +262,46 @@ function pageExpertises() {
 /* Projets */
 function pageProjets() {
   const th = ["Tous", ...new Set(DATA.projets.map(p => p.th))];
-  return tete(`${DATA.projets.length} références, 23 provinces.`, "Filtrez par domaine ou cliquez sur une province de la carte pour voir les mandats qui y ont été conduits.") + `
+  return tete(`${DATA.projets.length} références, 23 provinces.`, "Filtrez par domaine, choisissez un projet pour voir ses provinces sur la carte, ou cliquez sur une province pour lire les mandats qui y ont été conduits.") + `
 <section class="sec pb-xxl"><div class="proj">
 <div><div class="pills" id="pills">${th.map(t => `<button class="pill${t === "Tous" ? " on" : ""}" data-t="${esc(t)}">${esc(t)}</button>`).join("")}</div>
-<div class="count" id="count" aria-live="polite">${DATA.projets.length} mandats</div><div class="rows" id="plist">${DATA.projets.map(p => ligneProjet(p, false)).join("")}</div></div>
-<div class="map-card">${carte("carte-proj")}</div>
+<div class="count" id="count" aria-live="polite">${DATA.projets.length} mandats</div><div class="rows" id="plist">${DATA.projets.map((p, i) => ligneProjet(p, false, i)).join("")}</div>
+<p class="note"><a class="link-arrow" href="/cordis-entrepreneuriat/">CORDIS Entrepreneuriat : les projets d'appui à l'entrepreneuriat au Tchad, tous bailleurs confondus ${ARR}</a></p></div>
+<div class="side"><div class="map-card">${choixProjet("psel", DATA.projets, p => p.t)}${carte("carte-proj")}<p class="map-note" id="pnote" aria-live="polite"></p></div>
+${pubZottle()}</div>
 </div></section>`;
 }
 function lieProjets(q) {
-  let theme = "Tous", prov = new URLSearchParams(q || "").get("p") || "";
+  const par = new URLSearchParams(q || "");
+  let theme = "Tous", prov = par.get("p") || "", sel = "";
   const draw = () => {
-    let l = DATA.projets.filter(p => theme === "Tous" || p.th === theme);
-    if (prov) l = l.filter(p => p.nat || (p.prov || []).includes(prov));
-    $("#plist").innerHTML = l.map(p => ligneProjet(p, false)).join("") || '<p class="note">Aucun mandat référencé pour ce filtre.</p>';
-    $("#count").innerHTML = `${l.length} mandat${l.length > 1 ? "s" : ""}` + (prov ? ` · ${esc(prov)}<a href="/projets/" data-clr>Retirer la province</a>` : "");
+    let l = DATA.projets.map((p, i) => [p, i]);
+    if (sel !== "") l = l.filter(([, i]) => i === +sel);
+    else {
+      l = l.filter(([p]) => theme === "Tous" || p.th === theme);
+      if (prov) l = l.filter(([p]) => p.nat || (p.prov || []).includes(prov));
+    }
+    $("#plist").innerHTML = l.map(([p, i]) => ligneProjet(p, false, i)).join("") || '<p class="note">Aucun mandat référencé pour ce filtre.</p>';
+    $("#count").innerHTML = `${l.length} mandat${l.length > 1 ? "s" : ""}` + (prov ? ` · ${esc(prov)}<a href="/projets/" data-clr="p">Retirer la province</a>` : "") + (sel !== "" ? `<a href="/projets/" data-clr="s">Revenir à tous les projets</a>` : "");
     document.querySelectorAll("#carte-proj .pv").forEach(p => p.classList.toggle("sel", p.dataset.p === prov));
+    peindreProjet("carte-proj", sel === "" ? null : DATA.projets[+sel], "pnote");
   };
+  const choisir = i => { sel = String(i); prov = ""; $("#psel").value = sel; draw(); };
   $("#pills").addEventListener("click", e => {
     const b = e.target.closest("button"); if (!b) return;
     document.querySelectorAll("#pills .pill").forEach(x => x.classList.toggle("on", x === b));
-    theme = b.dataset.t; draw();
+    theme = b.dataset.t; sel = ""; $("#psel").value = ""; draw();
   });
-  $("#count").addEventListener("click", e => { if (!e.target.closest("[data-clr]")) return; e.preventDefault(); prov = ""; history.replaceState(null, "", "/projets/"); draw(); });
-  lieCarte("carte-proj", n => { prov = prov === n ? "" : n; draw(); });
-  if (prov) draw();
+  $("#psel").addEventListener("change", e => { sel = e.target.value; prov = ""; draw(); });
+  $("#plist").addEventListener("click", e => { const b = e.target.closest(".row-map"); if (!b) return; choisir(b.dataset.i); document.getElementById("carte-proj").scrollIntoView({ block: "nearest", behavior: "smooth" }); });
+  $("#count").addEventListener("click", e => { const a = e.target.closest("[data-clr]"); if (!a) return; e.preventDefault(); if (a.dataset.clr === "p") prov = ""; else { sel = ""; $("#psel").value = ""; } history.replaceState(null, "", "/projets/"); draw(); });
+  lieCarte("carte-proj", n => { prov = prov === n ? "" : n; sel = ""; $("#psel").value = ""; draw(); });
+  const i0 = par.get("projet"); if (i0 !== null && DATA.projets[+i0]) choisir(+i0); else if (prov) draw();
 }
 
 /* Plateformes */
 function pagePlateformes() {
-  return tete("Des outils construits à N'Djaména, pour les provinces.", "Quatre plateformes conçues à N'Djaména. La Console, Zottle et HUB JEUNE ont été développées par notre équipe Données et IA et testées sur nos propres mandats avant d'être proposées à nos partenaires. Synex met en forme les données du CRASH sur les conflits et les services de prise en charge des VBG dans le Tchad méridional.", 18) +
+  return tete("Des outils construits à N'Djaména, pour les provinces.", "Des plateformes conçues à N'Djaména. La Console, Zottle et HUB JEUNE ont été développées par notre équipe Données et IA et testées sur nos propres mandats avant d'être proposées à nos partenaires. Synex met en forme les données du CRASH sur les conflits et les services de prise en charge des VBG dans le Tchad méridional.", 18) +
   PLATS.map(p => `<section class="sec"><div class="plat split">
 <div><div class="plat-head">${ICO[p.ic]}<div class="eyebrow">${esc(p.k)}</div></div><h2 class="split-title" style="max-width:20ch">${esc(p.t)}</h2><p class="split-lede">${esc(p.d)}</p>
 <ul class="pts">${p.pts.map(x => `<li>${esc(x)}</li>`).join("")}</ul>
@@ -416,6 +425,168 @@ function chargerImpact() {
     .catch(() => { impactIndispo = true; });
 }
 
+/* CORDIS Entrepreneuriat : registre des projets d'appui à l'entrepreneuriat au Tchad.
+   Chaque fiche vient d'une source publique consultée le 6 décembre 2026 ; un champ vide signifie que la source ne donne pas l'information.
+   s : sigle ; t : intitulé ; b : bailleurs ; op : mise en œuvre ; m : montant publié ; an : période ; st : statut ; ty : type d'appui ;
+   nat : couverture nationale ; prov : provinces nommées par la source ; zo : zone telle que la source la décrit ; c : cibles ; d : objet ;
+   src : sources [titre, adresse] ; ss : Synergie Sahel y conduit un mandat (voir la page Projets). */
+const CORDIS_MAJ = "6 décembre 2026";
+const CORDIS = [
+{ s: "RENFORT", t: "Projet de renforcement de l'innovation dans l'entrepreneuriat agropastoral des jeunes et des femmes du Tchad", b: ["FIDA", "Union européenne", "FEM"], op: "Ministère de la Production et de la Transformation agricole", m: "115,74 millions USD, dont 59,7 millions du FIDA", an: "2021-2029", st: "En cours", ty: "Agropastoral", prov: ["Lac", "Chari-Baguirmi", "Mayo-Kebbi Est", "Moyen-Chari", "Mandoul", "Tandjilé", "Salamat", "N'Djaména"], zo: "9 provinces annoncées, 8 nommées par la presse", c: "82 000 bénéficiaires directs, dont 70 % de jeunes et 30 % de femmes", d: "Micro, petites et moyennes entreprises agropastorales de jeunes et de femmes dans les chaînes de valeur agro-sylvo-pastorales et halieutiques.", src: [["Fiche projet du FIDA", "https://www.ifad.org/en/w/projects/2000003305"], ["Tchadinfos, lancement du 4 avril 2023", "https://tchadinfos.com/2023/04/04/le-projet-renfort-fruit-de-la-cooperation-tchad-fida-est-lance/"]], ss: true },
+{ s: "Projet MPME", t: "Projet de développement et d'accès au financement des micro, petites et moyennes entreprises", b: ["Banque mondiale (IDA)"], op: "", m: "100 millions USD (don)", an: "Approuvé le 31 octobre 2025", st: "En cours", ty: "Financement et microfinance", nat: true, zo: "Ensemble du pays", c: "8 000 MPME pour l'accès au crédit, 2 000 MPME suivies par le Centre de développement des entreprises, 200 000 personnes en éducation financière", d: "Climat des affaires, création d'un Centre de développement des entreprises, fonds de garantie et programme d'éducation financière.", src: [["Communiqué de la Banque mondiale", "https://www.banquemondiale.org/fr/news/press-release/2025/10/31/world-bank-supports-growth-and-financing-of-micro-small-and-medium-enterprises-in-chad"], ["Tchadinfos, 10 novembre 2025", "https://tchadinfos.com/2025/11/10/la-banque-mondiale-injecte-100-millions-de-dollars-pour-booster-les-entreprises-au-tchad/"]] },
+{ s: "PDMFI/FJ", t: "Projet d'appui au développement de la microfinance en soutien à l'entrepreneuriat des femmes et des jeunes, phase I", b: ["BAD", "ADFI"], op: "", m: "13,6 millions USD (don de la Facilité d'appui à la transition)", an: "2021-2026", st: "En cours", ty: "Financement et microfinance", prov: [], zo: "Milieu rural, zones non précisées par la source", c: "", d: "Accès des femmes et des jeunes aux services financiers. Un don de 650 000 USD de la Facilité pour l'inclusion financière numérique en Afrique (ADFI) étend les services numériques aux femmes et aux jeunes entrepreneurs.", src: [["Communiqué de la BAD, 10 décembre 2021", "https://www.afdb.org/fr/news-and-events/press-releases/tchad-la-banque-africaine-de-developpement-fait-un-don-de-plus-de-13-millions-de-dollars-pour-developper-la-microfinance-et-soutenir-lentrepreneuriat-des-femmes-et-des-jeunes-47836"], ["Communiqué de la BAD sur le don de l'ADFI", "https://www.afdb.org/fr/news-and-events/press-releases/la-banque-africaine-de-developpement-et-le-tchad-signent-un-accord-de-don-de-650-000-dollars-pour-etendre-les-services-financiers-et-non-financiers-numeriques-aux-femmes-et-aux-jeunes-61953"]] },
+{ s: "", t: "Projet d'appui à la résilience des entreprises des jeunes dans les pays du G5 Sahel", b: ["BAD"], op: "Secrétariat exécutif du G5 Sahel", m: "4 millions USD pour cinq pays (fonds YEI MDTF)", an: "Lancé le 18 janvier 2022", st: "Statut non publié", ty: "Incubation et accompagnement", nat: true, zo: "Régional : Burkina Faso, Mali, Mauritanie, Niger et Tchad", c: "", d: "Réponse aux jeunes entrepreneurs dont l'activité a été touchée par la pandémie de Covid-19.", src: [["Communiqué de la BAD", "https://www.afdb.org/en/news-and-events/press-releases/la-banque-africaine-de-developpement-lance-le-projet-dappui-la-resilience-des-entreprises-des-jeunes-dans-les-pays-du-g5-sahel-49005"]] },
+{ s: "Bab Al Amal", t: "Projet de soutien à l'insertion socioprofessionnelle des jeunes Tchadiens en situation de vulnérabilité", b: ["Union européenne", "AFD"], op: "AFD et partenaires, dont ESSOR", m: "9 626 169 EUR (Fonds fiduciaire d'urgence de l'UE)", an: "Convention du 11 mai 2017, durée de 5 ans", st: "Achevé", ty: "Formation et insertion", prov: ["N'Djaména", "Mayo-Kebbi Est", "Logone Occidental", "Moyen-Chari", "Ouaddaï", "Lac"], zo: "N'Djaména, Bongor, Moundou, Sarh, Abéché et Bol", c: "", d: "Formation qualifiante, bureaux de formation et d'emploi, partenariats pour l'entrepreneuriat des jeunes peu ou non scolarisés. Évaluation finale validée en avril 2025.", src: [["Fiche projet de l'AFD", "https://www.afd.fr/fr/porte-de-lemploi-un-projet-pour-soutenir-linsertion-socioeconomique-des-jeunes-vulnerables"], ["Évaluation du projet, AFD", "https://www.afd.fr/fr/ressources/evaluation-du-projet-bab-al-amal-tchad-ctd1190"]] },
+{ s: "JED", t: "Projet Jeunesse vers l'emploi durable", b: ["AFD"], op: "ESSOR et Bet Al Nadjah", m: "8 000 000 EUR", an: "2022-2026", st: "Achevé", ty: "Incubation et accompagnement", prov: ["N'Djaména"], zo: "N'Djaména et principales villes secondaires", c: "17 000 jeunes à accompagner, 8 OSC appuyées", d: "Formation et insertion dans cinq villes, chèques services et prêts d'honneur de Bet Al Nadjah pour l'auto-emploi et la création d'entreprise.", src: [["Fiche projet de l'AFD", "https://www.afd.fr/fr/projets/projet-jeunesse-vers-emploi-durable"]] },
+{ s: "PAPE", t: "Projet d'appui à la petite entreprise", b: ["AFD"], op: "Association Bet Al Nadjah", m: "1 500 000 EUR", an: "", st: "En cours", ty: "Incubation et accompagnement", prov: ["N'Djaména"], zo: "N'Djaména", c: "", d: "Création de la Maison de la petite entreprise, qui accompagne les porteurs de projets de création ou de développement d'entreprise.", src: [["Fiche projet de l'AFD", "https://www.afd.fr/fr/projets/projet-dappui-la-petite-entreprise-pape"]] },
+{ s: "PEA, volet AFD", t: "Projet d'entrepreneuriat agroalimentaire", b: ["Union européenne", "AFD"], op: "AFDI, ESSOR et partenaires en consortium", m: "16 500 000 EUR (fonds délégués de l'UE)", an: "2025-2030", st: "En cours", ty: "Agropastoral", prov: ["Logone Occidental", "Logone Oriental", "Mandoul", "Moyen-Chari", "N'Djaména"], zo: "Logone Occidental, Logone Oriental, Mandoul, Moyen-Chari et N'Djaména", c: "Programme d'ensemble : 183 000 personnes dans 11 provinces", d: "Chaînes de valeur des farines alimentaires enrichies et formation professionnelle dans les filières agroalimentaires.", src: [["Fiche projet de l'AFD", "https://www.afd.fr/fr/projets/projet-entreprenariat-agroalimentaire-tchad"], ["Délégation de l'UE au Tchad", "https://www.eeas.europa.eu/delegations/tchad/c%C3%A9r%C3%A9monie-de-signature-des-contrats-de-mise-en-%C5%93uvre-du-programme_fr"]] },
+{ s: "PEA, volet GIZ", t: "Programme d'entrepreneuriat agroalimentaire, zone nord", b: ["Union européenne", "BMZ"], op: "GIZ", m: "", an: "Programme lancé le 20 mai 2025", st: "En cours", ty: "Agropastoral", prov: ["Lac", "Barh El Gazel", "Kanem"], zo: "Lac, Barh El Gazel et Kanem", c: "Programme d'ensemble : 183 000 personnes dans 11 provinces", d: "Appui aux acteurs des chaînes de valeur agroalimentaires. Atelier interprovincial de lancement tenu à Mao en février 2026.", src: [["Alwihda Info, 26 février 2026", "https://www.alwihdainfo.com/Tchad-lancement-a-Mao-du-Programme-d-entrepreneuriat-agroalimentaire_a148370.html"], ["Délégation de l'UE au Tchad", "https://www.eeas.europa.eu/delegations/tchad/c%C3%A9r%C3%A9monie-de-signature-des-contrats-de-mise-en-%C5%93uvre-du-programme_fr"]] },
+{ s: "SWEDD+", t: "Projet pour l'autonomisation des femmes et le dividende démographique en Afrique subsaharienne Plus", b: ["Banque mondiale"], op: "", m: "", an: "", st: "En cours", ty: "Entrepreneuriat féminin", prov: [], zo: "17 provinces, liste non publiée par la source", c: "50 000 jeunes femmes et filles à former en entrepreneuriat ou en alphabétisation, 15 000 à appuyer par des crédits, des subventions et des formations", d: "Autonomisation des adolescentes et des jeunes femmes, avec un volet de formation à l'entrepreneuriat et d'appui financier.", src: [["Tchadinfos, lancement du projet", "https://tchadinfos.com/?p=319307"], ["Tchadinfos, 24 septembre 2025", "https://tchadinfos.com/?p=361066"]], ss: true },
+{ s: "Tadrib & Khidmè", t: "Formation, travail et droits pour les jeunes et les femmes au Tchad", b: ["AICS"], op: "Fondation ACRA", m: "", an: "", st: "En cours", ty: "Formation et insertion", prov: ["N'Djaména", "Logone Occidental", "Moyen-Chari"], zo: "N'Djaména, Moundou et Sarh", c: "280 jeunes à former en centres de formation technique et professionnelle", d: "Approche formation-emploi : appui aux centres de formation, kits d'insertion et accompagnement d'entreprises vers la responsabilité sociale.", src: [["Termes de référence publiés par ACRA", "https://acra.it/images/allegati/tender/TCDFOR/TCDFOR_A.3.2.2-TDRs_accompagnement_RSE.pdf"], ["Alwihda Info, campagne de Moundou", "https://www.alwihdainfo.com/tchad-le-projet-tadrib-kidme-ouvre-la-voie-a-lemploi-pour-les-jeunes-a-moundou/"]], ss: true },
+{ s: "", t: "Projet d'appui au développement de l'entrepreneuriat féminin et à l'expérimentation des solutions innovantes", b: ["PNUD"], op: "PNUD, avec des universités, le secteur privé et des incubateurs", m: "Près de 500 millions FCFA mobilisés en 2022", an: "2022", st: "Statut non publié", ty: "Entrepreneuriat féminin", prov: [], zo: "Zone non précisée par la source", c: "15 entreprises portées par des femmes", d: "Appui technique et financier à des cheffes d'entreprise sélectionnées.", src: [["PNUD Tchad, 11 octobre 2022", "https://www.undp.org/fr/node/358081"]] },
+{ s: "ProFIEJ", t: "Programme de formation et d'insertion pour l'entrepreneuriat des jeunes", b: ["FONAP"], op: "Fonds national d'appui à la formation professionnelle", m: "46,7 milliards FCFA (coût global révisé)", an: "Validé le 13 octobre 2025", st: "En préparation", ty: "Formation et insertion", nat: true, zo: "23 provinces", c: "59 000 jeunes déscolarisés ou non scolarisés de 14 à 35 ans", d: "Formation et insertion par l'entrepreneuriat agropastoral et l'énergie solaire.", src: [["Tchadinfos, 13 octobre 2025", "https://tchadinfos.com/2025/10/13/tchad-connexion-2030-le-fonap-valide-un-programme-de-formation-en-entrepreneuriat-agropastoral-et-energie-solaire-en-faveur-des-jeunes/"]] },
+{ s: "", t: "Fonds pour l'entrepreneuriat des jeunes et des femmes", b: ["État tchadien"], op: "Ministère des Finances, avec des banques de la place", m: "30 milliards FCFA annoncés", an: "", st: "Statut non publié", ty: "Financement et microfinance", nat: true, zo: "Ensemble du pays", c: "819 projets présélectionnés pour 1,4 milliard FCFA lors d'une première vague", d: "Financement bancaire de projets de jeunes et de femmes. Une remise de chèques à de nouveaux emprunteurs a eu lieu le 3 octobre 2023.", src: [["Alwihda Info, sélection des 819 projets", "https://www.alwihdainfo.com/Tchad-entrepreneuriat-des-jeunes-819-projets-selectionnes-pour-14-Mds-Fcfa_a86561.html"], ["Tchadinfos, 3 octobre 2023", "https://tchadinfos.com/?p=266300"]] },
+{ s: "PROJIACE", t: "Projet jeunes d'incubation et d'accélération d'entreprises", b: ["ONAPE"], op: "Office national pour la promotion de l'emploi, en partenariat avec l'OIM", m: "", an: "Lancé le 7 mars 2026", st: "En cours", ty: "Incubation et accompagnement", nat: true, zo: "Candidatures de tout le pays", c: "25 projets retenus sur plus de 600 candidatures", d: "Compétition nationale suivie de quatre mois d'incubation et d'accélération. Le partenariat avec l'OIM prévoit l'incubation de 25 autres projets.", src: [["Alwihda Info, lancement du 7 mars 2026", "https://www.alwihdainfo.com/tchad-l-onape-lance-le-projet-d-incubation-et-d-acceleration-d-entreprises-pour-la-jeunesse-a148540/"], ["Alwihda Info, sélection des 25 lauréats", "https://www.alwihdainfo.com/lonape-selectionne-25-jeunes-entrepreneurs-un-pari-sur-lavenir-du-tchad/"]] },
+{ s: "", t: "Convention ONAPE, Fondation Tony Elumelu et UBA Tchad", b: ["Fondation Tony Elumelu", "UBA Tchad", "ONAPE"], op: "Office national pour la promotion de l'emploi", m: "", an: "Signée le 16 décembre 2025", st: "En cours", ty: "Financement et microfinance", nat: true, zo: "Ensemble du pays", c: "", d: "Formation et financement de projets de jeunes, en lien avec le projet d'incubation et d'accélération de l'ONAPE.", src: [["Tchadinfos, 16 décembre 2025", "https://tchadinfos.com/2025/12/16/entrepreneuriat-des-jeunes-lonape-uba-tchad-et-la-fondation-tony-elumelu-scellent-un-partenariat-strategique/"]] },
+{ s: "PPEJ", t: "Programme de promotion de l'entrepreneuriat des jeunes", b: ["Ministère de la Jeunesse et des Sports"], op: "Ministère de la Jeunesse et des Sports", m: "", an: "Édition 2025", st: "Statut non publié", ty: "Incubation et accompagnement", nat: true, zo: "Ensemble du pays", c: "", d: "Appel à projets pour de jeunes porteurs d'idées dans le numérique, l'agropastoral, le textile et le développement durable.", src: [["Tchadinfos, appel à projets 2025", "https://tchadinfos.com/?p=347284"]] },
+{ s: "", t: "Programme d'excellence entrepreneuriale Tchad-Maroc", b: ["Ministère de la Jeunesse et des Sports", "UPSSA (Maroc)"], op: "Agadir Private School of Business and Management", m: "Contribution de l'UPSSA évaluée à 1 milliard FCFA", an: "Annoncé en août 2026, sur 3 ans", st: "En préparation", ty: "Formation et insertion", nat: true, zo: "Jeunes des 23 provinces, formation à Agadir", c: "100 jeunes", d: "Formation de jeunes entrepreneurs tchadiens au Maroc, avec une sélection annoncée dans chaque province.", src: [["Tchadinfos, 5 août 2026", "https://tchadinfos.com/2026/08/05/entrepreneuriat-100-jeunes-tchadiens-issus-des-23-provinces-seront-formes-au-maroc/"]] },
+{ s: "YouthConnekt Tchad", t: "Programme YouthConnekt Tchad", b: ["PNUD"], op: "Coordination nationale YouthConnekt Tchad", m: "", an: "", st: "En cours", ty: "Incubation et accompagnement", nat: true, zo: "Ensemble du pays", c: "Plus de 600 jeunes de N'Djaména réunis pour une phase de formation", d: "Engagement citoyen, promotion de l'entrepreneuriat, compétences et leadership des jeunes. N'Djaména a accueilli YouthConnekt Sahel du 13 au 15 octobre 2025.", src: [["Tchadinfos, table ronde du programme", "https://tchadinfos.com/?p=243815"], ["Bulletin du PNUD Tchad, août-novembre 2025", "https://www.undp.org/sites/g/files/zskgke326/files/2025-12/newsletter-pnud-tchad-2025-ok.pdf"]] },
+{ s: "Job Booster Chad", t: "Job Booster Chad, entreprise sociale", b: ["Woord en Daad"], op: "Job Booster Chad", m: "", an: "", st: "En cours", ty: "Incubation et accompagnement", prov: ["N'Djaména"], zo: "N'Djaména", c: "Cohorte lancée en juin 2025 avec YALI Tchad : 25 jeunes en idéation et 15 en amorçage", d: "Formation à l'entrepreneuriat, coaching individuel et accès au financement pour de jeunes entrepreneurs ; préparation de demandeurs d'emploi.", src: [["Alwihda Info, 28 juin 2025", "https://www.alwihdainfo.com/tchad-yali-tchad-et-job-booster-lancent-un-programme-de-formation-pour-l-auto-emploi-des-jeunes-a142122/"]] },
+{ s: "", t: "De meilleures perspectives d'avenir pour les jeunes du nord et de l'est du Tchad", b: ["BMZ"], op: "GIZ", m: "6 500 000 EUR", an: "De mai 2026 à avril 2029", st: "En cours", ty: "Formation et insertion", prov: [], zo: "Quatre communes du nord et de l'est, non nommées par la source", c: "", d: "Inclusion socioéconomique de jeunes, dont des femmes, des réfugiés et des migrants de retour du Soudan qui travaillent hors de l'économie officielle.", src: [["Fiche projet de la GIZ", "https://www.giz.de/de/projects/de-meilleures-perspectives-davenir-pour-les-jeunes-du-nord-et-de-lest-du-tchad"]] },
+{ s: "NexSud", t: "Résilience socioéconomique des populations autochtones, réfugiées et retournées au sud du Tchad", b: ["AFD", "Union européenne"], op: "Caritas Suisse, IHDL et APLFT", m: "20 000 000 EUR, dont 13 000 000 EUR de l'AFD", an: "2024-2029", st: "En cours", ty: "Réfugiés et communautés hôtes", prov: [], zo: "Sud du Tchad, provinces non nommées par la source", c: "", d: "Protection face aux chocs et autonomisation économique des populations déplacées et des communautés hôtes, en particulier des femmes.", src: [["Fiche projet de l'AFD", "https://www.afd.fr/fr/projets/resilience-socio-economique-des-populations-tchad"]] },
+{ s: "GraduJeunes", t: "GraduJeunes", b: ["BOMA"], op: "BOMA et IHDL", m: "", an: "", st: "Statut non publié", ty: "Réfugiés et communautés hôtes", prov: [], zo: "Cinq localités, non nommées par la source", c: "", d: "Moyens d'existence pour des jeunes vulnérables et des communautés réfugiées, hôtes et retournées.", src: [["Page programme de BOMA", "https://www.boma.ngo/our-solutions/reap-for-youth/"]], ss: true },
+{ s: "PROFISEM", t: "Opérationnalisation de la filière semencière au Tchad", b: ["DDC"], op: "", m: "", an: "Phase 2 décrite en janvier 2024", st: "Statut non publié", ty: "Agropastoral", prov: [], zo: "Zones non précisées par la source", c: "", d: "Multiplication de semences par les exploitations familiales, source d'auto-emploi pour les femmes et les jeunes.", src: [["Fiche projet de la DDC", "https://www.eda.admin.ch/dezaprojects/SDC/en/2013/7F08691/phase2.html"]], ss: true }
+];
+const tyC = t => typo(t).replace(/(\d) (millions?|milliards?|USD|EUR|FCFA|MPME|jeunes|personnes|projets|provinces|ans|OSC|bénéficiaires)/g, "$1 $2");
+const cNom = p => p.s || p.t;
+const cLocal = n => CORDIS.filter(p => !p.nat && (p.prov || []).includes(n));
+const cNat = CORDIS.filter(p => p.nat).length;
+const cProvs = new Set(CORDIS.flatMap(p => p.prov || []));
+const cBailleurs = [...new Set(CORDIS.flatMap(p => p.b))].sort((a, b) => a.localeCompare(b, "fr"));
+const ST_CLS = { "En cours": "s-on", "Achevé": "s-end", "En préparation": "s-prep" };
+
+/* Carte générique : compte(n) donne le nombre de projets propres à la province n */
+function carteGen(id, compte, legende, aria) {
+  let g = "";
+  Object.entries(MAP.paths).forEach(([n, d]) => {
+    const c = compte(n);
+    g += `<path class="pv hot${c ? " on" : ""}${c >= 4 ? " on3" : c >= 2 ? " on2" : ""}" data-p="${esc(n)}" d="${d}"><title>${esc(n)}</title></path>`;
+  });
+  return `<div class="map-fig nat" id="${id}">
+<svg viewBox="-10 -10 ${MAP.w + 20} ${MAP.h + 20}" role="img" aria-label="${esc(aria)}"><g>${g}</g></svg>
+<div class="tip" id="${id}-tip" role="status"></div></div>
+<div class="map-legend">${legende}</div>`;
+}
+/* Affiche sur une carte les provinces d'un seul projet (p), ou revient à la vue d'ensemble (p nul). */
+function peindreProjet(id, p, noteId) {
+  const box = document.getElementById(id); if (!box) return;
+  box.classList.toggle("focus", !!p);
+  box.classList.toggle("focus-nat", !!(p && p.nat));
+  box.querySelectorAll(".pv").forEach(x => x.classList.toggle("in", !!p && !p.nat && (p.prov || []).includes(x.dataset.p)));
+  const note = document.getElementById(noteId); if (!note) return;
+  if (!p) { note.textContent = ""; return; }
+  const n = (p.prov || []).length;
+  note.innerHTML = p.nat ? `<b>${esc(p.s || p.t)}</b>${typo(" : couverture nationale. " + (p.zo || ""))}`
+    : n ? `<b>${esc(p.s || p.t)}</b>${typo(" : " + n + " province" + (n > 1 ? "s" : "") + " sur la carte. " + (p.zo || ""))}`
+    : `<b>${esc(p.s || p.t)}</b>${typo(" : aucune province nommée. " + (p.zo || ""))}`;
+}
+const choixProjet = (id, liste, nom) => `<label class="fld"><span>Projet affiché sur la carte</span><select id="${id}"><option value="">Tous les projets</option>${liste.map((p, i) => `<option value="${i}">${esc(nom(p))}</option>`).join("")}</select></label>`;
+
+/* Encart Zottle : plateforme de collecte de Synergie Sahel, présentée sur zottle.org */
+function pubZottle() {
+  let w = "";
+  for (let k = 0; k < 7; k++) {
+    let d = "";
+    for (let x = 0; x <= 320; x += 8) d += (x ? " L" : "M") + x + " " + (46 + k * 5 + Math.sin(x / 34 + k * .55) * (15 - k * 1.4) * Math.sin(x / 102 + .6)).toFixed(1);
+    w += `<path d="${d}" opacity="${(.2 + k * .11).toFixed(2)}"/>`;
+  }
+  return `<a class="zottle" href="https://zottle.org/" target="_blank" rel="noopener" aria-label="Zottle, collecte de données de terrain : ouvrir zottle.org dans un nouvel onglet">
+<svg class="zottle-art" viewBox="0 0 320 110" preserveAspectRatio="none" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1">${w}</g><circle cx="204" cy="46" r="3.2" fill="currentColor"/><circle cx="204" cy="46" r="9" fill="none" stroke="currentColor" opacity=".35"/></svg>
+<span class="zottle-by">Une plateforme de Synergie Sahel</span>
+<span class="zottle-name">zottle</span>
+<span class="zottle-t">${typo("Collectez sur le terrain, en ligne ou hors ligne.")}</span>
+<span class="zottle-d">${typo("Formulaires XLSForm compatibles KoboCollect et ODK, validation des soumissions, tableaux de bord, cartes et export vers DHIS2.")}</span>
+<span class="zottle-cta">Découvrir zottle.org <span aria-hidden="true">&#8599;</span></span></a>`;
+}
+
+/* Page CORDIS Entrepreneuriat */
+function ficheCordis(p, i) {
+  return `<article class="news-row pr cx">
+<div class="news-date">${esc(p.an ? typo(p.an) : "Période non publiée")}</div>
+<div><div class="cx-top"><span class="cx-st ${ST_CLS[p.st] || "s-na"}">${esc(p.st)}</span>${p.ss ? '<a class="cx-ss" href="/projets/">Mandat Synergie Sahel</a>' : ""}</div>
+<h3 class="news-title">${p.s ? esc(p.s) : esc(p.t)}</h3>${p.s ? `<p class="cx-long">${esc(p.t)}</p>` : ""}
+<p class="news-desc">${esc(tyC(p.d))}</p>
+${p.m ? `<p class="news-res">${esc(tyC(p.m))}</p>` : ""}
+<dl class="cx-dl"><div><dt>Bailleurs</dt><dd>${esc(p.b.join(", "))}</dd></div>${p.op ? `<div><dt>Mise en œuvre</dt><dd>${esc(p.op)}</dd></div>` : ""}<div><dt>Zone</dt><dd>${esc(tyC(p.zo || ""))}</dd></div>${p.c ? `<div><dt>Cibles</dt><dd>${esc(tyC(p.c))}</dd></div>` : ""}</dl>
+<div class="news-meta"><b>${esc(p.ty)}</b> · ${p.src.map(s => `<a class="cx-src" href="${esc(s[1])}" target="_blank" rel="noopener">${esc(s[0])}<span aria-hidden="true"> &#8599;</span></a>`).join(" · ")}</div>
+<button class="row-map" type="button" data-i="${i}">Voir sur la carte</button></div><span></span></article>`;
+}
+function pageCordis() {
+  const types = [...new Set(CORDIS.map(p => p.ty))], sts = ["Tous", ...new Set(CORDIS.map(p => p.st))];
+  return tete("CORDIS Entrepreneuriat.", `Coordination, redevabilité, données et investissements : ${CORDIS.length} projets et dispositifs d'appui à l'entrepreneuriat au Tchad, avec leur bailleur, leur montant publié, leur zone et le lien vers la source.`, 16) + `
+<section class="sec pb-md"><div class="stats cx-stats">
+<div class="stat"><span class="stat-num">${CORDIS.length}</span><span class="stat-label">projets et dispositifs recensés</span></div>
+<div class="stat"><span class="stat-num">${cBailleurs.length}</span><span class="stat-label">bailleurs et institutions de financement</span></div>
+<div class="stat"><span class="stat-num">${cProvs.size}/23</span><span class="stat-label">provinces nommées par au moins une source</span></div>
+</div></section>
+<section class="sec pb-xxl"><div class="proj">
+<div>
+<div class="cx-filters">
+<label class="fld fld--wide"><span>Recherche</span><input id="cx-q" type="search" placeholder="Sigle, bailleur, ville, filière" autocomplete="off"></label>
+<label class="fld"><span>Bailleur</span><select id="cx-b"><option value="">Tous les bailleurs</option>${cBailleurs.map(b => `<option>${esc(b)}</option>`).join("")}</select></label>
+<label class="fld"><span>Type d'appui</span><select id="cx-ty"><option value="">Tous les types</option>${types.map(t => `<option>${esc(t)}</option>`).join("")}</select></label>
+</div>
+<div class="pills" id="cx-st">${sts.map(t => `<button class="pill${t === "Tous" ? " on" : ""}" data-t="${esc(t)}">${esc(t)}</button>`).join("")}</div>
+<div class="count" id="cx-count" aria-live="polite">${CORDIS.length} projets</div>
+<div class="rows" id="cx-list">${CORDIS.map(ficheCordis).join("")}</div>
+<p class="note">${typo(`Fiches établies le ${CORDIS_MAJ} à partir des pages publiques des bailleurs et de la presse tchadienne. Les montants sont ceux que publie la source, dans sa devise. Un champ absent signifie que la source ne donne pas l'information ; les projets marqués « Statut non publié » demandent une confirmation auprès du bailleur.`)}</p>
+</div>
+<div class="side">
+<div class="map-card">${choixProjet("cx-p", CORDIS, cNom)}
+${carteGen("carte-cordis", n => cLocal(n).length, `<span><span class="ld ld-1"></span>1 projet</span><span><span class="ld ld-2"></span>2 ou 3</span><span><span class="ld ld-3"></span>4 et plus</span><span>${cNat} programmes nationaux en plus</span>`, "Carte des 23 provinces du Tchad avec le nombre de projets d'appui à l'entrepreneuriat qui les nomment")}
+<p class="map-note" id="cx-note" aria-live="polite"></p></div>
+${pubZottle()}
+</div>
+</div></section>
+${bande("Signaler un projet absent ou une fiche à corriger", "Nous écrire", "/contact/")}`;
+}
+function lieCordis(q) {
+  const par = new URLSearchParams(q || "");
+  let st = "Tous", prov = par.get("p") || "", sel = "";
+  const v = id => document.getElementById(id).value, norm = s => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
+  const draw = () => {
+    const mot = norm(v("cx-q").trim()), b = v("cx-b"), ty = v("cx-ty");
+    let l = CORDIS.map((p, i) => [p, i]);
+    if (sel !== "") l = l.filter(([, i]) => i === +sel);
+    else l = l.filter(([p]) => (st === "Tous" || p.st === st) && (!b || p.b.includes(b)) && (!ty || p.ty === ty)
+      && (!prov || p.nat || (p.prov || []).includes(prov))
+      && (!mot || norm([p.s, p.t, p.d, p.op, p.zo, p.c, p.b.join(" "), p.ty].join(" ")).includes(mot)));
+    $("#cx-list").innerHTML = l.map(([p, i]) => ficheCordis(p, i)).join("") || '<p class="note">Aucun projet ne correspond à ces filtres.</p>';
+    $("#cx-count").innerHTML = `${l.length} projet${l.length > 1 ? "s" : ""}` + (prov ? ` · ${esc(prov)}<a href="#" data-clr="p">Retirer la province</a>` : "") + (sel !== "" ? `<a href="#" data-clr="s">Revenir à tous les projets</a>` : "");
+    document.querySelectorAll("#carte-cordis .pv").forEach(x => x.classList.toggle("sel", x.dataset.p === prov));
+    peindreProjet("carte-cordis", sel === "" ? null : CORDIS[+sel], "cx-note");
+  };
+  const choisir = i => { sel = String(i); prov = ""; $("#cx-p").value = sel; draw(); };
+  ["cx-q", "cx-b", "cx-ty"].forEach(id => document.getElementById(id).addEventListener("input", () => { sel = ""; $("#cx-p").value = ""; draw(); }));
+  $("#cx-p").addEventListener("change", e => { sel = e.target.value; prov = ""; draw(); });
+  $("#cx-st").addEventListener("click", e => {
+    const bt = e.target.closest("button"); if (!bt) return;
+    document.querySelectorAll("#cx-st .pill").forEach(x => x.classList.toggle("on", x === bt));
+    st = bt.dataset.t; sel = ""; $("#cx-p").value = ""; draw();
+  });
+  $("#cx-list").addEventListener("click", e => { const bt = e.target.closest(".row-map"); if (!bt) return; choisir(bt.dataset.i); document.getElementById("carte-cordis").scrollIntoView({ block: "nearest", behavior: "smooth" }); });
+  $("#cx-count").addEventListener("click", e => { const a = e.target.closest("[data-clr]"); if (!a) return; e.preventDefault(); if (a.dataset.clr === "p") prov = ""; else { sel = ""; $("#cx-p").value = ""; } draw(); });
+  lieCarte("carte-cordis", n => { prov = prov === n ? "" : n; sel = ""; $("#cx-p").value = ""; draw(); }, n => {
+    const l = cLocal(n);
+    return `<b>${esc(n)}</b><span class="n">${l.length} projet${l.length > 1 ? "s" : ""} nomme${l.length > 1 ? "nt" : ""} cette province</span>` +
+      (l.length ? `<ul>${l.slice(0, 5).map(x => `<li>${esc(cNom(x))}</li>`).join("")}</ul>` : "") + `<ul><li>${cNat} programmes à couverture nationale</li></ul>`;
+  });
+  const i0 = par.get("projet"); if (i0 !== null && CORDIS[+i0]) choisir(+i0); else if (prov) draw();
+}
+PLATS.push({ ic: "coins", k: "CORDIS Entrepreneuriat · registre des projets", t: "Qui finance quoi, où et jusqu'à quand.", d: "CORDIS Entrepreneuriat recense les projets et dispositifs d'appui à l'entrepreneuriat au Tchad à partir de sources publiques : bailleur, montant publié, période, zone, cibles et lien vers la source. Il reprend pour l'entrepreneuriat le principe de CORDIS, la plateforme de coordination des partenaires du secteur de la santé.",
+    pts: ["Filtres par bailleur, type d'appui, statut et province", "Carte des provinces, avec affichage projet par projet", "Une source consultable pour chaque fiche", "Champs laissés vides quand la source ne dit rien"],
+    ctx: "Registre établi le " + CORDIS_MAJ, kpi: [[String(CORDIS.length), "projets et dispositifs recensés"], [String(cBailleurs.length), "bailleurs et institutions"], [cProvs.size + "/23", "provinces nommées par une source"]], l: ["Ouvrir le registre", "/cordis-entrepreneuriat/", 0] });
+
 /* Page introuvable */
 function page404() {
   return tete("Page introuvable.", "Cette adresse ne correspond à aucune page du site. Les rubriques restent accessibles depuis le menu.", 16) + `
@@ -441,6 +612,9 @@ const PAGES = {
   "plateformes": { r: pagePlateformes, nav: "plateformes", nom: "Plateformes",
     t: "Plateformes de données et de collecte au Tchad · Synergie Sahel",
     d: "La Console, Zottle (compatible ODK, interopérable DHIS2), HUB JEUNE et Synex : collecte hors ligne, tableaux de bord et e-learning conçus à N'Djaména." },
+  "cordis-entrepreneuriat": { r: pageCordis, b: lieCordis, nav: "plateformes", nom: "CORDIS Entrepreneuriat", parent: "plateformes",
+    t: "CORDIS Entrepreneuriat · Projets d'appui à l'entrepreneuriat au Tchad",
+    d: "Registre des projets d'appui à l'entrepreneuriat au Tchad : bailleurs, montants publiés, périodes, provinces et sources, avec une carte filtrable par projet." },
   "equipe": { r: pageEquipe, nav: "equipe", nom: "Équipe",
     t: "Équipe · Économistes, data scientists et enquêteurs au Tchad",
     d: "Une équipe à N'Djaména et trois bureaux provinciaux (Sarh, Abéché, Am-Timan), avec un vivier d'enquêteurs, de coachs et de superviseurs dans les 23 provinces." },
