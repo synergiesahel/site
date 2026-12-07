@@ -61,9 +61,9 @@ Si deux personnes publient en même temps, la seconde publication est refusée e
 
 Logos sans mention de province dans `assets/` : `logo-horizontal.svg`, `logo-vertical.svg`, `symbole.svg`. Favicon : `favicon.svg`, `favicon.ico`, `apple-touch-icon.png`. Image de partage : `assets/partage.png`.
 
-## Synex
+## Chad Conflict and Violence Tracker
 
-Synex dispose de son propre site, https://www.synex.synergiesahel.org (dépôt `synergiesahel/synex`). Le dossier `synex/` de ce dépôt ne contient plus qu'une redirection vers cette adresse, pour les anciens liens.
+Le Chad Conflict and Violence Tracker, anciennement Synex, dispose de son propre site, https://www.synex.synergiesahel.org (dépôt `synergiesahel/synex`). Le dossier `synex/` de ce dépôt ne contient plus qu'une redirection vers cette adresse, pour les anciens liens. Dans le menu, le nom long est abrégé en « Tracker » pour tenir sur une ligne ; le nom complet figure dans l'infobulle du lien.
 
 ## Publier une modification
 

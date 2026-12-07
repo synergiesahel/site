@@ -156,9 +156,9 @@ function ligneProjet(p, lien, i) {
 ${lien ? '<span class="news-arrow" aria-hidden="true">&#8594;</span>' : "<span></span>"}</${tag}>`;
 }
 const PLATS = [
-  { ic: "target", k: "Synex · veille des conflits", t: "Le conflit, lisible avant la crise.", d: "Synex cartographie les incidents du Tchad méridional recensés par le Centre de recherches en anthropologie et sciences humaines (CRASH), géolocalisés au village et qualifiés par leurs acteurs. Synergie Sahel en assure la visualisation. Les violences basées sur le genre y sont suivies au même rang que les autres conflits, avec la cartographie des services de prise en charge.",
-    pts: ["Logone Oriental, Mandoul et Moyen-Chari sous veille continue", "Neuf modules : filtres croisés, cartes, tendances, matrice des acteurs, journal", "Cartographie des CISM et des structures relais", "Export Excel intégral du journal des événements"],
-    ctx: "Veille du Tchad méridional", kpi: [["378", "événements recensés depuis novembre 2021"], ["135", "localités géolocalisées au village"], ["3", "provinces sous veille continue"]], l: ["Ouvrir Synex", SYNEX, 1] },
+  { ic: "target", k: "Chad Conflict and Violence Tracker · veille des conflits", t: "Le conflit, lisible avant la crise.", d: "Le Chad Conflict and Violence Tracker cartographie les incidents du Tchad méridional recensés par le Centre de recherches en anthropologie et sciences humaines (CRASH), géolocalisés au village et qualifiés par leurs acteurs. Synergie Sahel a conçu la plateforme, où les relais de terrain saisissent les nouveaux incidents, publiés après validation. Les violences basées sur le genre y sont suivies au même rang que les autres conflits, avec la cartographie des services de prise en charge.",
+    pts: ["Logone Oriental, Mandoul et Moyen-Chari sous veille continue", "Neuf modules : tendances, thématiques, carte, foyers de conflit, saisonnalité, escalade, provinces, dyades d'acteurs, journal", "Saisie continue par les relais de terrain, publiée après validation", "Export CSV du journal des événements"],
+    ctx: "Veille du Tchad méridional", kpi: [["378", "événements recensés depuis novembre 2021"], ["135", "localités géolocalisées au village"], ["3", "provinces sous veille continue"]], l: ["Ouvrir la plateforme", SYNEX, 1] },
   { ic: "phone", k: "Zottle · collecte, validation et tableaux de bord", t: "Collecter hors ligne, suivre le terrain chaque semaine.", d: "Zottle réunit la collecte et le suivi : les formulaires fonctionnent sans réseau, les soumissions sont validées, et les tableaux de bord hebdomadaires arrivent aux décideurs. La plateforme est compatible ODK et interopérable avec DHIS2. Elle reprend les fonctions de l'ancienne Console.",
     pts: ["Compatible ODK et KoboCollect, interopérable DHIS2", "Contrôles de cohérence à la saisie et alertes sur les anomalies", "Check-in et check-out géolocalisés des agents de terrain", "Tableaux de bord et rapports livrés aux comités de pilotage"],
     ctx: "Enquête vaccinale, Salamat et Sila", kpi: [["259", "grappes"], ["1 813", "entretiens prévus"], ["7", "équipes terrain"]], l: ["Ouvrir zottle.org", "https://zottle.org/", 1] },
@@ -212,7 +212,7 @@ ${blocImpactAccueil()}
 </section>
 <section class="sec pb-xl">
 <div class="head"><div><div class="eyebrow">Plateformes</div><h2 class="h2">Quatre outils conçus à N'Djaména.</h2></div><a class="link-arrow" href="/plateformes/">Les plateformes ${ARR}</a></div>
-<a class="row row--lead has-ico" href="${SYNEX}">${ICO.target}<div><div class="row-title">Synex, la veille des conflits</div><div class="row-desc">Logone Oriental, Mandoul et Moyen-Chari sous veille continue : 378 événements recensés par le CRASH depuis novembre 2021, géolocalisés au village, avec la cartographie des services de prise en charge des VBG.</div></div><span class="arrow-circle" aria-hidden="true">&#8594;</span></a>
+<a class="row row--lead has-ico" href="${SYNEX}">${ICO.target}<div><div class="row-title">Chad Conflict and Violence Tracker, la veille des conflits</div><div class="row-desc">Logone Oriental, Mandoul et Moyen-Chari sous veille continue : 378 événements recensés par le CRASH depuis novembre 2021, géolocalisés au village, avec la cartographie des services de prise en charge des VBG.</div></div><span class="arrow-circle" aria-hidden="true">&#8594;</span></a>
 <div class="rows">${PLATS.slice(1).map(p => `<a class="row row--compact has-ico" href="${p.l[2] ? p.l[1] : "/plateformes/"}">${ICO[p.ic]}<div><div class="row-title">${esc(p.k.split(" · ")[0])}</div><div class="row-desc">${esc(p.t)}</div></div><span class="row-arrow" aria-hidden="true">&#8594;</span></a>`).join("")}</div>
 </section>
 <section class="sec pb-xxl">
@@ -286,7 +286,7 @@ function lieProjets(q) {
 
 /* Plateformes */
 function pagePlateformes() {
-  return tete("Des outils construits à N'Djaména, pour les provinces.", "Des plateformes conçues à N'Djaména. Zottle et HUB JEUNE ont été développées par notre équipe Données et IA et testées sur nos propres mandats avant d'être proposées à nos partenaires. Synex met en forme les données du CRASH sur les conflits et les services de prise en charge des VBG dans le Tchad méridional.", 18) +
+  return tete("Des outils construits à N'Djaména, pour les provinces.", "Des plateformes conçues à N'Djaména. Zottle et HUB JEUNE ont été développées par notre équipe Données et IA et testées sur nos propres mandats avant d'être proposées à nos partenaires. Le Chad Conflict and Violence Tracker met en forme les données du CRASH sur les conflits et les services de prise en charge des VBG dans le Tchad méridional.", 18) +
   PLATS.map(p => `<section class="sec"><div class="plat split">
 <div><div class="plat-head">${ICO[p.ic]}<div class="eyebrow">${esc(p.k)}</div></div><h2 class="split-title" style="max-width:20ch">${esc(p.t)}</h2><p class="split-lede">${esc(p.d)}</p>
 <ul class="pts">${p.pts.map(x => `<li>${esc(x)}</li>`).join("")}</ul>
@@ -746,7 +746,7 @@ const PAGES = {
     d: "Résultats mesurés de nos missions au Tchad, récit par récit : le chiffre obtenu sur le terrain, la méthode suivie, ce qu'il change et le document source." },
   "plateformes": { r: pagePlateformes, nav: "plateformes", nom: "Plateformes",
     t: "Plateformes de données et de collecte au Tchad · Synergie Sahel",
-    d: "Zottle (compatible ODK, interopérable DHIS2), HUB JEUNE et Synex : collecte hors ligne, tableaux de bord et e-learning conçus à N'Djaména." },
+    d: "Zottle (compatible ODK, interopérable DHIS2), HUB JEUNE et le Chad Conflict and Violence Tracker : collecte hors ligne, tableaux de bord et e-learning conçus à N'Djaména." },
   "cartographie": { r: pageCordis, b: lieCordis, nav: "cartographie", nom: "Cartographie",
     t: "Cartographie · Projets d'appui à l'entrepreneuriat et au secteur privé au Tchad",
     d: "Cartographie des projets d'appui à l'entrepreneuriat et au secteur privé au Tchad : bailleurs, montants publiés, provinces, contacts et sources, avec carte filtrable et téléchargeable." },
