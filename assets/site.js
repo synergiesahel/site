@@ -56,8 +56,7 @@ funders: [
 ["Coopération suisse (DDC)", "NIRAS, Caritas Suisse"],
 ["PNUD", "Gouvernance et inclusion financière"],
 ["AICS", "ACRA, Tanalah"],
-["Woord en Daad", "Entrepreneuriat et insertion"],
-["IDH", "Incubation"],
+["Job Booster (Woord en Daad)", "Entrepreneuriat et insertion"],
 ["Médecins du Monde", "Belgique"]
 ],
 how: [
@@ -90,9 +89,8 @@ projets: [
 { t: "Prodoc transparence climatique, Accord de Paris", th: "Assistance technique", an: "2024", cl: "PNUD", zo: "Nationale", nat: true, d: "Document de projet de renforcement des capacités de transparence climatique, avec analyse genre.", re: "Prodoc validé, théorie du changement, budget" },
 { t: "Transparence du secteur extractif", th: "Études et enquêtes", an: "2023-2024", cl: "CRH-OTFIP", zo: "7 provinces", prov: [], d: "Collecte et analyse de données sur le secteur extractif, formation des OSC et des médias.", re: "Deux analyses sectorielles publiées" },
 { t: "Formation et réinsertion de 20 groupements vulnérables", th: "Genre et cohésion sociale", an: "2024-2025", cl: "Ambassade de France", zo: "Moyen-Chari", prov: ["Moyen-Chari"], d: "Formation technique, accompagnement psychosocial et création d'activités génératrices de revenus.", re: "20 groupements accompagnés" },
-{ t: "Incubation de 300 jeunes entrepreneurs", th: "Entrepreneuriat", an: "2022-2024", cl: "IDH", zo: "Nationale", nat: true, d: "Sélection, formation, mentorat et accès au financement pour 300 jeunes porteurs de projets.", re: "300 jeunes incubés" },
-{ t: "Accompagnement de 450 producteurs, maraîchage et aviculture", th: "Entrepreneuriat", an: "2021-2025", cl: "Woord en Daad", zo: "Tandjilé, Logone Occidental", prov: ["Tandjilé", "Logone Occidental"], d: "Coaching de proximité et appui technique aux producteurs.", re: "Chiffre d'affaires en hausse de 15 %" },
-{ t: "Formation et insertion de 225 jeunes", th: "Entrepreneuriat", an: "2021-2025", cl: "Woord en Daad", zo: "Nationale", nat: true, d: "150 jeunes entrepreneurs formés et coachés, 75 jeunes accompagnés vers l'insertion professionnelle.", re: "225 jeunes accompagnés" },
+{ t: "Accompagnement de 450 producteurs, maraîchage et aviculture", th: "Entrepreneuriat", an: "2021-2025", cl: "Job Booster (Woord en Daad)", zo: "Tandjilé, Logone Occidental", prov: ["Tandjilé", "Logone Occidental"], d: "Coaching de proximité et appui technique aux producteurs.", re: "Chiffre d'affaires en hausse de 15 %" },
+{ t: "Formation et insertion de 225 jeunes", th: "Entrepreneuriat", an: "2021-2025", cl: "Job Booster (Woord en Daad)", zo: "Nationale", nat: true, d: "150 jeunes entrepreneurs formés et coachés, 75 jeunes accompagnés vers l'insertion professionnelle.", re: "225 jeunes accompagnés" },
 { t: "Étude économétrique : sensibilité du secteur financier au genre", th: "Études et enquêtes", an: "2022", cl: "PNUD", zo: "Nationale", nat: true, d: "Analyse économétrique de l'accès des femmes aux services financiers et recommandations de politique.", re: "Rapport et plan d'action pour l'équité financière" },
 { t: "Prodoc Initiative 50 000 emplois", th: "Assistance technique", an: "2020-2021", cl: "Ministères du Plan et de la Jeunesse", zo: "Nationale", nat: true, d: "Cadre stratégique et opérationnel pour la création de 50 000 emplois décents pour les jeunes.", re: "Prodoc validé, cadre logique et budget" },
 { t: "Assistance technique au dialogue public-privé", th: "Assistance technique", an: "2019-2020", cl: "Union européenne", zo: "Nationale", nat: true, d: "Appui au développement du secteur privé et à l'institutionnalisation du dialogue public-privé.", re: "Dialogue public-privé renforcé" }
@@ -697,7 +695,7 @@ const HISTOIRE = [
   { an: "2019", lieu: "N'Djaména, autour d'une table", nat: true, ch: ["2", "ministères commanditaires"],
     tx: "Le premier mandat porte sur la façon dont l'État et les entreprises se parlent. En 2019 et 2020, une assistance technique financée par l'Union européenne appuie le dialogue public-privé. Les ministères du Plan et de la Jeunesse commandent ensuite le document de projet de l'Initiative 50 000 emplois, avec son cadre logique et son budget." },
   { an: "2021", lieu: "Tandjilé et Logone Occidental, dans les jardins", prov: ["Tandjilé", "Logone Occidental"], ch: ["+15 %", "de chiffre d'affaires pour 450 producteurs"],
-    tx: "Pendant quatre ans, 450 producteurs de maraîchage et d'aviculture sont suivis pour Woord en Daad. À la fin du mandat, leur chiffre d'affaires a progressé de 15 %. Sur la même période, 225 jeunes sont formés et insérés, et 300 jeunes entrepreneurs passent par l'incubation financée par IDH." },
+    tx: "Pendant quatre ans, 450 producteurs de maraîchage et d'aviculture sont suivis pour Job Booster (Woord en Daad). À la fin du mandat, leur chiffre d'affaires a progressé de 15 %. Sur la même période, 225 jeunes sont formés et insérés." },
   { an: "2024", lieu: "Des textes qui engagent", nat: true, ch: ["23", "provinces réunies en atelier national"],
     tx: "La Politique nationale d'entrepreneuriat des jeunes est validée avec son plan d'action et sa note de plaidoyer. L'année suivante, l'atelier national sur l'entrepreneuriat féminin réunit les 23 provinces. Il en sort une note conceptuelle validée et une feuille de route pour 2026-2030." },
   { an: "2025", lieu: "Am-Timan, au bureau du Salamat", prov: ["Salamat", "Chari-Baguirmi", "N'Djaména"], ch: ["240", "entreprises agropastorales formalisées"],
