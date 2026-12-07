@@ -7,7 +7,7 @@ Site statique publié sur https://www.synergiesahel.org par GitHub Pages (branch
 - Contenu (projets, équipe, chiffres, bailleurs, expertises) : objet `DATA` dans `assets/site.js`.
 - Titre et description de chaque page pour les moteurs de recherche : objet `PAGES` dans `assets/site.js`, et champs `h1`, `st`, `sd` de chaque expertise dans `DATA.expertises`.
 - Plateformes : tableau `PLATS` dans `assets/site.js`.
-- CORDIS Entrepreneuriat (`/cordis-entrepreneuriat/`) : tableau `CORDIS` dans `assets/site.js`, une fiche par projet avec ses sources ; date de mise à jour dans `CORDIS_MAJ`. Ne renseigner un champ que si une source publique le donne.
+- Cartographie (`/cartographie/`, ancienne adresse `/cordis-entrepreneuriat/` redirigée) : tableau `CORDIS` dans `assets/site.js`, une fiche par projet avec ses sources ; date de mise à jour dans `CORDIS_MAJ`. Ne renseigner un champ que si une source publique le donne.
 - Équipe (direction, board consultatif, équipe, consultants associés) : fichier `content/equipe.json`, un profil par bloc ; portraits dans `assets/equipe/`. Le générateur en tire `assets/equipe.js`, à ne pas modifier à la main.
 - Photos d'action (deux au plus par page) : objet `PHOTOS` dans `assets/site.js`, fichiers dans `assets/photos/`.
 - Formulaire de candidature au vivier : fonction `pageCandidature` dans `assets/site.js`.
