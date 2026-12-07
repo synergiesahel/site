@@ -1,0 +1,154 @@
+# Contenu du site : fichiers de `content/`
+
+Tout le contenu modifiable du site se trouve dans `content/`, au format JSON. Après une modification, lancer `npm run generer` puis `npm run verifier` : la vérification signale un champ manquant, une valeur non prévue ou une province mal orthographiée, avec le fichier et la fiche concernés.
+
+Règles communes :
+
+- Les textes s'écrivent avec des espaces ordinaires. Les espaces insécables du français (avant « : ; ? ! % », dans « 2 405 », à l'intérieur des guillemets) sont ajoutés à l'affichage.
+- Les provinces s'écrivent exactement comme sur la carte : Barh El Gazel, Batha, Borkou, Chari-Baguirmi, Ennedi-Est, Ennedi-Ouest, Guéra, Hadjer-Lamis, Kanem, Lac, Logone Occidental, Logone Oriental, Mandoul, Mayo-Kebbi Est, Mayo-Kebbi Ouest, Moyen-Chari, N'Djaména, Ouaddaï, Salamat, Sila, Tandjilé, Tibesti, Wadi Fira.
+- Un champ `prov` contient soit une liste de provinces, soit le nom d'un groupe défini dans `provinces.json` (par exemple `"prov": "SWEDD+"`).
+- L'ordre des fiches dans un fichier est l'ordre d'affichage.
+
+Les champs hérités de la première version ont des noms courts ; leur signification est donnée ci-dessous.
+
+## projets.json
+
+Références de Synergie Sahel : page Projets, cartes, pages des expertises, accueil.
+
+| Champ | Contenu |
+| --- | --- |
+| `t` | Titre du mandat |
+| `th` | Domaine ; doit être égal au champ `th` d'une expertise (lien avec la page de l'expertise et filtres de la page Projets) |
+| `an` | Année ou période (« 2025-2026 ») |
+| `cl` | Client et bailleur (« SWEDD+ · Banque mondiale ») |
+| `zo` | Zone, en texte libre |
+| `prov` | Provinces à colorer sur la carte (liste ou groupe) ; liste vide si la source ne les nomme pas |
+| `nat` | `true` pour un mandat de portée nationale (compté dans toutes les provinces, sans coloration) |
+| `d` | Description du mandat |
+| `re` | Résultat livré |
+| `feat` | `true` pour figurer parmi les quatre références de l'accueil (les quatre premières fiches marquées) |
+| `u` | Facultatif : lien vers une source externe, `[libellé, adresse]`, affiché sous le résultat sur la page Projets |
+
+## expertises.json
+
+Les six expertises : rubrique Expertises, une page par expertise (`/expertises/<s>/`), menu du pied de page.
+
+| Champ | Contenu |
+| --- | --- |
+| `k` | Nom de l'expertise |
+| `s` | Adresse de la page (minuscules, chiffres et tirets) |
+| `th` | Domaine des références rattachées (voir `projets.json`) |
+| `h1` | Titre de la page de l'expertise |
+| `st` | Titre de la page pour les moteurs de recherche (balise title) |
+| `sd` | Description pour les moteurs de recherche (160 caractères conseillés) |
+| `t` | Accroche courte (accueil, liste « Autres expertises ») |
+| `d` | Description (rubrique Expertises, chapô de la page de l'expertise) |
+| `tags` | Liste de savoir-faire affichés sous la description |
+
+Le pictogramme de chaque expertise dépend de sa position dans le fichier (voir `pages/expertises.js`).
+
+## organisation.json
+
+| Champ | Contenu |
+| --- | --- |
+| `offices` | Bureaux : `c` ville, `p` libellé affiché (« Siège » ou province), `prov` province où placer le point sur la carte |
+| `funders` | Bailleurs de référence de l'accueil : paires `[nom, précision]` |
+| `how` | Méthode, rubrique Expertises : `b` chiffre ou symbole, `t` titre, `d` description (quatre entrées, une par pictogramme) |
+
+## plateformes.json
+
+Rubrique Plateformes et section Plateformes de l'accueil.
+
+| Champ | Contenu |
+| --- | --- |
+| `ic` | Nom du pictogramme dans `assets/js/icones.js` |
+| `k` | « Nom · sous-titre » ; la partie avant « · » sert de nom sur l'accueil |
+| `t` | Accroche |
+| `d` | Description |
+| `pts` | Liste de points forts |
+| `ctx` | Contexte des chiffres (« Enquête vaccinale, Salamat et Sila ») |
+| `kpi` | Chiffres : paires `[chiffre, libellé]` |
+| `l` | Bouton : `[libellé, adresse, 1]` pour un site externe, `[libellé, adresse, 0]` pour une page du site |
+
+La première plateforme (Synex) a une présentation propre sur l'accueil, écrite dans `assets/js/pages/accueil.js`.
+
+## cartographie.json
+
+Cartographie de l'appui à l'entrepreneuriat et au secteur privé (`/cartographie/`), appelée CORDIS dans le code. Chaque fiche repose sur une source publique ; un champ vide signifie que la source ne donne pas l'information.
+
+| Champ | Contenu |
+| --- | --- |
+| `mise_a_jour` | Date de la dernière mise à jour du registre, affichée sur la page et dans les exports |
+| `domaines` | Liste des domaines possibles (filtre « Domaine ») |
+| `projets` | Fiches, champs ci-dessous |
+
+| Champ d'une fiche | Contenu |
+| --- | --- |
+| `s` | Sigle (vide s'il n'y en a pas) |
+| `t` | Intitulé complet |
+| `b` | Bailleurs (liste) |
+| `op` | Mise en œuvre |
+| `m` | Montant publié, dans la devise de la source |
+| `an` | Période |
+| `st` | Statut : « En cours », « Achevé », « En préparation » ou « Statut non publié » |
+| `ty` | Type d'appui (filtre « Type d'appui ») |
+| `dm` | Domaines, pris dans la liste `domaines` |
+| `nat` | `true` pour une couverture nationale ou régionale |
+| `prov` | Provinces nommées par la source (liste ou groupe) |
+| `zo` | Zone telle que la source la décrit |
+| `c` | Cibles |
+| `d` | Objet du projet |
+| `src` | Sources : liste de paires `[titre, adresse]` |
+| `ct` | Facultatif : contact publié, `[texte, adresse de la page qui le donne]` |
+| `ss` | Facultatif : `true` si Synergie Sahel conduit un mandat dans ce projet |
+
+## histoire.json
+
+Étapes de la page « Notre histoire ». Chaque chiffre vient d'une référence de `projets.json`.
+
+| Champ | Contenu |
+| --- | --- |
+| `an` | Année |
+| `lieu` | Titre de l'étape |
+| `prov` ou `nat` | Provinces colorées sur la mini-carte, ou `true` pour une portée nationale |
+| `ch` | Chiffre mis en avant : `[chiffre, libellé]` |
+| `tx` | Récit de l'étape |
+| `u` | Facultatif : lien vers une source externe, `[libellé, adresse]` |
+
+## photos.json
+
+Photos d'action, deux au plus par page. La clé est l'adresse de la page sans barres obliques : `""` pour l'accueil, `"expertises/entrepreneuriat-et-incubation"` pour une expertise.
+
+| Champ | Contenu |
+| --- | --- |
+| `f` | Fichier dans `assets/photos/` |
+| `alt` | Texte alternatif : ce que montre la photo |
+| `l` | Légende |
+| `c` | Crédit |
+| `w`, `h` | Largeur et hauteur du fichier en pixels |
+
+## provinces.json
+
+`groupes` : listes de provinces nommées, utilisables dans tous les champs `prov`. Exemple : `"SWEDD+"`, les 17 provinces d'intervention du SWEDD+.
+
+## equipe.json
+
+Rubrique Équipe. Le champ `_aide` du fichier rappelle ces règles.
+
+- `sections` : blocs Direction, Board consultatif, Équipe. Chaque profil : `fonction`, `nom`, `parcours` (deux ou trois phrases), `linkedin` (adresse, facultatif), `photo` (fichier dans `assets/equipe/`, facultatif ; à défaut, les initiales s'affichent).
+- `consultants` : consultants associés par `domaine`. Chaque profil : `nom`, `specialite`, `mission` (facultatif).
+
+## impact.json
+
+Récits de la rubrique Impact, modifiables depuis `/admin/` (voir `docs/administration.md`).
+
+| Champ | Contenu |
+| --- | --- |
+| `slug` | Adresse du récit (`/impact/<slug>/`), fixée à la création |
+| `publie` | `false` pour garder le récit en brouillon |
+| `titre`, `chapo` | Titre et chapô |
+| `programme`, `partenaires`, `zone`, `periode` | Fiche du récit |
+| `une` | Chiffre à la une : `n` valeur, `l` libellé ; les quatre premiers récits fournissent les chiffres de l'accueil |
+| `chiffres` | Chiffres clés : `n` valeur, `l` libellé, `d` précision |
+| `sections` | Corps du récit : `h` titre, `p` liste de paragraphes, `table` facultatif (`head` titres de colonnes, `rows` lignes) |
+| `source` | Document d'où viennent les chiffres |
