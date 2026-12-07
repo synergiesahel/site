@@ -5,6 +5,7 @@ Une ligne par changement visible sur le site, la plus récente en haut.
 ## 7 décembre 2026
 
 - La rubrique CORDIS Entrepreneuriat devient « Cartographie » (`/cartographie/`), avec une entrée dans le menu ; l'ancienne adresse redirige.
+- Références : la référence IDH est retirée (24 références) ; « Woord en Daad » devient « Job Booster (Woord en Daad) ».
 - Équipe : Nadia Traoré, responsable des programmes numériques, rejoint la section Direction.
 - Projets du SWEDD+ (HUB JEUNE, enquête sur la participation des femmes, série Karima) et fiche SWEDD+ de la cartographie : les 17 provinces d'intervention sont affichées sur les cartes.
 - Nouvelle page « Notre histoire » (`/histoire/`) : sept étapes, de 2019 à 2026, avec la carte de chaque mandat.
