@@ -367,3 +367,48 @@ a.news-row:hover .news-arrow{transform:translate(3px,-3px)}
 .person-ph--i{display:flex;align-items:center;justify-content:center;font-size:30px;font-weight:300;letter-spacing:.02em;color:var(--accent);border:1px solid var(--border)}
 .person-ph--i .ico{width:34px;height:34px;stroke-width:1.3}
 .person{border-top:0;padding-top:0}
+
+/* CORDIS : lecture par province, analyse, méthode, exports */
+.map-dl{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.map-dl .btn{height:38px;padding:0 14px;font-size:13px}
+.bars{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:9px}
+.bars li{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr) 2.2em;gap:10px;align-items:center;font-size:13.5px;line-height:1.35}
+.bars-b{height:8px;border-radius:4px;background:var(--tint);overflow:hidden}
+.bars-b i{display:block;height:100%;border-radius:4px;background:var(--accent)}
+.bars-n{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
+.cx-ana,.cx-met{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,4vw,56px)}
+.cx-met p{font-size:15px;line-height:1.65;color:var(--text-muted);margin-top:10px;max-width:60ch}
+.pv-card{border:1px solid var(--border-strong);border-radius:var(--r-lg);padding:clamp(18px,2.4vw,28px);margin:6px 0 22px}
+.pv-head p{font-size:14.5px;line-height:1.55;color:var(--text-muted);margin-top:6px}
+.pv-card h4{font-size:13px;font-weight:700;color:var(--accent);margin-top:20px}
+.pv-cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.pv-list{list-style:none;margin:8px 0 0;padding:0}
+.pv-list li{padding:9px 0;border-bottom:1px solid var(--border);font-size:13.5px;line-height:1.5;display:grid;gap:2px}
+.pv-list li:last-child{border-bottom:0}
+.pv-list .row-map{margin-top:0;justify-self:start;font-size:14px}
+.pv-list span{color:var(--text-muted)}
+@media (max-width:760px){.cx-ana,.cx-met,.pv-cols{grid-template-columns:1fr}}
+.nat .pv.sel,.nat .pv.sel.on2,.nat .pv.sel.on3{fill:var(--accent)}
+
+/* Notre histoire : un parcours par lieux, avec la carte de chaque étape */
+.hi{list-style:none;margin:0;padding:0;position:relative}
+.hi::before{content:"";position:absolute;left:5.2em;top:14px;bottom:40px;width:1px;background:var(--border-strong)}
+.hi-step{display:grid;grid-template-columns:5.2em minmax(0,1fr) clamp(120px,16vw,190px);gap:0 clamp(24px,4vw,56px);padding:0 0 clamp(48px,7vw,88px);position:relative}
+.hi-an{font-size:15px;font-weight:600;color:var(--accent);font-variant-numeric:tabular-nums;padding-top:8px}
+.hi-step::before{content:"";position:absolute;left:calc(5.2em - 5px);top:13px;width:11px;height:11px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 5px #fff}
+.hi-body{padding-left:clamp(20px,3vw,40px)}
+.hi-body p{font-size:17px;line-height:1.7;color:var(--text-muted);margin-top:14px;max-width:58ch}
+.hi-ch{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-top:22px!important}
+.hi-ch b{font-size:clamp(34px,4.6vw,56px);font-weight:300;letter-spacing:-.03em;line-height:1;color:var(--accent)}
+.hi-ch span{font-size:14.5px;color:var(--text)}
+.hi-map{width:100%;height:auto;display:block}
+.hi-map path{fill:#F3EFEB;stroke:#fff;stroke-width:1.2}
+.hi-map path.in{fill:var(--accent)}
+.hi-map path.nat{fill:rgba(122,59,23,.22)}
+.hi-fin{max-width:62ch}
+.hi-fin p{font-size:17px;line-height:1.7;color:var(--text-muted);margin-top:14px}
+.hi-fin .link-arrow{margin-right:28px}
+@media (max-width:760px){.hi::before{left:5px}.hi-step{grid-template-columns:1fr;padding-left:28px}.hi-step::before{left:0}.hi-body{padding-left:0}.hi-fig{max-width:150px;margin-top:22px}.hi-an{padding-top:6px;margin-bottom:6px}}
+/* Menu à huit entrées : le sous-titre de la marque cède la place sous 1 360 px */
+@media (min-width:900px) and (max-width:1560px){.brand-sub{display:none}.nav-link{padding:8px 11px}}
+@media (min-width:900px) and (max-width:1060px){.nav{font-size:13.5px}.nav-link{padding:8px 8px}.nav-cta{padding:0 14px;margin-left:4px}}
