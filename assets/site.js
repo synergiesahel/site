@@ -224,8 +224,9 @@ ${bande("Un programme à concevoir, une enquête à conduire, un dispositif à �
 function bande(t, l, h) {
   return `<section class="cta-band"><a class="cta-band-link" href="${h}"><div class="cta-band-inner"><div class="cta-band-title">${t}</div><div class="cta-band-action"><span class="cta-band-label">${l}</span><span class="cta-band-circle" aria-hidden="true">&#8594;</span></div></div></a></section>`;
 }
+/* Le chapeau (l) n'est plus affiché : les pages ouvrent sur leur titre seul. */
 function tete(t, l, mw) {
-  return `<section class="sec pt-page pb-md"><h1 class="page-title page-title-anchor mw" style="--mw:${mw || 17}ch" tabindex="-1">${t}</h1><p class="page-lede mw" style="--mw:58ch">${l}</p></section>`;
+  return `<section class="sec pt-page pb-md"><h1 class="page-title page-title-anchor mw" style="--mw:${mw || 17}ch" tabindex="-1">${t}</h1></section>`;
 }
 
 /* Expertises */
