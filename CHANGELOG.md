@@ -4,6 +4,7 @@ Une ligne par changement visible sur le site, la plus récente en haut.
 
 ## 7 décembre 2026
 
+- Les pages intérieures ouvrent sur leur titre seul : les chapeaux d'introduction sont retirés.
 - La rubrique CORDIS Entrepreneuriat devient « Cartographie » (`/cartographie/`), avec une entrée dans le menu ; l'ancienne adresse redirige.
 - Série Karima : mention de son audience dans le Sahel et lien vers l'article du bureau régional du SWEDD (pages Projets et Notre histoire).
 - Références : la référence IDH est retirée (24 références) ; « Woord en Daad » devient « Job Booster (Woord en Daad) ».
