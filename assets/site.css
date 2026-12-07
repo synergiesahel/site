@@ -367,3 +367,25 @@ a.news-row:hover .news-arrow{transform:translate(3px,-3px)}
 .person-ph--i{display:flex;align-items:center;justify-content:center;font-size:30px;font-weight:300;letter-spacing:.02em;color:var(--accent);border:1px solid var(--border)}
 .person-ph--i .ico{width:34px;height:34px;stroke-width:1.3}
 .person{border-top:0;padding-top:0}
+
+/* CORDIS : lecture par province, analyse, méthode, exports */
+.map-dl{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.map-dl .btn{height:38px;padding:0 14px;font-size:13px}
+.bars{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:9px}
+.bars li{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr) 2.2em;gap:10px;align-items:center;font-size:13.5px;line-height:1.35}
+.bars-b{height:8px;border-radius:4px;background:var(--tint);overflow:hidden}
+.bars-b i{display:block;height:100%;border-radius:4px;background:var(--accent)}
+.bars-n{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
+.cx-ana,.cx-met{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,4vw,56px)}
+.cx-met p{font-size:15px;line-height:1.65;color:var(--text-muted);margin-top:10px;max-width:60ch}
+.pv-card{border:1px solid var(--border-strong);border-radius:var(--r-lg);padding:clamp(18px,2.4vw,28px);margin:6px 0 22px}
+.pv-head p{font-size:14.5px;line-height:1.55;color:var(--text-muted);margin-top:6px}
+.pv-card h4{font-size:13px;font-weight:700;color:var(--accent);margin-top:20px}
+.pv-cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.pv-list{list-style:none;margin:8px 0 0;padding:0}
+.pv-list li{padding:9px 0;border-bottom:1px solid var(--border);font-size:13.5px;line-height:1.5;display:grid;gap:2px}
+.pv-list li:last-child{border-bottom:0}
+.pv-list .row-map{margin-top:0;justify-self:start;font-size:14px}
+.pv-list span{color:var(--text-muted)}
+@media (max-width:760px){.cx-ana,.cx-met,.pv-cols{grid-template-columns:1fr}}
+.nat .pv.sel,.nat .pv.sel.on2,.nat .pv.sel.on3{fill:var(--accent)}

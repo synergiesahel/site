@@ -2,6 +2,12 @@
 
 Une ligne par changement visible sur le site, la plus récente en haut.
 
+## 7 décembre 2026
+
+- CORDIS Entrepreneuriat : 10 projets agricoles et d'élevage ajoutés (ProAGRI, PRSA, PRAPS-2, PAPCV-VL, PADIR-CVA, RePER, ProPAD, PASTOR, PREPAS, économie pastorale du lac Tchad), soit 34 fiches.
+- CORDIS Entrepreneuriat : filtre par domaine et par province, lecture détaillée de chaque province, carte qui suit les filtres et se télécharge en PNG ou en SVG, registre téléchargeable en CSV.
+- CORDIS Entrepreneuriat : sections Analyse et Méthode, avec la mention à utiliser pour citer le registre.
+
 ## 6 décembre 2026
 
 - Page Projets : choix d'un projet au-dessus de la carte et bouton « Voir sur la carte » sur chaque mandat.
