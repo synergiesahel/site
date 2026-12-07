@@ -76,7 +76,7 @@ projets: [
 { t: "Enquête de couverture vaccinale, Salamat et Sila", th: "Études et enquêtes", an: "2026", cl: "Asante Research · CCDI", zo: "Salamat, Sila", prov: ["Salamat", "Sila"], d: "Enquête par grappes sur la couverture vaccinale : 259 grappes, 1 813 entretiens, supervision numérique et contrôle qualité en temps réel.", re: "Dispositif de 259 grappes et 7 équipes conçu et budgété", feat: true },
 { t: "Tadrib & Khidmè : accompagnement RSE de 20 entreprises", th: "Entrepreneuriat", an: "2026-2028", cl: "AICS · ACRA · Tanalah", zo: "N'Djaména, Moundou, Sarh", prov: ["N'Djaména", "Logone Occidental", "Moyen-Chari"], d: "Étude de référence et accompagnement de 20 entreprises sur 24 mois vers des pratiques de responsabilité sociale. Mandataire, avec BECK SARL en co-traitance.", re: "Rapport de démarrage et outils de collecte livrés", feat: true },
 { t: "Participation des femmes aux mécanismes de prévention des conflits", th: "Genre et cohésion sociale", an: "2025-2026", cl: "SWEDD+ · Banque mondiale", zo: "17 provinces d'intervention du SWEDD+", prov: SWEDD17, d: "Étude nationale sur les mécanismes locaux de prévention des conflits et la place des femmes. Échantillonnage stratifié, 2 405 répondantes consentantes.", re: "Rapport de 60 pages et cartographie des acteurs" },
-{ t: "Série animée Karima", th: "Numérique", an: "2024-2026", cl: "SWEDD II et SWEDD+ · Banque mondiale", zo: "17 provinces d'intervention du SWEDD+", prov: SWEDD17, d: "Quatre saisons d'une série animée de sensibilisation au bien-être féminin, diffusée à la télévision et en ligne.", re: "Plus de 1,1 million de vues certifiées", feat: true },
+{ t: "Série animée Karima", th: "Numérique", an: "2024-2026", cl: "SWEDD II et SWEDD+ · Banque mondiale", zo: "17 provinces d'intervention du SWEDD+", prov: SWEDD17, d: "Quatre saisons d'une série animée de sensibilisation au bien-être féminin, diffusée à la télévision et en ligne. Elle est suivie au-delà des frontières du Tchad, dans le Sahel.", re: "Plus de 1,1 million de vues certifiées", u: ["Lire l'article du bureau régional du SWEDD", "https://www.sweddafrica.org/en/karima-new-animated-series-sparks-dialogue-girls-rights-chad"], feat: true },
 { t: "Opérationnalisation de la SNEF et du CNEF", th: "Assistance technique", an: "2025", cl: "Expertise France · AFD (AT EDIFIS)", zo: "Atelier national, 23 provinces", nat: true, d: "Assistance technique à la stratégie nationale d'entrepreneuriat féminin, atelier national et note conceptuelle du programme PNEF.", re: "Note conceptuelle validée, feuille de route 2026-2030", feat: true },
 { t: "Cartographie de 99 OCB et OSC, projet LAPIA", th: "Études et enquêtes", an: "2025-2026", cl: "Coginta · Union européenne", zo: "Logone Oriental, Mandoul, Moyen-Chari", prov: ["Logone Oriental", "Mandoul", "Moyen-Chari"], d: "Cartographie SIG et diagnostic organisationnel des organisations communautaires engagées dans la cohésion sociale.", re: "99 organisations cartographiées, indice de maturité organisationnelle" },
 { t: "Analyses de filières agropastorales, projet PARCOURS", th: "Études et enquêtes", an: "2025", cl: "COOPI · Union européenne", zo: "Guéra, Moyen-Chari, Mandoul, Salamat", prov: ["Guéra", "Moyen-Chari", "Mandoul", "Salamat"], d: "Analyses de chaînes de valeur agropastorales et identification des opportunités d'emploi pour les jeunes.", re: "Rapports de filières et recommandations opérationnelles" },
@@ -151,7 +151,7 @@ function ligneProjet(p, lien, i) {
   return `<${tag} class="news-row${lien ? "" : " pr"}"${lien ? ' href="/projets/"' : ""}>
 <div class="news-date">${esc(p.an)}</div>
 <div><h3 class="news-title">${esc(p.t)}</h3>${lien ? "" : `<p class="news-desc">${esc(p.d)}</p>`}
-<p class="news-res">${esc(p.re)}</p>
+<p class="news-res">${esc(p.re)}</p>${!lien && p.u ? `<p class="news-ext"><a class="link-arrow" href="${p.u[1]}" target="_blank" rel="noopener">${esc(p.u[0])} ${ARR}</a></p>` : ""}
 <div class="news-meta"><b>${esc(p.th)}</b> · ${esc(p.cl)} · ${esc(p.zo)}</div>${i === undefined ? "" : `<button class="row-map" type="button" data-i="${i}">Voir sur la carte</button>`}</div>
 ${lien ? '<span class="news-arrow" aria-hidden="true">&#8594;</span>' : "<span></span>"}</${tag}>`;
 }
@@ -703,7 +703,7 @@ const HISTOIRE = [
   { an: "2025", lieu: "Dans les provinces du SWEDD+, des voix de femmes", prov: SWEDD17, ch: ["2 701", "femmes interrogées"],
     tx: "L'enquête sur la participation des femmes aux mécanismes de prévention des conflits interroge 2 701 femmes pour le SWEDD+, dont les projets couvrent 17 provinces. Le rapport de 60 pages est remis avec une cartographie des acteurs. Dans trois provinces du Sud, 99 organisations communautaires sont recensées et notées selon un indice de maturité." },
   { an: "2025", lieu: "Sur les écrans, dans 17 provinces", prov: SWEDD17, ch: ["1,1 million", "de vues certifiées pour Karima"],
-    tx: "La série animée Karima dépasse 1,1 million de vues certifiées. HUB JEUNE porte 23 modules dans 17 provinces et compte 40 000 apprenantes actives." },
+    tx: "La série animée Karima dépasse 1,1 million de vues certifiées et se regarde au-delà des frontières du Tchad, dans le Sahel. HUB JEUNE porte 23 modules dans 17 provinces et compte 40 000 apprenantes actives.", u: ["Lire l'article du bureau régional du SWEDD", "https://www.sweddafrica.org/en/karima-new-animated-series-sparks-dialogue-girls-rights-chad"] },
   { an: "2026", lieu: "Salamat, Sila et les marchés de N'Djaména", prov: ["Salamat", "Sila", "N'Djaména"], ch: ["259", "grappes pour l'enquête vaccinale"],
     tx: "Le dispositif de l'enquête de couverture vaccinale du Salamat et du Sila est conçu et budgété : 259 grappes et 7 équipes. À N'Djaména, l'étude des marchés de produits locaux commence pour la Coopération suisse. Les prix y sont ramenés au kilogramme par pesée et les pertes mesurées sur les étals, avec une collecte sur Zottle." }
 ];
@@ -712,7 +712,7 @@ function pageHistoire() {
   return tete("Sept lieux pour raconter Synergie Sahel.", "De 2019 à 2026, nos mandats vus depuis les endroits où ils se sont joués : une table de ministère, des jardins maraîchers, un bureau de province, des marchés.", 16) + `
 <section class="sec pb-xl"><ol class="hi">${HISTOIRE.map(h => `<li class="hi-step">
 <div class="hi-an"><span>${esc(h.an)}</span></div>
-<div class="hi-body"><h2 class="h2">${esc(h.lieu)}</h2><p>${esc(typo(h.tx))}</p>
+<div class="hi-body"><h2 class="h2">${esc(h.lieu)}</h2><p>${esc(typo(h.tx))}</p>${h.u ? `<p><a class="link-arrow" href="${h.u[1]}" target="_blank" rel="noopener">${esc(h.u[0])} ${ARR}</a></p>` : ""}
 <p class="hi-ch"><b>${esc(typo(h.ch[0]))}</b><span>${esc(typo(h.ch[1]))}</span></p></div>
 <div class="hi-fig">${miniCarte(h)}</div></li>`).join("")}</ol></section>
 <section class="sec pb-xl"><div class="hi-fin"><h2 class="h2">Ce qui ne change pas d'un mandat à l'autre.</h2>
