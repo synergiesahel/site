@@ -412,3 +412,5 @@ a.news-row:hover .news-arrow{transform:translate(3px,-3px)}
 /* Menu à huit entrées : le sous-titre de la marque cède la place sous 1 360 px */
 @media (min-width:900px) and (max-width:1560px){.brand-sub{display:none}.nav-link{padding:8px 11px}}
 @media (min-width:900px) and (max-width:1060px){.nav{font-size:13.5px}.nav-link{padding:8px 8px}.nav-cta{padding:0 14px;margin-left:4px}}
+
+.news-ext{margin-top:8px;font-size:14px}
