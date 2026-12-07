@@ -1,0 +1,1064 @@
+{
+  "mise_a_jour": "7 décembre 2026",
+  "domaines": [
+    "Agriculture et agroalimentaire",
+    "Élevage et pastoralisme",
+    "Finance et microfinance",
+    "Formation et emploi",
+    "Jeunes et femmes",
+    "Secteur privé",
+    "Réfugiés et résilience"
+  ],
+  "projets": [
+    {
+      "dm": [
+        "Agriculture et agroalimentaire",
+        "Élevage et pastoralisme",
+        "Jeunes et femmes"
+      ],
+      "s": "RENFORT",
+      "t": "Projet de renforcement de l'innovation dans l'entrepreneuriat agropastoral des jeunes et des femmes du Tchad",
+      "b": [
+        "FIDA",
+        "Union européenne",
+        "FEM"
+      ],
+      "op": "Ministère de la Production et de la Transformation agricole",
+      "m": "115,74 millions USD, dont 59,7 millions du FIDA",
+      "an": "2021-2029",
+      "st": "En cours",
+      "ty": "Agropastoral",
+      "prov": [
+        "Lac",
+        "Chari-Baguirmi",
+        "Mayo-Kebbi Est",
+        "Moyen-Chari",
+        "Mandoul",
+        "Tandjilé",
+        "Salamat",
+        "N'Djaména"
+      ],
+      "zo": "9 provinces annoncées, 8 nommées par la presse",
+      "c": "82 000 bénéficiaires directs, dont 70 % de jeunes et 30 % de femmes",
+      "d": "Micro, petites et moyennes entreprises agropastorales de jeunes et de femmes dans les chaînes de valeur agro-sylvo-pastorales et halieutiques.",
+      "src": [
+        [
+          "Fiche projet du FIDA",
+          "https://www.ifad.org/en/w/projects/2000003305"
+        ],
+        [
+          "Tchadinfos, lancement du 4 avril 2023",
+          "https://tchadinfos.com/2023/04/04/le-projet-renfort-fruit-de-la-cooperation-tchad-fida-est-lance/"
+        ]
+      ],
+      "ss": true,
+      "ct": [
+        "Rachel Harifetra Senn, contact du projet au FIDA",
+        "https://www.ifad.org/en/w/projects/2000003305"
+      ]
+    },
+    {
+      "dm": [
+        "Secteur privé",
+        "Finance et microfinance"
+      ],
+      "s": "Projet MPME",
+      "t": "Projet de développement et d'accès au financement des micro, petites et moyennes entreprises",
+      "b": [
+        "Banque mondiale (IDA)"
+      ],
+      "op": "",
+      "m": "100 millions USD (don)",
+      "an": "Approuvé le 31 octobre 2025",
+      "st": "En cours",
+      "ty": "Financement et microfinance",
+      "nat": true,
+      "zo": "Ensemble du pays",
+      "c": "8 000 MPME pour l'accès au crédit, 2 000 MPME suivies par le Centre de développement des entreprises, 200 000 personnes en éducation financière",
+      "d": "Climat des affaires, création d'un Centre de développement des entreprises, fonds de garantie et programme d'éducation financière.",
+      "src": [
+        [
+          "Communiqué de la Banque mondiale",
+          "https://www.banquemondiale.org/fr/news/press-release/2025/10/31/world-bank-supports-growth-and-financing-of-micro-small-and-medium-enterprises-in-chad"
+        ],
+        [
+          "Tchadinfos, 10 novembre 2025",
+          "https://tchadinfos.com/2025/11/10/la-banque-mondiale-injecte-100-millions-de-dollars-pour-booster-les-entreprises-au-tchad/"
+        ]
+      ],
+      "ct": [
+        "Madjiasra Nako, contact de la Banque mondiale au Tchad cité dans le communiqué",
+        "https://www.banquemondiale.org/fr/news/press-release/2025/10/31/world-bank-supports-growth-and-financing-of-micro-small-and-medium-enterprises-in-chad"
+      ]
+    },
+    {
+      "dm": [
+        "Finance et microfinance",
+        "Jeunes et femmes"
+      ],
+      "s": "PDMFI/FJ",
+      "t": "Projet d'appui au développement de la microfinance en soutien à l'entrepreneuriat des femmes et des jeunes, phase I",
+      "b": [
+        "BAD",
+        "ADFI"
+      ],
+      "op": "",
+      "m": "13,6 millions USD (don de la Facilité d'appui à la transition)",
+      "an": "2021-2026",
+      "st": "En cours",
+      "ty": "Financement et microfinance",
+      "prov": [],
+      "zo": "Milieu rural, zones non précisées par la source",
+      "c": "",
+      "d": "Accès des femmes et des jeunes aux services financiers. Un don de 650 000 USD de la Facilité pour l'inclusion financière numérique en Afrique (ADFI) étend les services numériques aux femmes et aux jeunes entrepreneurs.",
+      "src": [
+        [
+          "Communiqué de la BAD, 10 décembre 2021",
+          "https://www.afdb.org/fr/news-and-events/press-releases/tchad-la-banque-africaine-de-developpement-fait-un-don-de-plus-de-13-millions-de-dollars-pour-developper-la-microfinance-et-soutenir-lentrepreneuriat-des-femmes-et-des-jeunes-47836"
+        ],
+        [
+          "Communiqué de la BAD sur le don de l'ADFI",
+          "https://www.afdb.org/fr/news-and-events/press-releases/la-banque-africaine-de-developpement-et-le-tchad-signent-un-accord-de-don-de-650-000-dollars-pour-etendre-les-services-financiers-et-non-financiers-numeriques-aux-femmes-et-aux-jeunes-61953"
+        ]
+      ],
+      "ct": [
+        "Taibatou Sidibé, économiste du travail, contact technique de la BAD dans le communiqué de 2021",
+        "https://www.afdb.org/fr/news-and-events/press-releases/tchad-la-banque-africaine-de-developpement-fait-un-don-de-plus-de-13-millions-de-dollars-pour-developper-la-microfinance-et-soutenir-lentrepreneuriat-des-femmes-et-des-jeunes-47836"
+      ]
+    },
+    {
+      "dm": [
+        "Jeunes et femmes",
+        "Secteur privé"
+      ],
+      "s": "",
+      "t": "Projet d'appui à la résilience des entreprises des jeunes dans les pays du G5 Sahel",
+      "b": [
+        "BAD"
+      ],
+      "op": "Secrétariat exécutif du G5 Sahel",
+      "m": "4 millions USD pour cinq pays (fonds YEI MDTF)",
+      "an": "Lancé le 18 janvier 2022",
+      "st": "Statut non publié",
+      "ty": "Incubation et accompagnement",
+      "nat": true,
+      "zo": "Régional : Burkina Faso, Mali, Mauritanie, Niger et Tchad",
+      "c": "",
+      "d": "Réponse aux jeunes entrepreneurs dont l'activité a été touchée par la pandémie de Covid-19.",
+      "src": [
+        [
+          "Communiqué de la BAD",
+          "https://www.afdb.org/en/news-and-events/press-releases/la-banque-africaine-de-developpement-lance-le-projet-dappui-la-resilience-des-entreprises-des-jeunes-dans-les-pays-du-g5-sahel-49005"
+        ]
+      ]
+    },
+    {
+      "dm": [
+        "Formation et emploi"
+      ],
+      "s": "Bab Al Amal",
+      "t": "Projet de soutien à l'insertion socioprofessionnelle des jeunes Tchadiens en situation de vulnérabilité",
+      "b": [
+        "Union européenne",
+        "AFD"
+      ],
+      "op": "AFD et partenaires, dont ESSOR",
+      "m": "9 626 169 EUR (Fonds fiduciaire d'urgence de l'UE)",
+      "an": "Convention du 11 mai 2017, durée de 5 ans",
+      "st": "Achevé",
+      "ty": "Formation et insertion",
+      "prov": [
+        "N'Djaména",
+        "Mayo-Kebbi Est",
+        "Logone Occidental",
+        "Moyen-Chari",
+        "Ouaddaï",
+        "Lac"
+      ],
+      "zo": "N'Djaména, Bongor, Moundou, Sarh, Abéché et Bol",
+      "c": "",
+      "d": "Formation qualifiante, bureaux de formation et d'emploi, partenariats pour l'entrepreneuriat des jeunes peu ou non scolarisés. Évaluation finale validée en avril 2025.",
+      "src": [
+        [
+          "Fiche projet de l'AFD",
+          "https://www.afd.fr/fr/porte-de-lemploi-un-projet-pour-soutenir-linsertion-socioeconomique-des-jeunes-vulnerables"
+        ],
+        [
+          "Évaluation du projet, AFD",
+          "https://www.afd.fr/fr/ressources/evaluation-du-projet-bab-al-amal-tchad-ctd1190"
+        ]
+      ]
+    },
+    {
+      "dm": [
+        "Formation et emploi",
+        "Jeunes et femmes"
+      ],
+      "s": "JED",
+      "t": "Projet Jeunesse vers l'emploi durable",
+      "b": [
+        "AFD"
+      ],
+      "op": "ESSOR et Bet Al Nadjah",
+      "m": "8 000 000 EUR",
+      "an": "2022-2026",
+      "st": "Achevé",
+      "ty": "Incubation et accompagnement",
+      "prov": [
+        "N'Djaména"
+      ],
+      "zo": "N'Djaména et principales villes secondaires",
+      "c": "17 000 jeunes à accompagner, 8 OSC appuyées",
+      "d": "Formation et insertion dans cinq villes, chèques services et prêts d'honneur de Bet Al Nadjah pour l'auto-emploi et la création d'entreprise.",
+      "src": [
+        [
+          "Fiche projet de l'AFD",
+          "https://www.afd.fr/fr/projets/projet-jeunesse-vers-emploi-durable"
+        ]
+      ]
+    },
+    {
+      "dm": [
+        "Secteur privé"
+      ],
+      "s": "PAPE",
+      "t": "Projet d'appui à la petite entreprise",
+      "b": [
+        "AFD"
+      ],
+      "op": "Association Bet Al Nadjah",
+      "m": "1 500 000 EUR",
+      "an": "",
+      "st": "En cours",
+      "ty": "Incubation et accompagnement",
+      "prov": [
+        "N'Djaména"
+      ],
+      "zo": "N'Djaména",
+      "c": "",
+      "d": "Création de la Maison de la petite entreprise, qui accompagne les porteurs de projets de création ou de développement d'entreprise.",
+      "src": [
+        [
+          "Fiche projet de l'AFD",
+          "https://www.afd.fr/fr/projets/projet-dappui-la-petite-entreprise-pape"
+        ]
+      ]
+    },
+    {
+      "dm": [
+        "Agriculture et agroalimentaire"
+      ],
+      "s": "PEA, volet AFD",
+      "t": "Projet d'entrepreneuriat agroalimentaire",
+      "b": [
+        "Union européenne",
+        "AFD"
+      ],
+      "op": "AFDI, ESSOR et partenaires en consortium",
+      "m": "16 500 000 EUR (fonds délégués de l'UE)",
+      "an": "2025-2030",
+      "st": "En cours",
+      "ty": "Agropastoral",
+      "prov": [
+        "Logone Occidental",
+        "Logone Oriental",
+        "Mandoul",
+        "Moyen-Chari",
+        "N'Djaména"
+      ],
+      "zo": "Logone Occidental, Logone Oriental, Mandoul, Moyen-Chari et N'Djaména",
+      "c": "Programme d'ensemble : 183 000 personnes dans 11 provinces",
+      "d": "Chaînes de valeur des farines alimentaires enrichies et formation professionnelle dans les filières agroalimentaires.",
+      "src": [
+        [
+          "Fiche projet de l'AFD",
+          "https://www.afd.fr/fr/projets/projet-entreprenariat-agroalimentaire-tchad"
+        ],
+        [
+          "Délégation de l'UE au Tchad",
+          "https://www.eeas.europa.eu/delegations/tchad/c%C3%A9r%C3%A9monie-de-signature-des-contrats-de-mise-en-%C5%93uvre-du-programme_fr"
+        ]
+      ]
+    },
+    {
+      "dm": [
+        "Agriculture et agroalimentaire"
+      ],
+      "s": "PEA, volet GIZ",
+      "t": "Programme d'entrepreneuriat agroalimentaire, zone nord",
+      "b": [
+        "Union européenne",
+        "BMZ"
+      ],
+      "op": "GIZ",
+      "m": "",
+      "an": "Programme lancé le 20 mai 2025",
+      "st": "En cours",
+      "ty": "Agropastoral",
+      "prov": [
+        "Lac",
+        "Barh El Gazel",
+        "Kanem"
+      ],
+      "zo": "Lac, Barh El Gazel et Kanem",
+      "c": "Programme d'ensemble : 183 000 personnes dans 11 provinces",
+      "d": "Appui aux acteurs des chaînes de valeur agroalimentaires. Atelier interprovincial de lancement tenu à Mao en février 2026.",
+      "src": [
+        [
+          "Alwihda Info, 26 février 2026",
+          "https://www.alwihdainfo.com/Tchad-lancement-a-Mao-du-Programme-d-entrepreneuriat-agroalimentaire_a148370.html"
+        ],
+        [
+          "Délégation de l'UE au Tchad",
+          "https://www.eeas.europa.eu/delegations/tchad/c%C3%A9r%C3%A9monie-de-signature-des-contrats-de-mise-en-%C5%93uvre-du-programme_fr"
+        ]
+      ]
+    },
+    {
+      "dm": [
+        "Jeunes et femmes"
+      ],
+      "s": "SWEDD+",
+      "t": "Projet pour l'autonomisation des femmes et le dividende démographique en Afrique subsaharienne Plus",
+      "b": [
+        "Banque mondiale"
+      ],
+      "op": "",
+      "m": "",
+      "an": "",
+      "st": "En cours",
+      "ty": "Entrepreneuriat féminin",
+      "prov": "SWEDD+",
+      "zo": "17 provinces d'intervention",
+      "c": "50 000 jeunes femmes et filles à former en entrepreneuriat ou en alphabétisation, 15 000 à appuyer par des crédits, des subventions et des formations",
+      "d": "Autonomisation des adolescentes et des jeunes femmes, avec un volet de formation à l'entrepreneuriat et d'appui financier.",
+      "src": [
+        [
+          "Tchadinfos, lancement du projet",
+          "https://tchadinfos.com/?p=319307"
+        ],
+        [
+          "Tchadinfos, 24 septembre 2025",
+          "https://tchadinfos.com/?p=361066"
+        ]
+      ],
+      "ss": true
+    },
+    {
+      "dm": [
+        "Formation et emploi"
+      ],
+      "s": "Tadrib & Khidmè",
+      "t": "Formation, travail et droits pour les jeunes et les femmes au Tchad",
+      "b": [
+        "AICS"
+      ],
+      "op": "Fondation ACRA",
+      "m": "",
+      "an": "",
+      "st": "En cours",
+      "ty": "Formation et insertion",
+      "prov": [
+        "N'Djaména",
+        "Logone Occidental",
+        "Moyen-Chari"
+      ],
+      "zo": "N'Djaména, Moundou et Sarh",
+      "c": "280 jeunes à former en centres de formation technique et professionnelle",
+      "d": "Approche formation-emploi : appui aux centres de formation, kits d'insertion et accompagnement d'entreprises vers la responsabilité sociale.",
+      "src": [
+        [
+          "Termes de référence publiés par ACRA",
+          "https://acra.it/images/allegati/tender/TCDFOR/TCDFOR_A.3.2.2-TDRs_accompagnement_RSE.pdf"
+        ],
+        [
+          "Alwihda Info, campagne de Moundou",
+          "https://www.alwihdainfo.com/tchad-le-projet-tadrib-kidme-ouvre-la-voie-a-lemploi-pour-les-jeunes-a-moundou/"
+        ]
+      ],
+      "ss": true
+    },
+    {
+      "dm": [
+        "Jeunes et femmes"
+      ],
+      "s": "",
+      "t": "Projet d'appui au développement de l'entrepreneuriat féminin et à l'expérimentation des solutions innovantes",
+      "b": [
+        "PNUD"
+      ],
+      "op": "PNUD, avec des universités, le secteur privé et des incubateurs",
+      "m": "Près de 500 millions FCFA mobilisés en 2022",
+      "an": "2022",
+      "st": "Statut non publié",
+      "ty": "Entrepreneuriat féminin",
+      "prov": [],
+      "zo": "Zone non précisée par la source",
+      "c": "15 entreprises portées par des femmes",
+      "d": "Appui technique et financier à des cheffes d'entreprise sélectionnées.",
+      "src": [
+        [
+          "PNUD Tchad, 11 octobre 2022",
+          "https://www.undp.org/fr/node/358081"
+        ]
+      ]
+    },
+    {
+      "dm": [
+        "Formation et emploi",
+        "Agriculture et agroalimentaire"
+      ],
+      "s": "ProFIEJ",
+      "t": "Programme de formation et d'insertion pour l'entrepreneuriat des jeunes",
+      "b": [
+        "FONAP"
+      ],
+      "op": "Fonds national d'appui à la formation professionnelle",
+      "m": "46,7 milliards FCFA (coût global révisé)",
+      "an": "Validé le 13 octobre 2025",
+      "st": "En préparation",
+      "ty": "Formation et insertion",
+      "nat": true,
+      "zo": "23 provinces",
+      "c": "59 000 jeunes déscolarisés ou non scolarisés de 14 à 35 ans",
+      "d": "Formation et insertion par l'entrepreneuriat agropastoral et l'énergie solaire.",
+      "src": [
+        [
+          "Tchadinfos, 13 octobre 2025",
+          "https://tchadinfos.com/2025/10/13/tchad-connexion-2030-le-fonap-valide-un-programme-de-formation-en-entrepreneuriat-agropastoral-et-energie-solaire-en-faveur-des-jeunes/"
+        ]
+      ]
+    },
+    {
+      "dm": [
+        "Finance et microfinance",
+        "Jeunes et femmes"
+      ],
+      "s": "",
+      "t": "Fonds pour l'entrepreneuriat des jeunes et des femmes",
+      "b": [
+        "État tchadien"
+      ],
+      "op": "Ministère des Finances, avec des banques de la place",
+      "m": "30 milliards FCFA annoncés",
+      "an": "",
+      "st": "Statut non publié",
+      "ty": "Financement et microfinance",
+      "nat": true,
+      "zo": "Ensemble du pays",
+      "c": "819 projets présélectionnés pour 1,4 milliard FCFA lors d'une première vague",
+      "d": "Financement bancaire de projets de jeunes et de femmes. Une remise de chèques à de nouveaux emprunteurs a eu lieu le 3 octobre 2023.",
+      "src": [
+        [
+          "Alwihda Info, sélection des 819 projets",
+          "https://www.alwihdainfo.com/Tchad-entrepreneuriat-des-jeunes-819-projets-selectionnes-pour-14-Mds-Fcfa_a86561.html"
+        ],
+        [
+          "Tchadinfos, 3 octobre 2023",
+          "https://tchadinfos.com/?p=266300"
+        ]
+      ]
+    },
+    {
+      "dm": [
+        "Jeunes et femmes"
+      ],
+      "s": "PROJIACE",
+      "t": "Projet jeunes d'incubation et d'accélération d'entreprises",
+      "b": [
+        "ONAPE"
+      ],
+      "op": "Office national pour la promotion de l'emploi, en partenariat avec l'OIM",
+      "m": "",
+      "an": "Lancé le 7 mars 2026",
+      "st": "En cours",
+      "ty": "Incubation et accompagnement",
+      "nat": true,
+      "zo": "Candidatures de tout le pays",
+      "c": "25 projets retenus sur plus de 600 candidatures",
+      "d": "Compétition nationale suivie de quatre mois d'incubation et d'accélération. Le partenariat avec l'OIM prévoit l'incubation de 25 autres projets.",
+      "src": [
+        [
+          "Alwihda Info, lancement du 7 mars 2026",
+          "https://www.alwihdainfo.com/tchad-l-onape-lance-le-projet-d-incubation-et-d-acceleration-d-entreprises-pour-la-jeunesse-a148540/"
+        ],
+        [
+          "Alwihda Info, sélection des 25 lauréats",
+          "https://www.alwihdainfo.com/lonape-selectionne-25-jeunes-entrepreneurs-un-pari-sur-lavenir-du-tchad/"
+        ]
+      ]
+    },
+    {
+      "dm": [
+        "Finance et microfinance",
+        "Jeunes et femmes"
+      ],
+      "s": "",
+      "t": "Convention ONAPE, Fondation Tony Elumelu et UBA Tchad",
+      "b": [
+        "Fondation Tony Elumelu",
+        "UBA Tchad",
+        "ONAPE"
+      ],
+      "op": "Office national pour la promotion de l'emploi",
+      "m": "",
+      "an": "Signée le 16 décembre 2025",
+      "st": "En cours",
+      "ty": "Financement et microfinance",
+      "nat": true,
+      "zo": "Ensemble du pays",
+      "c": "",
+      "d": "Formation et financement de projets de jeunes, en lien avec le projet d'incubation et d'accélération de l'ONAPE.",
+      "src": [
+        [
+          "Tchadinfos, 16 décembre 2025",
+          "https://tchadinfos.com/2025/12/16/entrepreneuriat-des-jeunes-lonape-uba-tchad-et-la-fondation-tony-elumelu-scellent-un-partenariat-strategique/"
+        ]
+      ]
+    },
+    {
+      "dm": [
+        "Jeunes et femmes"
+      ],
+      "s": "PPEJ",
+      "t": "Programme de promotion de l'entrepreneuriat des jeunes",
+      "b": [
+        "Ministère de la Jeunesse et des Sports"
+      ],
+      "op": "Ministère de la Jeunesse et des Sports",
+      "m": "",
+      "an": "Édition 2025",
+      "st": "Statut non publié",
+      "ty": "Incubation et accompagnement",
+      "nat": true,
+      "zo": "Ensemble du pays",
+      "c": "",
+      "d": "Appel à projets pour de jeunes porteurs d'idées dans le numérique, l'agropastoral, le textile et le développement durable.",
+      "src": [
+        [
+          "Tchadinfos, appel à projets 2025",
+          "https://tchadinfos.com/?p=347284"
+        ]
+      ]
+    },
+    {
+      "dm": [
+        "Formation et emploi",
+        "Jeunes et femmes"
+      ],
+      "s": "",
+      "t": "Programme d'excellence entrepreneuriale Tchad-Maroc",
+      "b": [
+        "Ministère de la Jeunesse et des Sports",
+        "UPSSA (Maroc)"
+      ],
+      "op": "Agadir Private School of Business and Management",
+      "m": "Contribution de l'UPSSA évaluée à 1 milliard FCFA",
+      "an": "Annoncé en août 2026, sur 3 ans",
+      "st": "En préparation",
+      "ty": "Formation et insertion",
+      "nat": true,
+      "zo": "Jeunes des 23 provinces, formation à Agadir",
+      "c": "100 jeunes",
+      "d": "Formation de jeunes entrepreneurs tchadiens au Maroc, avec une sélection annoncée dans chaque province.",
+      "src": [
+        [
+          "Tchadinfos, 5 août 2026",
+          "https://tchadinfos.com/2026/08/05/entrepreneuriat-100-jeunes-tchadiens-issus-des-23-provinces-seront-formes-au-maroc/"
+        ]
+      ]
+    },
+    {
+      "dm": [
+        "Jeunes et femmes"
+      ],
+      "s": "YouthConnekt Tchad",
+      "t": "Programme YouthConnekt Tchad",
+      "b": [
+        "PNUD"
+      ],
+      "op": "Coordination nationale YouthConnekt Tchad",
+      "m": "",
+      "an": "",
+      "st": "En cours",
+      "ty": "Incubation et accompagnement",
+      "nat": true,
+      "zo": "Ensemble du pays",
+      "c": "Plus de 600 jeunes de N'Djaména réunis pour une phase de formation",
+      "d": "Engagement citoyen, promotion de l'entrepreneuriat, compétences et leadership des jeunes. N'Djaména a accueilli YouthConnekt Sahel du 13 au 15 octobre 2025.",
+      "src": [
+        [
+          "Tchadinfos, table ronde du programme",
+          "https://tchadinfos.com/?p=243815"
+        ],
+        [
+          "Bulletin du PNUD Tchad, août-novembre 2025",
+          "https://www.undp.org/sites/g/files/zskgke326/files/2025-12/newsletter-pnud-tchad-2025-ok.pdf"
+        ]
+      ]
+    },
+    {
+      "dm": [
+        "Jeunes et femmes",
+        "Formation et emploi"
+      ],
+      "s": "Job Booster Chad",
+      "t": "Job Booster Chad, entreprise sociale",
+      "b": [
+        "Woord en Daad"
+      ],
+      "op": "Job Booster Chad",
+      "m": "",
+      "an": "",
+      "st": "En cours",
+      "ty": "Incubation et accompagnement",
+      "prov": [
+        "N'Djaména"
+      ],
+      "zo": "N'Djaména",
+      "c": "Cohorte lancée en juin 2025 avec YALI Tchad : 25 jeunes en idéation et 15 en amorçage",
+      "d": "Formation à l'entrepreneuriat, coaching individuel et accès au financement pour de jeunes entrepreneurs ; préparation de demandeurs d'emploi.",
+      "src": [
+        [
+          "Alwihda Info, 28 juin 2025",
+          "https://www.alwihdainfo.com/tchad-yali-tchad-et-job-booster-lancent-un-programme-de-formation-pour-l-auto-emploi-des-jeunes-a142122/"
+        ]
+      ]
+    },
+    {
+      "dm": [
+        "Formation et emploi",
+        "Réfugiés et résilience"
+      ],
+      "s": "",
+      "t": "De meilleures perspectives d'avenir pour les jeunes du nord et de l'est du Tchad",
+      "b": [
+        "BMZ"
+      ],
+      "op": "GIZ",
+      "m": "6 500 000 EUR",
+      "an": "De mai 2026 à avril 2029",
+      "st": "En cours",
+      "ty": "Formation et insertion",
+      "prov": [],
+      "zo": "Quatre communes du nord et de l'est, non nommées par la source",
+      "c": "",
+      "d": "Inclusion socioéconomique de jeunes, dont des femmes, des réfugiés et des migrants de retour du Soudan qui travaillent hors de l'économie officielle.",
+      "src": [
+        [
+          "Fiche projet de la GIZ",
+          "https://www.giz.de/de/projects/de-meilleures-perspectives-davenir-pour-les-jeunes-du-nord-et-de-lest-du-tchad"
+        ]
+      ],
+      "ct": [
+        "Steve Seifert, GIZ ; formulaire de contact sur la fiche projet",
+        "https://www.giz.de/de/projects/de-meilleures-perspectives-davenir-pour-les-jeunes-du-nord-et-de-lest-du-tchad"
+      ]
+    },
+    {
+      "dm": [
+        "Réfugiés et résilience"
+      ],
+      "s": "NexSud",
+      "t": "Résilience socioéconomique des populations autochtones, réfugiées et retournées au sud du Tchad",
+      "b": [
+        "AFD",
+        "Union européenne"
+      ],
+      "op": "Caritas Suisse, IHDL et APLFT",
+      "m": "20 000 000 EUR, dont 13 000 000 EUR de l'AFD",
+      "an": "2024-2029",
+      "st": "En cours",
+      "ty": "Réfugiés et communautés hôtes",
+      "prov": [],
+      "zo": "Sud du Tchad, provinces non nommées par la source",
+      "c": "",
+      "d": "Protection face aux chocs et autonomisation économique des populations déplacées et des communautés hôtes, en particulier des femmes.",
+      "src": [
+        [
+          "Fiche projet de l'AFD",
+          "https://www.afd.fr/fr/projets/resilience-socio-economique-des-populations-tchad"
+        ]
+      ]
+    },
+    {
+      "dm": [
+        "Réfugiés et résilience",
+        "Jeunes et femmes"
+      ],
+      "s": "GraduJeunes",
+      "t": "GraduJeunes",
+      "b": [
+        "BOMA"
+      ],
+      "op": "BOMA et IHDL",
+      "m": "",
+      "an": "",
+      "st": "Statut non publié",
+      "ty": "Réfugiés et communautés hôtes",
+      "prov": [],
+      "zo": "Cinq localités, non nommées par la source",
+      "c": "",
+      "d": "Moyens d'existence pour des jeunes vulnérables et des communautés réfugiées, hôtes et retournées.",
+      "src": [
+        [
+          "Page programme de BOMA",
+          "https://www.boma.ngo/our-solutions/reap-for-youth/"
+        ]
+      ],
+      "ss": true
+    },
+    {
+      "dm": [
+        "Agriculture et agroalimentaire"
+      ],
+      "s": "PROFISEM",
+      "t": "Opérationnalisation de la filière semencière au Tchad",
+      "b": [
+        "DDC"
+      ],
+      "op": "",
+      "m": "",
+      "an": "Phase 2 décrite en janvier 2024",
+      "st": "Statut non publié",
+      "ty": "Agropastoral",
+      "prov": [],
+      "zo": "Zones non précisées par la source",
+      "c": "",
+      "d": "Multiplication de semences par les exploitations familiales, source d'auto-emploi pour les femmes et les jeunes.",
+      "src": [
+        [
+          "Fiche projet de la DDC",
+          "https://www.eda.admin.ch/dezaprojects/SDC/en/2013/7F08691/phase2.html"
+        ]
+      ],
+      "ss": true
+    },
+    {
+      "dm": [
+        "Agriculture et agroalimentaire",
+        "Secteur privé",
+        "Réfugiés et résilience"
+      ],
+      "s": "ProAGRI",
+      "t": "Projet d'agrobusiness et de transformation rurale inclusive au Tchad",
+      "b": [
+        "Banque mondiale (IDA)"
+      ],
+      "op": "Gouvernement du Tchad, avec le PAM et l'UNOPS pour certains volets",
+      "m": "150 millions USD",
+      "an": "Approuvé le 25 avril 2024, durée de 6 ans",
+      "st": "En cours",
+      "ty": "Agropastoral",
+      "prov": [],
+      "zo": "11 provinces, non nommées par les sources consultées",
+      "c": "1 120 000 personnes, dont 192 000 réfugiés et membres des communautés d'accueil ; au moins 30 % de femmes",
+      "d": "Compétitivité et inclusion des chaînes de valeur agricoles : appui aux agro-entrepreneurs, aux MPME et aux coopératives de production, de transformation et de commercialisation, renforcement de la chambre de commerce. Un volet de 24,6 millions USD est confié au PAM dans cinq provinces.",
+      "src": [
+        [
+          "Communiqué de la Banque mondiale, 25 avril 2024",
+          "https://www.banquemondiale.org/fr/news/press-release/2024/04/25/world-bank-increases-the-competitiveness-and-inclusiveness-of-chads-agricultural-value-chains"
+        ],
+        [
+          "Tchadinfos, signature du 19 juillet 2024",
+          "https://tchadinfos.com/2024/07/19/tchad-la-banque-mondiale-sengage-a-financer-un-projet-de-renforcement-de-la-competitivite-et-linclusion-des-chaines-de-valeur-agricoles/"
+        ]
+      ],
+      "ct": [
+        "Madjiasra Nako, contact de la Banque mondiale au Tchad cité dans le communiqué",
+        "https://www.banquemondiale.org/fr/news/press-release/2024/04/25/world-bank-increases-the-competitiveness-and-inclusiveness-of-chads-agricultural-value-chains"
+      ]
+    },
+    {
+      "dm": [
+        "Agriculture et agroalimentaire",
+        "Réfugiés et résilience"
+      ],
+      "s": "PRSA",
+      "t": "Programme de résilience du système alimentaire en Afrique de l'Ouest, phase 2",
+      "b": [
+        "Banque mondiale (IDA)"
+      ],
+      "op": "Ministère chargé de l'agriculture, avec l'UNOPS",
+      "m": "315 millions USD pour trois pays (Tchad, Ghana, Sierra Leone)",
+      "an": "Approuvé le 29 juillet 2022",
+      "st": "En cours",
+      "ty": "Agropastoral",
+      "prov": [
+        "Kanem",
+        "Barh El Gazel",
+        "Batha",
+        "Borkou",
+        "Ennedi-Est",
+        "Ennedi-Ouest",
+        "Tibesti",
+        "Wadi Fira"
+      ],
+      "zo": "Deux blocs ; le premier couvre Kanem, Barh El Gazel, Batha, Borkou, Ennedi-Est, Ennedi-Ouest, Tibesti et Wadi Fira",
+      "c": "",
+      "d": "Prévention de l'insécurité alimentaire et résilience des acteurs du système alimentaire. Les sources consultées ne détaillent pas le volet entreprises ; l'UNOPS gère 21,6 millions USD d'équipements et d'assistance technique.",
+      "src": [
+        [
+          "Communiqué de la Banque mondiale, 29 juillet 2022",
+          "https://www.banquemondiale.org/fr/news/press-release/2022/07/29/world-bank-scales-up-its-financing-for-food-security-to-strengthen-the-resilience-of-food-systems-across-west-africa"
+        ],
+        [
+          "Page Tchad du programme régional",
+          "https://fsrp.araa.org/en/stakeholders/countries/tchad"
+        ]
+      ],
+      "ct": [
+        "Ousman Saleh, coordonnateur national, ministère de l'Agriculture, BP 441, N'Djaména",
+        "https://fsrp.araa.org/en/stakeholders/countries/tchad"
+      ]
+    },
+    {
+      "dm": [
+        "Élevage et pastoralisme",
+        "Secteur privé"
+      ],
+      "s": "PRAPS-2",
+      "t": "Projet régional d'appui au pastoralisme au Sahel, phase 2",
+      "b": [
+        "Banque mondiale (IDA)"
+      ],
+      "op": "Ministère de l'Élevage et des Productions animales",
+      "m": "100 millions USD pour le Tchad, sur 375 millions pour six pays",
+      "an": "Lancé le 10 janvier 2023, durée de 6 ans",
+      "st": "En cours",
+      "ty": "Agropastoral",
+      "prov": [],
+      "zo": "13 provinces, liste non reprise par les sources consultées",
+      "c": "",
+      "d": "Santé animale, ressources pastorales, marchés à bétail et activités rémunératrices. Le projet finance des sous-projets d'organisations professionnelles de l'élevage et d'investisseurs privés : 199 152 000 FCFA attribués dans le Ouaddaï en février 2025.",
+      "src": [
+        [
+          "Tchadinfos, lancement du 10 janvier 2023",
+          "https://tchadinfos.com/2023/01/10/tchad-le-ministere-de-lelevage-lance-la-deuxieme-phase-du-projet-regional-dappui-au-pastoralisme-au-sahel/"
+        ],
+        [
+          "Tchadinfos, sous-projets du Ouaddaï",
+          "https://tchadinfos.com/2025/02/13/le-projet-regional-dappui-au-pastoralisme-au-sahel-octroie-pres-de-200-millions-pour-le-financement-de-projets-dans-le-ouaddai/"
+        ]
+      ],
+      "ct": [
+        "Yacoub Ibrahim Djouma, coordonnateur national au lancement de janvier 2023",
+        "https://tchadinfos.com/2023/01/10/tchad-le-ministere-de-lelevage-lance-la-deuxieme-phase-du-projet-regional-dappui-au-pastoralisme-au-sahel/"
+      ]
+    },
+    {
+      "dm": [
+        "Élevage et pastoralisme",
+        "Secteur privé"
+      ],
+      "s": "PAPCV-VL",
+      "t": "Projet d'appui à la productivité et à la compétitivité des chaînes de valeur viande et lait",
+      "b": [
+        "BAD"
+      ],
+      "op": "Ministère de l'Élevage et des Productions animales",
+      "m": "21,5 millions USD de la BAD, pour un coût total de 24,3 millions",
+      "an": "2021-2027",
+      "st": "En cours",
+      "ty": "Agropastoral",
+      "prov": [],
+      "zo": "Zones non précisées par les sources consultées",
+      "c": "",
+      "d": "Productivité et compétitivité des filières viande et lait, emplois et revenus des acteurs de ces chaînes de valeur. Atelier de lancement tenu le 6 juillet 2023.",
+      "src": [
+        [
+          "Tchadinfos, lancement du 6 juillet 2023",
+          "https://tchadinfos.com/2023/07/06/tchad-le-ministere-de-lelevage-lance-le-projet-dappui-a-la-productivite-et-a-la-competitivite-des-chaines-de-valeur-viande-et-lait/"
+        ],
+        [
+          "Avis de projet GTAI",
+          "https://www.gtai.de/resource/blob/718810/bcfa02a7c7d7cfa23322d9c2ff455184/PRO20210928718808.pdf"
+        ]
+      ]
+    },
+    {
+      "dm": [
+        "Agriculture et agroalimentaire"
+      ],
+      "s": "PADIR-CVA",
+      "t": "Projet d'appui au développement des infrastructures rurales et de la promotion des chaînes de valeur agricoles",
+      "b": [
+        "BAD"
+      ],
+      "op": "",
+      "m": "11,53 millions USD (don du Fonds africain de développement)",
+      "an": "De février 2025 à décembre 2029",
+      "st": "En cours",
+      "ty": "Agropastoral",
+      "prov": [
+        "Mayo-Kebbi Est"
+      ],
+      "zo": "Mayo-Kebbi Est",
+      "c": "",
+      "d": "Périmètre irrigué de 240 hectares avec maîtrise totale de l'eau et développement de la chaîne de valeur du riz.",
+      "src": [
+        [
+          "APA News, don du 17 décembre 2024",
+          "https://fr.apanews.net/tchad/tchad-115-millions-de-dollars-pour-booster-la-production-rizicole/"
+        ],
+        [
+          "Avis de projet GTAI",
+          "https://www.gtai.de/resource/blob/1853738/43852c26491eb4815ee4feb3f4396060/PRO202501081853730.pdf"
+        ]
+      ]
+    },
+    {
+      "dm": [
+        "Agriculture et agroalimentaire",
+        "Élevage et pastoralisme"
+      ],
+      "s": "RePER",
+      "t": "Projet de renforcement de la productivité des exploitations agropastorales familiales et résilience",
+      "b": [
+        "FIDA"
+      ],
+      "op": "Ministère chargé de l'agriculture",
+      "m": "80,84 millions USD, dont 62,9 millions du FIDA",
+      "an": "",
+      "st": "Achevé",
+      "ty": "Agropastoral",
+      "prov": [
+        "Guéra",
+        "Hadjer-Lamis",
+        "Batha",
+        "Chari-Baguirmi",
+        "Salamat"
+      ],
+      "zo": "Guéra, Hadjer-Lamis, Batha, Chari-Baguirmi et Salamat",
+      "c": "",
+      "d": "Investissements productifs dans les exploitations agropastorales familiales, accès aux marchés et finance rurale. Rapport d'achèvement publié par le FIDA.",
+      "src": [
+        [
+          "Fiche projet du FIDA",
+          "https://www.ifad.org/en/w/projects/2000001060"
+        ]
+      ],
+      "ct": [
+        "Rachel Senn, chargée de programme pays du FIDA selon le rapport d'achèvement",
+        "https://www.ifad.org/en/w/projects/2000001060"
+      ]
+    },
+    {
+      "dm": [
+        "Agriculture et agroalimentaire"
+      ],
+      "s": "ProPAD",
+      "t": "Projet de renforcement de la résilience climatique et de la productivité agricole durable",
+      "b": [
+        "Banque mondiale (IDA)"
+      ],
+      "op": "Ministère chargé de l'agriculture",
+      "m": "41 millions USD (don)",
+      "an": "Approuvé en avril 2018",
+      "st": "Achevé",
+      "ty": "Agropastoral",
+      "prov": [
+        "Mandoul",
+        "Moyen-Chari",
+        "Salamat"
+      ],
+      "zo": "Mandoul, Moyen-Chari et Salamat",
+      "c": "360 000 personnes, en priorité des exploitants de 1 à 5 hectares",
+      "d": "Adoption de technologies agricoles améliorées et résilience climatique des systèmes de production. Clôture opérationnelle célébrée à Am-Timan.",
+      "src": [
+        [
+          "Communiqué de la Banque mondiale, 30 avril 2018",
+          "https://www.worldbank.org/en/news/press-release/2018/04/30/chad-world-bank-grants-41-million-to-promote-adoption-of-new-agricultural-technologies-and-boost-productivity"
+        ],
+        [
+          "Tchadinfos, clôture du projet",
+          "https://tchadinfos.com/?p=278772"
+        ]
+      ]
+    },
+    {
+      "dm": [
+        "Élevage et pastoralisme"
+      ],
+      "s": "PASTOR",
+      "t": "Programme d'appui structurant de développement pastoral",
+      "b": [
+        "AFD",
+        "Union européenne"
+      ],
+      "op": "Ministère de l'Élevage et des Productions animales",
+      "m": "28 000 000 EUR de l'AFD",
+      "an": "Durée de 6 ans",
+      "st": "Statut non publié",
+      "ty": "Agropastoral",
+      "prov": [],
+      "zo": "Régions du Sud, du Centre et de l'Est",
+      "c": "",
+      "d": "Développement durable de l'élevage pastoral, dans le prolongement des projets d'hydraulique pastorale Almy Bahaïm et Almy Al Afia.",
+      "src": [
+        [
+          "Fiche projet de l'AFD",
+          "https://www.afd.fr/fr/projets/projet-pastor-structurer-le-developpement-pastoral"
+        ]
+      ]
+    },
+    {
+      "dm": [
+        "Élevage et pastoralisme",
+        "Jeunes et femmes"
+      ],
+      "s": "PREPAS",
+      "t": "Renforcement de l'élevage pastoral au Tchad, phase 3",
+      "b": [
+        "DDC"
+      ],
+      "op": "",
+      "m": "",
+      "an": "2014-2026",
+      "st": "En cours",
+      "ty": "Agropastoral",
+      "prov": [],
+      "zo": "Régions sahélo-sahariennes, dont l'Ennedi-Ouest",
+      "c": "",
+      "d": "Élevage pastoral et perspectives économiques pour les jeunes dans leur terroir ; groupements de femmes dans la transformation, par exemple la viande séchée.",
+      "src": [
+        [
+          "Fiche de projet de la DDC, janvier 2024",
+          "https://www.dfae.admin.ch/content/dam/countries/countries-content/chad/fr/fiche-de-projet-tchad-prepas_FR.pdf"
+        ]
+      ],
+      "ct": [
+        "Bureau de la coopération suisse au Tchad ; contact indiqué sur la fiche de projet",
+        "https://www.dfae.admin.ch/content/dam/countries/countries-content/chad/fr/fiche-de-projet-tchad-prepas_FR.pdf"
+      ]
+    },
+    {
+      "dm": [
+        "Élevage et pastoralisme"
+      ],
+      "s": "",
+      "t": "Programme régional d'appui au développement de l'économie pastorale, composante Lac Tchad",
+      "b": [
+        "Union européenne",
+        "BMZ"
+      ],
+      "op": "GIZ et agences européennes, sous la coordination du CILSS",
+      "m": "21,5 millions EUR, soit 14 milliards FCFA",
+      "an": "Actif depuis 2025, durée de 5 ans",
+      "st": "En cours",
+      "ty": "Agropastoral",
+      "prov": [
+        "Lac"
+      ],
+      "zo": "Zone du lac Tchad, aux frontières du Cameroun, du Nigéria et du Niger",
+      "c": "",
+      "d": "Développement de la filière pastorale (viande, lait et autres produits) et cohésion sociale pour les communautés pastorales du lac Tchad.",
+      "src": [
+        [
+          "Délégation de l'UE au Tchad",
+          "https://www.eeas.europa.eu/delegations/tchad/un-partenariat-team-europe-pour-le-lac-tchad_fr"
+        ]
+      ]
+    }
+  ]
+}
