@@ -4,6 +4,7 @@ Une ligne par changement visible sur le site, la plus récente en haut.
 
 ## 7 décembre 2026
 
+- Menu principal réduit à Expertises, Projets, Cartographie, Impact et Équipe ; Plateformes, Synex, Histoire et Nous contacter passent en pied de page.
 - Les pages intérieures ouvrent sur leur titre seul : les chapeaux d'introduction sont retirés.
 - La rubrique CORDIS Entrepreneuriat devient « Cartographie » (`/cartographie/`), avec une entrée dans le menu ; l'ancienne adresse redirige.
 - Série Karima : mention de son audience dans le Sahel et lien vers l'article du bureau régional du SWEDD (pages Projets et Notre histoire).
