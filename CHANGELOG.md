@@ -4,6 +4,7 @@ Une ligne par changement visible sur le site, la plus récente en haut.
 
 ## 7 décembre 2026
 
+- Synex devient « Chad Conflict and Violence Tracker » : page Plateformes, accueil, description du site et redirection `/synex/` ; l'entrée du menu s'intitule « Tracker ». La fiche Plateformes décrit les neuf modules du nouveau tableau de bord et la saisie par les relais.
 - Les pages intérieures ouvrent sur leur titre seul : les chapeaux d'introduction sont retirés.
 - La rubrique CORDIS Entrepreneuriat devient « Cartographie » (`/cartographie/`), avec une entrée dans le menu ; l'ancienne adresse redirige.
 - Série Karima : mention de son audience dans le Sahel et lien vers l'article du bureau régional du SWEDD (pages Projets et Notre histoire).
