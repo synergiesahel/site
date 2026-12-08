@@ -149,16 +149,23 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,600;0,700;0,800;1,400&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css?v=f92982cda5">
+<link href="https://fonts.googleapis.com/css2?family=Fira+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css?v=316d0ac803">
 </head>
 <body>
 <a class="skip-link" href="#app">Aller au contenu</a>
+<div class="topbar"><div class="topbar-inner">
+<nav class="topbar-nav" aria-label="Liens rapides">
+<a href="/histoire/" data-nav="histoire">Notre histoire</a>
+<a href="/plateformes/" data-nav="plateformes">Plateformes</a>
+<a href="/candidature/">Rejoindre le vivier</a>
+</nav>
+<a class="topbar-contact" href="/contact/">Nous contacter</a>
+</div></div>
 <header class="site-header">
 <div class="header-inner">
 <a class="brand" href="/" aria-label="Synergie Sahel, accueil">
 <img class="brand-logo" src="/assets/logo-horizontal.svg" alt="" width="140" height="44">
-<span class="brand-sub">Conseil · terrain · données</span>
 </a>
 <nav class="nav" aria-label="Navigation principale">
 <a class="nav-link" href="/expertises/" data-nav="expertises">Expertises</a>
@@ -169,22 +176,25 @@
 </nav>
 </div>
 </header>
-<main id="app" tabindex="-1" data-route="cartographie" data-h="16tyl35"><section class="sec pt-page pb-md"><h1 class="page-title page-title-anchor mw" style="--mw:16ch" tabindex="-1">Cartographie de l'appui à l'entrepreneuriat.</h1></section>
+<main id="app" tabindex="-1" data-route="cartographie" data-h="rj5hbe"><section class="sec pt-page pb-md"><h1 class="page-title page-title-anchor mw" style="--mw:16ch" tabindex="-1">Cartographie de l'appui à l'entrepreneuriat</h1></section>
 <section class="sec pb-md"><div class="stats cx-stats">
 <div class="stat"><span class="stat-num">34</span><span class="stat-label">projets et dispositifs recensés</span></div>
 <div class="stat"><span class="stat-num">21</span><span class="stat-label">bailleurs et institutions de financement</span></div>
 <div class="stat"><span class="stat-num">22/23</span><span class="stat-label">provinces nommées par au moins une source</span></div>
 </div></section>
-<section class="sec pb-xl"><div class="proj">
-<div>
-<div class="cx-filters">
-<label class="fld fld--wide"><span>Recherche</span><input id="cx-q" type="search" placeholder="Sigle, bailleur, ville, filière" autocomplete="off"></label>
-<label class="fld"><span>Domaine</span><select id="cx-d"><option value="">Tous les domaines</option><option>Agriculture et agroalimentaire</option><option>Élevage et pastoralisme</option><option>Finance et microfinance</option><option>Formation et emploi</option><option>Jeunes et femmes</option><option>Secteur privé</option><option>Réfugiés et résilience</option></select></label>
+<section class="sec sec--large pb-xl"><div class="proj proj--3">
+<aside class="filtres" aria-label="Filtres du registre"><details class="filtres-box" open><summary>Filtrer le registre</summary>
+<label class="fld"><span>Recherche</span><input id="cx-q" type="search" placeholder="Sigle, bailleur, ville, filière" autocomplete="off"></label>
+<p class="filtres-t">Domaine</p>
+<div class="facets" id="cx-d"><button type="button" class="pill facet on" data-t=""><span>Tous les domaines</span><span class="facet-n">34</span></button><button type="button" class="pill facet" data-t="Agriculture et agroalimentaire"><span>Agriculture et agroalimentaire</span><span class="facet-n">10</span></button><button type="button" class="pill facet" data-t="Élevage et pastoralisme"><span>Élevage et pastoralisme</span><span class="facet-n">7</span></button><button type="button" class="pill facet" data-t="Finance et microfinance"><span>Finance et microfinance</span><span class="facet-n">4</span></button><button type="button" class="pill facet" data-t="Formation et emploi"><span>Formation et emploi</span><span class="facet-n">7</span></button><button type="button" class="pill facet" data-t="Jeunes et femmes"><span>Jeunes et femmes</span><span class="facet-n">15</span></button><button type="button" class="pill facet" data-t="Secteur privé"><span>Secteur privé</span><span class="facet-n">6</span></button><button type="button" class="pill facet" data-t="Réfugiés et résilience"><span>Réfugiés et résilience</span><span class="facet-n">5</span></button></div>
+<p class="filtres-t">Statut</p>
+<div class="facets" id="cx-st"><button type="button" class="pill facet on" data-t="Tous"><span>Tous les statuts</span><span class="facet-n">34</span></button><button type="button" class="pill facet" data-t="En cours"><span>En cours</span><span class="facet-n">21</span></button><button type="button" class="pill facet" data-t="Statut non publié"><span>Statut non publié</span><span class="facet-n">7</span></button><button type="button" class="pill facet" data-t="Achevé"><span>Achevé</span><span class="facet-n">4</span></button><button type="button" class="pill facet" data-t="En préparation"><span>En préparation</span><span class="facet-n">2</span></button></div>
 <label class="fld"><span>Bailleur</span><select id="cx-b"><option value="">Tous les bailleurs</option><option>ADFI</option><option>AFD</option><option>AICS</option><option>BAD</option><option>Banque mondiale</option><option>Banque mondiale (IDA)</option><option>BMZ</option><option>BOMA</option><option>DDC</option><option>État tchadien</option><option>FEM</option><option>FIDA</option><option>FONAP</option><option>Fondation Tony Elumelu</option><option>Ministère de la Jeunesse et des Sports</option><option>ONAPE</option><option>PNUD</option><option>UBA Tchad</option><option>Union européenne</option><option>UPSSA (Maroc)</option><option>Woord en Daad</option></select></label>
 <label class="fld"><span>Type d'appui</span><select id="cx-ty"><option value="">Tous les types</option><option>Agropastoral</option><option>Financement et microfinance</option><option>Incubation et accompagnement</option><option>Formation et insertion</option><option>Entrepreneuriat féminin</option><option>Réfugiés et communautés hôtes</option></select></label>
 <label class="fld"><span>Province</span><select id="cx-pv"><option value="">Toutes les provinces</option><option>Barh El Gazel</option><option>Batha</option><option>Borkou</option><option>Chari-Baguirmi</option><option>Ennedi-Est</option><option>Ennedi-Ouest</option><option>Guéra</option><option>Hadjer-Lamis</option><option>Kanem</option><option>Lac</option><option>Logone Occidental</option><option>Logone Oriental</option><option>Mandoul</option><option>Mayo-Kebbi Est</option><option>Mayo-Kebbi Ouest</option><option>Moyen-Chari</option><option>N'Djaména</option><option>Ouaddaï</option><option>Salamat</option><option>Sila</option><option>Tandjilé</option><option>Tibesti</option><option>Wadi Fira</option></select></label>
-</div>
-<div class="pills" id="cx-st"><button class="pill on" data-t="Tous">Tous</button><button class="pill" data-t="En cours">En cours</button><button class="pill" data-t="Statut non publié">Statut non publié</button><button class="pill" data-t="Achevé">Achevé</button><button class="pill" data-t="En préparation">En préparation</button></div>
+<button type="button" class="row-map" id="cx-raz">Effacer les filtres</button>
+</details></aside>
+<div class="liste">
 <div class="count" id="cx-count" aria-live="polite">34 projets</div>
 <div id="cx-prov"></div>
 <div class="rows" id="cx-list"><article class="news-row pr cx">
@@ -479,21 +489,21 @@
 <span class="zottle-cta">Découvrir zottle.org <span aria-hidden="true">&#8599;</span></span></a>
 </div>
 </div></section>
-<section class="sec pb-xl"><div class="head"><div><div class="eyebrow">Analyse</div><h2 class="h2">Ce que montre le registre.</h2></div></div>
+<section class="sec band band--tint pb-xl"><div class="head"><div><h2 class="h2">Ce que montre le registre</h2></div></div>
 <div class="cx-ana">
 <div><h3 class="h3">Par domaine</h3><ul class="bars"><li><span class="bars-k">Jeunes et femmes</span><span class="bars-b"><i style="width:44%"></i></span><span class="bars-n">15</span></li><li><span class="bars-k">Agriculture et agroalimentaire</span><span class="bars-b"><i style="width:29%"></i></span><span class="bars-n">10</span></li><li><span class="bars-k">Élevage et pastoralisme</span><span class="bars-b"><i style="width:21%"></i></span><span class="bars-n">7</span></li><li><span class="bars-k">Formation et emploi</span><span class="bars-b"><i style="width:21%"></i></span><span class="bars-n">7</span></li><li><span class="bars-k">Secteur privé</span><span class="bars-b"><i style="width:18%"></i></span><span class="bars-n">6</span></li><li><span class="bars-k">Réfugiés et résilience</span><span class="bars-b"><i style="width:15%"></i></span><span class="bars-n">5</span></li><li><span class="bars-k">Finance et microfinance</span><span class="bars-b"><i style="width:12%"></i></span><span class="bars-n">4</span></li></ul><p class="note">Un projet peut relever de plusieurs domaines.</p></div>
 <div><h3 class="h3">Par bailleur</h3><ul class="bars"><li><span class="bars-k">Union européenne</span><span class="bars-b"><i style="width:100%"></i></span><span class="bars-n">7</span></li><li><span class="bars-k">AFD</span><span class="bars-b"><i style="width:86%"></i></span><span class="bars-n">6</span></li><li><span class="bars-k">Banque mondiale (IDA)</span><span class="bars-b"><i style="width:71%"></i></span><span class="bars-n">5</span></li><li><span class="bars-k">BAD</span><span class="bars-b"><i style="width:57%"></i></span><span class="bars-n">4</span></li><li><span class="bars-k">BMZ</span><span class="bars-b"><i style="width:43%"></i></span><span class="bars-n">3</span></li><li><span class="bars-k">DDC</span><span class="bars-b"><i style="width:29%"></i></span><span class="bars-n">2</span></li><li><span class="bars-k">FIDA</span><span class="bars-b"><i style="width:29%"></i></span><span class="bars-n">2</span></li><li><span class="bars-k">Ministère de la Jeunesse et des Sports</span><span class="bars-b"><i style="width:29%"></i></span><span class="bars-n">2</span></li></ul><p class="note">Les huit premiers sur 21. Un projet cofinancé compte pour chacun de ses bailleurs.</p></div>
 <div><h3 class="h3">Par province</h3><ul class="bars"><li><span class="bars-k">N'Djaména</span><span class="bars-b"><i style="width:100%"></i></span><span class="bars-n">7</span></li><li><span class="bars-k">Lac</span><span class="bars-b"><i style="width:71%"></i></span><span class="bars-n">5</span></li><li><span class="bars-k">Moyen-Chari</span><span class="bars-b"><i style="width:71%"></i></span><span class="bars-n">5</span></li><li><span class="bars-k">Mandoul</span><span class="bars-b"><i style="width:57%"></i></span><span class="bars-n">4</span></li><li><span class="bars-k">Mayo-Kebbi Est</span><span class="bars-b"><i style="width:57%"></i></span><span class="bars-n">4</span></li><li><span class="bars-k">Salamat</span><span class="bars-b"><i style="width:57%"></i></span><span class="bars-n">4</span></li><li><span class="bars-k">Barh El Gazel</span><span class="bars-b"><i style="width:43%"></i></span><span class="bars-n">3</span></li><li><span class="bars-k">Batha</span><span class="bars-b"><i style="width:43%"></i></span><span class="bars-n">3</span></li></ul><p class="note">Provinces les plus souvent nommées. Aucune source ne nomme : Sila.</p></div>
 <div><h3 class="h3">Par statut</h3><ul class="bars"><li><span class="bars-k">En cours</span><span class="bars-b"><i style="width:62%"></i></span><span class="bars-n">21</span></li><li><span class="bars-k">Statut non publié</span><span class="bars-b"><i style="width:21%"></i></span><span class="bars-n">7</span></li><li><span class="bars-k">Achevé</span><span class="bars-b"><i style="width:12%"></i></span><span class="bars-n">4</span></li><li><span class="bars-k">En préparation</span><span class="bars-b"><i style="width:6%"></i></span><span class="bars-n">2</span></li></ul><p class="note">9 programmes ont une couverture nationale ou régionale. 11 projets annoncent des provinces sans les nommer : ils n'apparaissent pas sur la carte.</p></div>
 </div></section>
-<section class="sec pb-xl"><div class="head"><div><div class="eyebrow">Méthode</div><h2 class="h2">Comment le registre est établi.</h2></div></div>
+<section class="sec pb-xl"><div class="head"><div><h2 class="h2">Comment le registre est établi</h2></div></div>
 <div class="cx-met">
 <div><h3 class="h3">Périmètre</h3><p>Entrent dans le registre les projets et dispositifs actifs au Tchad depuis 2017 qui financent, forment ou accompagnent des entrepreneurs, des coopératives ou des entreprises, ainsi que les projets agricoles et d'élevage dont une composante porte sur les chaînes de valeur, les sous-projets de promoteurs ou le secteur privé.</p></div>
 <div><h3 class="h3">Sources</h3><p>Chaque fiche repose sur une page publique consultée : fiche projet ou communiqué du bailleur en premier lieu, presse tchadienne à défaut. Le lien figure sur la fiche. Les montants restent dans la devise de la source et ne sont pas additionnés, car plusieurs sont régionaux ou incluent des cofinancements.</p></div>
 <div><h3 class="h3">Limites</h3><p>Le registre n'est pas exhaustif. Un champ absent signifie que la source ne donne pas l'information. Les projets marqués « Statut non publié » demandent une confirmation auprès du bailleur. Un contact n'est indiqué que s'il figure sur une page publique du bailleur ou du projet ; le téléphone et le courriel se lisent sur cette page, qui fait foi. La carte ne compte que les provinces nommées par une source. Dernière mise à jour : 7 décembre 2026.</p></div>
 <div><h3 class="h3">Citer et réutiliser</h3><p>Synergie Sahel, Cartographie de l'appui à l'entrepreneuriat et au secteur privé au Tchad, version du 7 décembre 2026, synergiesahel.org/cartographie.</p><p><button type="button" class="row-map" id="cx-csv2">Télécharger le registre complet (CSV)</button></p></div>
 </div></section>
-<section class="cta-band"><a class="cta-band-link" href="/contact/"><div class="cta-band-inner"><div class="cta-band-title">Signaler un projet absent ou une fiche à corriger</div><div class="cta-band-action"><span class="cta-band-label">Nous écrire</span><span class="cta-band-circle" aria-hidden="true">&#8594;</span></div></div></a></section></main>
+<section class="sec band band--tint suite pb-xl"><h2 class="h2 h2--sec">Poursuivre la visite</h2><div class="tiles tiles--3"><a class="tile" href="/projets/"><span class="tile-t">Projets</span><span class="tile-d">24 mandats conduits au Tchad, province par province.</span><span class="tile-l" aria-hidden="true">&#8250;</span></a><a class="tile" href="/plateformes/"><span class="tile-t">Plateformes</span><span class="tile-d">Zottle, HUB JEUNE et le Chad Conflict and Violence Tracker.</span><span class="tile-l" aria-hidden="true">&#8250;</span></a><a class="tile" href="/impact/"><span class="tile-t">Impact</span><span class="tile-d">Les chiffres relevés à la fin de nos missions, avec leur méthode.</span><span class="tile-l" aria-hidden="true">&#8250;</span></a></div></section><section class="cta-band"><div class="cta-band-inner"><p class="cta-band-title">Signaler un projet absent ou une fiche à corriger</p><a class="cta-band-link" href="/contact/">Nous écrire <span aria-hidden="true">&#8250;</span></a></div></section></main>
 <footer class="site-footer">
 <div class="footer-inner">
 <span class="footer-house">Synergie Sahel · N'Djaména, Tchad</span>
@@ -517,6 +527,6 @@
 </nav>
 </footer>
 <script src="/assets/equipe.js?v=150a3a35bc"></script>
-<script src="/assets/site.js?v=0ad9acb58b"></script>
+<script src="/assets/site.js?v=b056dc240a"></script>
 </body>
 </html>
