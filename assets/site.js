@@ -106,7 +106,7 @@ const MAP = {"w":600,"h":943,"paths":{"Lac":"M35,611 22,593 9,574 8,571 7,567 7,
 const ICO = {"chart": "<svg class=\"ico\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M4 20V11M10 20V5M16 20v-7M21 20H3\"/></svg>", "sprout": "<svg class=\"ico\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M12 20v-8M12 12c0-4 3-6.5 7.5-6.5C19.5 9.5 16.5 12 12 12zM12 14.5c0-3-2.4-5-6.5-5 0 3 2.4 5 6.5 5z\"/></svg>", "doc": "<svg class=\"ico\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M7 3h7l5 5v13H7zM14 3v5h5M10 13h6M10 17h6\"/></svg>", "target": "<svg class=\"ico\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><circle cx=\"12\" cy=\"12\" r=\"8\"/><circle cx=\"12\" cy=\"12\" r=\"3.5\"/><path d=\"M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3\"/></svg>", "screen": "<svg class=\"ico\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"3\" y=\"4\" width=\"18\" height=\"12\" rx=\"2\"/><path d=\"M8 20h8M12 16v4\"/></svg>", "people": "<svg class=\"ico\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><circle cx=\"9\" cy=\"8\" r=\"3\"/><circle cx=\"17\" cy=\"9\" r=\"2.4\"/><path d=\"M3.5 20c0-3.1 2.5-5.6 5.5-5.6s5.5 2.5 5.5 5.6M15.5 14.6c2.8.2 5 2.4 5 5.4\"/></svg>", "pin": "<svg class=\"ico\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M12 21s-7-6.1-7-11a7 7 0 0 1 14 0c0 4.9-7 11-7 11z\"/><circle cx=\"12\" cy=\"10\" r=\"2.5\"/></svg>", "calendar": "<svg class=\"ico\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"3.5\" y=\"5\" width=\"17\" height=\"15.5\" rx=\"2\"/><path d=\"M3.5 10h17M8 3v4M16 3v4\"/></svg>", "health": "<svg class=\"ico\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M12 20s-7.5-4.6-7.5-10.2A4.2 4.2 0 0 1 12 7.3a4.2 4.2 0 0 1 7.5 2.5C19.5 15.4 12 20 12 20z\"/><path d=\"M12 10.2v4.6M9.7 12.5h4.6\"/></svg>", "scales": "<svg class=\"ico\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M12 4v16M7 20h10M5 7h14M5 7l-2.6 6.2a2.6 2.6 0 0 0 5.2 0zM19 7l-2.6 6.2a2.6 2.6 0 0 0 5.2 0z\"/></svg>", "chat": "<svg class=\"ico\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M4 5h16v11H9.5L4 20z\"/><path d=\"M8.5 9.5h7M8.5 12.5h4\"/></svg>", "house": "<svg class=\"ico\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M3.5 11 12 4l8.5 7M5.5 9.5V20h13V9.5M10 20v-5h4v5\"/></svg>", "coins": "<svg class=\"ico\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><ellipse cx=\"12\" cy=\"6.5\" rx=\"7\" ry=\"2.8\"/><path d=\"M5 6.5v5.5c0 1.5 3.1 2.8 7 2.8s7-1.3 7-2.8V6.5M5 12v5.5c0 1.5 3.1 2.8 7 2.8s7-1.3 7-2.8V12\"/></svg>", "megaphone": "<svg class=\"ico\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M3.5 10v4h3.5l6.5 4.5v-13L7 10zM17 9a4 4 0 0 1 0 6M19.5 6.5a7.5 7.5 0 0 1 0 11\"/></svg>", "route": "<svg class=\"ico\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><circle cx=\"6\" cy=\"18\" r=\"2\"/><circle cx=\"18\" cy=\"6\" r=\"2\"/><path d=\"M8 18h7a3 3 0 0 0 0-6H9a3 3 0 0 1 0-6h7\"/></svg>", "shield": "<svg class=\"ico\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M12 3.5l7 2.8v5.6c0 4.3-2.9 7.3-7 8.6-4.1-1.3-7-4.3-7-8.6V6.3z\"/><path d=\"m9 12 2.2 2.2L15.5 10\"/></svg>", "alert": "<svg class=\"ico\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M12 4 21 19.5H3z\"/><path d=\"M12 10v4.5M12 17.2v.3\"/></svg>", "leaf": "<svg class=\"ico\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M5 19c0-8.5 6-14 14-14 0 8.5-5.5 14-14 14zM5 19l7.5-7.5\"/></svg>", "grid": "<svg class=\"ico\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"4\" y=\"4\" width=\"16\" height=\"16\" rx=\"2\"/><path d=\"M4 12h16M12 4v16\"/></svg>", "person": "<svg class=\"ico\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><circle cx=\"12\" cy=\"7.5\" r=\"3.5\"/><path d=\"M5.5 20.5v-1.8a6.5 6.5 0 0 1 13 0v1.8\"/></svg>", "gauge": "<svg class=\"ico\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M4 16.5a8 8 0 1 1 16 0\"/><path d=\"m12 16.5 4-5\"/></svg>", "clock": "<svg class=\"ico\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><circle cx=\"12\" cy=\"12\" r=\"8.5\"/><path d=\"M12 7.5V12l3 2\"/></svg>", "lock": "<svg class=\"ico\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"5\" y=\"10.5\" width=\"14\" height=\"10\" rx=\"2\"/><path d=\"M8 10.5V8a4 4 0 0 1 8 0v2.5\"/></svg>", "list": "<svg class=\"ico\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M9 6.5h11M9 12h11M9 17.5h11M4.5 6.5h.5M4.5 12h.5M4.5 17.5h.5\"/></svg>", "sliders": "<svg class=\"ico\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M4 7h10M18 7h2M4 17h4M12 17h8\"/><circle cx=\"16\" cy=\"7\" r=\"2\"/><circle cx=\"10\" cy=\"17\" r=\"2\"/></svg>", "map": "<svg class=\"ico\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M3.5 6.5 9 4l6 2.5L20.5 4v13.5L15 20l-6-2.5L3.5 20z\"/><path d=\"M9 4v13.5M15 6.5V20\"/></svg>", "trend": "<svg class=\"ico\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M3.5 17 9 11.5l4 4 7.5-7.5\"/><path d=\"M15.5 8h5v5\"/></svg>", "tag": "<svg class=\"ico\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M3.5 12V4h8l9 9-8 8z\"/><circle cx=\"7.8\" cy=\"7.8\" r=\"1.4\"/></svg>", "dashboard": "<svg class=\"ico\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"3\" y=\"4\" width=\"18\" height=\"16\" rx=\"2\"/><path d=\"M3 9h18M7.5 13h3M7.5 16.5h6\"/></svg>", "phone": "<svg class=\"ico\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"7\" y=\"2.5\" width=\"10\" height=\"19\" rx=\"2\"/><path d=\"M11 18.5h2\"/></svg>", "book": "<svg class=\"ico\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M4.5 5.5a2 2 0 0 1 2-2h12.5v15H6.5a2 2 0 0 0-2 2zM4.5 20.5v-15M8.5 7.5h6\"/></svg>", "mail": "<svg class=\"ico\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"3.5\" y=\"5.5\" width=\"17\" height=\"13\" rx=\"2\"/><path d=\"m4 7 8 6 8-6\"/></svg>", "building": "<svg class=\"ico\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M5 20.5V4.5h9v16M14 9.5h5v11M3.5 20.5h17M8 8h3M8 11.5h3M8 15h3\"/></svg>"};
 const $ = s => document.querySelector(s);
 const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/"/g, "&quot;");
-const ARR = '<span class="arrow" aria-hidden="true">&#8594;</span>';
+const ARR = '<span class="arrow" aria-hidden="true">&#8250;</span>';
 const SYNEX = "https://www.synex.synergiesahel.org/";
 const local = n => DATA.projets.filter(p => !p.nat && (p.prov || []).includes(n));
 const natN = DATA.projets.filter(p => p.nat).length;
@@ -153,7 +153,7 @@ function ligneProjet(p, lien, i) {
 <div><h3 class="news-title">${esc(p.t)}</h3>${lien ? "" : `<p class="news-desc">${esc(p.d)}</p>`}
 <p class="news-res">${esc(p.re)}</p>${!lien && p.u ? `<p class="news-ext"><a class="link-arrow" href="${p.u[1]}" target="_blank" rel="noopener">${esc(p.u[0])} ${ARR}</a></p>` : ""}
 <div class="news-meta"><b>${esc(p.th)}</b> · ${esc(p.cl)} · ${esc(p.zo)}</div>${i === undefined ? "" : `<button class="row-map" type="button" data-i="${i}">Voir sur la carte</button>`}</div>
-${lien ? '<span class="news-arrow" aria-hidden="true">&#8594;</span>' : "<span></span>"}</${tag}>`;
+${lien ? '<span class="news-arrow" aria-hidden="true">&#8250;</span>' : "<span></span>"}</${tag}>`;
 }
 const PLATS = [
   { ic: "target", k: "Chad Conflict and Violence Tracker · veille des conflits", t: "Le conflit, lisible avant la crise.", d: "Le Chad Conflict and Violence Tracker cartographie les incidents du Tchad méridional recensés par le Centre de recherches en anthropologie et sciences humaines (CRASH), géolocalisés au village et qualifiés par leurs acteurs. Synergie Sahel a conçu la plateforme, où les relais de terrain saisissent les nouveaux incidents, publiés après validation. Les violences basées sur le genre y sont suivies au même rang que les autres conflits, avec la cartographie des services de prise en charge.",
@@ -173,72 +173,83 @@ function pageHome() {
   return `
 <section class="hero">
 <div class="hero-inner">
-<span class="badge"><i aria-hidden="true"></i>Cabinet de conseil et bureau d'études · N'Djaména, Tchad</span>
-<h1 class="hero-title page-title-anchor" tabindex="-1">Des données de terrain aux <span class="brush">décisions</span>.</h1>
 <div class="hero-grid">
-<p class="hero-lede">Synergie Sahel conçoit, déploie et évalue des programmes de développement dans les 23 provinces du Tchad : études et enquêtes, incubation, assistance technique et plateformes de données, pour les bailleurs et les institutions qui attendent des résultats vérifiables.</p>
-<div class="hero-actions"><a class="btn btn-primary" href="/projets/">Voir nos références ${ARR}</a><a class="btn btn-ghost" href="/contact/">Discuter d'un mandat</a></div>
+<div>
+<h1 class="hero-title page-title-anchor" tabindex="-1">Des données de terrain aux décisions</h1>
+<p class="hero-lede">Synergie Sahel conçoit, déploie et évalue des programmes de développement dans les 23 provinces du Tchad : études et enquêtes, incubation, assistance technique et plateformes de données.</p>
+</div>
+<a class="hero-card" href="/contact/"><span class="hero-card-t">Un mandat à confier</span><span class="hero-card-d">Termes de référence, enquête ou évaluation : décrivez le besoin, nous répondons sous 48 heures.</span><span class="hero-card-l">Nous écrire ${ARR}</span></a>
 </div></div></section>
+<section class="sec band band--tint pb-xl">
+<div class="head"><div><h2 class="h2">Que venez-vous chercher ?</h2></div></div>
+<div class="tiles">${[
+    ["Vérifier nos références", `${DATA.projets.length} mandats, avec leurs bailleurs, leurs provinces et leurs résultats.`, "/projets/"],
+    ["Explorer la cartographie", `${CORDIS.length} projets d'appui à l'entrepreneuriat au Tchad, filtrables par domaine et par province.`, "/cartographie/"],
+    ["Lire les résultats mesurés", "Les chiffres relevés à la fin de nos missions, récit par récit.", "/impact/"],
+    ["Rejoindre le vivier", "Enquêteurs, superviseurs, coachs et consultants dans les 23 provinces.", "/candidature/"]
+  ].map(([t, d, h]) => `<a class="tile" href="${h}"><span class="tile-t">${t}</span><span class="tile-d">${esc(d)}</span><span class="tile-l" aria-hidden="true">&#8250;</span></a>`).join("")}</div>
+</section>
 <section class="sec pb-xl map-section"><div class="map-card"><div class="map-grid">
 <div>${carte("carte-home")}</div>
 <div>
-<div class="eyebrow">Couverture</div>
-<p class="map-headline">Présents dans les 23 provinces, depuis quatre bureaux.</p>
+<p class="map-headline">Présents dans les 23 provinces, depuis quatre bureaux</p>
 <div class="stats">
 <div class="stat"><span class="stat-num">23</span><span class="stat-label">provinces couvertes par nos mandats</span></div>
 <div class="stat"><span class="stat-num">36+</span><span class="stat-label">mandats réalisés depuis 2018 pour des bailleurs institutionnels</span></div>
-<div class="stat"><span class="stat-num">15 000+</span><span class="stat-label">bénéficiaires directs</span></div>
-<div class="stat"><span class="stat-num">4</span><span class="stat-label">bureaux : N'Djaména, Sarh, Abéché, Am-Timan</span></div>
+<div class="stat"><span class="stat-num">15 000+</span><span class="stat-label">bénéficiaires directs</span></div>
+<div class="stat"><span class="stat-num">4</span><span class="stat-label">bureaux : N'Djaména, Sarh, Abéché, Am-Timan</span></div>
 </div>
 <p class="note"><a class="link-arrow" href="/projets/">Les mandats par province ${ARR}</a></p>
 </div></div></div></section>
 <section class="sec pb-xl">
-<div class="head"><div><div class="eyebrow">Expertises</div><h2 class="h2">Six métiers, une même exigence de terrain.</h2></div><a class="link-arrow" href="/expertises/">Le détail des expertises ${ARR}</a></div>
-<div class="rows">${DATA.expertises.map((e, i) => `<a class="row row--compact has-ico" href="/expertises/${e.s}/">${ICO[["chart","sprout","doc","target","screen","people"][i]]}<div><div class="row-title">${esc(e.k)}</div><div class="row-desc">${esc(e.t)}</div></div><span class="row-arrow" aria-hidden="true">&#8594;</span></a>`).join("")}</div>
+<div class="head"><div><h2 class="h2">Nos expertises</h2></div><a class="link-arrow" href="/expertises/">Le détail des expertises ${ARR}</a></div>
+<div class="rows">${DATA.expertises.map((e, i) => `<a class="row row--compact has-ico" href="/expertises/${e.s}/">${ICO[["chart","sprout","doc","target","screen","people"][i]]}<div><div class="row-title">${esc(e.k)}</div><div class="row-desc">${esc(e.t)}</div></div><span class="row-arrow" aria-hidden="true">&#8250;</span></a>`).join("")}</div>
 </section>
-<section class="sec pb-xl">
-<div class="eyebrow eyebrow--sec">Résultats depuis 2018</div>
+<section class="sec band band--tint pb-xl">
+<h2 class="h2 h2--sec">Résultats depuis 2018</h2>
 <div class="reach">
-<div><div class="reach-num reach-num--accent">1 500+</div><div class="reach-title">jeunes entrepreneurs accompagnés</div></div>
-<div><div class="reach-num">8 000+</div><div class="reach-title">femmes formées ou accompagnées</div></div>
+<div><div class="reach-num reach-num--accent">1 500+</div><div class="reach-title">jeunes entrepreneurs accompagnés</div></div>
+<div><div class="reach-num">8 000+</div><div class="reach-title">femmes formées ou accompagnées</div></div>
 <div><div class="reach-num">500+</div><div class="reach-title">entreprises créées ou formalisées</div></div>
 </div>
-<p class="note">Chiffres tirés de nos rapports de fin de mission.</p>
+<p class="note">Chiffres tirés de nos rapports de fin de mission. <a class="link-arrow link-arrow--sm" href="/impact/">Les récits de mission ${ARR}</a></p>
 </section>
 ${blocImpactAccueil()}
 <section class="sec pb-xl">
-<div class="head"><div><div class="eyebrow">Références</div><h2 class="h2">Quatre mandats en cours ou récents.</h2></div><a class="link-arrow" href="/projets/">Toutes les références ${ARR}</a></div>
+<div class="head"><div><h2 class="h2">Mandats en cours ou récents</h2></div><a class="link-arrow" href="/projets/">Toutes les références ${ARR}</a></div>
 <div class="rows">${f.map(p => ligneProjet(p, true)).join("")}</div>
 </section>
-<section class="sec pb-xl">
-<div class="head"><div><div class="eyebrow">Plateformes</div><h2 class="h2">Quatre outils conçus à N'Djaména.</h2></div><a class="link-arrow" href="/plateformes/">Les plateformes ${ARR}</a></div>
-<a class="row row--lead has-ico" href="${SYNEX}">${ICO.target}<div><div class="row-title">Chad Conflict and Violence Tracker, la veille des conflits</div><div class="row-desc">Logone Oriental, Mandoul et Moyen-Chari sous veille continue : 378 événements recensés par le CRASH depuis novembre 2021, géolocalisés au village, avec la cartographie des services de prise en charge des VBG.</div></div><span class="arrow-circle" aria-hidden="true">&#8594;</span></a>
-<div class="rows">${PLATS.slice(1).map(p => `<a class="row row--compact has-ico" href="${p.l[2] ? p.l[1] : "/plateformes/"}">${ICO[p.ic]}<div><div class="row-title">${esc(p.k.split(" · ")[0])}</div><div class="row-desc">${esc(p.t)}</div></div><span class="row-arrow" aria-hidden="true">&#8594;</span></a>`).join("")}</div>
+<section class="sec band band--tint pb-xl">
+<div class="head"><div><h2 class="h2">Nos plateformes</h2></div><a class="link-arrow" href="/plateformes/">Les plateformes ${ARR}</a></div>
+<a class="row row--lead has-ico" href="${SYNEX}">${ICO.target}<div><div class="row-title">Chad Conflict and Violence Tracker, la veille des conflits</div><div class="row-desc">Logone Oriental, Mandoul et Moyen-Chari sous veille continue : 378 événements recensés par le CRASH depuis novembre 2021, géolocalisés au village, avec la cartographie des services de prise en charge des VBG.</div></div><span class="row-arrow" aria-hidden="true">&#8250;</span></a>
+<div class="rows">${PLATS.slice(1).map(p => `<a class="row row--compact has-ico" href="${p.l[2] ? p.l[1] : "/plateformes/"}">${ICO[p.ic]}<div><div class="row-title">${esc(p.k.split(" · ")[0])}</div><div class="row-desc">${esc(p.t)}</div></div><span class="row-arrow" aria-hidden="true">&#8250;</span></a>`).join("")}</div>
 </section>
 <section class="sec pb-xxl">
-<div class="eyebrow eyebrow--sec">Ils nous font confiance</div>
+<h2 class="h2 h2--sec">Ils nous font confiance</h2>
 <div class="funders">${DATA.funders.map(x => `<div><b>${esc(x[0])}</b><span>${esc(x[1])}</span></div>`).join("")}</div>
 </section>
-${bande("Un programme à concevoir, une enquête à conduire, un dispositif à évaluer ?", "Nous contacter", "/contact/")}`;
+${bande("Un programme à concevoir, une enquête à conduire, un dispositif à évaluer ?", "Nous contacter", "/contact/")}`;
 }
+/* Bloc de couleur final : une question et un seul lien, sobre. */
 function bande(t, l, h) {
-  return `<section class="cta-band"><a class="cta-band-link" href="${h}"><div class="cta-band-inner"><div class="cta-band-title">${t}</div><div class="cta-band-action"><span class="cta-band-label">${l}</span><span class="cta-band-circle" aria-hidden="true">&#8594;</span></div></div></a></section>`;
+  return `<section class="cta-band"><div class="cta-band-inner"><p class="cta-band-title">${t}</p><a class="cta-band-link" href="${h}">${l} <span aria-hidden="true">&#8250;</span></a></div></section>`;
 }
 /* Le chapeau (l) n'est plus affiché : les pages ouvrent sur leur titre seul. */
 function tete(t, l, mw) {
+  t = String(t).replace(/\.$/, "");
   return `<section class="sec pt-page pb-md"><h1 class="page-title page-title-anchor mw" style="--mw:${mw || 17}ch" tabindex="-1">${t}</h1></section>`;
 }
 
 /* Expertises */
 function pageExpertises() {
   return tete("Concevoir, mesurer, accompagner.", "Nous réunissons trois savoir-faire : la conduite d'opérations de terrain à grande échelle, l'analyse économique et l'ingénierie des données.") + `
-<section class="sec pb-xl"><div class="rows">${DATA.expertises.map((e, i) => `<a class="row has-ico" href="/expertises/${e.s}/">${ICO[["chart","sprout","doc","target","screen","people"][i]]}<div><h2 class="row-title">${esc(e.k)}</h2><div class="row-desc">${esc(e.d)}</div><div class="row-tags">${e.tags.map(esc).join(" · ")}</div></div><span class="row-arrow" aria-hidden="true">&#8594;</span></a>`).join("")}</div></section>
+<section class="sec pb-xl"><div class="rows">${DATA.expertises.map((e, i) => `<a class="row has-ico" href="/expertises/${e.s}/">${ICO[["chart","sprout","doc","target","screen","people"][i]]}<div><h2 class="row-title">${esc(e.k)}</h2><div class="row-desc">${esc(e.d)}</div><div class="row-tags">${e.tags.map(esc).join(" · ")}</div></div><span class="row-arrow" aria-hidden="true">&#8250;</span></a>`).join("")}</div></section>
 <section class="sec pb-xl">
-<div class="eyebrow eyebrow--sec">Méthode</div>
+<h2 class="h2 h2--sec">Méthode</h2>
 <div class="thresholds">${DATA.how.map((h, i) => `<div class="th th--plain">${ICO[["route","people","clock","person"][i]] || ""}<div class="th-num">${esc(h.b)}</div><div class="th-name">${esc(h.t)}</div><p class="th-desc">${esc(h.d)}</p></div>`).join("")}</div>
 </section>
 <section class="sec pb-xxl"><div class="split">
-<div><div class="eyebrow">Sauvegarde</div><h2 class="split-title">Des engagements de protection sur chaque terrain.</h2></div>
+<div><h2 class="split-title">Des engagements de protection sur chaque terrain</h2></div>
 <div><p class="split-lede">Politique de prévention de l'exploitation, des abus et du harcèlement sexuels (EAS/HS), mécanisme de gestion des plaintes, consentement éclairé et protection des données des répondants. Nos enquêteurs sont formés et signent un code de conduite avant chaque déploiement.</p>
 <p class="note"><a class="link-arrow" href="/contact/">Demander nos politiques ${ARR}</a></p></div>
 </div></section>`;
@@ -247,10 +258,14 @@ function pageExpertises() {
 /* Projets */
 function pageProjets() {
   const th = ["Tous", ...new Set(DATA.projets.map(p => p.th))];
-  return tete(`${DATA.projets.length} références, 23 provinces.`, "Filtrez par domaine, choisissez un projet pour voir ses provinces sur la carte, ou cliquez sur une province pour lire les mandats qui y ont été conduits.") + `
-<section class="sec pb-xxl"><div class="proj">
-<div><div class="pills" id="pills">${th.map(t => `<button class="pill${t === "Tous" ? " on" : ""}" data-t="${esc(t)}">${esc(t)}</button>`).join("")}</div>
-<div class="count" id="count" aria-live="polite">${DATA.projets.length} mandats</div><div class="rows" id="plist">${DATA.projets.map((p, i) => ligneProjet(p, false, i)).join("")}</div>
+  const nb = t => t === "Tous" ? DATA.projets.length : DATA.projets.filter(p => p.th === t).length;
+  return tete(`${DATA.projets.length} références, 23 provinces`, "") + `
+<section class="sec sec--large pb-xxl"><div class="proj proj--3">
+<aside class="filtres" aria-label="Filtres des références"><details class="filtres-box" open><summary>Filtrer les références</summary>
+<p class="filtres-t">Domaine</p>
+<div class="facets" id="pills">${th.map(t => `<button type="button" class="pill facet${t === "Tous" ? " on" : ""}" data-t="${esc(t)}"><span>${esc(t === "Tous" ? "Tous les domaines" : t)}</span><span class="facet-n">${nb(t)}</span></button>`).join("")}</div>
+</details></aside>
+<div class="liste"><div class="count" id="count" aria-live="polite">${DATA.projets.length} mandats</div><div class="rows" id="plist">${DATA.projets.map((p, i) => ligneProjet(p, false, i)).join("")}</div>
 <p class="note"><a class="link-arrow" href="/cartographie/">Cartographie : les projets d'appui à l'entrepreneuriat au Tchad, tous bailleurs confondus ${ARR}</a></p></div>
 <div class="side"><div class="map-card">${choixProjet("psel", DATA.projets, p => p.t)}${carte("carte-proj")}<p class="map-note" id="pnote" aria-live="polite"></p></div>
 ${pubZottle()}</div>
@@ -281,6 +296,7 @@ function lieProjets(q) {
   $("#plist").addEventListener("click", e => { const b = e.target.closest(".row-map"); if (!b) return; choisir(b.dataset.i); document.getElementById("carte-proj").scrollIntoView({ block: "nearest", behavior: "smooth" }); });
   $("#count").addEventListener("click", e => { const a = e.target.closest("[data-clr]"); if (!a) return; e.preventDefault(); if (a.dataset.clr === "p") prov = ""; else { sel = ""; $("#psel").value = ""; } history.replaceState(null, "", "/projets/"); draw(); });
   lieCarte("carte-proj", n => { prov = prov === n ? "" : n; sel = ""; $("#psel").value = ""; draw(); });
+  replierFiltres();
   const i0 = par.get("projet"); if (i0 !== null && DATA.projets[+i0]) choisir(+i0); else if (prov) draw();
 }
 
@@ -300,8 +316,8 @@ const initiales = n => n.replace(/^Dr /, "").split(/\s+/).filter(Boolean).slice(
 function pageEquipe() {
   const nA = DATA.assoc.reduce((t, g) => t + g[1].length, 0);
   return tete("Des économistes, des data scientists et des gens de terrain.", `Une direction, un board consultatif et une équipe permanente à N'Djaména et dans trois bureaux provinciaux, avec ${nA} consultants associés mobilisés selon les mandats.`, 18) +
-  DATA.team.map(g => `<section class="sec pb-lg"><h2 class="eyebrow eyebrow--sec">${esc(g.g)}</h2><div class="people">${g.p.map(m => `<article class="person">${m.img ? `<img class="person-ph" src="/assets/equipe/${esc(m.img)}" alt="Portrait de ${esc(m.n)}" width="120" height="120" loading="lazy" decoding="async">` : `<div class="person-ph person-ph--i" aria-hidden="true">${m.n === "Équipe provinciale" ? ICO.pin : esc(initiales(m.n))}</div>`}<div class="person-role">${esc(m.r)}</div><h3 class="person-name">${esc(m.n)}</h3>${m.bio ? `<p class="person-bio">${esc(typo(m.bio))}</p>` : ""}${m.li ? `<a class="person-li" href="${esc(m.li)}" target="_blank" rel="noopener" aria-label="Profil LinkedIn de ${esc(m.n)}">LinkedIn <span aria-hidden="true">&#8599;</span></a>` : ""}</article>`).join("")}</div></section>`).join("") +
-  `<section class="sec pb-lg"><div class="head"><div><h2 class="eyebrow">Consultants associés</h2><p class="h2">${nA} spécialistes, par domaine.</p></div></div>
+  DATA.team.map(g => `<section class="sec pb-lg"><h2 class="h2 h2--sec">${esc(g.g)}</h2><div class="people">${g.p.map(m => `<article class="person">${m.img ? `<img class="person-ph" src="/assets/equipe/${esc(m.img)}" alt="Portrait de ${esc(m.n)}" width="120" height="120" loading="lazy" decoding="async">` : `<div class="person-ph person-ph--i" aria-hidden="true">${m.n === "Équipe provinciale" ? ICO.pin : esc(initiales(m.n))}</div>`}<div class="person-role">${esc(m.r)}</div><h3 class="person-name">${esc(m.n)}</h3>${m.bio ? `<p class="person-bio">${esc(typo(m.bio))}</p>` : ""}${m.li ? `<a class="person-li" href="${esc(m.li)}" target="_blank" rel="noopener" aria-label="Profil LinkedIn de ${esc(m.n)}">LinkedIn <span aria-hidden="true">&#8599;</span></a>` : ""}</article>`).join("")}</div></section>`).join("") +
+  `<section class="sec pb-lg"><div class="head"><div><h2 class="h2">Consultants associés</h2><p class="head-sub">${nA} spécialistes, par domaine.</p></div></div>
 <div class="assoc">${DATA.assoc.map(g => `<div class="assoc-g"><h3 class="assoc-t">${esc(g[0])}</h3><ul>${g[1].map(c => `<li><b>${esc(c[0])}</b><span>${esc(typo(c[1]))}</span>${c[2] ? `<i>${esc(c[2])}</i>` : ""}</li>`).join("")}</ul></div>`).join("")}</div></section>` +
   '<div class="pb-md"></div>' + bande("Enquêteur, coach ou analyste dans une province du Tchad ?", "Rejoindre le vivier", "/candidature/");
 }
@@ -378,13 +394,13 @@ function pageExpertise(e) {
   return tete(esc(e.h1), esc(e.d), 20) + `
 <section class="sec pb-xl"><div class="row-tags">${e.tags.map(esc).join(" · ")}</div></section>
 ${l.length ? `<section class="sec pb-xl">
-<div class="head"><div><div class="eyebrow">Références</div><h2 class="h2">${l.length} mandat${l.length > 1 ? "s" : ""} de référence.</h2></div><a class="link-arrow" href="/projets/">Toutes les références ${ARR}</a></div>
+<div class="head"><div><h2 class="h2">${l.length} mandat${l.length > 1 ? "s" : ""} de référence</h2></div><a class="link-arrow" href="/projets/">Toutes les références ${ARR}</a></div>
 <div class="rows">${l.map(p => ligneProjet(p, false)).join("")}</div>
 ${zones.length ? `<p class="note">Provinces concernées : ${zones.map(esc).join(", ")}.</p>` : ""}
 </section>` : ""}
 <section class="sec pb-xxl">
-<div class="eyebrow eyebrow--sec">Autres expertises</div>
-<div class="rows">${DATA.expertises.filter(x => x !== e).map(x => `<a class="row row--compact has-ico" href="/expertises/${x.s}/">${icoDe(x)}<div><div class="row-title">${esc(x.k)}</div><div class="row-desc">${esc(x.t)}</div></div><span class="row-arrow" aria-hidden="true">&#8594;</span></a>`).join("")}</div>
+<h2 class="h2 h2--sec">Autres expertises</h2>
+<div class="rows">${DATA.expertises.filter(x => x !== e).map(x => `<a class="row row--compact has-ico" href="/expertises/${x.s}/">${icoDe(x)}<div><div class="row-title">${esc(x.k)}</div><div class="row-desc">${esc(x.t)}</div></div><span class="row-arrow" aria-hidden="true">&#8250;</span></a>`).join("")}</div>
 </section>
 ${bande(`Un besoin en ${esc(e.k.toLowerCase())} au Tchad ?`, "Nous contacter", "/contact/")}`;
 }
@@ -408,17 +424,17 @@ function chiffresImpact(list, cls) {
   return `<div class="im-figs${cls ? " " + cls : ""}">${(list || []).filter(c => c && c.n).map(c => `<div class="im-fig"><p class="im-num">${esc(c.n)}</p><p class="im-lab">${esc(c.l || "")}</p>${c.d ? `<p class="im-det">${esc(c.d)}</p>` : ""}${c.href ? `<a class="im-more" href="${c.href}">Lire le récit</a>` : ""}</div>`).join("")}</div>`;
 }
 function listeImpact(list) {
-  return `<div class="rows">${list.map(a => `<a class="row" href="/impact/${a.slug}/"><div><div class="im-meta">${[a.programme, a.zone, lecture(a) + " min de lecture"].filter(Boolean).map(esc).join(" · ")}</div><div class="row-title">${esc(a.titre)}</div><div class="row-desc">${esc(a.chapo)}</div></div><span class="row-arrow" aria-hidden="true">&#8594;</span></a>`).join("")}</div>`;
+  return `<div class="rows">${list.map(a => `<a class="row" href="/impact/${a.slug}/"><div><div class="im-meta">${[a.programme, a.zone, lecture(a) + " min de lecture"].filter(Boolean).map(esc).join(" · ")}</div><div class="row-title">${esc(a.titre)}</div><div class="row-desc">${esc(a.chapo)}</div></div><span class="row-arrow" aria-hidden="true">&#8250;</span></a>`).join("")}</div>`;
 }
 const unes = () => IMPACT.filter(a => a.une.n).slice(0, 4).map(a => ({ n: a.une.n, l: a.une.l, href: "/impact/" + a.slug + "/" }));
 const blocImpactAccueil = () => IMPACT.length ? `<section class="sec pb-xl">
-<div class="head"><div><div class="eyebrow">Impact</div><h2 class="h2">Ce que nos dernières missions ont mesuré.</h2></div><a class="link-arrow" href="/impact/">Tous les récits ${ARR}</a></div>
+<div class="head"><div><h2 class="h2">Ce que nos dernières missions ont mesuré</h2></div><a class="link-arrow" href="/impact/">Tous les récits ${ARR}</a></div>
 ${chiffresImpact(unes(), "im-figs--4")}
 </section>` : "";
 function pageImpact() {
   return tete("Résultats de nos missions.", "Chaque récit part d'un chiffre mesuré sur le terrain, explique comment il a été obtenu et ce qu'il change pour les personnes et les institutions concernées. Le document source figure au bas de chaque récit.", 18) + (IMPACT.length ? `
 <section class="sec pb-xl">${chiffresImpact(unes(), "im-figs--4")}</section>
-<section class="sec pb-xl"><div class="eyebrow eyebrow--sec">Tous les récits</div>${listeImpact(IMPACT)}</section>` : `
+<section class="sec pb-xl"><h2 class="h2 h2--sec">Tous les récits</h2>${listeImpact(IMPACT)}</section>` : `
 <section class="sec pb-xl"><p class="page-lede">Les récits sont en cours de mise à jour.</p></section>`) + `
 ${bande("Faire mesurer les résultats d'un programme au Tchad.", "Nous contacter", "/contact/")}`;
 }
@@ -435,12 +451,12 @@ ${chiffresImpact(a.chiffres)}
 <div class="im-body">${a.sections.map(s => `${s.h ? `<h2>${esc(s.h)}</h2>` : ""}${(s.p || []).map(t => `<p>${esc(t)}</p>`).join("")}${table(s.table)}`).join("")}</div>
 ${a.source ? `<p class="im-source">Source : ${esc(a.source)}</p>` : ""}
 </article>
-${autres.length ? `<section class="sec pb-xl"><div class="eyebrow eyebrow--sec">Autres récits</div>${listeImpact(autres)}</section>` : ""}
+${autres.length ? `<section class="sec pb-xl"><h2 class="h2 h2--sec">Autres récits</h2>${listeImpact(autres)}</section>` : ""}
 ${bande("Faire mesurer les résultats d'un programme au Tchad.", "Nous contacter", "/contact/")}`;
 }
 function ajouterPagesImpact() {
   Object.keys(PAGES).forEach(k => { if (k.indexOf("impact/") === 0) delete PAGES[k]; });
-  IMPACT.forEach(a => { PAGES["impact/" + a.slug] = { r: () => pageArticle(a), nav: "impact", nom: a.titre, parent: "impact", t: a.titre + " · Synergie Sahel", d: resume(a.chapo) }; });
+  IMPACT.forEach(a => { PAGES["impact/" + a.slug] = { r: avecSuite("impact/" + a.slug, () => pageArticle(a)), nav: "impact", nom: a.titre, parent: "impact", t: a.titre + " · Synergie Sahel", d: resume(a.chapo) }; });
 }
 function chargerImpact() {
   return fetch("/content/impact.json?v=" + Date.now(), { cache: "no-store" })
@@ -543,6 +559,9 @@ function pubZottle() {
 <span class="zottle-cta">Découvrir zottle.org <span aria-hidden="true">&#8599;</span></span></a>`;
 }
 
+/* Filtres latéraux : repliés par défaut sur petit écran */
+function replierFiltres() { if (window.matchMedia && matchMedia("(max-width: 899px)").matches) document.querySelectorAll(".filtres-box").forEach(d => d.removeAttribute("open")); }
+
 /* Page CORDIS Entrepreneuriat */
 const DOMS = ["Agriculture et agroalimentaire", "Élevage et pastoralisme", "Finance et microfinance", "Formation et emploi", "Jeunes et femmes", "Secteur privé", "Réfugiés et résilience"];
 const cCompte = (l, f) => { const m = new Map(); l.forEach(p => f(p).forEach(k => m.set(k, (m.get(k) || 0) + 1))); return [...m].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], "fr")); };
@@ -579,16 +598,19 @@ function pageCordis() {
 <div class="stat"><span class="stat-num">${cBailleurs.length}</span><span class="stat-label">bailleurs et institutions de financement</span></div>
 <div class="stat"><span class="stat-num">${cProvs.size}/23</span><span class="stat-label">provinces nommées par au moins une source</span></div>
 </div></section>
-<section class="sec pb-xl"><div class="proj">
-<div>
-<div class="cx-filters">
-<label class="fld fld--wide"><span>Recherche</span><input id="cx-q" type="search" placeholder="Sigle, bailleur, ville, filière" autocomplete="off"></label>
-<label class="fld"><span>Domaine</span><select id="cx-d"><option value="">Tous les domaines</option>${DOMS.map(t => `<option>${esc(t)}</option>`).join("")}</select></label>
+<section class="sec sec--large pb-xl"><div class="proj proj--3">
+<aside class="filtres" aria-label="Filtres du registre"><details class="filtres-box" open><summary>Filtrer le registre</summary>
+<label class="fld"><span>Recherche</span><input id="cx-q" type="search" placeholder="Sigle, bailleur, ville, filière" autocomplete="off"></label>
+<p class="filtres-t">Domaine</p>
+<div class="facets" id="cx-d">${["", ...DOMS].map(t => `<button type="button" class="pill facet${t ? "" : " on"}" data-t="${esc(t)}"><span>${esc(t || "Tous les domaines")}</span><span class="facet-n">${t ? CORDIS.filter(p => p.dm.includes(t)).length : CORDIS.length}</span></button>`).join("")}</div>
+<p class="filtres-t">Statut</p>
+<div class="facets" id="cx-st">${sts.map(t => `<button type="button" class="pill facet${t === "Tous" ? " on" : ""}" data-t="${esc(t)}"><span>${esc(t === "Tous" ? "Tous les statuts" : t)}</span><span class="facet-n">${t === "Tous" ? CORDIS.length : CORDIS.filter(p => p.st === t).length}</span></button>`).join("")}</div>
 <label class="fld"><span>Bailleur</span><select id="cx-b"><option value="">Tous les bailleurs</option>${cBailleurs.map(b => `<option>${esc(b)}</option>`).join("")}</select></label>
 <label class="fld"><span>Type d'appui</span><select id="cx-ty"><option value="">Tous les types</option>${types.map(t => `<option>${esc(t)}</option>`).join("")}</select></label>
 <label class="fld"><span>Province</span><select id="cx-pv"><option value="">Toutes les provinces</option>${provs.map(t => `<option>${esc(t)}</option>`).join("")}</select></label>
-</div>
-<div class="pills" id="cx-st">${sts.map(t => `<button class="pill${t === "Tous" ? " on" : ""}" data-t="${esc(t)}">${esc(t)}</button>`).join("")}</div>
+<button type="button" class="row-map" id="cx-raz">Effacer les filtres</button>
+</details></aside>
+<div class="liste">
 <div class="count" id="cx-count" aria-live="polite">${CORDIS.length} projets</div>
 <div id="cx-prov"></div>
 <div class="rows" id="cx-list">${CORDIS.map(ficheCordis).join("")}</div>
@@ -597,19 +619,18 @@ function pageCordis() {
 <div class="map-card">${choixProjet("cx-p", CORDIS, cNom)}
 ${carteGen("carte-cordis", n => cLocal(n).length, `<span><span class="ld ld-1"></span>1 projet</span><span><span class="ld ld-2"></span>2 ou 3</span><span><span class="ld ld-3"></span>4 et plus</span>`, "Carte des 23 provinces du Tchad avec le nombre de projets du registre qui les nomment, selon les filtres choisis")}
 <p class="map-note" id="cx-note" aria-live="polite"></p>
-<div class="map-dl"><button type="button" class="btn btn-ghost" id="cx-png">Télécharger la carte (PNG)</button><button type="button" class="btn btn-ghost" id="cx-svg">SVG</button><button type="button" class="btn btn-ghost" id="cx-csv">Données (CSV)</button></div>
-<p class="map-note">${typo("La carte suit les filtres : domaine, bailleur, type, statut, recherche ou projet. Le fichier téléchargé reprend l'état affiché, avec son titre et sa légende.")}</p></div>
+<div class="map-dl"><button type="button" class="btn btn-ghost" id="cx-png">Télécharger la carte (PNG)</button><button type="button" class="btn btn-ghost" id="cx-svg">SVG</button><button type="button" class="btn btn-ghost" id="cx-csv">Données (CSV)</button></div></div>
 ${pubZottle()}
 </div>
 </div></section>
-<section class="sec pb-xl"><div class="head"><div><div class="eyebrow">Analyse</div><h2 class="h2">Ce que montre le registre.</h2></div></div>
+<section class="sec band band--tint pb-xl"><div class="head"><div><h2 class="h2">Ce que montre le registre</h2></div></div>
 <div class="cx-ana">
 <div><h3 class="h3">Par domaine</h3>${cBarres(dom, CORDIS.length)}<p class="note">${typo("Un projet peut relever de plusieurs domaines.")}</p></div>
 <div><h3 class="h3">Par bailleur</h3>${cBarres(ba.slice(0, 8), ba[0][1])}<p class="note">${typo(`Les huit premiers sur ${ba.length}. Un projet cofinancé compte pour chacun de ses bailleurs.`)}</p></div>
 <div><h3 class="h3">Par province</h3>${cBarres(rang.filter(r => r[1]).slice(0, 8), rang[0][1])}<p class="note">${typo(`Provinces les plus souvent nommées. ${vides.length ? "Aucune source ne nomme : " + vides.join(", ") + "." : "Toutes les provinces sont nommées au moins une fois."}`)}</p></div>
 <div><h3 class="h3">Par statut</h3>${cBarres(st, CORDIS.length)}<p class="note">${typo(`${cNat} programmes ont une couverture nationale ou régionale. ${flou} projets annoncent des provinces sans les nommer : ils n'apparaissent pas sur la carte.`)}</p></div>
 </div></section>
-<section class="sec pb-xl"><div class="head"><div><div class="eyebrow">Méthode</div><h2 class="h2">Comment le registre est établi.</h2></div></div>
+<section class="sec pb-xl"><div class="head"><div><h2 class="h2">Comment le registre est établi</h2></div></div>
 <div class="cx-met">
 <div><h3 class="h3">Périmètre</h3><p>${typo("Entrent dans le registre les projets et dispositifs actifs au Tchad depuis 2017 qui financent, forment ou accompagnent des entrepreneurs, des coopératives ou des entreprises, ainsi que les projets agricoles et d'élevage dont une composante porte sur les chaînes de valeur, les sous-projets de promoteurs ou le secteur privé.")}</p></div>
 <div><h3 class="h3">Sources</h3><p>${typo("Chaque fiche repose sur une page publique consultée : fiche projet ou communiqué du bailleur en premier lieu, presse tchadienne à défaut. Le lien figure sur la fiche. Les montants restent dans la devise de la source et ne sont pas additionnés, car plusieurs sont régionaux ou incluent des cofinancements.")}</p></div>
@@ -620,17 +641,17 @@ ${bande("Signaler un projet absent ou une fiche à corriger", "Nous écrire", "/
 }
 function lieCordis(q) {
   const par = new URLSearchParams(q || "");
-  let st = "Tous", prov = par.get("p") || "", sel = "";
+  let st = "Tous", dm = "", prov = par.get("p") || "", sel = "";
   const v = id => document.getElementById(id).value, norm = s => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
-  const courant = (sansProv) => {
-    const mot = norm(v("cx-q").trim()), b = v("cx-b"), ty = v("cx-ty"), d = v("cx-d");
+  const courant = (sansProv, sauf) => {
+    const mot = norm(v("cx-q").trim()), b = v("cx-b"), ty = v("cx-ty"), d = sauf === "d" ? "" : dm, s0 = sauf === "st" ? "Tous" : st;
     let l = CORDIS.map((p, i) => [p, i]);
     if (sel !== "") return l.filter(([, i]) => i === +sel);
-    return l.filter(([p]) => (st === "Tous" || p.st === st) && (!b || p.b.includes(b)) && (!ty || p.ty === ty) && (!d || p.dm.includes(d))
+    return l.filter(([p]) => (s0 === "Tous" || p.st === s0) && (!b || p.b.includes(b)) && (!ty || p.ty === ty) && (!d || p.dm.includes(d))
       && (sansProv || !prov || p.nat || (p.prov || []).includes(prov))
       && (!mot || norm([p.s, p.t, p.d, p.op, p.zo, p.c, p.b.join(" "), p.ty, p.dm.join(" ")].join(" ")).includes(mot)));
   };
-  const titre = () => { const f = [v("cx-d"), v("cx-b"), v("cx-ty"), st === "Tous" ? "" : st, v("cx-q").trim() ? "« " + v("cx-q").trim() + " »" : ""].filter(Boolean); return sel !== "" ? cNom(CORDIS[+sel]) : f.length ? f.join(" · ") : "Tous les projets"; };
+  const titre = () => { const f = [dm, v("cx-b"), v("cx-ty"), st === "Tous" ? "" : st, v("cx-q").trim() ? "« " + v("cx-q").trim() + " »" : ""].filter(Boolean); return sel !== "" ? cNom(CORDIS[+sel]) : f.length ? f.join(" · ") : "Tous les projets"; };
   const comptes = () => { const l = courant(true), c = {}; Object.keys(MAP.paths).forEach(n => c[n] = l.filter(([p]) => !p.nat && (p.prov || []).includes(n)).length); return c; };
   const draw = () => {
     const l = courant(false), c = comptes();
@@ -638,12 +659,15 @@ function lieCordis(q) {
     $("#cx-count").innerHTML = `${l.length} projet${l.length > 1 ? "s" : ""}` + (prov ? ` · ${esc(prov)}<a href="#" data-clr="p">Retirer la province</a>` : "") + (sel !== "" ? `<a href="#" data-clr="s">Revenir à tous les projets</a>` : "");
     $("#cx-prov").innerHTML = prov && sel === "" ? ficheProvince(prov) : "";
     $("#cx-pv").value = prov;
+    const nd = courant(false, "d").map(([p]) => p), ns = courant(false, "st").map(([p]) => p);
+    document.querySelectorAll("#cx-d .facet").forEach(x => { const t = x.dataset.t, n = t ? nd.filter(p => p.dm.includes(t)).length : nd.length; x.querySelector(".facet-n").textContent = n; x.classList.toggle("vide", !n); });
+    document.querySelectorAll("#cx-st .facet").forEach(x => { const t = x.dataset.t, n = t === "Tous" ? ns.length : ns.filter(p => p.st === t).length; x.querySelector(".facet-n").textContent = n; x.classList.toggle("vide", !n); });
     document.querySelectorAll("#carte-cordis .pv").forEach(x => { const n = c[x.dataset.p]; x.classList.toggle("sel", x.dataset.p === prov); x.classList.toggle("on", n > 0); x.classList.toggle("on2", n >= 2 && n < 4); x.classList.toggle("on3", n >= 4); });
     peindreProjet("carte-cordis", sel === "" ? null : CORDIS[+sel], "cx-note");
   };
   const choisir = i => { sel = String(i); prov = ""; $("#cx-p").value = sel; draw(); };
   const libre = () => { sel = ""; $("#cx-p").value = ""; };
-  ["cx-q", "cx-b", "cx-ty", "cx-d"].forEach(id => document.getElementById(id).addEventListener("input", () => { libre(); draw(); }));
+  ["cx-q", "cx-b", "cx-ty"].forEach(id => document.getElementById(id).addEventListener("input", () => { libre(); draw(); }));
   $("#cx-pv").addEventListener("change", e => { prov = e.target.value; libre(); draw(); });
   $("#cx-p").addEventListener("change", e => { sel = e.target.value; prov = ""; draw(); });
   $("#cx-st").addEventListener("click", e => {
@@ -651,12 +675,24 @@ function lieCordis(q) {
     document.querySelectorAll("#cx-st .pill").forEach(x => x.classList.toggle("on", x === bt));
     st = bt.dataset.t; libre(); draw();
   });
+  $("#cx-d").addEventListener("click", e => {
+    const bt = e.target.closest("button"); if (!bt) return;
+    document.querySelectorAll("#cx-d .facet").forEach(x => x.classList.toggle("on", x === bt));
+    dm = bt.dataset.t; libre(); draw();
+  });
+  $("#cx-raz").addEventListener("click", () => {
+    ["cx-q", "cx-b", "cx-ty"].forEach(id => { document.getElementById(id).value = ""; });
+    st = "Tous"; dm = ""; prov = ""; libre();
+    document.querySelectorAll("#cx-d .facet, #cx-st .facet").forEach(x => x.classList.toggle("on", x.dataset.t === "" || x.dataset.t === "Tous"));
+    draw();
+  });
+  replierFiltres();
   const versCarte = e => { const bt = e.target.closest(".row-map"); if (!bt || !bt.dataset.i) return; choisir(bt.dataset.i); document.getElementById("carte-cordis").scrollIntoView({ block: "nearest", behavior: "smooth" }); };
   $("#cx-list").addEventListener("click", versCarte); $("#cx-prov").addEventListener("click", versCarte);
   $("#cx-count").addEventListener("click", e => { const a = e.target.closest("[data-clr]"); if (!a) return; e.preventDefault(); if (a.dataset.clr === "p") prov = ""; else libre(); draw(); });
   lieCarte("carte-cordis", n => { prov = prov === n ? "" : n; libre(); draw(); }, n => {
     const c = comptes()[n];
-    return `<b>${esc(n)}</b><span class="n">${c} projet${c > 1 ? "s" : ""} pour ces filtres</span><ul><li>Cliquer pour la lecture de la province</li></ul>`;
+    return `<b>${esc(n)}</b><span class="n">${c} projet${c > 1 ? "s" : ""} pour ces filtres</span>`;
   });
   /* Exports : la carte telle qu'affichée, et le registre en CSV */
   const sauver = (nom, blob) => { const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = nom; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 2000); };
@@ -716,7 +752,7 @@ function pageHistoire() {
 <div class="hi-body"><h2 class="h2">${esc(h.lieu)}</h2><p>${esc(typo(h.tx))}</p>${h.u ? `<p><a class="link-arrow" href="${h.u[1]}" target="_blank" rel="noopener">${esc(h.u[0])} ${ARR}</a></p>` : ""}
 <p class="hi-ch"><b>${esc(typo(h.ch[0]))}</b><span>${esc(typo(h.ch[1]))}</span></p></div>
 <div class="hi-fig">${miniCarte(h)}</div></li>`).join("")}</ol></section>
-<section class="sec pb-xl"><div class="hi-fin"><h2 class="h2">Ce qui ne change pas d'un mandat à l'autre.</h2>
+<section class="sec pb-xl"><div class="hi-fin"><h2 class="h2">Ce qui ne change pas d'un mandat à l'autre</h2>
 <p>${typo(`La donnée est collectée sur place, contrôlée, puis remise à ceux qui décident. Les ${DATA.projets.length} références de la page Projets suivent cette règle, de la note de politique nationale au relevé de prix sur un étal.`)}</p>
 <p><a class="link-arrow" href="/projets/">Lire les ${DATA.projets.length} références ${ARR}</a> <a class="link-arrow" href="/impact/">Lire les récits d'impact ${ARR}</a></p></div></section>
 ${bande("Un mandat à confier au Tchad", "Nous contacter", "/contact/")}`;
@@ -725,7 +761,7 @@ ${bande("Un mandat à confier au Tchad", "Nous contacter", "/contact/")}`;
 /* Page introuvable */
 function page404() {
   return tete("Page introuvable.", "Cette adresse ne correspond à aucune page du site. Les rubriques restent accessibles depuis le menu.", 16) + `
-<section class="sec pb-xxl"><div class="rows">${[["Accueil", "/"], ["Expertises", "/expertises/"], ["Projets", "/projets/"], ["Impact", "/impact/"], ["Plateformes", "/plateformes/"], ["Équipe", "/equipe/"], ["Contact", "/contact/"]].map(([n, h]) => `<a class="row row--compact" href="${h}"><div><div class="row-title">${n}</div></div><span class="row-arrow" aria-hidden="true">&#8594;</span></a>`).join("")}</div></section>`;
+<section class="sec pb-xxl"><div class="rows">${[["Accueil", "/"], ["Expertises", "/expertises/"], ["Projets", "/projets/"], ["Impact", "/impact/"], ["Plateformes", "/plateformes/"], ["Équipe", "/equipe/"], ["Contact", "/contact/"]].map(([n, h]) => `<a class="row row--compact" href="${h}"><div><div class="row-title">${n}</div></div><span class="row-arrow" aria-hidden="true">&#8250;</span></a>`).join("")}</div></section>`;
 }
 
 /* Pages : adresse, titre et description lus par les moteurs de recherche.
@@ -772,6 +808,31 @@ const PHOTOS = {
 };
 const blocPhotos = k => { const l = (PHOTOS[k] || []).slice(0, 2); return l.length ? `<section class="sec pb-lg"><div class="shots shots--${l.length}">${l.map(x => `<figure class="shot"><img src="/assets/photos/${esc(x.f)}" alt="${esc(x.alt)}" width="${x.w}" height="${x.h}" loading="lazy" decoding="async"><figcaption>${esc(typo(x.l))} <span>${esc(x.c)}</span></figcaption></figure>`).join("")}</div></section>` : ""; };
 Object.keys(PAGES).forEach(k => { if (!PHOTOS[k]) return; const r0 = PAGES[k].r; PAGES[k].r = q => { const h = r0(q), n = h.indexOf("</section>") + 10; return h.slice(0, n) + blocPhotos(k) + h.slice(n); }; });
+/* Poursuivre la visite : trois pages proposées en fin de chaque page, pour qu'une lecture ne s'arrête pas sur une impasse. */
+const VERS = {
+  expertises: ["Expertises", "Six métiers, de l'enquête de terrain à l'incubation d'entreprises."],
+  projets: ["Projets", `${DATA.projets.length} mandats conduits au Tchad, province par province.`],
+  cartographie: ["Cartographie", `${CORDIS.length} projets d'appui à l'entrepreneuriat, filtrables et téléchargeables.`],
+  impact: ["Impact", "Les chiffres relevés à la fin de nos missions, avec leur méthode."],
+  plateformes: ["Plateformes", "Zottle, HUB JEUNE et le Chad Conflict and Violence Tracker."],
+  histoire: ["Notre histoire", "Sept lieux, de 2019 à 2026, pour suivre nos mandats."],
+  equipe: ["Équipe", "Direction, board consultatif, équipe et consultants associés."],
+  candidature: ["Rejoindre le vivier", "Enquêteurs, superviseurs, coachs et consultants dans les 23 provinces."]
+};
+const SUITES = {
+  expertises: ["projets", "impact", "cartographie"], projets: ["impact", "cartographie", "histoire"],
+  cartographie: ["projets", "plateformes", "impact"], impact: ["projets", "expertises", "histoire"],
+  plateformes: ["cartographie", "projets", "impact"], histoire: ["projets", "impact", "equipe"],
+  equipe: ["candidature", "histoire", "projets"], candidature: ["equipe", "histoire", "projets"],
+  contact: ["projets", "impact", "expertises"], "expertises/*": ["projets", "impact", "equipe"], "impact/*": ["impact", "projets", "expertises"]
+};
+const blocSuite = k => {
+  const l = SUITES[k] || SUITES[k.split("/")[0] + "/*"];
+  if (!l) return "";
+  return `<section class="sec band band--tint suite pb-xl"><h2 class="h2 h2--sec">Poursuivre la visite</h2><div class="tiles tiles--3">${l.map(c => `<a class="tile" href="/${c}/"><span class="tile-t">${VERS[c][0]}</span><span class="tile-d">${esc(typo(VERS[c][1]))}</span><span class="tile-l" aria-hidden="true">&#8250;</span></a>`).join("")}</div></section>`;
+};
+const avecSuite = (k, r) => q => { const h = r(q), b = blocSuite(k); if (!b) return h; const n = h.lastIndexOf('<section class="cta-band">'); return n < 0 ? h + b : h.slice(0, n) + b + h.slice(n); };
+Object.keys(PAGES).forEach(k => { PAGES[k].r = avecSuite(k, PAGES[k].r); });
 /* Pages des récits : contenu fourni par outils/generer.mjs au moment de la génération, puis par chargerImpact() dans le navigateur. */
 if (window.__IMPACT) { preparerImpact(window.__IMPACT); ajouterPagesImpact(); }
 const P404 = { r: page404, nav: null, nom: "Page introuvable", t: "Page introuvable · Synergie Sahel", d: "" };
@@ -781,6 +842,14 @@ const empreinte = s => { let h = 0x811c9dc5; for (let i = 0; i < s.length; i++) 
 const cle = (chemin = location.pathname) => { const p = decodeURIComponent(chemin).replace(/index\.html$/, "").replace(/^\/+|\/+$/g, ""); return p in PAGES ? p : null; };
 function aller(url) { history.pushState(null, "", url); route(); }
 let premier = true;
+/* Apparition des blocs au défilement : seuls les blocs encore sous l'écran sont animés, rien ne clignote à l'ouverture. */
+let veille = null;
+function animer() {
+  if (!("IntersectionObserver" in window) || (window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches)) return;
+  if (veille) veille.disconnect();
+  veille = new IntersectionObserver(l => l.forEach(x => { if (x.isIntersecting) { x.target.classList.add("vu"); veille.unobserve(x.target); } }), { rootMargin: "0px 0px -8% 0px" });
+  document.querySelectorAll("#app > section").forEach(sec => { if (sec.getBoundingClientRect().top > innerHeight * .92) { sec.classList.add("rv"); veille.observe(sec); } });
+}
 function route() {
   const k = cle(), page = k === null ? P404 : PAGES[k], q = location.search.slice(1), app = $("#app");
   /* Fichier des récits illisible : la page déjà écrite en HTML reste affichée telle quelle. */
@@ -797,6 +866,7 @@ function route() {
   if (page.b) page.b(q);
   if (!premier) { window.scrollTo(0, 0); const t = $(".page-title-anchor"); if (t) t.focus({ preventScroll: true }); }
   premier = false;
+  animer();
 }
 function demarrer() {
   /* Anciennes adresses en #/rubrique : conversion vers /rubrique/ */

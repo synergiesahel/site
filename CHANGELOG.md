@@ -2,6 +2,16 @@
 
 Une ligne par changement visible sur le site, la plus récente en haut.
 
+## 8 décembre 2026
+
+- Mise en page refondue sur le modèle sobre d'UBA Tchad : titres pleins, police Fira Sans, angles nets, en-tête blanc sans flou, menu souligné.
+- Retrait des marques de site généré : pastille « Cabinet de conseil et bureau d'études · N'Djaména, Tchad », devise « Conseil · terrain · données », mot en italique coloré, étiquettes au-dessus des titres, flèches dans des cercles, points finaux des intertitres.
+- Blocs de couleur pleine largeur pour marquer les transitions (fond teinté en alternance, bloc final sombre), avec apparition au défilement.
+- Appels à l'action discrets : barre de liens rapides en haut de page (Histoire, Plateformes, Rejoindre le vivier, Nous contacter), carte « Un mandat à confier » dans l'ouverture, bloc « Que venez-vous chercher ? » sur l'accueil.
+- Bloc « Poursuivre la visite » en fin de chaque page, avec trois pages proposées, pour limiter les sorties du site après une seule page.
+- Cartographie et Projets : filtres en colonne latérale (domaine et statut en liste avec compteurs mis à jour, bouton « Effacer les filtres »), repliés sous un bouton sur mobile.
+- Retrait des textes de mode d'emploi (« La carte suit les filtres… », « Cliquez sur une province… », sous-titre « Quatre entrées… », consigne de l'infobulle de la carte).
+
 ## 7 décembre 2026
 
 - Synex devient « Chad Conflict and Violence Tracker » : page Plateformes, accueil, description du site, lien du pied de page et redirection `/synex/`. La fiche Plateformes décrit les neuf modules du nouveau tableau de bord et la saisie par les relais.
