@@ -181,7 +181,7 @@ function pageHome() {
 <a class="hero-card" href="/contact/"><span class="hero-card-t">Un mandat à confier</span><span class="hero-card-d">Termes de référence, enquête ou évaluation : décrivez le besoin, nous répondons sous 48 heures.</span><span class="hero-card-l">Nous écrire ${ARR}</span></a>
 </div></div></section>
 <section class="sec band band--tint pb-xl">
-<div class="head"><div><h2 class="h2">Que venez-vous chercher ?</h2><p class="head-sub">Quatre entrées vers les pages les plus consultées.</p></div></div>
+<div class="head"><div><h2 class="h2">Que venez-vous chercher ?</h2></div></div>
 <div class="tiles">${[
     ["Vérifier nos références", `${DATA.projets.length} mandats, avec leurs bailleurs, leurs provinces et leurs résultats.`, "/projets/"],
     ["Explorer la cartographie", `${CORDIS.length} projets d'appui à l'entrepreneuriat au Tchad, filtrables par domaine et par province.`, "/cartographie/"],
@@ -264,7 +264,6 @@ function pageProjets() {
 <aside class="filtres" aria-label="Filtres des références"><details class="filtres-box" open><summary>Filtrer les références</summary>
 <p class="filtres-t">Domaine</p>
 <div class="facets" id="pills">${th.map(t => `<button type="button" class="pill facet${t === "Tous" ? " on" : ""}" data-t="${esc(t)}"><span>${esc(t === "Tous" ? "Tous les domaines" : t)}</span><span class="facet-n">${nb(t)}</span></button>`).join("")}</div>
-<p class="filtres-aide">${typo("Cliquez sur une province de la carte pour ne garder que ses mandats.")}</p>
 </details></aside>
 <div class="liste"><div class="count" id="count" aria-live="polite">${DATA.projets.length} mandats</div><div class="rows" id="plist">${DATA.projets.map((p, i) => ligneProjet(p, false, i)).join("")}</div>
 <p class="note"><a class="link-arrow" href="/cartographie/">Cartographie : les projets d'appui à l'entrepreneuriat au Tchad, tous bailleurs confondus ${ARR}</a></p></div>
@@ -620,8 +619,7 @@ function pageCordis() {
 <div class="map-card">${choixProjet("cx-p", CORDIS, cNom)}
 ${carteGen("carte-cordis", n => cLocal(n).length, `<span><span class="ld ld-1"></span>1 projet</span><span><span class="ld ld-2"></span>2 ou 3</span><span><span class="ld ld-3"></span>4 et plus</span>`, "Carte des 23 provinces du Tchad avec le nombre de projets du registre qui les nomment, selon les filtres choisis")}
 <p class="map-note" id="cx-note" aria-live="polite"></p>
-<div class="map-dl"><button type="button" class="btn btn-ghost" id="cx-png">Télécharger la carte (PNG)</button><button type="button" class="btn btn-ghost" id="cx-svg">SVG</button><button type="button" class="btn btn-ghost" id="cx-csv">Données (CSV)</button></div>
-<p class="map-note">${typo("La carte suit les filtres : domaine, bailleur, type, statut, recherche ou projet. Le fichier téléchargé reprend l'état affiché, avec son titre et sa légende.")}</p></div>
+<div class="map-dl"><button type="button" class="btn btn-ghost" id="cx-png">Télécharger la carte (PNG)</button><button type="button" class="btn btn-ghost" id="cx-svg">SVG</button><button type="button" class="btn btn-ghost" id="cx-csv">Données (CSV)</button></div></div>
 ${pubZottle()}
 </div>
 </div></section>
@@ -694,7 +692,7 @@ function lieCordis(q) {
   $("#cx-count").addEventListener("click", e => { const a = e.target.closest("[data-clr]"); if (!a) return; e.preventDefault(); if (a.dataset.clr === "p") prov = ""; else libre(); draw(); });
   lieCarte("carte-cordis", n => { prov = prov === n ? "" : n; libre(); draw(); }, n => {
     const c = comptes()[n];
-    return `<b>${esc(n)}</b><span class="n">${c} projet${c > 1 ? "s" : ""} pour ces filtres</span><ul><li>Cliquer pour la lecture de la province</li></ul>`;
+    return `<b>${esc(n)}</b><span class="n">${c} projet${c > 1 ? "s" : ""} pour ces filtres</span>`;
   });
   /* Exports : la carte telle qu'affichée, et le registre en CSV */
   const sauver = (nom, blob) => { const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = nom; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 2000); };
