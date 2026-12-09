@@ -50,7 +50,7 @@ nums: [
 ],
 funders: [
 ["FIDA", "RENFORT"],
-["Banque mondiale", "SWEDD II et SWEDD+"],
+["Banque mondiale", "SWEDD II et SWEDD+", "banque-mondiale.png"],
 ["Union européenne", "Coginta"],
 ["AFD · Expertise France", "AT EDIFIS"],
 ["Coopération suisse (DDC)", ""],
@@ -103,6 +103,19 @@ const ICO = {"chart": "<svg class=\"ico\" viewBox=\"0 0 24 24\" aria-hidden=\"tr
 const $ = s => document.querySelector(s);
 const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/"/g, "&quot;");
 const ARR = '<span class="arrow" aria-hidden="true">&#8594;</span>';
+/* Bande des bailleurs : les logos défilent en continu ; toutes les dix secondes, les noms apparaissent sous chaque logo pendant deux secondes.
+   Un bailleur sans fichier dans assets/logos/ est écrit en toutes lettres. */
+function bandeLogos() {
+  const un = (x, cache) => `<li class="logo"${cache ? ' aria-hidden="true"' : ""}><span class="logo-marque">${x[2] ? `<img src="/assets/logos/${x[2]}" alt="${cache ? "" : esc(x[0])}" height="48" loading="lazy" decoding="async">` : `<span class="logo-texte">${esc(x[0])}</span>`}</span><span class="logo-nom">${x[2] ? `<b>${esc(x[0])}</b>` : ""}${x[1] ? `<span>${esc(x[1])}</span>` : ""}</span></li>`;
+  return `<div class="logos" role="region" aria-label="Bailleurs et partenaires"><ul class="logos-piste">${DATA.funders.map(x => un(x)).join("")}${DATA.funders.map(x => un(x, 1)).join("")}</ul></div>`;
+}
+let logosMinuteur = null, logosFin = null;
+function lancerLogos() {
+  clearInterval(logosMinuteur); clearTimeout(logosFin);
+  const b = $(".logos"); if (!b) return;
+  if (window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches) { b.classList.add("noms-visibles"); return; }
+  logosMinuteur = setInterval(() => { if (document.hidden) return; b.classList.add("noms-visibles"); logosFin = setTimeout(() => b.classList.remove("noms-visibles"), 2000); }, 10000);
+}
 /* Carrousel de l'accueil : une photo toutes les deux secondes, chacune ouvre une rubrique du site. */
 const DIAPOS = () => [
   { f: "swedd-entretien-terrain", w: 1600, k: "Études et enquêtes", t: "Des données recueillies auprès des personnes concernées", l: "Les études et enquêtes", h: "/expertises/etudes-et-enquetes/", alt: "Une bénéficiaire du SWEDD Tchad en tenue de chantier répond à un entretien, son casque posé sur les genoux", c: "Entretien avec une bénéficiaire du SWEDD Tchad." },
@@ -314,7 +327,7 @@ ${blocImpactAccueil()}
 </section>
 <section class="sec pb-xxl">
 <h2 class="h2 h2--sec">Ils nous font confiance</h2>
-<div class="funders">${DATA.funders.map(x => `<div><b>${esc(x[0])}</b>${x[1] ? `<span>${esc(x[1])}</span>` : ""}</div>`).join("")}</div>
+${bandeLogos()}
 </section>
 ${bande("Un programme à concevoir, une enquête à conduire, un dispositif à évaluer ?", "Nous contacter", "/contact/")}`;
 }
@@ -971,6 +984,7 @@ function route() {
   const lc = $('link[rel="canonical"]'); if (lc && k !== null) lc.setAttribute("href", SITE + "/" + (k ? k + "/" : ""));
   if (page.b) page.b(q);
   lancerCarrousel();
+  lancerLogos();
   if (!premier) { window.scrollTo(0, 0); const t = $(".page-title-anchor"); if (t) t.focus({ preventScroll: true }); }
   premier = false;
   animer();
