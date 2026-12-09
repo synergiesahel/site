@@ -4,6 +4,7 @@ Une ligne par changement visible sur le site, la plus récente en haut.
 
 ## 9 décembre 2026
 
+- Références retirées : enquête de couverture vaccinale (Salamat et Sila), analyses de filières PARCOURS, PROFISEM III, évaluation des besoins de protection, REPAR II (Batha). Retraits liés : Médecins du Monde dans « Ils nous font confiance », COOPI, NIRAS et Caritas Suisse dans les bailleurs, exemple de l'enquête vaccinale sur Zottle et dans Notre histoire.
 - Mise en page alignée sur le Chad Conflict and Violence Tracker, aux couleurs de Synergie Sahel : police Plus Jakarta Sans, titres en graisse 800, chiffres en graisse fine.
 - Accueil : ouverture sur fond brun sombre à trame de points, lien « Confier un mandat » à droite ; bloc partagé texte et photo pleine hauteur, avec légende sur la photo.
 - Bande « Résultats depuis 2018 » sur fond sombre ; bandeau final avec flèche encadrée ; pied de page sombre.
