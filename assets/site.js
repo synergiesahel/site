@@ -49,14 +49,14 @@ nums: [
 { n: "4", u: "", l: "bureaux : N'Djaména, Sarh, Abéché, Am-Timan" }
 ],
 funders: [
-["FIDA", "Fonds international de développement agricole"],
+["FIDA", "RENFORT"],
 ["Banque mondiale", "SWEDD II et SWEDD+"],
 ["Union européenne", "Coginta"],
 ["AFD · Expertise France", "AT EDIFIS"],
-["Coopération suisse (DDC)", "Étude des marchés de N'Djaména"],
-["PNUD", "Gouvernance et inclusion financière"],
+["Coopération suisse (DDC)", ""],
+["PNUD", ""],
 ["AICS", "ACRA, Tanalah"],
-["Job Booster (Woord en Daad)", "Entrepreneuriat et insertion"]
+["Job Booster (Woord en Daad)", ""]
 ],
 how: [
 { b: "70/30", t: "Terrain d'abord", d: "70 % de pratique, 30 % de théorie. Nos formations et nos diagnostics se font là où les choses se passent." },
@@ -314,7 +314,7 @@ ${blocImpactAccueil()}
 </section>
 <section class="sec pb-xxl">
 <h2 class="h2 h2--sec">Ils nous font confiance</h2>
-<div class="funders">${DATA.funders.map(x => `<div><b>${esc(x[0])}</b><span>${esc(x[1])}</span></div>`).join("")}</div>
+<div class="funders">${DATA.funders.map(x => `<div><b>${esc(x[0])}</b>${x[1] ? `<span>${esc(x[1])}</span>` : ""}</div>`).join("")}</div>
 </section>
 ${bande("Un programme à concevoir, une enquête à conduire, un dispositif à évaluer ?", "Nous contacter", "/contact/")}`;
 }

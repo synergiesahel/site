@@ -4,6 +4,7 @@ Une ligne par changement visible sur le site, la plus récente en haut.
 
 ## 9 décembre 2026
 
+- « Ils nous font confiance » : FIDA présenté avec RENFORT ; mentions retirées sous Coopération suisse (DDC), PNUD et Job Booster (Woord en Daad).
 - Accueil : carrousel de sept photos de terrain (Semaine d'informations sur les résultats du projet SWEDD, bénéficiaires du SWEDD Tchad, programme d'insertion professionnelle), une toutes les deux secondes, chacune liée à une rubrique ; il remplace le bloc photo unique.
 - Transitions automatiques entre toutes les sections de toutes les pages, choisies d'après les fonds qu'elles relient ; bandeau final ajouté sur Expertises, Projets, Plateformes, Contact, Candidature et la page introuvable pour que chaque page se termine sur la frise du pied de page.
 - « Faire mesurer les résultats… » devient « Mesurer les résultats d'un programme au Tchad ? ».
