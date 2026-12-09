@@ -49,14 +49,14 @@ nums: [
 { n: "4", u: "", l: "bureaux : N'Djaména, Sarh, Abéché, Am-Timan" }
 ],
 funders: [
-["FIDA", "RENFORT"],
+["FIDA", "RENFORT", "fida.png"],
 ["Banque mondiale", "SWEDD II et SWEDD+", "banque-mondiale.png"],
-["Union européenne", "Coginta"],
-["AFD · Expertise France", "AT EDIFIS"],
-["Coopération suisse (DDC)", ""],
-["PNUD", ""],
-["AICS", "ACRA, Tanalah"],
-["Job Booster (Woord en Daad)", ""]
+["Union européenne", "Coginta", "union-europeenne.png"],
+["AFD · Expertise France", "AT EDIFIS", "afd.png"],
+["Coopération suisse (DDC)", "", "cooperation-suisse.png"],
+["PNUD", "", "pnud.png"],
+["AICS", "ACRA, Tanalah", "aics.png"],
+["Job Booster (Woord en Daad)", "", "woord-en-daad.png"]
 ],
 how: [
 { b: "70/30", t: "Terrain d'abord", d: "70 % de pratique, 30 % de théorie. Nos formations et nos diagnostics se font là où les choses se passent." },

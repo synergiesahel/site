@@ -4,6 +4,7 @@ Une ligne par changement visible sur le site, la plus récente en haut.
 
 ## 9 décembre 2026
 
+- Logos des huit bailleurs dans la bande défilante (sources : Wikimedia Commons pour l'Union européenne, la Confédération suisse, l'AFD, le PNUD et le FIDA ; sites officiels de l'AICS et de Woord en Daad ; Drive pour la Banque mondiale), affichés en gris et en couleur au survol.
 - « Ils nous font confiance » : bande de logos qui défile en continu ; toutes les dix secondes, le nom du bailleur et le projet apparaissent sous chaque logo pendant deux secondes. Logo de la Banque mondiale en place ; les autres bailleurs restent écrits en toutes lettres jusqu'à réception de leurs fichiers.
 - « Ils nous font confiance » : FIDA présenté avec RENFORT ; mentions retirées sous Coopération suisse (DDC), PNUD et Job Booster (Woord en Daad).
 - Accueil : carrousel de sept photos de terrain (Semaine d'informations sur les résultats du projet SWEDD, bénéficiaires du SWEDD Tchad, programme d'insertion professionnelle), une toutes les deux secondes, chacune liée à une rubrique ; il remplace le bloc photo unique.

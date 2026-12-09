@@ -775,7 +775,7 @@ main > .transition{margin-inline:0;width:100%}
 .logos-piste{display:flex;width:max-content;margin:0;padding:0;list-style:none;animation:logos-defile 42s linear infinite}
 .logos:hover .logos-piste{animation-play-state:paused}
 @keyframes logos-defile{to{transform:translateX(-50%)}}
-.logo{position:relative;flex:none;display:grid;place-items:center;width:clamp(170px,16vw,230px);height:96px;margin-right:clamp(16px,2vw,28px);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.logo{position:relative;flex:none;display:grid;place-items:center;width:clamp(180px,17vw,250px);height:96px;margin-right:clamp(16px,2vw,28px);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
 .logo-marque{display:grid;place-items:center;height:100%;padding:0 12px;transition:transform .5s var(--ease)}
 .logo-marque img{display:block;max-width:100%;max-height:44px;width:auto;height:auto;filter:grayscale(1) contrast(1.05);opacity:.72;transition:filter .3s var(--ease),opacity .3s var(--ease)}
 .logo:hover .logo-marque img{filter:none;opacity:1}
@@ -785,3 +785,9 @@ main > .transition{margin-inline:0;width:100%}
 .noms-visibles .logo-nom{opacity:1;transform:none}
 .noms-visibles .logo-marque{transform:translateY(-4px)}
 @media (prefers-reduced-motion:reduce){.logos{-webkit-mask-image:none;mask-image:none}.logos-piste{animation:none;flex-wrap:wrap;width:auto;gap:44px 0}.logo[aria-hidden]{display:none}}
+/* Équilibre optique des logos : même poids visuel malgré des formats très différents */
+.logo-marque img[src*="pnud"]{max-height:68px}
+.logo-marque img[src*="union-europeenne"]{max-height:36px}
+.logo-marque img[src*="fida"]{max-height:40px}
+.logo-marque img[src*="aics"]{max-height:38px}
+.logo-marque img[src*="cooperation-suisse"]{max-height:40px}
