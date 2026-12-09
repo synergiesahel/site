@@ -14,6 +14,7 @@ Site statique publié sur https://www.synergiesahel.org par GitHub Pages (branch
 - Encart Zottle (lien vers https://zottle.org/) : fonction `pubZottle` dans `assets/site.js`.
 - Carte : contours des 23 provinces dans la constante `MAP` de `assets/site.js`.
 - Mise en forme : `assets/site.css`.
+- Animations de fond : fichiers SVG de `assets/motions/` (sans texte, figés si le visiteur a demandé moins d'animations). Fonction `MOTION` dans `assets/site.js` ; en-têtes des pages intérieures dans `MOTIONS_PAGES` (fichier et variante « sombre » ou « clair ») ; ouverture, transitions, résultats et bandeau final dans `pageHome` et `bande` ; frise du pied de page dans `index.html`. Le catalogue complet des 31 designs (dont ceux qui ne sont pas utilisés) est le fichier « synergie-sahel-designs.html » fourni le 9 décembre 2026.
 - Récits de la rubrique Impact : fichier `content/impact.json`, modifiable depuis la page d'administration `/admin/` (voir plus bas).
 - En-tête, pied de page et balises communes : `index.html`, qui sert de gabarit à toutes les pages.
 

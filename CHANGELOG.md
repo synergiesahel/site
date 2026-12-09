@@ -4,6 +4,8 @@ Une ligne par changement visible sur le site, la plus récente en haut.
 
 ## 9 décembre 2026
 
+- Animations de fond tirées du catalogue « Designs animés » : aube sur le Sahel dans l'ouverture de l'accueil, réseau derrière les résultats, diagonales derrière le bandeau final, transitions « Lever » et « Dunes » entre les sections de l'accueil, frise oblique au-dessus du pied de page, désormais brun.
+- En-têtes animés sur les pages intérieures : Convergence (Expertises, Assistance technique), La piste (Projets), Réseau (Cartographie, Plateformes), Ligne de progression (Impact), Braises (Notre histoire), Orbites (Équipe), Constellation (Candidature), Nuit étoilée (Contact), Grille (Études et enquêtes, Suivi-évaluation), Les pousses (Entrepreneuriat et incubation), Mosaïque (Numérique et formation), Arcs (Genre et cohésion sociale), L'arbre qui pousse (page introuvable).
 - Références : ajout du Chad Conflict and Violence Tracker et de Zottle, présentés comme produits de Synergie Sahel avec un lien vers chaque plateforme.
 - Références retirées : enquête de couverture vaccinale (Salamat et Sila), analyses de filières PARCOURS, PROFISEM III, évaluation des besoins de protection, REPAR II (Batha). Retraits liés : Médecins du Monde dans « Ils nous font confiance », COOPI, NIRAS et Caritas Suisse dans les bailleurs, exemple de l'enquête vaccinale sur Zottle et dans Notre histoire.
 - Mise en page alignée sur le Chad Conflict and Violence Tracker, aux couleurs de Synergie Sahel : police Plus Jakarta Sans, titres en graisse 800, chiffres en graisse fine.

@@ -103,6 +103,8 @@ const ICO = {"chart": "<svg class=\"ico\" viewBox=\"0 0 24 24\" aria-hidden=\"tr
 const $ = s => document.querySelector(s);
 const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/"/g, "&quot;");
 const ARR = '<span class="arrow" aria-hidden="true">&#8594;</span>';
+/* Animations de fond : fichiers SVG de assets/motions/, sans texte, figés si le visiteur a demandé moins d'animations. */
+const MOTION = (f, cls, eager) => `<div class="motion ${cls || ""}" aria-hidden="true"><img src="/assets/motions/${f}.svg" alt="" width="1600" height="${f[0] === "t" ? 160 : 700}"${eager ? "" : ' loading="lazy"'} decoding="async"></div>`;
 const SYNEX = "https://www.cvit.synergiesahel.org/";
 const local = n => DATA.projets.filter(p => !p.nat && (p.prov || []).includes(n));
 const natN = DATA.projets.filter(p => p.nat).length;
@@ -168,6 +170,7 @@ function pageHome() {
   const f = DATA.projets.filter(p => p.feat).slice(0, 4);
   return `
 <section class="hero hero--sombre">
+${MOTION("01-aube", "hero-fond", 1)}
 <div class="hero-inner">
 <h1 class="hero-title page-title-anchor" tabindex="-1">Des données de terrain aux décisions</h1>
 <div class="hero-pied">
@@ -182,6 +185,7 @@ function pageHome() {
 </div>
 <figure class="partage-photo"><img src="/assets/photos/suivi-maraicher.jpg" alt="Un conseiller de Synergie Sahel, carnet en main, auprès d'un jeune maraîcher penché sur ses planches de laitue" width="750" height="1000" loading="eager" decoding="async"><figcaption>Suivi de terrain d'un jeune maraîcher accompagné, carnet de relevés en main. Photo Synergie Sahel.</figcaption></figure>
 </section>
+${MOTION("t7-lever", "transition")}
 <section class="sec band band--tint pb-xl">
 <div class="head"><div><h2 class="h2">Que venez-vous chercher ?</h2></div></div>
 <div class="tiles">${[
@@ -208,6 +212,7 @@ function pageHome() {
 <div class="rows">${DATA.expertises.map((e, i) => `<a class="row row--compact has-ico" href="/expertises/${e.s}/">${ICO[["chart","sprout","doc","target","screen","people"][i]]}<div><div class="row-title">${esc(e.k)}</div><div class="row-desc">${esc(e.t)}</div></div><span class="row-arrow" aria-hidden="true">&#8594;</span></a>`).join("")}</div>
 </section>
 <section class="sec band band--sombre pb-xl">
+${MOTION("i8-reseau", "band-fond")}
 <h2 class="h2 h2--sec">Résultats depuis 2018</h2>
 <div class="reach">
 <div><div class="reach-num reach-num--accent">1 500+</div><div class="reach-title">jeunes entrepreneurs accompagnés</div></div>
@@ -221,6 +226,7 @@ ${blocImpactAccueil()}
 <div class="head"><div><h2 class="h2">Mandats en cours ou récents</h2></div><a class="link-arrow" href="/projets/">Toutes les références ${ARR}</a></div>
 <div class="rows">${f.map(p => ligneProjet(p, true)).join("")}</div>
 </section>
+${MOTION("t1-dunes", "transition transition--avant-band")}
 <section class="sec band band--tint pb-xl">
 <div class="head"><div><h2 class="h2">Nos plateformes</h2></div><a class="link-arrow" href="/plateformes/">Les plateformes ${ARR}</a></div>
 <a class="row row--lead has-ico" href="${SYNEX}">${ICO.target}<div><div class="row-title">Chad Conflict and Violence Tracker, la veille des conflits</div><div class="row-desc">Logone Oriental, Mandoul et Moyen-Chari sous veille continue : 378 événements recensés par le CRASH depuis novembre 2021, géolocalisés au village, avec la cartographie des services de prise en charge des VBG.</div></div><span class="row-arrow" aria-hidden="true">&#8594;</span></a>
@@ -234,7 +240,7 @@ ${bande("Un programme à concevoir, une enquête à conduire, un dispositif à �
 }
 /* Bloc de couleur final : une question et un seul lien, sobre. */
 function bande(t, l, h) {
-  return `<section class="cta-band"><div class="cta-band-inner"><p class="cta-band-title">${t}</p><a class="cta-band-link" href="${h}">${l} <span aria-hidden="true">&#8594;</span></a></div></section>`;
+  return `<section class="cta-band">${MOTION("i7-diagonales", "cta-fond")}<div class="cta-band-inner"><p class="cta-band-title">${t}</p><a class="cta-band-link" href="${h}">${l} <span aria-hidden="true">&#8594;</span></a></div></section>`;
 }
 /* Le chapeau (l) n'est plus affiché : les pages ouvrent sur leur titre seul. */
 function tete(t, l, mw) {
@@ -836,7 +842,20 @@ const avecSuite = (k, r) => q => { const h = r(q), b = blocSuite(k); if (!b) ret
 Object.keys(PAGES).forEach(k => { PAGES[k].r = avecSuite(k, PAGES[k].r); });
 /* Pages des récits : contenu fourni par outils/generer.mjs au moment de la génération, puis par chargerImpact() dans le navigateur. */
 if (window.__IMPACT) { preparerImpact(window.__IMPACT); ajouterPagesImpact(); }
-const P404 = { r: page404, nav: null, nom: "Page introuvable", t: "Page introuvable · Synergie Sahel", d: "" };
+/* En-têtes animés des pages intérieures : [fichier, "sombre" ou "clair"] */
+const MOTIONS_PAGES = {
+  expertises: ["i2-convergence", "sombre"], projets: ["06-piste", "clair"], cartographie: ["i8-reseau", "sombre"],
+  plateformes: ["i8-reseau", "sombre"], impact: ["i6-ligne", "clair"], histoire: ["03-braises", "sombre"],
+  equipe: ["i3-orbites", "clair"], candidature: ["13-constellation", "sombre"], contact: ["14-nuit", "sombre"],
+  "expertises/etudes-et-enquetes": ["i1-grille", "clair"], "expertises/entrepreneuriat-et-incubation": ["08-pousses", "clair"],
+  "expertises/assistance-technique": ["i2-convergence", "sombre"], "expertises/suivi-evaluation": ["i1-grille", "clair"],
+  "expertises/numerique-et-formation": ["12-mosaique", "sombre"], "expertises/genre-et-cohesion-sociale": ["i5-arcs", "clair"],
+  "404": ["07-arbre", "clair"]
+};
+const TETE = '<section class="sec pt-page pb-md">';
+const avecMotion = (m, r) => q => { const h = r(q); if (!m || h.indexOf(TETE) < 0) return h; return h.replace(TETE, `<section class="sec pt-page pb-md tete-motion tete-motion--${m[1]}">${MOTION(m[0], "tete-fond", 1)}`); };
+Object.keys(PAGES).forEach(k => { if (MOTIONS_PAGES[k]) PAGES[k].r = avecMotion(MOTIONS_PAGES[k], PAGES[k].r); });
+const P404 = { r: avecMotion(MOTIONS_PAGES["404"], page404), nav: null, nom: "Page introuvable", t: "Page introuvable · Synergie Sahel", d: "" };
 
 /* Routeur : vraies adresses, navigation sans rechargement */
 const empreinte = s => { let h = 0x811c9dc5; for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 0x01000193); } return (h >>> 0).toString(36); };

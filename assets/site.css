@@ -665,3 +665,46 @@ a.row:hover .row-arrow,a.news-row:hover .news-arrow{color:var(--accent)}
 .site-footer .footer-nav:last-child{padding-bottom:36px}
 .site-footer .ext{color:#F0A26F}
 @media (max-width:520px){.topbar-inner>a:last-child{display:none}}
+
+/* ===== Animations de fond (assets/motions/) : ouverture, en-têtes de pages, transitions, bandeau final, pied de page =====
+   Les fichiers sont des SVG animés sans texte ; chacun se fige si le visiteur a demandé moins d'animations. */
+:root{--dark:#1E1916;--dark-2:#7A3B17}
+.motion{pointer-events:none}
+.motion img{display:block;width:100%;height:100%;object-fit:cover}
+/* Ouverture de l'accueil : aube sur le Sahel */
+.hero--sombre{min-height:clamp(560px,82vh,860px);display:grid;align-items:end}
+.hero--sombre::before{display:none}
+.hero--sombre::after{display:none}
+.hero-fond{position:absolute;inset:0;z-index:-1}
+.hero-fond::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(30,25,22,.55) 0%,rgba(30,25,22,0) 28%,rgba(20,14,11,0) 45%,rgba(20,14,11,.82) 100%)}
+.hero--sombre .hero-inner{width:100%}
+.hero--sombre .hero-title,.hero--sombre .hero-lede{text-shadow:0 1px 24px rgba(20,14,11,.55)}
+/* Transitions entre sections */
+.transition{height:clamp(56px,8vw,120px);margin-inline:calc(50% - 50vw);width:100vw}
+.sec.band + .transition,.transition--avant-band{margin-top:calc(-1 * var(--band-pad))}
+.transition--avant-band{margin-top:0}
+.partage + .transition + .band{padding-top:clamp(36px,5vw,64px)}
+.transition + .band{margin-top:0}
+main > .transition{margin-inline:0;width:100%}
+/* Bande sombre des résultats */
+.band-fond{position:absolute;top:0;bottom:0;left:50%;width:100vw;transform:translateX(-50%);z-index:-1;opacity:.55}
+.band--sombre:has(.band-fond)::before{display:none}
+/* Bandeau final */
+.cta-band::before{display:none}
+.cta-fond{position:absolute;inset:0;z-index:-1}
+.cta-fond::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(30,25,22,.94) 0%,rgba(30,25,22,.86) 50%,rgba(30,25,22,.6) 100%)}
+/* En-têtes animés des pages intérieures */
+.tete-motion{position:relative;isolation:isolate;display:flex;align-items:flex-end;min-height:clamp(240px,30vw,380px);padding-top:clamp(56px,7vw,96px);padding-bottom:clamp(32px,4vw,52px);margin-bottom:clamp(32px,4vw,56px)}
+.tete-fond{position:absolute;top:0;bottom:0;left:50%;width:100vw;transform:translateX(-50%);z-index:-1;overflow:hidden}
+.tete-fond::after{content:"";position:absolute;inset:0}
+.tete-motion--sombre .tete-fond{background:var(--dark)}
+.tete-motion--sombre .tete-fond::after{background:linear-gradient(90deg,rgba(30,25,22,.82) 0%,rgba(30,25,22,.45) 55%,rgba(30,25,22,.1) 100%),linear-gradient(0deg,rgba(30,25,22,.5),transparent 60%)}
+.tete-motion--sombre .page-title{color:#fff;text-shadow:0 1px 24px rgba(20,14,11,.5)}
+.tete-motion--clair .tete-fond{background:var(--tint)}
+.tete-motion--clair .tete-fond::after{background:linear-gradient(90deg,rgba(255,255,255,.9) 0%,rgba(255,255,255,.55) 50%,rgba(255,255,255,0) 100%)}
+/* Pied de page brun, précédé d'une frise oblique */
+.footer-transition{height:clamp(48px,6vw,88px)}
+.site-footer{background:var(--dark-2);margin-top:-1px}
+.site-footer .footer-inner,.site-footer .footer-nav{color:#F3E2D6}
+.site-footer .footer-main a[aria-current="page"],.site-footer .ext{color:#FFD2B3}
+@media (max-width:700px){.tete-motion{min-height:220px}.hero--sombre{min-height:560px}}
