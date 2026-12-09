@@ -57,6 +57,8 @@ Si deux personnes publient en même temps, la seconde publication est refusée e
 - Logo : or `#B18403` (couleur du fichier officiel), utilisé tel quel dans l'en-tête, le favicon et l'image de partage.
 - Accent du site : marron `#7A3B17`, survol `#5E2C10`, teinte de fond `#F8F4F1`.
 - Texte : `#1E1916` ; texte secondaire : `#6A615B` ; fond : blanc.
+- Fonds sombres (ouverture de l'accueil, bloc photo, résultats, bandeau final) : brun `#24150C`, trame de points blanche ; pied de page `#3A2416`. Trait d'accent des liens : `#C8622B`.
+- Police : Plus Jakarta Sans (titres en graisse 800, chiffres en graisse 300), chargée depuis Google Fonts dans `index.html`.
 - Pictogrammes au trait d'une seule couleur : objet `ICO` dans `assets/site.js`.
 
 Logos sans mention de province dans `assets/` : `logo-horizontal.svg`, `logo-vertical.svg`, `symbole.svg`. Favicon : `favicon.svg`, `favicon.ico`, `apple-touch-icon.png`. Image de partage : `assets/partage.png`.
