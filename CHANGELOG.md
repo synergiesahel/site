@@ -2,6 +2,15 @@
 
 Une ligne par changement visible sur le site, la plus récente en haut.
 
+## 9 décembre 2026
+
+- Mise en page alignée sur le Chad Conflict and Violence Tracker, aux couleurs de Synergie Sahel : police Plus Jakarta Sans, titres en graisse 800, chiffres en graisse fine.
+- Accueil : ouverture sur fond brun sombre à trame de points, lien « Confier un mandat » à droite ; bloc partagé texte et photo pleine hauteur, avec légende sur la photo.
+- Bande « Résultats depuis 2018 » sur fond sombre ; bandeau final avec flèche encadrée ; pied de page sombre.
+- En-tête : onglets en pastille et bouton « Nous contacter » plein ; l'adresse électronique remplace le lien de contact dans la barre du haut.
+- Liens soulignés d'un trait d'accent, flèches à la place des chevrons.
+- Lien vers la veille des conflits mis à jour vers www.cvit.synergiesahel.org.
+
 ## 8 décembre 2026
 
 - Mise en page refondue sur le modèle sobre d'UBA Tchad : titres pleins, police Fira Sans, angles nets, en-tête blanc sans flou, menu souligné.
