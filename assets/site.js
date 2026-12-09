@@ -103,6 +103,95 @@ const ICO = {"chart": "<svg class=\"ico\" viewBox=\"0 0 24 24\" aria-hidden=\"tr
 const $ = s => document.querySelector(s);
 const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/"/g, "&quot;");
 const ARR = '<span class="arrow" aria-hidden="true">&#8594;</span>';
+/* Carrousel de l'accueil : une photo toutes les deux secondes, chacune ouvre une rubrique du site. */
+const DIAPOS = () => [
+  { f: "swedd-entretien-terrain", w: 1600, k: "Études et enquêtes", t: "Des données recueillies auprès des personnes concernées", l: "Les études et enquêtes", h: "/expertises/etudes-et-enquetes/", alt: "Une bénéficiaire du SWEDD Tchad en tenue de chantier répond à un entretien, son casque posé sur les genoux", c: "Entretien avec une bénéficiaire du SWEDD Tchad." },
+  { f: "insertion-mecanique", w: 1025, k: "Entrepreneuriat et incubation", t: "De l'idée à la première vente", l: "L'incubation", h: "/expertises/entrepreneuriat-et-incubation/", alt: "Six jeunes femmes en bleu de travail démontent un moteur dans un atelier de mécanique", c: "Atelier de mécanique d'un programme d'insertion professionnelle." },
+  { f: "semaine-swedd-salle", w: 1600, k: "Impact", t: "Les chiffres relevés à la fin de nos missions", l: "Les résultats", h: "/impact/", alt: "Participants assis dans une salle de conférence, écharpes de la Semaine d'informations du projet SWEDD", c: "Semaine d'informations sur les résultats du projet SWEDD." },
+  { f: "swedd-entretien-chantier", w: 1600, k: "Genre et cohésion sociale", t: "Le genre dans chaque indicateur", l: "Genre et cohésion sociale", h: "/expertises/genre-et-cohesion-sociale/", alt: "Une bénéficiaire du SWEDD Tchad, casque blanc et combinaison de chantier, parle pendant un entretien en plein air", c: "Bénéficiaire du SWEDD Tchad pendant un entretien." },
+  { f: "swedd-couture", w: 1600, k: "Références", t: `${DATA.projets.length} références dans les 23 provinces`, l: "Les références", h: "/projets/", alt: "Une jeune couturière assise derrière sa machine à coudre", c: "Couturière à son poste, Semaine d'informations sur les résultats du projet SWEDD." },
+  { f: "semaine-swedd-panel", w: 1600, k: "Assistance technique", t: "Appui aux politiques publiques", l: "L'assistance technique", h: "/expertises/assistance-technique/", alt: "Une panéliste prend la parole au micro devant les drapeaux des pays du projet SWEDD", c: "Panel de la Semaine d'informations sur les résultats du projet SWEDD." },
+  { f: "insertion-batiment", w: 1080, k: "Cartographie", t: `${CORDIS.length} projets d'appui à l'entrepreneuriat recensés au Tchad`, l: "La cartographie", h: "/cartographie/", alt: "Une trentaine de jeunes femmes en gilet orange posent devant un bâtiment en construction", c: "Jeunes femmes d'un programme d'insertion professionnelle sur un chantier." }
+];
+function carrousel() {
+  const d = DIAPOS(), n = d.length;
+  return `<section class="diapo" aria-roledescription="carrousel" aria-label="Photos de terrain et rubriques du site">
+<div class="diapo-vues">${d.map((x, i) => `<article class="diapo-vue${i ? "" : " est-active"}" aria-roledescription="diapositive" aria-label="${i + 1} sur ${n}"${i ? ' aria-hidden="true" inert' : ""}>
+<img src="/assets/photos/${x.f}-1600.jpg" srcset="/assets/photos/${x.f}-800.jpg 800w, /assets/photos/${x.f}-1600.jpg ${x.w}w" sizes="100vw" alt="${esc(x.alt)}" width="1600" height="900"${i ? ' loading="lazy"' : ' fetchpriority="high"'} decoding="async">
+<div class="diapo-carte"><p class="diapo-k">${x.k}</p><h2 class="diapo-t">${esc(typo(x.t))}</h2><a class="lien-souligne" href="${x.h}">${x.l} ${ARR}</a></div>
+<p class="diapo-legende">${esc(typo(x.c))}</p></article>`).join("")}</div>
+<div class="diapo-barre" aria-hidden="true"><span></span></div>
+<div class="diapo-ctrl"><p class="diapo-num" aria-live="polite"><b>1</b> / ${n}</p>
+<button type="button" class="diapo-btn" data-diapo="prec" aria-label="Photo précédente"><span aria-hidden="true">&#8592;</span></button>
+<button type="button" class="diapo-btn" data-diapo="pause" aria-label="Mettre en pause le défilement" aria-pressed="false"><span class="ico-pause" aria-hidden="true"></span></button>
+<button type="button" class="diapo-btn" data-diapo="suiv" aria-label="Photo suivante"><span aria-hidden="true">&#8594;</span></button></div>
+</section>`;
+}
+let diapoMinuteur = null;
+function lancerCarrousel() {
+  clearInterval(diapoMinuteur);
+  const r = $(".diapo"); if (!r) return;
+  const vues = [...r.querySelectorAll(".diapo-vue")], num = r.querySelector(".diapo-num b"), btn = r.querySelector('[data-diapo="pause"]');
+  const lent = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let i = 0, arret = lent, survol = false, visible = true;
+  const montrer = j => {
+    i = (j + vues.length) % vues.length;
+    vues.forEach((v, k) => { const a = k === i; v.classList.toggle("est-active", a); if (a) { v.removeAttribute("aria-hidden"); v.removeAttribute("inert"); } else { v.setAttribute("aria-hidden", "true"); v.setAttribute("inert", ""); } });
+    num.textContent = i + 1;
+    r.classList.remove("en-cours"); void r.offsetWidth; if (!arret && !survol) r.classList.add("en-cours");
+  };
+  const tic = () => { if (!arret && !survol && visible && !document.hidden) montrer(i + 1); };
+  const etat = () => { btn.setAttribute("aria-pressed", String(arret)); btn.setAttribute("aria-label", arret ? "Relancer le défilement" : "Mettre en pause le défilement"); r.classList.toggle("est-arrete", arret); r.classList.toggle("en-cours", !arret && !survol); };
+  r.querySelector('[data-diapo="prec"]').onclick = () => montrer(i - 1);
+  r.querySelector('[data-diapo="suiv"]').onclick = () => montrer(i + 1);
+  btn.onclick = () => { arret = !arret; etat(); };
+  r.onmouseenter = () => { survol = true; r.classList.remove("en-cours"); };
+  r.onmouseleave = () => { survol = false; montrer(i); };
+  r.addEventListener("focusin", () => { survol = true; r.classList.remove("en-cours"); });
+  r.addEventListener("focusout", e => { if (!r.contains(e.relatedTarget)) { survol = false; montrer(i); } });
+  if ("IntersectionObserver" in window) new IntersectionObserver(l => { visible = l[0].isIntersecting; }).observe(r);
+  etat(); montrer(0);
+  diapoMinuteur = setInterval(tic, 2000);
+}
+
+/* Transitions entre sections : un bloc animé à chaque changement de fond, choisi d'après les deux fonds qu'il relie. */
+const TONS = [[/hero--sombre|\bdiapo\b|band--sombre|cta-band|tete-motion--sombre/, "sombre"], [/band--tint|tete-motion--clair/, "creme"]];
+const tonDe = cls => { for (const [re, t] of TONS) if (re.test(cls)) return t; return "blanc"; };
+const BANDE_T = (f, cls) => `<div class="motion transition${cls ? " " + cls : ""}" aria-hidden="true"><img src="/assets/motions/${f}.svg" alt="" width="1600" height="160" loading="lazy" decoding="async"></div>`;
+function liaison(a, b, n) {
+  const clair = n % 2 ? "t6-arcs" : "t1-dunes";
+  const R = {
+    "blanc>creme": BANDE_T(clair), "creme>blanc": BANDE_T(clair, "transition--inverse"),
+    "creme>sombre": BANDE_T("t2-vague"), "sombre>creme": BANDE_T(n === 0 ? "t7-lever" : "t2-vague", n === 0 ? "" : "transition--inverse"),
+    "blanc>sombre": BANDE_T(clair, "transition--demi") + BANDE_T("t2-vague", "transition--demi"),
+    "sombre>blanc": BANDE_T("t2-vague", "transition--inverse transition--demi") + BANDE_T(clair, "transition--inverse transition--demi"),
+    "sombre>brun": BANDE_T("t4-diagonales", "transition--pied"), "creme>brun": BANDE_T("t2-vague", "transition--demi") + BANDE_T("t4-diagonales", "transition--pied"),
+    "blanc>brun": BANDE_T(clair, "transition--demi") + BANDE_T("t2-vague", "transition--demi") + BANDE_T("t4-diagonales", "transition--pied"),
+    "blanc>blanc": BANDE_T("t3-fil", "transition--fil"), "creme>creme": BANDE_T("t8-points", "transition--fil")
+  };
+  return R[a + ">" + b] || "";
+}
+function decouper(h) {
+  const blocs = [], re = /<(\/?)(section|article|div)\b[^>]*>/g; let p = 0, d = 0, debut = 0, m;
+  while ((m = re.exec(h))) {
+    if (m[1]) { d--; if (d === 0) { blocs.push(h.slice(debut, re.lastIndex)); p = re.lastIndex; } }
+    else { if (d === 0) { if (h.slice(p, m.index).trim()) blocs.push(h.slice(p, m.index)); debut = m.index; } d++; }
+  }
+  if (h.slice(p).trim()) blocs.push(h.slice(p));
+  return blocs;
+}
+function transitions(h) {
+  const blocs = decouper(h); let out = "", prec = null, n = 0;
+  blocs.forEach(b => {
+    const m = /^\s*<(section|article|div)\b[^>]*class="([^"]*)"/.exec(b), vide = /^\s*<div class="p[bt]-[a-z]+"><\/div>\s*$/.test(b);
+    if (!m || vide) { out += b; return; }
+    const t = tonDe(m[2]);
+    if (prec) { const l = liaison(prec, t, n); if (l) { out += l; n++; } }
+    out += b; prec = t;
+  });
+  return out + (prec ? liaison(prec, "brun", n) : "");
+}
+const avecTransitions = r => { if (r.__t) return r; const f = q => transitions(r(q)); f.__t = 1; return f; };
 /* Animations de fond : fichiers SVG de assets/motions/, sans texte, figés si le visiteur a demandé moins d'animations. */
 const MOTION = (f, cls, eager) => `<div class="motion ${cls || ""}" aria-hidden="true"><img src="/assets/motions/${f}.svg" alt="" width="1600" height="${f[0] === "t" ? 160 : 700}"${eager ? "" : ' loading="lazy"'} decoding="async"></div>`;
 const SYNEX = "https://www.cvit.synergiesahel.org/";
@@ -177,15 +266,7 @@ ${MOTION("01-aube", "hero-fond", 1)}
 <p class="hero-lede">Synergie Sahel conçoit, déploie et évalue des programmes de développement dans les 23 provinces du Tchad : études et enquêtes, incubation, assistance technique et plateformes de données.</p>
 <a class="hero-lien" href="/contact/">Confier un mandat ${ARR}</a>
 </div></div></section>
-<section class="partage">
-<div class="partage-texte">
-<p class="partage-k">Sur le terrain</p>
-<h2 class="partage-t">Le conseiller relève les pratiques sur la parcelle de chaque entrepreneur accompagné</h2>
-<a class="lien-souligne" href="/expertises/entrepreneuriat-et-incubation/">Entrepreneuriat et incubation ${ARR}</a>
-</div>
-<figure class="partage-photo"><img src="/assets/photos/suivi-maraicher.jpg" alt="Un conseiller de Synergie Sahel, carnet en main, auprès d'un jeune maraîcher penché sur ses planches de laitue" width="750" height="1000" loading="eager" decoding="async"><figcaption>Suivi de terrain d'un jeune maraîcher accompagné, carnet de relevés en main. Photo Synergie Sahel.</figcaption></figure>
-</section>
-${MOTION("t7-lever", "transition")}
+${carrousel()}
 <section class="sec band band--tint pb-xl">
 <div class="head"><div><h2 class="h2">Que venez-vous chercher ?</h2></div></div>
 <div class="tiles">${[
@@ -226,7 +307,6 @@ ${blocImpactAccueil()}
 <div class="head"><div><h2 class="h2">Mandats en cours ou récents</h2></div><a class="link-arrow" href="/projets/">Toutes les références ${ARR}</a></div>
 <div class="rows">${f.map(p => ligneProjet(p, true)).join("")}</div>
 </section>
-${MOTION("t1-dunes", "transition transition--avant-band")}
 <section class="sec band band--tint pb-xl">
 <div class="head"><div><h2 class="h2">Nos plateformes</h2></div><a class="link-arrow" href="/plateformes/">Les plateformes ${ARR}</a></div>
 <a class="row row--lead has-ico" href="${SYNEX}">${ICO.target}<div><div class="row-title">Chad Conflict and Violence Tracker, la veille des conflits</div><div class="row-desc">Logone Oriental, Mandoul et Moyen-Chari sous veille continue : 378 événements recensés par le CRASH depuis novembre 2021, géolocalisés au village, avec la cartographie des services de prise en charge des VBG.</div></div><span class="row-arrow" aria-hidden="true">&#8594;</span></a>
@@ -260,7 +340,8 @@ function pageExpertises() {
 <div><h2 class="split-title">Des engagements de protection sur chaque terrain</h2></div>
 <div><p class="split-lede">Politique de prévention de l'exploitation, des abus et du harcèlement sexuels (EAS/HS), mécanisme de gestion des plaintes, consentement éclairé et protection des données des répondants. Nos enquêteurs sont formés et signent un code de conduite avant chaque déploiement.</p>
 <p class="note"><a class="link-arrow" href="/contact/">Demander nos politiques ${ARR}</a></p></div>
-</div></section>`;
+</div></section>` + `
+${bande("Une enquête, une évaluation ou un dispositif d'accompagnement à confier ?", "Nous contacter", "/contact/")}`;
 }
 
 /* Projets */
@@ -277,7 +358,8 @@ function pageProjets() {
 <p class="note"><a class="link-arrow" href="/cartographie/">Cartographie : les projets d'appui à l'entrepreneuriat au Tchad, tous bailleurs confondus ${ARR}</a></p></div>
 <div class="side"><div class="map-card">${choixProjet("psel", DATA.projets, p => p.t)}${carte("carte-proj")}<p class="map-note" id="pnote" aria-live="polite"></p></div>
 ${pubZottle()}</div>
-</div></section>`;
+</div></section>` + `
+${bande("Un mandat comparable à confier au Tchad ?", "Nous contacter", "/contact/")}`;
 }
 function lieProjets(q) {
   const par = new URLSearchParams(q || "");
@@ -316,7 +398,8 @@ function pagePlateformes() {
 <ul class="pts">${p.pts.map(x => `<li>${esc(x)}</li>`).join("")}</ul>
 <a class="btn ${p.l[1] === SYNEX ? "btn-primary" : "btn-ghost"}" href="${p.l[1]}"${p.l[2] && p.l[1] !== SYNEX ? ' target="_blank" rel="noopener"' : ""}>${esc(p.l[0])} ${ARR}</a></div>
 <div><div class="plat-ctx">${esc(p.ctx)}</div><div class="stats">${p.kpi.map(k => `<div class="stat"><span class="stat-num">${esc(k[0])}</span><span class="stat-label">${esc(k[1])}</span></div>`).join("")}</div></div>
-</div></section>`).join("") + '<div class="pb-xl"></div>';
+</div></section>`).join("") + '<div class="pb-xl"></div>' + `
+${bande("Une collecte de données à déployer dans les provinces ?", "Nous contacter", "/contact/")}`;
 }
 
 /* Équipe */
@@ -348,7 +431,8 @@ function pageContact() {
 <div><button class="btn btn-primary" id="c-send" type="button">Préparer le courriel ${ARR}</button></div>
 <p class="note">Le bouton ouvre votre messagerie avec le message prérempli. Aucune donnée n'est stockée sur ce site.</p>
 </div>
-</div></section>`;
+</div></section>` + `
+${bande("Enquêteur, superviseur ou consultant dans une province du Tchad ?", "Rejoindre le vivier", "/candidature/")}`;
 }
 function lieContact() {
   $("#c-send").addEventListener("click", () => {
@@ -382,7 +466,8 @@ function pageCandidature() {
 <div><button class="btn btn-primary" id="k-send" type="button">Préparer ma candidature ${ARR}</button></div>
 <p class="note">Le bouton ouvre votre messagerie avec la candidature préremplie ; joignez-y votre CV. Aucune donnée n'est stockée sur ce site.</p>
 </div>
-</div></section>`;
+</div></section>` + `
+${bande("Un mandat à confier plutôt qu'une candidature ?", "Nous contacter", "/contact/")}`;
 }
 function lieCandidature() {
   $("#k-send").addEventListener("click", () => {
@@ -444,7 +529,7 @@ function pageImpact() {
 <section class="sec pb-xl">${chiffresImpact(unes(), "im-figs--4")}</section>
 <section class="sec pb-xl"><h2 class="h2 h2--sec">Tous les récits</h2>${listeImpact(IMPACT)}</section>` : `
 <section class="sec pb-xl"><p class="page-lede">Les récits sont en cours de mise à jour.</p></section>`) + `
-${bande("Faire mesurer les résultats d'un programme au Tchad.", "Nous contacter", "/contact/")}`;
+${bande("Mesurer les résultats d'un programme au Tchad ?", "Nous contacter", "/contact/")}`;
 }
 function pageArticle(a) {
   const autres = IMPACT.filter(x => x !== a);
@@ -460,11 +545,11 @@ ${chiffresImpact(a.chiffres)}
 ${a.source ? `<p class="im-source">Source : ${esc(a.source)}</p>` : ""}
 </article>
 ${autres.length ? `<section class="sec pb-xl"><h2 class="h2 h2--sec">Autres récits</h2>${listeImpact(autres)}</section>` : ""}
-${bande("Faire mesurer les résultats d'un programme au Tchad.", "Nous contacter", "/contact/")}`;
+${bande("Mesurer les résultats d'un programme au Tchad ?", "Nous contacter", "/contact/")}`;
 }
 function ajouterPagesImpact() {
   Object.keys(PAGES).forEach(k => { if (k.indexOf("impact/") === 0) delete PAGES[k]; });
-  IMPACT.forEach(a => { PAGES["impact/" + a.slug] = { r: avecSuite("impact/" + a.slug, () => pageArticle(a)), nav: "impact", nom: a.titre, parent: "impact", t: a.titre + " · Synergie Sahel", d: resume(a.chapo) }; });
+  IMPACT.forEach(a => { PAGES["impact/" + a.slug] = { r: avecTransitions(avecSuite("impact/" + a.slug, () => pageArticle(a))), nav: "impact", nom: a.titre, parent: "impact", t: a.titre + " · Synergie Sahel", d: resume(a.chapo) }; });
 }
 function chargerImpact() {
   return fetch("/content/impact.json?v=" + Date.now(), { cache: "no-store" })
@@ -769,7 +854,8 @@ ${bande("Un mandat à confier au Tchad", "Nous contacter", "/contact/")}`;
 /* Page introuvable */
 function page404() {
   return tete("Page introuvable.", "Cette adresse ne correspond à aucune page du site. Les rubriques restent accessibles depuis le menu.", 16) + `
-<section class="sec pb-xxl"><div class="rows">${[["Accueil", "/"], ["Expertises", "/expertises/"], ["Projets", "/projets/"], ["Impact", "/impact/"], ["Plateformes", "/plateformes/"], ["Équipe", "/equipe/"], ["Contact", "/contact/"]].map(([n, h]) => `<a class="row row--compact" href="${h}"><div><div class="row-title">${n}</div></div><span class="row-arrow" aria-hidden="true">&#8594;</span></a>`).join("")}</div></section>`;
+<section class="sec pb-xxl"><div class="rows">${[["Accueil", "/"], ["Expertises", "/expertises/"], ["Projets", "/projets/"], ["Impact", "/impact/"], ["Plateformes", "/plateformes/"], ["Équipe", "/equipe/"], ["Contact", "/contact/"]].map(([n, h]) => `<a class="row row--compact" href="${h}"><div><div class="row-title">${n}</div></div><span class="row-arrow" aria-hidden="true">&#8594;</span></a>`).join("")}</div></section>` + `
+${bande("Une question sur nos missions ?", "Nous contacter", "/contact/")}`;
 }
 
 /* Pages : adresse, titre et description lus par les moteurs de recherche.
@@ -854,8 +940,8 @@ const MOTIONS_PAGES = {
 };
 const TETE = '<section class="sec pt-page pb-md">';
 const avecMotion = (m, r) => q => { const h = r(q); if (!m || h.indexOf(TETE) < 0) return h; return h.replace(TETE, `<section class="sec pt-page pb-md tete-motion tete-motion--${m[1]}">${MOTION(m[0], "tete-fond", 1)}`); };
-Object.keys(PAGES).forEach(k => { if (MOTIONS_PAGES[k]) PAGES[k].r = avecMotion(MOTIONS_PAGES[k], PAGES[k].r); });
-const P404 = { r: avecMotion(MOTIONS_PAGES["404"], page404), nav: null, nom: "Page introuvable", t: "Page introuvable · Synergie Sahel", d: "" };
+Object.keys(PAGES).forEach(k => { if (MOTIONS_PAGES[k]) PAGES[k].r = avecMotion(MOTIONS_PAGES[k], PAGES[k].r); PAGES[k].r = avecTransitions(PAGES[k].r); });
+const P404 = { r: avecTransitions(avecMotion(MOTIONS_PAGES["404"], page404)), nav: null, nom: "Page introuvable", t: "Page introuvable · Synergie Sahel", d: "" };
 
 /* Routeur : vraies adresses, navigation sans rechargement */
 const empreinte = s => { let h = 0x811c9dc5; for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 0x01000193); } return (h >>> 0).toString(36); };
@@ -884,6 +970,7 @@ function route() {
   const md = $('meta[name="description"]'); if (md && page.d) md.setAttribute("content", page.d);
   const lc = $('link[rel="canonical"]'); if (lc && k !== null) lc.setAttribute("href", SITE + "/" + (k ? k + "/" : ""));
   if (page.b) page.b(q);
+  lancerCarrousel();
   if (!premier) { window.scrollTo(0, 0); const t = $(".page-title-anchor"); if (t) t.focus({ preventScroll: true }); }
   premier = false;
   animer();

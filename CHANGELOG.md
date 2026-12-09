@@ -4,6 +4,10 @@ Une ligne par changement visible sur le site, la plus récente en haut.
 
 ## 9 décembre 2026
 
+- Accueil : carrousel de sept photos de terrain (Semaine d'informations sur les résultats du projet SWEDD, bénéficiaires du SWEDD Tchad, programme d'insertion professionnelle), une toutes les deux secondes, chacune liée à une rubrique ; il remplace le bloc photo unique.
+- Transitions automatiques entre toutes les sections de toutes les pages, choisies d'après les fonds qu'elles relient ; bandeau final ajouté sur Expertises, Projets, Plateformes, Contact, Candidature et la page introuvable pour que chaque page se termine sur la frise du pied de page.
+- « Faire mesurer les résultats… » devient « Mesurer les résultats d'un programme au Tchad ? ».
+- Apparition au défilement limitée au contenu des bandes colorées, pour que les fonds restent raccordés ; bouton « Nous contacter » de l'en-tête masqué sur petit écran.
 - Animations de fond tirées du catalogue « Designs animés » : aube sur le Sahel dans l'ouverture de l'accueil, réseau derrière les résultats, diagonales derrière le bandeau final, transitions « Lever » et « Dunes » entre les sections de l'accueil, frise oblique au-dessus du pied de page, désormais brun.
 - En-têtes animés sur les pages intérieures : Convergence (Expertises, Assistance technique), La piste (Projets), Réseau (Cartographie, Plateformes), Ligne de progression (Impact), Braises (Notre histoire), Orbites (Équipe), Constellation (Candidature), Nuit étoilée (Contact), Grille (Études et enquêtes, Suivi-évaluation), Les pousses (Entrepreneuriat et incubation), Mosaïque (Numérique et formation), Arcs (Genre et cohésion sociale), L'arbre qui pousse (page introuvable).
 - Références : ajout du Chad Conflict and Violence Tracker et de Zottle, présentés comme produits de Synergie Sahel avec un lien vers chaque plateforme.
