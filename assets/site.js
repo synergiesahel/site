@@ -256,10 +256,10 @@ function ligneProjet(p, lien, i) {
 ${lien ? '<span class="news-arrow" aria-hidden="true">&#8594;</span>' : "<span></span>"}</${tag}>`;
 }
 const PLATS = [
-  { ic: "target", k: "Chad Conflict and Violence Tracker · veille des conflits", t: "Le conflit, lisible avant la crise.", d: "Le Chad Conflict and Violence Tracker cartographie les incidents du Tchad méridional recensés par le Centre de recherches en anthropologie et sciences humaines (CRASH), géolocalisés au village et qualifiés par leurs acteurs. Synergie Sahel a conçu la plateforme, où les relais de terrain saisissent les nouveaux incidents, publiés après validation. Les violences basées sur le genre y sont suivies au même rang que les autres conflits, avec la cartographie des services de prise en charge.",
+  { ic: "target", k: "Chad Conflict and Violence Tracker · veille des conflits", t: "Veille des conflits et des violences au Tchad.", d: "Le Chad Conflict and Violence Tracker cartographie les incidents du Tchad méridional recensés par le Centre de recherches en anthropologie et sciences humaines (CRASH), géolocalisés au village et qualifiés par leurs acteurs. Synergie Sahel a conçu la plateforme, où les relais de terrain saisissent les nouveaux incidents, publiés après validation. Les violences basées sur le genre y sont suivies au même rang que les autres conflits, avec la cartographie des services de prise en charge.",
     pts: ["Logone Oriental, Mandoul et Moyen-Chari sous veille continue", "Neuf modules : tendances, thématiques, carte, foyers de conflit, saisonnalité, escalade, provinces, dyades d'acteurs, journal", "Saisie continue par les relais de terrain, publiée après validation", "Export CSV du journal des événements"],
     ctx: "Veille du Tchad méridional", kpi: [["378", "événements recensés depuis novembre 2021"], ["135", "localités géolocalisées au village"], ["3", "provinces sous veille continue"]], l: ["Ouvrir la plateforme", SYNEX, 1] },
-  { ic: "phone", k: "Zottle · collecte, validation et tableaux de bord", t: "Collecter hors ligne, suivre le terrain chaque semaine.", d: "Zottle réunit la collecte et le suivi : les formulaires fonctionnent sans réseau, les soumissions sont validées, et les tableaux de bord hebdomadaires arrivent aux décideurs. La plateforme est compatible ODK et interopérable avec DHIS2. Elle reprend les fonctions de l'ancienne Console.",
+  { ic: "phone", k: "Zottle · collecte, validation et tableaux de bord", t: "Collecte hors ligne et suivi hebdomadaire du terrain.", d: "Zottle réunit la collecte et le suivi : les formulaires fonctionnent sans réseau, les soumissions sont validées, et les tableaux de bord hebdomadaires arrivent aux décideurs. La plateforme est compatible ODK et interopérable avec DHIS2. Elle reprend les fonctions de l'ancienne Console.",
     pts: ["Compatible ODK et KoboCollect, interopérable DHIS2", "Contrôles de cohérence à la saisie et alertes sur les anomalies", "Check-in et check-out géolocalisés des agents de terrain", "Tableaux de bord et rapports livrés aux comités de pilotage"],
     ctx: "Étude des marchés de produits locaux, N'Djaména", kpi: [["6 à 8", "sites de marché"], ["3", "experts mobilisés"], ["65", "jours-experts"]], l: ["Ouvrir zottle.org", "https://zottle.org/", 1] },
   { ic: "book", k: "HUB JEUNE · apprentissage à grande échelle", t: "23 modules, 17 provinces, 40 000 apprenantes.", d: "Plateforme de renforcement thématique financée par SWEDD+ et la Banque mondiale. Ses contenus multimédias portent sur l'alphabétisation, les violences basées sur le genre, la formation professionnelle et la gestion des AVEC, relayés par 50 relais communautaires.",
@@ -285,7 +285,7 @@ ${carrousel()}
 <div class="tiles">${[
     ["Vérifier nos références", `${DATA.projets.length} mandats, avec leurs bailleurs, leurs provinces et leurs résultats.`, "/projets/"],
     ["Explorer la cartographie", `${CORDIS.length} projets d'appui à l'entrepreneuriat au Tchad, filtrables par domaine et par province.`, "/cartographie/"],
-    ["Lire les résultats mesurés", "Les chiffres relevés à la fin de nos missions, récit par récit.", "/impact/"],
+    ["Lire les résultats mesurés", "Résultats mesurés à la clôture de nos missions.", "/impact/"],
     ["Rejoindre le vivier", "Enquêteurs, superviseurs, coachs et consultants dans les 23 provinces.", "/candidature/"]
   ].map(([t, d, h]) => `<a class="tile" href="${h}"><span class="tile-t">${t}</span><span class="tile-d">${esc(d)}</span><span class="tile-l" aria-hidden="true">&#8594;</span></a>`).join("")}</div>
 </section>
@@ -329,7 +329,7 @@ ${blocImpactAccueil()}
 <h2 class="h2 h2--sec">Ils nous font confiance</h2>
 ${bandeLogos()}
 </section>
-${bande("Un programme à concevoir, une enquête à conduire, un dispositif à évaluer ?", "Nous contacter", "/contact/")}`;
+${bande("Confier une étude ou une évaluation à Synergie Sahel", "Nous contacter", "/contact/")}`;
 }
 /* Bloc de couleur final : une question et un seul lien, sobre. */
 function bande(t, l, h) {
@@ -343,7 +343,7 @@ function tete(t, l, mw) {
 
 /* Expertises */
 function pageExpertises() {
-  return tete("Concevoir, mesurer, accompagner.", "Nous réunissons trois savoir-faire : la conduite d'opérations de terrain à grande échelle, l'analyse économique et l'ingénierie des données.") + `
+  return tete("Nos domaines d'expertise.", "Nous réunissons trois savoir-faire : la conduite d'opérations de terrain à grande échelle, l'analyse économique et l'ingénierie des données.") + `
 <section class="blocs"><div class="blocs-grille">${DATA.expertises.map((e, i) => `<a class="bloc bloc--${i + 1}" href="/expertises/${e.s}/">${ICO[["chart","sprout","doc","target","screen","people"][i]]}<h2 class="bloc-t">${esc(e.k)}</h2><p class="bloc-d">${esc(e.d)}</p><p class="bloc-tags">${e.tags.map(esc).join(" · ")}</p><span class="bloc-l" aria-hidden="true">&#8594;</span></a>`).join("")}</div></section>
 <div class="pt-xl"></div>
 <section class="sec pb-xl">
@@ -355,7 +355,7 @@ function pageExpertises() {
 <div><p class="split-lede">Politique de prévention de l'exploitation, des abus et du harcèlement sexuels (EAS/HS), mécanisme de gestion des plaintes, consentement éclairé et protection des données des répondants. Nos enquêteurs sont formés et signent un code de conduite avant chaque déploiement.</p>
 <p class="note"><a class="link-arrow" href="/contact/">Demander nos politiques ${ARR}</a></p></div>
 </div></section>` + `
-${bande("Une enquête, une évaluation ou un dispositif d'accompagnement à confier ?", "Nous contacter", "/contact/")}`;
+${bande("Soumettre un besoin d'enquête ou d'accompagnement", "Nous contacter", "/contact/")}`;
 }
 
 /* Projets */
@@ -373,7 +373,7 @@ function pageProjets() {
 <div class="side"><div class="map-card">${choixProjet("psel", DATA.projets, p => p.t)}${carte("carte-proj")}<p class="map-note" id="pnote" aria-live="polite"></p></div>
 ${pubZottle()}</div>
 </div></section>` + `
-${bande("Un mandat comparable à confier au Tchad ?", "Nous contacter", "/contact/")}`;
+${bande("Confier un mandat comparable au Tchad", "Nous contacter", "/contact/")}`;
 }
 function lieProjets(q) {
   const par = new URLSearchParams(q || "");
@@ -406,14 +406,14 @@ function lieProjets(q) {
 
 /* Plateformes */
 function pagePlateformes() {
-  return tete("Des outils construits à N'Djaména, pour les provinces.", "Des plateformes conçues à N'Djaména. Zottle et HUB JEUNE ont été développées par notre équipe Données et IA et testées sur nos propres mandats avant d'être proposées à nos partenaires. Le Chad Conflict and Violence Tracker met en forme les données du CRASH sur les conflits et les services de prise en charge des VBG dans le Tchad méridional.", 18) +
+  return tete("Nos plateformes numériques.", "Des plateformes conçues à N'Djaména. Zottle et HUB JEUNE ont été développées par notre équipe Données et IA et testées sur nos propres mandats avant d'être proposées à nos partenaires. Le Chad Conflict and Violence Tracker met en forme les données du CRASH sur les conflits et les services de prise en charge des VBG dans le Tchad méridional.", 18) +
   PLATS.map(p => `<section class="sec"><div class="plat split">
 <div><div class="plat-head">${ICO[p.ic]}<div class="eyebrow">${esc(p.k)}</div></div><h2 class="split-title" style="max-width:20ch">${esc(p.t)}</h2><p class="split-lede">${esc(p.d)}</p>
 <ul class="pts">${p.pts.map(x => `<li>${esc(x)}</li>`).join("")}</ul>
 <a class="btn ${p.l[1] === SYNEX ? "btn-primary" : "btn-ghost"}" href="${p.l[1]}"${p.l[2] && p.l[1] !== SYNEX ? ' target="_blank" rel="noopener"' : ""}>${esc(p.l[0])} ${ARR}</a></div>
 <div><div class="plat-ctx">${esc(p.ctx)}</div><div class="stats">${p.kpi.map(k => `<div class="stat"><span class="stat-num">${esc(k[0])}</span><span class="stat-label">${esc(k[1])}</span></div>`).join("")}</div></div>
 </div></section>`).join("") + '<div class="pb-xl"></div>' + `
-${bande("Une collecte de données à déployer dans les provinces ?", "Nous contacter", "/contact/")}`;
+${bande("Déployer une collecte de données dans les provinces", "Nous contacter", "/contact/")}`;
 }
 
 /* Équipe */
@@ -424,12 +424,12 @@ function pageEquipe() {
   DATA.team.map(g => `<section class="sec pb-lg"><h2 class="h2 h2--sec">${esc(g.g)}</h2><div class="people">${g.p.map(m => `<article class="person">${m.img ? `<img class="person-ph" src="/assets/equipe/${esc(m.img)}" alt="Portrait de ${esc(m.n)}" width="120" height="120" loading="lazy" decoding="async">` : `<div class="person-ph person-ph--i" aria-hidden="true">${m.n === "Équipe provinciale" ? ICO.pin : esc(initiales(m.n))}</div>`}<div class="person-role">${esc(m.r)}</div><h3 class="person-name">${esc(m.n)}</h3>${m.bio ? `<p class="person-bio">${esc(typo(m.bio))}</p>` : ""}${m.li ? `<a class="person-li" href="${esc(m.li)}" target="_blank" rel="noopener" aria-label="Profil LinkedIn de ${esc(m.n)}">LinkedIn <span aria-hidden="true">&#8599;</span></a>` : ""}</article>`).join("")}</div></section>`).join("") +
   `<section class="sec pb-lg"><div class="head"><div><h2 class="h2">Consultants associés</h2><p class="head-sub">${nA} spécialistes, par domaine.</p></div></div>
 <div class="assoc">${DATA.assoc.map(g => `<div class="assoc-g"><h3 class="assoc-t">${esc(g[0])}</h3><ul>${g[1].map(c => `<li><b>${esc(c[0])}</b><span>${esc(typo(c[1]))}</span>${c[2] ? `<i>${esc(c[2])}</i>` : ""}</li>`).join("")}</ul></div>`).join("")}</div></section>` +
-  '<div class="pb-md"></div>' + bande("Enquêteur, coach ou analyste dans une province du Tchad ?", "Rejoindre le vivier", "/candidature/");
+  '<div class="pb-md"></div>' + bande("Proposer sa candidature comme enquêteur, coach ou analyste", "Rejoindre le vivier", "/candidature/");
 }
 
 /* Contact */
 function pageContact() {
-  return tete("Parlons de votre prochain mandat.", "Décrivez votre besoin en quelques lignes. Nous revenons vers vous sous 48 heures avec une première lecture et une proposition de cadrage.", 15) + `
+  return tete("Contacter Synergie Sahel.", "Décrivez votre besoin en quelques lignes. Nous revenons vers vous sous 48 heures avec une première lecture et une proposition de cadrage.", 15) + `
 <section class="sec pb-xxl"><div class="split">
 <div><div class="contacts">
 <div class="contact"><div><div class="contact-name">Courriel</div><div class="contact-desc"><a href="mailto:salamat@synergiesahel.org">salamat@synergiesahel.org</a></div></div></div>
@@ -446,7 +446,7 @@ function pageContact() {
 <p class="note">Le bouton ouvre votre messagerie avec le message prérempli. Aucune donnée n'est stockée sur ce site.</p>
 </div>
 </div></section>` + `
-${bande("Enquêteur, superviseur ou consultant dans une province du Tchad ?", "Rejoindre le vivier", "/candidature/")}`;
+${bande("Proposer sa candidature comme enquêteur, superviseur ou consultant", "Rejoindre le vivier", "/candidature/")}`;
 }
 function lieContact() {
   $("#c-send").addEventListener("click", () => {
@@ -481,7 +481,7 @@ function pageCandidature() {
 <p class="note">Le bouton ouvre votre messagerie avec la candidature préremplie ; joignez-y votre CV. Aucune donnée n'est stockée sur ce site.</p>
 </div>
 </div></section>` + `
-${bande("Un mandat à confier plutôt qu'une candidature ?", "Nous contacter", "/contact/")}`;
+${bande("Confier un mandat à Synergie Sahel", "Nous contacter", "/contact/")}`;
 }
 function lieCandidature() {
   $("#k-send").addEventListener("click", () => {
@@ -535,7 +535,7 @@ function listeImpact(list) {
 }
 const unes = () => IMPACT.filter(a => a.une.n).slice(0, 4).map(a => ({ n: a.une.n, l: a.une.l, href: "/impact/" + a.slug + "/" }));
 const blocImpactAccueil = () => IMPACT.length ? `<section class="sec pb-xl">
-<div class="head"><div><h2 class="h2">Ce que nos dernières missions ont mesuré</h2></div><a class="link-arrow" href="/impact/">Tous les récits ${ARR}</a></div>
+<div class="head"><div><h2 class="h2">Résultats de nos dernières missions</h2></div><a class="link-arrow" href="/impact/">Tous les récits ${ARR}</a></div>
 ${chiffresImpact(unes(), "im-figs--4")}
 </section>` : "";
 function pageImpact() {
@@ -543,7 +543,7 @@ function pageImpact() {
 <section class="sec pb-xl">${chiffresImpact(unes(), "im-figs--4")}</section>
 <section class="sec pb-xl"><h2 class="h2 h2--sec">Tous les récits</h2>${listeImpact(IMPACT)}</section>` : `
 <section class="sec pb-xl"><p class="page-lede">Les récits sont en cours de mise à jour.</p></section>`) + `
-${bande("Mesurer les résultats d'un programme au Tchad ?", "Nous contacter", "/contact/")}`;
+${bande("Faire mesurer les résultats d'un programme au Tchad", "Nous contacter", "/contact/")}`;
 }
 function pageArticle(a) {
   const autres = IMPACT.filter(x => x !== a);
@@ -559,7 +559,7 @@ ${chiffresImpact(a.chiffres)}
 ${a.source ? `<p class="im-source">Source : ${esc(a.source)}</p>` : ""}
 </article>
 ${autres.length ? `<section class="sec pb-xl"><h2 class="h2 h2--sec">Autres récits</h2>${listeImpact(autres)}</section>` : ""}
-${bande("Mesurer les résultats d'un programme au Tchad ?", "Nous contacter", "/contact/")}`;
+${bande("Faire mesurer les résultats d'un programme au Tchad", "Nous contacter", "/contact/")}`;
 }
 function ajouterPagesImpact() {
   Object.keys(PAGES).forEach(k => { if (k.indexOf("impact/") === 0) delete PAGES[k]; });
@@ -730,7 +730,7 @@ ${carteGen("carte-cordis", n => cLocal(n).length, `<span><span class="ld ld-1"><
 ${pubZottle()}
 </div>
 </div></section>
-<section class="sec band band--tint pb-xl"><div class="head"><div><h2 class="h2">Ce que montre le registre</h2></div></div>
+<section class="sec band band--tint pb-xl"><div class="head"><div><h2 class="h2">Principaux enseignements du registre</h2></div></div>
 <div class="cx-ana">
 <div><h3 class="h3">Par domaine</h3>${cBarres(dom, CORDIS.length)}<p class="note">${typo("Un projet peut relever de plusieurs domaines.")}</p></div>
 <div><h3 class="h3">Par bailleur</h3>${cBarres(ba.slice(0, 8), ba[0][1])}<p class="note">${typo(`Les huit premiers sur ${ba.length}. Un projet cofinancé compte pour chacun de ses bailleurs.`)}</p></div>
@@ -853,13 +853,13 @@ const HISTOIRE = [
 ];
 const miniCarte = h => `<svg class="hi-map" viewBox="-10 -10 ${MAP.w + 20} ${MAP.h + 20}" role="img" aria-label="${esc(h.nat ? "Carte du Tchad, mandat de portée nationale" : "Carte du Tchad, provinces concernées : " + h.prov.join(", "))}">${Object.entries(MAP.paths).map(([n, d]) => `<path class="${h.nat ? "nat" : (h.prov || []).includes(n) ? "in" : ""}" d="${d}"/>`).join("")}</svg>`;
 function pageHistoire() {
-  return tete("Sept lieux pour raconter Synergie Sahel.", "De 2019 à 2026, nos mandats vus depuis les endroits où ils se sont joués : une table de ministère, des jardins maraîchers, un bureau de province, des marchés.", 16) + `
+  return tete("Notre parcours, de 2019 à 2026.", "De 2019 à 2026, nos mandats vus depuis les endroits où ils se sont joués : une table de ministère, des jardins maraîchers, un bureau de province, des marchés.", 16) + `
 <section class="sec pb-xl"><ol class="hi">${HISTOIRE.map(h => `<li class="hi-step">
 <div class="hi-an"><span>${esc(h.an)}</span></div>
 <div class="hi-body"><h2 class="h2">${esc(h.lieu)}</h2><p>${esc(typo(h.tx))}</p>${h.u ? `<p><a class="link-arrow" href="${h.u[1]}" target="_blank" rel="noopener">${esc(h.u[0])} ${ARR}</a></p>` : ""}
 <p class="hi-ch"><b>${esc(typo(h.ch[0]))}</b><span>${esc(typo(h.ch[1]))}</span></p></div>
 <div class="hi-fig">${miniCarte(h)}</div></li>`).join("")}</ol></section>
-<section class="sec pb-xl"><div class="hi-fin"><h2 class="h2">Ce qui ne change pas d'un mandat à l'autre</h2>
+<section class="sec pb-xl"><div class="hi-fin"><h2 class="h2">Nos engagements</h2>
 <p>${typo(`La donnée est collectée sur place, contrôlée, puis remise à ceux qui décident. Les ${DATA.projets.length} références de la page Projets suivent cette règle, de la note de politique nationale au relevé de prix sur un étal.`)}</p>
 <p><a class="link-arrow" href="/projets/">Lire les ${DATA.projets.length} références ${ARR}</a> <a class="link-arrow" href="/impact/">Lire les récits d'impact ${ARR}</a></p></div></section>
 ${bande("Un mandat à confier au Tchad", "Nous contacter", "/contact/")}`;
@@ -895,7 +895,7 @@ const PAGES = {
     t: "Cartographie · Projets d'appui à l'entrepreneuriat et au secteur privé au Tchad",
     d: "Cartographie des projets d'appui à l'entrepreneuriat et au secteur privé au Tchad : bailleurs, montants publiés, provinces, contacts et sources, avec carte filtrable et téléchargeable." },
   "histoire": { r: pageHistoire, nav: "histoire", nom: "Notre histoire",
-    t: "Notre histoire · Sept lieux pour raconter Synergie Sahel",
+    t: "Notre histoire · Notre parcours, de 2019 à 2026",
     d: "De 2019 à 2026, les mandats de Synergie Sahel racontés par leurs lieux : N'Djaména, Tandjilé, Am-Timan, Salamat, Sila." },
   "equipe": { r: pageEquipe, nav: "equipe", nom: "Équipe",
     t: "Équipe · Économistes, data scientists et enquêteurs au Tchad",
@@ -922,7 +922,7 @@ const VERS = {
   cartographie: ["Cartographie", `${CORDIS.length} projets d'appui à l'entrepreneuriat, filtrables et téléchargeables.`],
   impact: ["Impact", "Les chiffres relevés à la fin de nos missions, avec leur méthode."],
   plateformes: ["Plateformes", "Zottle, HUB JEUNE et le Chad Conflict and Violence Tracker."],
-  histoire: ["Notre histoire", "Sept lieux, de 2019 à 2026, pour suivre nos mandats."],
+  histoire: ["Notre histoire", "Nos mandats de 2019 à 2026, lieu par lieu."],
   equipe: ["Équipe", "Direction, board consultatif, équipe et consultants associés."],
   candidature: ["Rejoindre le vivier", "Enquêteurs, superviseurs, coachs et consultants dans les 23 provinces."]
 };
@@ -936,7 +936,7 @@ const SUITES = {
 const blocSuite = k => {
   const l = SUITES[k] || SUITES[k.split("/")[0] + "/*"];
   if (!l) return "";
-  return `<section class="sec band band--tint suite pb-xl"><h2 class="h2 h2--sec">Poursuivre la visite</h2><div class="tiles tiles--3">${l.map(c => `<a class="tile" href="/${c}/"><span class="tile-t">${VERS[c][0]}</span><span class="tile-d">${esc(typo(VERS[c][1]))}</span><span class="tile-l" aria-hidden="true">&#8594;</span></a>`).join("")}</div></section>`;
+  return `<section class="sec band band--tint suite pb-xl"><h2 class="h2 h2--sec">Voir aussi</h2><div class="tiles tiles--3">${l.map(c => `<a class="tile" href="/${c}/"><span class="tile-t">${VERS[c][0]}</span><span class="tile-d">${esc(typo(VERS[c][1]))}</span><span class="tile-l" aria-hidden="true">&#8594;</span></a>`).join("")}</div></section>`;
 };
 const avecSuite = (k, r) => q => { const h = r(q), b = blocSuite(k); if (!b) return h; const n = h.lastIndexOf('<section class="cta-band">'); return n < 0 ? h + b : h.slice(0, n) + b + h.slice(n); };
 Object.keys(PAGES).forEach(k => { PAGES[k].r = avecSuite(k, PAGES[k].r); });

@@ -4,6 +4,7 @@ Une ligne par changement visible sur le site, la plus récente en haut.
 
 ## 10 décembre 2026
 
+- Ton institutionnel sur tout le site : titres de pages déclaratifs (« Nos domaines d'expertise », « Nos plateformes numériques », « Contacter Synergie Sahel », « Notre parcours, de 2019 à 2026 »), bandeaux d'appel à l'action sans question adressée au visiteur, intertitres « Nos engagements », « Résultats de nos dernières missions », « Principaux enseignements du registre » et « Voir aussi ».
 - Accueil : le titre « Que venez-vous chercher ? », jugé abrupt en français, devient « En savoir plus ? ».
 - Équipe : le titre « Des économistes, des data scientists et des gens de terrain » devient « Nous allons chercher l'information là où elle se trouve ».
 - Expertises : les blocs de couleur montent et prennent leur teinte au fil du défilement, colonne après colonne (effet désactivé si le visiteur a demandé moins d'animations).
