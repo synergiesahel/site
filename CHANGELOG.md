@@ -4,6 +4,7 @@ Une ligne par changement visible sur le site, la plus récente en haut.
 
 ## 10 décembre 2026
 
+- Équipe : nouvelles biographies de la direction (Kadidja Kadi Kriga, directrice générale ; Ibrahim Kabo Gari Togbao, directeur des programmes ; Nadia Traoré, directrice des programmes numériques). Le site parle désormais de Synergie Sahel comme d'une « organisation » et non plus d'un « cabinet » (titres, descriptions, image de partage, fiches de l'équipe).
 - Impact : carrousel de photos de terrain (chaque photo ouvre son récit), chiffres clés en quatre blocs de couleur et récits en blocs sur deux colonnes, sur le modèle du C-VIT. Photo retirée de la page Équipe.
 - Photos de terrain de Synergie Sahel ajoutées : carrousel de l'accueil (formation en aviculture), récit RENFORT Salamat, page Impact, expertises Entrepreneuriat et incubation, Numérique et formation, Genre et cohésion sociale, pages Histoire et Équipe.
 - Photos : quatre photos des ateliers de dissémination OTFIP de 2024 (Pala, Bol, Faya), deux sur la page Études et enquêtes et deux sur la page Assistance technique, au format portrait et avec des légendes construites comme celles des autres photos du site.

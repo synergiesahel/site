@@ -111,7 +111,7 @@ function blocSeo(k, page) {
     `<meta property="og:image" content="${SITE}/assets/partage.png">`,
     `<meta property="og:image:width" content="1200">`,
     `<meta property="og:image:height" content="630">`,
-    `<meta property="og:image:alt" content="Synergie Sahel, cabinet de conseil et bureau d'études au Tchad">`,
+    `<meta property="og:image:alt" content="Synergie Sahel, organisation de conseil et d'études au Tchad">`,
     `<meta name="twitter:card" content="summary_large_image">`,
     `<script type="application/ld+json">\n${donneesStructurees(k, page)}\n</script>`
   ].join("\n");

@@ -2104,23 +2104,23 @@ export default {
     "titre": "Direction",
     "profils": [
      {
-      "fonction": "CEO",
+      "fonction": "Directrice générale",
       "nom": "Kadidja Kadi Kriga",
-      "parcours": "Juriste, titulaire d'un master 2 en gestion globale des risques et des crises de l'Université Senghor. À Synergie Sahel depuis octobre 2024, elle a supervisé l'enquête « Genre et conflits » du SWEDD+ auprès de 2 701 femmes dans dix provinces et la cartographie des organisations du projet LAPIA.",
+      "parcours": "Juriste spécialisée en gestion des risques et des crises, Kadidja Kadi Kriga dirige Synergie Sahel depuis octobre 2024 et représente l'organisation auprès de ses partenaires. Titulaire d'un master en gestion globale des risques et des crises de l'Université Senghor d'Alexandrie, elle a été instructrice à l'École de maintien de la paix Alioune Blondin Beye de Bamako, après des débuts dans les télécommunications et l'immobilier. Elle coordonne les enquêtes de terrain de l'organisation et les projets que Synergie Sahel met en œuvre avec la Banque mondiale (SWEDD+, SWEDD II, PRSA), l'Union européenne (Cognita), l'AFD (AT EDIFIS) et le FIDA (RENFORT).",
       "linkedin": "https://www.linkedin.com/in/kadidja-kadi-kriga-46375b16b/",
       "photo": "kadidja-kadi-kriga.jpg"
      },
      {
       "fonction": "Directeur des programmes",
       "nom": "Ibrahim Kabo Gari Togbao",
-      "parcours": "Économiste-statisticien, diplômé de l'Université Cheikh Anta Diop de Dakar en économétrie et en banque et finance. Il a coordonné la Politique nationale de l'entrepreneuriat des jeunes et dirige en 2026 l'étude des marchés de produits locaux à N'Djaména pour la Coopération suisse.",
+      "parcours": "Économiste-statisticien formé à l'Université Cheikh Anta Diop de Dakar en économétrie et en banque et finance, Ibrahim Kabo Gari Togbao dirige les programmes de Synergie Sahel. Ancien fonctionnaire, il a coordonné pour le gouvernement tchadien le développement des zones économiques, élaboré la Politique nationale de l'entrepreneuriat des jeunes et mis à jour la Stratégie nationale de l'entrepreneuriat. À la Delivery Unit du ministère de la Santé publique du Tchad, il a appuyé des programmes d'amélioration des systèmes de santé en Afrique. Son expérience couvre aussi la gestion de projets numériques et le développement du secteur privé au Sahel et en Afrique centrale.",
       "linkedin": "https://www.linkedin.com/in/ibrahim-kabo-b36235108/",
       "photo": "ibrahim-kabo-gari.jpg"
      },
      {
-      "fonction": "Responsable des programmes numériques",
+      "fonction": "Directrice des programmes numériques",
       "nom": "Nadia Traoré",
-      "parcours": "Elle a la charge des programmes numériques de Synergie Sahel et contribue à la rédaction des offres techniques et financières du cabinet."
+      "parcours": "Nadia Traoré dirige les programmes numériques de Synergie Sahel, dont la série animée Karima (plus de 1,1 million de vues) et la plateforme d'apprentissage Hub Jeune (plus de 40 000 utilisateurs). Avant de rejoindre l'organisation, elle était responsable de la communication de projets agricoles en Afrique de l'Est et de l'Ouest. Pour le SWEDD+ Tchad, elle a coordonné les activités digitales et contribue à la présence en ligne du projet. Sur les quatre saisons de Karima et sur Hub Jeune, elle a suivi la production, validé les livrables, piloté le déploiement et mesuré la performance. Elle a aussi coordonné le développement des plateformes de l'organisation, Zottle et le Chad Conflict and Violence Tracker (C-VIT), et participe à la rédaction des offres techniques et financières de Synergie Sahel."
      }
     ]
    },
@@ -2181,7 +2181,7 @@ export default {
      {
       "fonction": "Consultant en données",
       "nom": "Mitterand Mbayamnoudji",
-      "parcours": "Consultant du cabinet, formé à l'Université Toulouse 1 Capitole.",
+      "parcours": "Consultant de l'organisation, formé à l'Université Toulouse 1 Capitole.",
       "linkedin": "https://www.linkedin.com/in/mitterand-mbayamnoudji-5748111b4/",
       "photo": "mitterand-mbayamnoudji.jpg"
      },

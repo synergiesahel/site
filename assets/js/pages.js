@@ -30,8 +30,8 @@ import { page404 } from "./pages/introuvable.js";
 
 export const PAGES = {
   "": { r: pageHome, b: lieAccueil, nav: "", nom: "Accueil",
-    t: "Synergie Sahel · Cabinet de conseil et bureau d'études au Tchad",
-    d: "Cabinet de conseil à N'Djaména : enquêtes de terrain, suivi-évaluation, incubation d'entreprises et plateformes de données dans les 23 provinces du Tchad." },
+    t: "Synergie Sahel · Organisation de conseil et d'études au Tchad",
+    d: "Organisation de conseil à N'Djaména : enquêtes de terrain, suivi-évaluation, incubation d'entreprises et plateformes de données dans les 23 provinces du Tchad." },
   "expertises": { r: pageExpertises, nav: "expertises", nom: "Expertises",
     t: "Expertises · Études, suivi-évaluation et incubation au Tchad",
     d: "Six métiers exercés dans les 23 provinces du Tchad : études et enquêtes, incubation, assistance technique, suivi-évaluation, e-learning, genre et VBG." },
@@ -57,7 +57,7 @@ export const PAGES = {
     t: "Rejoindre le vivier · Enquêteurs, coachs et consultants au Tchad",
     d: "Formulaire de candidature au vivier de Synergie Sahel : enquêteurs, superviseurs, coachs, analystes et consultants dans les 23 provinces du Tchad." },
   "contact": { r: pageContact, b: lieContact, nav: "contact", nom: "Contact",
-    t: "Contact · Synergie Sahel, cabinet de conseil à N'Djaména",
+    t: "Contact · Synergie Sahel, organisation de conseil à N'Djaména",
     d: "Écrivez à Synergie Sahel pour une étude, une enquête, un suivi-évaluation ou un programme d'incubation au Tchad. Réponse sous 48 heures, siège à N'Djaména." }
 };
 
