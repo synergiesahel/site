@@ -1,9 +1,12 @@
-# Régénère les pages statiques, le plan du site et robots.txt à chaque modification du contenu.
+# Génère les pages statiques, vérifie le contenu et les liens, puis enregistre les pages produites.
+# Sur une demande de fusion (pull request), seules la génération et la vérification sont lancées :
+# une erreur de contenu ou un lien cassé apparaît dans la demande avant la fusion.
 name: Pages du site
 on:
   push:
     branches: [main]
-    paths: ["index.html", "assets/**", "outils/**", "content/**"]
+    paths: ["index.html", "assets/**", "outils/**", "content/**", "package.json"]
+  pull_request:
   workflow_dispatch:
 permissions:
   contents: write
@@ -15,8 +18,12 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - run: node outils/generer.mjs
+      - name: Générer les pages
+        run: npm run generer
+      - name: Vérifier le contenu et les liens
+        run: npm run verifier
       - name: Enregistrer les pages régénérées
+        if: github.event_name != 'pull_request'
         run: |
           if [ -n "$(git status --porcelain)" ]; then
             git config user.name "github-actions[bot]"

@@ -1,3 +1,8 @@
+/* Feuille de style unique du site.
+   Ordre : variables et réglages de base (:root), en-tête, ouverture, carte, blocs communs, puis une section
+   par rubrique (Impact, cartographie, équipe, candidature, photos, histoire) et les ajustements de mise en page.
+   Couleurs, rayons et police : variables de :root, à réutiliser plutôt que d'écrire une valeur en dur.
+   Après modification, npm run generer met à jour la version (?v=) du fichier dans toutes les pages. */
 :root{--bg:#FFFFFF;--surface:#FFFFFF;--tint:#F8F4F1;--border:#ECE6E1;--border-strong:#D9CFC8;--text:#1E1916;--text-muted:#6A615B;--accent:#7A3B17;--accent-hover:#5E2C10;--accent-soft:rgba(122,59,23,.07);--alert:#B42318;--success:#2E7D4F;--r-sm:4px;--r-md:6px;--r-lg:8px;--r-pill:999px;--font:"Fira Sans",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;--ease:cubic-bezier(.22,.61,.36,1);--page-max:1120px;--gutter:28px}
 *,*::before,*::after{box-sizing:border-box}
 html,body{margin:0;padding:0;background:var(--bg);scroll-behavior:smooth}

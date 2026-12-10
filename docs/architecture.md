@@ -1,0 +1,84 @@
+# Architecture du site
+
+## Principe
+
+Le site est un ensemble de pages statiques servies par GitHub Pages. Il n'y a ni serveur d'application, ni base de données, ni framework.
+
+1. Le contenu est rangé dans `content/*.json`.
+2. `outils/generer.mjs` recopie ce contenu dans `assets/js/contenu.js`, exécute les modules de `assets/js/` dans Node et écrit une page HTML complète par adresse (`/projets/index.html`, `/impact/femmes-et-paix/index.html`, etc.), avec le titre, la description, l'adresse canonique et les données structurées pour les moteurs de recherche.
+3. Dans le navigateur, `assets/js/main.js` reprend la main : la page affichée est déjà complète, le script ajoute la navigation sans rechargement, les filtres, les cartes interactives et les exports.
+
+Une page reste lisible sans JavaScript, et Google lit le contenu sans exécuter de script.
+
+```
+content/*.json ──► outils/generer.mjs ──► assets/js/contenu.js
+                          │
+                          ├─ importe assets/js/pages.js (même code que le navigateur)
+                          └─► <adresse>/index.html, 404.html, sitemap.xml, robots.txt
+
+Navigateur : <adresse>/index.html ──► assets/js/main.js ──► chargerImpact() ──► routeur.demarrer()
+```
+
+## Modules de `assets/js/`
+
+| Module | Rôle |
+| --- | --- |
+| `main.js` | Point d'entrée dans le navigateur. Relit les récits Impact en ligne, puis démarre le routeur. |
+| `routeur.js` | Associe l'adresse à une entrée de `PAGES`, affiche la page, met à jour le titre, la description, l'adresse canonique et le menu, intercepte les clics sur les liens internes, convertit les anciennes adresses en `#/`. |
+| `pages.js` | Table des pages : pour chaque adresse, fonction de rendu, comportements, titre et description. Ajoute une page par expertise et par récit Impact, et les photos d'action. |
+| `pages/*.js` | Une rubrique par fichier. `pageX()` renvoie le HTML de la page ; `lieX()` branche ses comportements une fois la page affichée. |
+| `composants.js` | Blocs HTML partagés : en-tête de page (`tete`), bandeau d'appel (`bande`), ligne de référence (`ligneProjet`), encart Zottle, photos d'action. |
+| `carte.js` | Cartes SVG du Tchad : carte des mandats, carte générique de la cartographie, mise en évidence d'un projet, mini-cartes de la page Histoire. |
+| `carte-tchad.js` | Contours des 23 provinces et position des étiquettes. Données géographiques, à ne modifier que pour corriger un tracé. |
+| `donnees.js` | Accès au contenu (`DATA`, `PLATS`, `CORDIS`, `HISTOIRE`, `PHOTOS`, `RECITS`), sous la forme qu'attendent les pages. |
+| `contenu.js` | Généré par `outils/generer.mjs` à partir de `content/`. Ne pas le modifier. |
+| `outils.js` | Échappement HTML (`esc`), typographie française (`typo`), raccourci de description (`resume`), empreinte, navigation (`aller`), constantes (`SITE`, `SYNEX`, `ARR`). |
+| `icones.js` | Pictogrammes au trait, une entrée par pictogramme. |
+
+Les modules s'importent entre eux par des chemins relatifs (`import { esc } from "./outils.js"`). Aucun module ne touche au navigateur au moment de son chargement : c'est ce qui permet à `outils/generer.mjs` de les exécuter dans Node. Les accès à `document`, `window`, `location` ou `history` se trouvent seulement dans les fonctions `lie*()`, dans `carte.js` (survol et clic), dans `animations.js` et dans `routeur.js`.
+
+## Premier affichage et navigation
+
+Le générateur écrit sur `<main id="app">` deux attributs : `data-route`, l'adresse de la page, et `data-h`, l'empreinte du HTML produit. Au chargement, le routeur calcule à nouveau le HTML de la page ; si l'empreinte est la même, il garde le HTML déjà affiché et se contente de brancher les comportements. Sinon (contenu modifié depuis la dernière génération, par exemple un récit publié depuis `/admin/`), il remplace le contenu.
+
+Un clic sur un lien interne change l'adresse avec `history.pushState` et affiche la nouvelle page sans recharger. Pour changer de page depuis le code, utiliser `aller(url)` (`outils.js`).
+
+## Versions des fichiers et cache
+
+GitHub Pages autorise les navigateurs à garder un fichier dix minutes en cache. Pour qu'un visiteur ne mélange jamais une ancienne et une nouvelle version des modules, le générateur écrit dans chaque page une table d'import (`<script type="importmap">`) qui donne à chaque module une adresse suivie de `?v=<empreinte du fichier>`. La feuille de style reçoit le même traitement. Ces versions sont mises à jour par `npm run generer` : il n'y a rien à faire à la main.
+
+Les navigateurs qui ne connaissent pas les modules JavaScript affichent les pages telles qu'elles ont été générées, sans filtres ni navigation sans rechargement.
+
+## Ajouter une page
+
+1. Créer `assets/js/pages/<nom>.js` avec une fonction `page<Nom>()` qui renvoie le HTML (commencer par `tete(titre, chapô)` de `composants.js`), et si besoin une fonction `lie<Nom>()` pour les comportements.
+2. Dans `assets/js/pages.js`, importer ces fonctions et ajouter l'entrée : `"<adresse>": { r: page<Nom>, b: lie<Nom>, nav: "<nom>", nom: "<Nom>", t: "<titre>", d: "<description>" }`.
+3. Si la page doit figurer dans le menu, ajouter `<a class="nav-link" href="/<adresse>/" data-nav="<nom>">…</a>` dans `index.html`.
+4. Lancer `npm run generer`, `npm run verifier` et `npm run serveur`.
+
+Pour une ancienne adresse à conserver, ajouter la correspondance dans `REDIRECTIONS` en tête de `outils/generer.mjs`.
+
+## Ajouter un champ de contenu
+
+1. Ajouter le champ dans le fichier de `content/` concerné et le décrire dans `docs/contenu.md`.
+2. L'utiliser dans la page (`assets/js/pages/…`), toujours à travers `esc()`, et `typo()` pour un texte en français.
+3. S'il est obligatoire ou limité à certaines valeurs, ajouter le contrôle dans `outils/verifier.mjs`.
+
+## Conventions
+
+- Noms en français dans le code, comme dans le contenu.
+- Toute valeur insérée dans du HTML passe par `esc()`. Les textes en français passent par `typo()`, qui place les espaces insécables : le contenu garde des espaces ordinaires.
+- Les couleurs et les rayons viennent des variables de `:root` dans `assets/site.css`.
+- Les pages générées (`index.html` de chaque dossier, `404.html`, `sitemap.xml`, `robots.txt`) et `assets/js/contenu.js` ne se modifient jamais à la main.
+- Accessibilité : un seul `h1` par page (classe `page-title-anchor`, qui reçoit le focus après une navigation), un texte alternatif pour chaque image, `aria-hidden="true"` sur les pictogrammes décoratifs, `aria-live` sur les compteurs qui changent avec les filtres.
+- Pas de dépendance : les scripts de `outils/` n'utilisent que Node.
+
+## Vérification
+
+`npm run verifier` contrôle les fichiers de `content/` (champs obligatoires, statuts et domaines autorisés, provinces orthographiées comme dans `carte-tchad.js`, images présentes) et les pages générées (titre, description, adresse canonique, titres uniques, liens internes). Le workflow `.github/workflows/generer-pages.yml` lance la génération et la vérification sur chaque demande de fusion et sur `main`.
+
+## Points connus
+
+- Les champs du contenu hérités de la première version ont des noms courts (`t`, `th`, `cl`, `zo`…). Leur signification est donnée dans `docs/contenu.md` ; les renommer demande de modifier en même temps le contenu et les pages qui les lisent.
+- Les textes fixes des rubriques (titres, paragraphes d'introduction, formulaires) sont écrits dans `assets/js/pages/*.js`, pas dans `content/`.
+- Sur l'accueil, la ligne de Synex et les chiffres de couverture sont écrits dans `assets/js/pages/accueil.js`.

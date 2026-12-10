@@ -1,0 +1,254 @@
+[
+  {
+    "t": "Étude des marchés de produits locaux à N'Djaména",
+    "th": "Études et enquêtes",
+    "an": "2026",
+    "cl": "Coopération suisse (DDC)",
+    "zo": "N'Djaména et alentours",
+    "prov": [
+      "N'Djaména"
+    ],
+    "d": "Étude diagnostique et prospective des marchés de produits maraîchers frais et agroalimentaires transformés localement : six à huit sites, prix ramenés au kilogramme par pesée, pertes mesurées sur les étals, trois scénarios comparés à trois à cinq ans.",
+    "re": "Mission en cours : trois experts pour 65 jours-experts, deux consultants d'appui, collecte sur Zottle"
+  },
+  {
+    "t": "Chad Conflict and Violence Tracker (C-VIT) : veille des conflits et des VBG",
+    "th": "Numérique",
+    "an": "2026",
+    "cl": "Produit de Synergie Sahel · données du CRASH",
+    "zo": "Logone Oriental, Mandoul, Moyen-Chari, puis 23 provinces à partir de 2027",
+    "prov": [
+      "Logone Oriental",
+      "Mandoul",
+      "Moyen-Chari"
+    ],
+    "d": "Plateforme conçue et développée par Synergie Sahel. Les incidents recensés par le CRASH sont géolocalisés au village et qualifiés par leurs acteurs ; les relais de terrain saisissent les nouveaux cas, publiés après validation. Les violences basées sur le genre sont suivies au même rang que les autres conflits, avec la cartographie des services de prise en charge.",
+    "re": "378 événements recensés depuis novembre 2021, 135 localités géolocalisées, 3 provinces sous veille continue",
+    "u": [
+      "Ouvrir la plateforme",
+      "https://www.cvit.synergiesahel.org/"
+    ]
+  },
+  {
+    "t": "Zottle : collecte, validation et tableaux de bord",
+    "th": "Numérique",
+    "an": "2026",
+    "cl": "Produit de Synergie Sahel",
+    "zo": "N'Djaména, étude des marchés de produits locaux",
+    "prov": [
+      "N'Djaména"
+    ],
+    "d": "Plateforme conçue et développée par Synergie Sahel : formulaires utilisables sans réseau, contrôles de cohérence à la saisie, check-in géolocalisé des agents, tableaux de bord hebdomadaires pour les décideurs. Compatible ODK et KoboCollect, interopérable avec DHIS2. Elle reprend les fonctions de l'ancienne Console.",
+    "re": "Outil de collecte de l'étude des marchés de N'Djaména pour la Coopération suisse",
+    "u": [
+      "Ouvrir zottle.org",
+      "https://zottle.org/"
+    ]
+  },
+  {
+    "t": "RENFORT : entrepreneuriat agropastoral des jeunes et des femmes",
+    "th": "Entrepreneuriat",
+    "an": "2025-2026",
+    "cl": "FIDA · GEF · UE",
+    "zo": "Salamat, Chari-Baguirmi, N'Djaména et 6 autres provinces",
+    "prov": [
+      "Salamat",
+      "Chari-Baguirmi",
+      "N'Djaména"
+    ],
+    "d": "Incubation et accélération de 480 agri-preneurs au Salamat, formation de 780 bénéficiaires autour de N'Djaména. Coaching in situ, formalisation et accès au financement.",
+    "re": "240 entreprises formalisées, 480 agri-preneurs éligibles au financement",
+    "feat": true
+  },
+  {
+    "t": "HUB JEUNE : plateforme de renforcement thématique",
+    "th": "Numérique",
+    "an": "2025-2028",
+    "cl": "SWEDD+ · Banque mondiale",
+    "zo": "17 provinces d'intervention du SWEDD+",
+    "prov": "SWEDD+",
+    "d": "Conception de la plateforme, puis production de 23 modules pédagogiques multimédias : alphabétisation, VBG, formation professionnelle, gestion des AVEC. Réseau de 50 relais communautaires.",
+    "re": "40 000 apprenantes actives, 23 modules, 17 provinces",
+    "feat": true
+  },
+  {
+    "t": "Tadrib & Khidmè : accompagnement RSE de 20 entreprises",
+    "th": "Entrepreneuriat",
+    "an": "2026-2028",
+    "cl": "AICS · ACRA · Tanalah",
+    "zo": "N'Djaména, Moundou, Sarh",
+    "prov": [
+      "N'Djaména",
+      "Logone Occidental",
+      "Moyen-Chari"
+    ],
+    "d": "Étude de référence et accompagnement de 20 entreprises sur 24 mois vers des pratiques de responsabilité sociale. Mandataire, avec BECK SARL en co-traitance.",
+    "re": "Rapport de démarrage et outils de collecte livrés",
+    "feat": true
+  },
+  {
+    "t": "Participation des femmes aux mécanismes de prévention des conflits",
+    "th": "Genre et cohésion sociale",
+    "an": "2025-2026",
+    "cl": "SWEDD+ · Banque mondiale",
+    "zo": "17 provinces d'intervention du SWEDD+",
+    "prov": "SWEDD+",
+    "d": "Étude nationale sur les mécanismes locaux de prévention des conflits et la place des femmes. Échantillonnage stratifié, 2 405 répondantes consentantes.",
+    "re": "Rapport de 60 pages et cartographie des acteurs"
+  },
+  {
+    "t": "Série animée Karima",
+    "th": "Numérique",
+    "an": "2024-2026",
+    "cl": "SWEDD II et SWEDD+ · Banque mondiale",
+    "zo": "17 provinces d'intervention du SWEDD+",
+    "prov": "SWEDD+",
+    "d": "Quatre saisons d'une série animée de sensibilisation au bien-être féminin, diffusée à la télévision et en ligne. Elle est suivie au-delà des frontières du Tchad, dans le Sahel.",
+    "re": "Plus de 1,1 million de vues certifiées",
+    "u": [
+      "Lire l'article du bureau régional du SWEDD",
+      "https://www.sweddafrica.org/en/karima-new-animated-series-sparks-dialogue-girls-rights-chad"
+    ],
+    "feat": true
+  },
+  {
+    "t": "Opérationnalisation de la SNEF et du CNEF",
+    "th": "Assistance technique",
+    "an": "2025",
+    "cl": "Expertise France · AFD (AT EDIFIS)",
+    "zo": "Atelier national, 23 provinces",
+    "nat": true,
+    "d": "Assistance technique à la stratégie nationale d'entrepreneuriat féminin, atelier national et note conceptuelle du programme PNEF.",
+    "re": "Note conceptuelle validée, feuille de route 2026-2030",
+    "feat": true
+  },
+  {
+    "t": "Cartographie de 99 OCB et OSC, projet LAPIA",
+    "th": "Études et enquêtes",
+    "an": "2025-2026",
+    "cl": "Coginta · Union européenne",
+    "zo": "Logone Oriental, Mandoul, Moyen-Chari",
+    "prov": [
+      "Logone Oriental",
+      "Mandoul",
+      "Moyen-Chari"
+    ],
+    "d": "Cartographie SIG et diagnostic organisationnel des organisations communautaires engagées dans la cohésion sociale.",
+    "re": "99 organisations cartographiées, indice de maturité organisationnelle"
+  },
+  {
+    "t": "Étude de base GraduJeunes",
+    "th": "Études et enquêtes",
+    "an": "2025",
+    "cl": "BOMA",
+    "zo": "Zones d'accueil et de réfugiés",
+    "prov": [],
+    "d": "Étude de base complémentaire sur les dynamiques économiques, le genre et l'accès aux services.",
+    "re": "24 groupes de discussion, 10 entretiens clés, rapport livré"
+  },
+  {
+    "t": "Renforcement de 216 associations villageoises",
+    "th": "Entrepreneuriat",
+    "an": "2024-2025",
+    "cl": "OLAM · Solidaridad",
+    "zo": "Tchad, Côte d'Ivoire, Togo",
+    "nat": true,
+    "d": "Renforcement des capacités administratives, organisationnelles et financières de 216 associations villageoises.",
+    "re": "216 associations renforcées"
+  },
+  {
+    "t": "Politique nationale d'entrepreneuriat des jeunes",
+    "th": "Assistance technique",
+    "an": "2024",
+    "cl": "SWEDD II · Banque mondiale",
+    "zo": "Nationale",
+    "nat": true,
+    "d": "Coordination de l'équipe d'experts et rédaction du document de politique nationale visant 500 000 entreprises.",
+    "re": "Politique validée, plan d'action et note de plaidoyer"
+  },
+  {
+    "t": "Prodoc transparence climatique, Accord de Paris",
+    "th": "Assistance technique",
+    "an": "2024",
+    "cl": "PNUD",
+    "zo": "Nationale",
+    "nat": true,
+    "d": "Document de projet de renforcement des capacités de transparence climatique, avec analyse genre.",
+    "re": "Prodoc validé, théorie du changement, budget"
+  },
+  {
+    "t": "Transparence du secteur extractif",
+    "th": "Études et enquêtes",
+    "an": "2023-2024",
+    "cl": "CRH-OTFIP",
+    "zo": "7 provinces",
+    "prov": [],
+    "d": "Collecte et analyse de données sur le secteur extractif, formation des OSC et des médias.",
+    "re": "Deux analyses sectorielles publiées"
+  },
+  {
+    "t": "Formation et réinsertion de 20 groupements vulnérables",
+    "th": "Genre et cohésion sociale",
+    "an": "2024-2025",
+    "cl": "Ambassade de France",
+    "zo": "Moyen-Chari",
+    "prov": [
+      "Moyen-Chari"
+    ],
+    "d": "Formation technique, accompagnement psychosocial et création d'activités génératrices de revenus.",
+    "re": "20 groupements accompagnés"
+  },
+  {
+    "t": "Accompagnement de 450 producteurs, maraîchage et aviculture",
+    "th": "Entrepreneuriat",
+    "an": "2021-2025",
+    "cl": "Job Booster (Woord en Daad)",
+    "zo": "Tandjilé, Logone Occidental",
+    "prov": [
+      "Tandjilé",
+      "Logone Occidental"
+    ],
+    "d": "Coaching de proximité et appui technique aux producteurs.",
+    "re": "Chiffre d'affaires en hausse de 15 %"
+  },
+  {
+    "t": "Formation et insertion de 225 jeunes",
+    "th": "Entrepreneuriat",
+    "an": "2021-2025",
+    "cl": "Job Booster (Woord en Daad)",
+    "zo": "Nationale",
+    "nat": true,
+    "d": "150 jeunes entrepreneurs formés et coachés, 75 jeunes accompagnés vers l'insertion professionnelle.",
+    "re": "225 jeunes accompagnés"
+  },
+  {
+    "t": "Étude économétrique : sensibilité du secteur financier au genre",
+    "th": "Études et enquêtes",
+    "an": "2022",
+    "cl": "PNUD",
+    "zo": "Nationale",
+    "nat": true,
+    "d": "Analyse économétrique de l'accès des femmes aux services financiers et recommandations de politique.",
+    "re": "Rapport et plan d'action pour l'équité financière"
+  },
+  {
+    "t": "Prodoc Initiative 50 000 emplois",
+    "th": "Assistance technique",
+    "an": "2020-2021",
+    "cl": "Ministères du Plan et de la Jeunesse",
+    "zo": "Nationale",
+    "nat": true,
+    "d": "Cadre stratégique et opérationnel pour la création de 50 000 emplois décents pour les jeunes.",
+    "re": "Prodoc validé, cadre logique et budget"
+  },
+  {
+    "t": "Assistance technique au dialogue public-privé",
+    "th": "Assistance technique",
+    "an": "2019-2020",
+    "cl": "Union européenne",
+    "zo": "Nationale",
+    "nat": true,
+    "d": "Appui au développement du secteur privé et à l'institutionnalisation du dialogue public-privé.",
+    "re": "Dialogue public-privé renforcé"
+  }
+]

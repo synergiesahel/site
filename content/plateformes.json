@@ -1,0 +1,98 @@
+[
+  {
+    "ic": "target",
+    "k": "Chad Conflict and Violence Tracker · veille des conflits",
+    "t": "Veille des conflits et des violences au Tchad.",
+    "d": "Le Chad Conflict and Violence Tracker cartographie les incidents du Tchad méridional recensés par le Centre de recherches en anthropologie et sciences humaines (CRASH), géolocalisés au village et qualifiés par leurs acteurs. Synergie Sahel a conçu la plateforme, où les relais de terrain saisissent les nouveaux incidents, publiés après validation. Les violences basées sur le genre y sont suivies au même rang que les autres conflits, avec la cartographie des services de prise en charge.",
+    "pts": [
+      "Logone Oriental, Mandoul et Moyen-Chari sous veille continue",
+      "Neuf modules : tendances, thématiques, carte, foyers de conflit, saisonnalité, escalade, provinces, dyades d'acteurs, journal",
+      "Saisie continue par les relais de terrain, publiée après validation",
+      "Export CSV du journal des événements"
+    ],
+    "ctx": "Veille du Tchad méridional",
+    "kpi": [
+      [
+        "378",
+        "événements recensés depuis novembre 2021"
+      ],
+      [
+        "135",
+        "localités géolocalisées au village"
+      ],
+      [
+        "3",
+        "provinces sous veille continue"
+      ]
+    ],
+    "l": [
+      "Ouvrir la plateforme",
+      "https://www.cvit.synergiesahel.org/",
+      1
+    ]
+  },
+  {
+    "ic": "phone",
+    "k": "Zottle · collecte, validation et tableaux de bord",
+    "t": "Collecte hors ligne et suivi hebdomadaire du terrain.",
+    "d": "Zottle réunit la collecte et le suivi : les formulaires fonctionnent sans réseau, les soumissions sont validées, et les tableaux de bord hebdomadaires arrivent aux décideurs. La plateforme est compatible ODK et interopérable avec DHIS2. Elle reprend les fonctions de l'ancienne Console.",
+    "pts": [
+      "Compatible ODK et KoboCollect, interopérable DHIS2",
+      "Contrôles de cohérence à la saisie et alertes sur les anomalies",
+      "Check-in et check-out géolocalisés des agents de terrain",
+      "Tableaux de bord et rapports livrés aux comités de pilotage"
+    ],
+    "ctx": "Étude des marchés de produits locaux, N'Djaména",
+    "kpi": [
+      [
+        "6 à 8",
+        "sites de marché"
+      ],
+      [
+        "3",
+        "experts mobilisés"
+      ],
+      [
+        "65",
+        "jours-experts"
+      ]
+    ],
+    "l": [
+      "Ouvrir zottle.org",
+      "https://zottle.org/",
+      1
+    ]
+  },
+  {
+    "ic": "book",
+    "k": "HUB JEUNE · apprentissage à grande échelle",
+    "t": "23 modules, 17 provinces, 40 000 apprenantes.",
+    "d": "Plateforme de renforcement thématique financée par SWEDD+ et la Banque mondiale. Ses contenus multimédias portent sur l'alphabétisation, les violences basées sur le genre, la formation professionnelle et la gestion des AVEC, relayés par 50 relais communautaires.",
+    "pts": [
+      "Pédagogie active et apprentissage par les pairs",
+      "Contenus accessibles à faible débit et en langues locales",
+      "Suivi de la progression des apprenantes par province",
+      "Série animée Karima en complément, 1,1 million de vues"
+    ],
+    "ctx": "Plateforme SWEDD+",
+    "kpi": [
+      [
+        "23",
+        "modules"
+      ],
+      [
+        "17",
+        "provinces"
+      ],
+      [
+        "50",
+        "relais communautaires"
+      ]
+    ],
+    "l": [
+      "Demander une présentation",
+      "/contact/",
+      0
+    ]
+  }
+]

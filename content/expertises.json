@@ -1,0 +1,98 @@
+[
+  {
+    "k": "Études et enquêtes",
+    "s": "etudes-et-enquetes",
+    "th": "Études et enquêtes",
+    "h1": "Études et enquêtes de terrain au Tchad",
+    "st": "Études et enquêtes de terrain au Tchad · Synergie Sahel",
+    "sd": "Enquêtes de couverture, études de référence, cartographies d'acteurs et analyses de filières au Tchad. Collecte KoboCollect et ODK, analyse Stata, R et SIG.",
+    "t": "Données de terrain fiables",
+    "d": "Enquêtes de couverture, études de référence, cartographies d'acteurs et analyses de filières. Échantillonnage, collecte numérique, contrôle qualité et analyse statistique.",
+    "tags": [
+      "KoboCollect",
+      "ODK",
+      "Stata / R",
+      "SIG"
+    ]
+  },
+  {
+    "k": "Entrepreneuriat et incubation",
+    "s": "entrepreneuriat-et-incubation",
+    "th": "Entrepreneuriat",
+    "h1": "Incubation et accompagnement d'entrepreneurs au Tchad",
+    "st": "Incubation d'entreprises au Tchad · Synergie Sahel",
+    "sd": "Incubation et accélération de jeunes et de femmes entrepreneurs au Tchad, y compris dans l'agropastoral : formalisation, coaching et accès au financement.",
+    "t": "De l'idée à la première vente",
+    "d": "Incubation et accélération de jeunes et de femmes, formalisation d'entreprises, accès au financement et coaching de proximité, en ville comme en zone rurale.",
+    "tags": [
+      "Incubation",
+      "Accélération",
+      "Agropastoral",
+      "Financement"
+    ]
+  },
+  {
+    "k": "Assistance technique",
+    "s": "assistance-technique",
+    "th": "Assistance technique",
+    "h1": "Assistance technique aux politiques publiques au Tchad",
+    "st": "Assistance technique et politiques publiques au Tchad · Synergie Sahel",
+    "sd": "Documents de projet (Prodoc), stratégies et politiques nationales, cadres logiques et ateliers nationaux, menés avec les ministères tchadiens et leurs partenaires.",
+    "t": "Appui aux politiques publiques",
+    "d": "Prodoc, stratégies nationales, cadres logiques et notes de plaidoyer. Facilitation d'ateliers nationaux et co-construction avec les ministères et les partenaires.",
+    "tags": [
+      "Prodoc",
+      "Stratégies",
+      "Cadre logique",
+      "Facilitation"
+    ]
+  },
+  {
+    "k": "Suivi-évaluation",
+    "s": "suivi-evaluation",
+    "th": "Suivi-évaluation",
+    "h1": "Suivi-évaluation de projets au Tchad",
+    "st": "Suivi-évaluation de projets au Tchad · Synergie Sahel",
+    "sd": "Systèmes de suivi-évaluation, revues à mi-parcours, mesure d'impact et tableaux de bord hebdomadaires pour les projets de développement conduits au Tchad.",
+    "t": "Mesurer ce qui compte",
+    "d": "Systèmes de S&E, revues à mi-parcours, tableaux de bord hebdomadaires et mesure d'impact. Des données qui remontent du terrain jusqu'aux comités de pilotage.",
+    "tags": [
+      "S&E",
+      "RMP",
+      "Dashboards",
+      "Impact"
+    ]
+  },
+  {
+    "k": "Numérique et formation",
+    "s": "numerique-et-formation",
+    "th": "Numérique",
+    "h1": "E-learning et contenus de formation au Tchad",
+    "st": "E-learning et contenus de formation au Tchad · Synergie Sahel",
+    "sd": "Plateformes e-learning, modules multimédias et séries de sensibilisation conçus pour les zones à faible connectivité du Tchad, dont HUB JEUNE et la série Karima.",
+    "t": "Apprendre à grande échelle",
+    "d": "Plateformes e-learning, contenus pédagogiques multimédias et séries de sensibilisation. Des dispositifs conçus pour les zones à faible connectivité.",
+    "tags": [
+      "E-learning",
+      "Contenus",
+      "Vidéo",
+      "Relais communautaires"
+    ]
+  },
+  {
+    "k": "Genre et cohésion sociale",
+    "s": "genre-et-cohesion-sociale",
+    "th": "Genre et cohésion sociale",
+    "h1": "Genre, VBG et cohésion sociale au Tchad",
+    "st": "Genre, VBG et cohésion sociale au Tchad · Synergie Sahel",
+    "sd": "Analyses genre, prévention des conflits, protection et sauvegarde EAS/HS au Tchad, avec une veille des conflits et des services de prise en charge des VBG.",
+    "t": "Le genre dans chaque indicateur",
+    "d": "Analyses genre, prévention des conflits, protection et sauvegarde EAS/HS. Une lecture sensible au genre intégrée à chaque diagnostic et à chaque programme.",
+    "tags": [
+      "Analyse genre",
+      "Résolution 1325",
+      "Protection",
+      "MGP"
+    ]
+  }
+]

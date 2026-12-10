@@ -1,0 +1,85 @@
+[
+  {
+    "an": "2019",
+    "lieu": "N'Djaména, autour d'une table",
+    "nat": true,
+    "ch": [
+      "2",
+      "ministères commanditaires"
+    ],
+    "tx": "Le premier mandat porte sur la façon dont l'État et les entreprises se parlent. En 2019 et 2020, une assistance technique financée par l'Union européenne appuie le dialogue public-privé. Les ministères du Plan et de la Jeunesse commandent ensuite le document de projet de l'Initiative 50 000 emplois, avec son cadre logique et son budget."
+  },
+  {
+    "an": "2021",
+    "lieu": "Tandjilé et Logone Occidental, dans les jardins",
+    "prov": [
+      "Tandjilé",
+      "Logone Occidental"
+    ],
+    "ch": [
+      "+15 %",
+      "de chiffre d'affaires pour 450 producteurs"
+    ],
+    "tx": "Pendant quatre ans, 450 producteurs de maraîchage et d'aviculture sont suivis pour Job Booster (Woord en Daad). À la fin du mandat, leur chiffre d'affaires a progressé de 15 %. Sur la même période, 225 jeunes sont formés et insérés."
+  },
+  {
+    "an": "2024",
+    "lieu": "Des textes qui engagent",
+    "nat": true,
+    "ch": [
+      "23",
+      "provinces réunies en atelier national"
+    ],
+    "tx": "La Politique nationale d'entrepreneuriat des jeunes est validée avec son plan d'action et sa note de plaidoyer. L'année suivante, l'atelier national sur l'entrepreneuriat féminin réunit les 23 provinces. Il en sort une note conceptuelle validée et une feuille de route pour 2026-2030."
+  },
+  {
+    "an": "2025",
+    "lieu": "Am-Timan, au bureau du Salamat",
+    "prov": [
+      "Salamat",
+      "Chari-Baguirmi",
+      "N'Djaména"
+    ],
+    "ch": [
+      "240",
+      "entreprises agropastorales formalisées"
+    ],
+    "tx": "Avec RENFORT, le conseil descend sur les parcelles. Les coachs suivent les jeunes et les femmes qui montent une entreprise agropastorale dans le Salamat, le Chari-Baguirmi, N'Djaména et six autres provinces. Le mandat compte 240 entreprises formalisées et 480 agri-preneurs éligibles au financement."
+  },
+  {
+    "an": "2025",
+    "lieu": "Dans les provinces du SWEDD+, des voix de femmes",
+    "prov": "SWEDD+",
+    "ch": [
+      "2 701",
+      "femmes interrogées"
+    ],
+    "tx": "L'enquête sur la participation des femmes aux mécanismes de prévention des conflits interroge 2 701 femmes pour le SWEDD+, dont les projets couvrent 17 provinces. Le rapport de 60 pages est remis avec une cartographie des acteurs. Dans trois provinces du Sud, 99 organisations communautaires sont recensées et notées selon un indice de maturité."
+  },
+  {
+    "an": "2025",
+    "lieu": "Sur les écrans, dans 17 provinces",
+    "prov": "SWEDD+",
+    "ch": [
+      "1,1 million",
+      "de vues certifiées pour Karima"
+    ],
+    "tx": "La série animée Karima dépasse 1,1 million de vues certifiées et se regarde au-delà des frontières du Tchad, dans le Sahel. HUB JEUNE porte 23 modules dans 17 provinces et compte 40 000 apprenantes actives.",
+    "u": [
+      "Lire l'article du bureau régional du SWEDD",
+      "https://www.sweddafrica.org/en/karima-new-animated-series-sparks-dialogue-girls-rights-chad"
+    ]
+  },
+  {
+    "an": "2026",
+    "lieu": "Les marchés de N'Djaména",
+    "prov": [
+      "N'Djaména"
+    ],
+    "ch": [
+      "65",
+      "jours-experts pour l'étude des marchés"
+    ],
+    "tx": "À N'Djaména, l'étude des marchés de produits locaux commence pour la Coopération suisse. Les prix y sont ramenés au kilogramme par pesée et les pertes mesurées sur les étals, avec une collecte sur Zottle."
+  }
+]

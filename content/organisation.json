@@ -1,0 +1,88 @@
+{
+  "funders": [
+    [
+      "FIDA",
+      "RENFORT",
+      "fida.png"
+    ],
+    [
+      "Banque mondiale",
+      "SWEDD II et SWEDD+",
+      "banque-mondiale.png"
+    ],
+    [
+      "Union européenne",
+      "Coginta",
+      "union-europeenne.png"
+    ],
+    [
+      "AFD · Expertise France",
+      "AT EDIFIS",
+      "afd.png"
+    ],
+    [
+      "Coopération suisse (DDC)",
+      "",
+      "cooperation-suisse.png"
+    ],
+    [
+      "PNUD",
+      "",
+      "pnud.png"
+    ],
+    [
+      "AICS",
+      "ACRA, Tanalah",
+      "aics.png"
+    ],
+    [
+      "Job Booster (Woord en Daad)",
+      "",
+      "woord-en-daad.png"
+    ]
+  ],
+  "how": [
+    {
+      "b": "70/30",
+      "t": "Terrain d'abord",
+      "d": "70 % de pratique, 30 % de théorie. Nos formations et nos diagnostics se font là où les choses se passent."
+    },
+    {
+      "b": "23",
+      "t": "Un réseau provincial",
+      "d": "Des enquêteurs, coachs et relais communautaires mobilisables dans chacune des 23 provinces, sans passer par N'Djaména."
+    },
+    {
+      "b": "J+7",
+      "t": "Des données en une semaine",
+      "d": "Collecte numérique, contrôle qualité et tableau de bord hebdomadaire livré aux décideurs, même depuis les zones reculées."
+    },
+    {
+      "b": "1:1",
+      "t": "Coaching de proximité",
+      "d": "Un accompagnement individuel, du plan d'affaires à la formalisation et à la première demande de financement."
+    }
+  ],
+  "offices": [
+    {
+      "c": "N'Djaména",
+      "p": "Siège",
+      "prov": "N'Djaména"
+    },
+    {
+      "c": "Sarh",
+      "p": "Moyen-Chari",
+      "prov": "Moyen-Chari"
+    },
+    {
+      "c": "Abéché",
+      "p": "Ouaddaï",
+      "prov": "Ouaddaï"
+    },
+    {
+      "c": "Am-Timan",
+      "p": "Salamat",
+      "prov": "Salamat"
+    }
+  ]
+}

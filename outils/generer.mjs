@@ -1,33 +1,69 @@
-// Génère les pages statiques du site à partir de index.html (gabarit) et assets/site.js (contenu).
-// Usage : node outils/generer.mjs   (Node 18 ou plus, aucune dépendance)
-// Produit : une page index.html par rubrique, par expertise et par récit (content/impact.json), 404.html, sitemap.xml, robots.txt.
+// Génère le site statique à partir du gabarit (index.html), du code (assets/js/) et du contenu (content/).
+// Usage : npm run generer   (ou node outils/generer.mjs ; Node 18 ou plus, aucune dépendance)
+//
+// Étapes :
+//   1. content/*.json est recopié dans assets/js/contenu.js, que lisent le navigateur et ce script ;
+//   2. les modules de assets/js/ sont exécutés dans Node pour obtenir le HTML de chaque page ;
+//   3. chaque page est écrite dans <adresse>/index.html à partir du gabarit, avec ses balises pour les
+//      moteurs de recherche et une table d'import qui donne à chaque module une adresse versionnée ;
+//   4. 404.html, les pages de redirection, sitemap.xml et robots.txt sont écrits à leur tour.
 import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync, rmSync } from "node:fs";
 import { createHash } from "node:crypto";
-import { dirname, join } from "node:path";
-import { fileURLToPath } from "node:url";
-import vm from "node:vm";
+import { dirname, join, relative } from "node:path";
+import { fileURLToPath, pathToFileURL } from "node:url";
 
 const RACINE = join(dirname(fileURLToPath(import.meta.url)), "..");
 const lire = f => readFileSync(join(RACINE, f), "utf8");
+const lireJson = f => JSON.parse(lire(f));
 const empreinteFichier = f => createHash("sha256").update(lire(f)).digest("hex").slice(0, 10);
 
-// 1. Exécuter le script du site sans navigateur pour obtenir les pages
-const impact = existsSync(join(RACINE, "content/impact.json")) ? JSON.parse(lire("content/impact.json")) : { recits: [] };
-// Équipe : content/equipe.json est recopié dans assets/equipe.js, que le navigateur charge avant site.js
-const equipe = JSON.parse(lire("content/equipe.json"));
-writeFileSync(join(RACINE, "assets/equipe.js"), "window.__EQUIPE = " + JSON.stringify(equipe).replace(/</g, "\\u003c") + ";\n");
-const ctx = { console, __PRERENDER: true, __IMPACT: impact, __EQUIPE: equipe, document: {}, location: { pathname: "/", search: "", hash: "" }, history: {} };
-ctx.window = ctx;
-vm.createContext(ctx);
-vm.runInContext(lire("assets/site.js"), ctx, { filename: "site.js" });
-const { PAGES, P404, DATA, SITE, empreinte } = ctx.__SITE;
+/* Anciennes adresses : page de redirection vers la nouvelle (adresse → nouvelle adresse) */
+const REDIRECTIONS = { "cordis-entrepreneuriat": "cartographie" };
 
-// 2. Gabarit
+// 1. Contenu : content/*.json → assets/js/contenu.js
+const groupes = lireJson("content/provinces.json").groupes;
+/* « prov »: "SWEDD+" désigne un groupe de provinces défini dans content/provinces.json */
+const avecGroupes = liste => liste.map(o => {
+  if (typeof o.prov !== "string") return o;
+  if (!groupes[o.prov]) throw new Error(`Groupe de provinces inconnu : « ${o.prov} » (voir content/provinces.json)`);
+  return { ...o, prov: groupes[o.prov] };
+});
+const cartographie = lireJson("content/cartographie.json");
+const contenu = {
+  organisation: lireJson("content/organisation.json"),
+  expertises: lireJson("content/expertises.json"),
+  projets: avecGroupes(lireJson("content/projets.json")),
+  plateformes: lireJson("content/plateformes.json"),
+  cartographie: { ...cartographie, projets: avecGroupes(cartographie.projets) },
+  histoire: avecGroupes(lireJson("content/histoire.json")),
+  photos: lireJson("content/photos.json"),
+  equipe: lireJson("content/equipe.json"),
+  impact: existsSync(join(RACINE, "content/impact.json")) ? lireJson("content/impact.json") : { recits: [] }
+};
+writeFileSync(join(RACINE, "assets/js/contenu.js"),
+  "// Fichier généré par outils/generer.mjs à partir de content/*.json : ne pas le modifier à la main.\n" +
+  "export default " + JSON.stringify(contenu, null, 1).replace(/</g, "\\u003c") + ";\n");
+
+// 2. Pages : exécution des modules du site
+const { PAGES, P404 } = await import(pathToFileURL(join(RACINE, "assets/js/pages.js")).href);
+const { DATA } = await import(pathToFileURL(join(RACINE, "assets/js/donnees.js")).href);
+const { SITE, empreinte } = await import(pathToFileURL(join(RACINE, "assets/js/outils.js")).href);
+
+// 3. Gabarit
 const gabarit = lire("index.html");
-const vCss = empreinteFichier("assets/site.css"), vJs = empreinteFichier("assets/site.js");
 const attr = s => String(s).replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
 const url = k => SITE + "/" + (k ? k + "/" : "");
 const json = o => JSON.stringify(o, null, 1).replace(/</g, "\\u003c");
+
+/* Table d'import : chaque module de assets/js/ reçoit une adresse avec ?v=<empreinte>, pour que le navigateur
+   ne mélange jamais une ancienne et une nouvelle version après une mise en ligne. */
+const modules = (function lister(dossier) {
+  return readdirSync(join(RACINE, dossier), { withFileTypes: true }).flatMap(e =>
+    e.isDirectory() ? lister(join(dossier, e.name)) : e.name.endsWith(".js") ? [join(dossier, e.name)] : []);
+})("assets/js").sort();
+const versionne = f => "/" + relative(RACINE, join(RACINE, f)).split("\\").join("/") + "?v=" + empreinteFichier(f);
+const tableImport = { imports: Object.fromEntries(modules.map(f => ["/" + f.split("\\").join("/"), versionne(f)])) };
+const blocModules = `<script type="importmap">${JSON.stringify(tableImport)}</script>\n<script type="module" src="${versionne("assets/js/main.js")}"></script>`;
 
 const ORG = SITE + "/#organisation", SITEWEB = SITE + "/#site";
 const organisation = {
@@ -82,23 +118,22 @@ function blocSeo(k, page) {
 }
 
 const piedNav = DATA.expertises.map(e => `<a href="/expertises/${e.s}/">${e.k}</a>`).join("\n") +
-  `\n<span>Bureaux${" "}: ${DATA.offices.map(o => o.c).join(" · ")}</span>`;
+  `\n<span>Bureaux\u00a0: ${DATA.offices.map(o => o.c).join(" · ")}</span>`;
 
 function construire(k, page) {
-  const id = k === null ? "404" : k, contenu = page.r("");
+  const id = k === null ? "404" : k, html = page.r("");
   let h = gabarit
     .replace(/<!-- seo:debut -->[\s\S]*?<!-- seo:fin -->/, () => `<!-- seo:debut -->\n${blocSeo(k, page)}\n<!-- seo:fin -->`)
-    .replace(/<main id="app"[^>]*>[\s\S]*?<\/main>/, () => `<main id="app" tabindex="-1" data-route="${attr(id)}" data-h="${empreinte(contenu)}">${contenu}</main>`)
+    .replace(/<main id="app"[^>]*>[\s\S]*?<\/main>/, () => `<main id="app" tabindex="-1" data-route="${attr(id)}" data-h="${empreinte(html)}">${html}</main>`)
     .replace(/<nav class="footer-nav"([^>]*)>[\s\S]*?<\/nav>/, (m, a) => `<nav class="footer-nav"${a}>\n${piedNav}\n</nav>`)
-    .replace(/href="\/assets\/site\.css(\?v=[^"]*)?"/, `href="/assets/site.css?v=${vCss}"`)
-    .replace(/src="\/assets\/site\.js(\?v=[^"]*)?"/, `src="/assets/site.js?v=${vJs}"`)
-    .replace(/src="\/assets\/equipe\.js(\?v=[^"]*)?"/, `src="/assets/equipe.js?v=${empreinteFichier("assets/equipe.js")}"`)
+    .replace(/href="\/assets\/site\.css(\?v=[^"]*)?"/, `href="/assets/site.css?v=${empreinteFichier("assets/site.css")}"`)
+    .replace(/<!-- modules:debut -->[\s\S]*?<!-- modules:fin -->/, () => `<!-- modules:debut -->\n${blocModules}\n<!-- modules:fin -->`)
     .replace(/ aria-current="page"/g, "");
   if (page.nav !== null) h = h.replace(new RegExp(`(data-nav="${page.nav}")`, "g"), '$1 aria-current="page"');
   return h;
 }
 
-// 3. Écriture des pages, en conservant la date de modification des pages inchangées
+// 4. Écriture des pages, en conservant la date de modification des pages inchangées
 const anciennesDates = {};
 if (existsSync(join(RACINE, "sitemap.xml"))) {
   for (const m of lire("sitemap.xml").matchAll(/<loc>([^<]+)<\/loc>\s*<lastmod>([^<]+)<\/lastmod>/g)) anciennesDates[m[1]] = m[2];
@@ -122,6 +157,15 @@ if (existsSync(dossierImpact)) for (const d of readdirSync(dossierImpact, { with
   if (d.isDirectory() && !(("impact/" + d.name) in PAGES)) rmSync(join(dossierImpact, d.name), { recursive: true, force: true });
 }
 
+// Redirections des anciennes adresses
+for (const [ancienne, nouvelle] of Object.entries(REDIRECTIONS)) {
+  const cible = "/" + nouvelle + "/", nom = (PAGES[nouvelle] || {}).nom || "Synergie Sahel";
+  mkdirSync(join(RACINE, ancienne), { recursive: true });
+  writeFileSync(join(RACINE, ancienne, "index.html"), `<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><title>${attr(nom)} · Synergie Sahel</title><link rel="canonical" href="${SITE}${cible}"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url=${cible}"><script>location.replace("${cible}" + location.search)</script></head><body><p><a href="${cible}">Cette page a changé d'adresse.</a></p></body></html>
+`);
+}
+
 const priorite = k => k === "" ? "1.0" : k.includes("/") ? "0.8" : "0.9";
 writeFileSync(join(RACINE, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
@@ -129,4 +173,4 @@ ${entrees.map(e => `<url>\n<loc>${e.loc}</loc>\n<lastmod>${e.lastmod}</lastmod>\
 </urlset>
 `);
 writeFileSync(join(RACINE, "robots.txt"), `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);
-console.log(`${entrees.length} pages, 404.html, sitemap.xml et robots.txt générés.`);
+console.log(`${entrees.length} pages, 404.html, ${Object.keys(REDIRECTIONS).length} redirection(s), sitemap.xml et robots.txt générés.`);

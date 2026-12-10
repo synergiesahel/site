@@ -1,0 +1,12 @@
+{
+  "name": "synergiesahel-site",
+  "private": true,
+  "description": "Site de Synergie Sahel (www.synergiesahel.org) : pages statiques générées, sans dépendance.",
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "generer": "node outils/generer.mjs",
+    "verifier": "node outils/verifier.mjs",
+    "serveur": "node outils/serveur.mjs"
+  }
+}

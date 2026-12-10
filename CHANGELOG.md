@@ -4,6 +4,7 @@ Une ligne par changement visible sur le site, la plus récente en haut.
 
 ## 10 décembre 2026
 
+- Technique : fusion de la nouvelle structure du code (modules dans `assets/js/`, contenu dans `content/`, documentation dans `docs/`), mise à jour avec toutes les modifications publiées depuis le 7 décembre. Deux modules s'ajoutent : `habillage.js` (transitions, en-têtes animés, « Voir aussi ») et `animations.js` (carrousel, logos, animations au défilement). Les pages produites sont identiques à la version précédente.
 - Ton institutionnel sur tout le site : titres de pages déclaratifs (« Nos domaines d'expertise », « Nos plateformes numériques », « Contacter Synergie Sahel », « Notre parcours, de 2019 à 2026 »), bandeaux d'appel à l'action sans question adressée au visiteur, intertitres « Nos engagements », « Résultats de nos dernières missions », « Principaux enseignements du registre » et « Voir aussi ».
 - Accueil : le titre « Que venez-vous chercher ? », jugé abrupt en français, devient « En savoir plus ? ».
 - Équipe : le titre « Des économistes, des data scientists et des gens de terrain » devient « Nous allons chercher l'information là où elle se trouve ».
@@ -46,6 +47,7 @@ Une ligne par changement visible sur le site, la plus récente en haut.
 - Synex devient « Chad Conflict and Violence Tracker » : page Plateformes, accueil, description du site, lien du pied de page et redirection `/synex/`. La fiche Plateformes décrit les neuf modules du nouveau tableau de bord et la saisie par les relais.
 - Menu principal réduit à Expertises, Projets, Cartographie, Impact et Équipe ; Plateformes, Synex, Histoire et Nous contacter passent en pied de page.
 - Les pages intérieures ouvrent sur leur titre seul : les chapeaux d'introduction sont retirés.
+- Technique : code du site réparti en modules (`assets/js/`), contenu rangé dans `content/`, documentation pour les développeurs (`docs/`), vérification automatique du contenu et des liens à chaque demande de fusion. Aucun changement visible sur le site.
 - La rubrique CORDIS Entrepreneuriat devient « Cartographie » (`/cartographie/`), avec une entrée dans le menu ; l'ancienne adresse redirige.
 - Série Karima : mention de son audience dans le Sahel et lien vers l'article du bureau régional du SWEDD (pages Projets et Notre histoire).
 - Références : la référence IDH est retirée (24 références) ; « Woord en Daad » devient « Job Booster (Woord en Daad) ».

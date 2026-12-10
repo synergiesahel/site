@@ -1,0 +1,2381 @@
+// Fichier généré par outils/generer.mjs à partir de content/*.json : ne pas le modifier à la main.
+export default {
+ "organisation": {
+  "funders": [
+   [
+    "FIDA",
+    "RENFORT",
+    "fida.png"
+   ],
+   [
+    "Banque mondiale",
+    "SWEDD II et SWEDD+",
+    "banque-mondiale.png"
+   ],
+   [
+    "Union européenne",
+    "Coginta",
+    "union-europeenne.png"
+   ],
+   [
+    "AFD · Expertise France",
+    "AT EDIFIS",
+    "afd.png"
+   ],
+   [
+    "Coopération suisse (DDC)",
+    "",
+    "cooperation-suisse.png"
+   ],
+   [
+    "PNUD",
+    "",
+    "pnud.png"
+   ],
+   [
+    "AICS",
+    "ACRA, Tanalah",
+    "aics.png"
+   ],
+   [
+    "Job Booster (Woord en Daad)",
+    "",
+    "woord-en-daad.png"
+   ]
+  ],
+  "how": [
+   {
+    "b": "70/30",
+    "t": "Terrain d'abord",
+    "d": "70 % de pratique, 30 % de théorie. Nos formations et nos diagnostics se font là où les choses se passent."
+   },
+   {
+    "b": "23",
+    "t": "Un réseau provincial",
+    "d": "Des enquêteurs, coachs et relais communautaires mobilisables dans chacune des 23 provinces, sans passer par N'Djaména."
+   },
+   {
+    "b": "J+7",
+    "t": "Des données en une semaine",
+    "d": "Collecte numérique, contrôle qualité et tableau de bord hebdomadaire livré aux décideurs, même depuis les zones reculées."
+   },
+   {
+    "b": "1:1",
+    "t": "Coaching de proximité",
+    "d": "Un accompagnement individuel, du plan d'affaires à la formalisation et à la première demande de financement."
+   }
+  ],
+  "offices": [
+   {
+    "c": "N'Djaména",
+    "p": "Siège",
+    "prov": "N'Djaména"
+   },
+   {
+    "c": "Sarh",
+    "p": "Moyen-Chari",
+    "prov": "Moyen-Chari"
+   },
+   {
+    "c": "Abéché",
+    "p": "Ouaddaï",
+    "prov": "Ouaddaï"
+   },
+   {
+    "c": "Am-Timan",
+    "p": "Salamat",
+    "prov": "Salamat"
+   }
+  ]
+ },
+ "expertises": [
+  {
+   "k": "Études et enquêtes",
+   "s": "etudes-et-enquetes",
+   "th": "Études et enquêtes",
+   "h1": "Études et enquêtes de terrain au Tchad",
+   "st": "Études et enquêtes de terrain au Tchad · Synergie Sahel",
+   "sd": "Enquêtes de couverture, études de référence, cartographies d'acteurs et analyses de filières au Tchad. Collecte KoboCollect et ODK, analyse Stata, R et SIG.",
+   "t": "Données de terrain fiables",
+   "d": "Enquêtes de couverture, études de référence, cartographies d'acteurs et analyses de filières. Échantillonnage, collecte numérique, contrôle qualité et analyse statistique.",
+   "tags": [
+    "KoboCollect",
+    "ODK",
+    "Stata / R",
+    "SIG"
+   ]
+  },
+  {
+   "k": "Entrepreneuriat et incubation",
+   "s": "entrepreneuriat-et-incubation",
+   "th": "Entrepreneuriat",
+   "h1": "Incubation et accompagnement d'entrepreneurs au Tchad",
+   "st": "Incubation d'entreprises au Tchad · Synergie Sahel",
+   "sd": "Incubation et accélération de jeunes et de femmes entrepreneurs au Tchad, y compris dans l'agropastoral : formalisation, coaching et accès au financement.",
+   "t": "De l'idée à la première vente",
+   "d": "Incubation et accélération de jeunes et de femmes, formalisation d'entreprises, accès au financement et coaching de proximité, en ville comme en zone rurale.",
+   "tags": [
+    "Incubation",
+    "Accélération",
+    "Agropastoral",
+    "Financement"
+   ]
+  },
+  {
+   "k": "Assistance technique",
+   "s": "assistance-technique",
+   "th": "Assistance technique",
+   "h1": "Assistance technique aux politiques publiques au Tchad",
+   "st": "Assistance technique et politiques publiques au Tchad · Synergie Sahel",
+   "sd": "Documents de projet (Prodoc), stratégies et politiques nationales, cadres logiques et ateliers nationaux, menés avec les ministères tchadiens et leurs partenaires.",
+   "t": "Appui aux politiques publiques",
+   "d": "Prodoc, stratégies nationales, cadres logiques et notes de plaidoyer. Facilitation d'ateliers nationaux et co-construction avec les ministères et les partenaires.",
+   "tags": [
+    "Prodoc",
+    "Stratégies",
+    "Cadre logique",
+    "Facilitation"
+   ]
+  },
+  {
+   "k": "Suivi-évaluation",
+   "s": "suivi-evaluation",
+   "th": "Suivi-évaluation",
+   "h1": "Suivi-évaluation de projets au Tchad",
+   "st": "Suivi-évaluation de projets au Tchad · Synergie Sahel",
+   "sd": "Systèmes de suivi-évaluation, revues à mi-parcours, mesure d'impact et tableaux de bord hebdomadaires pour les projets de développement conduits au Tchad.",
+   "t": "Mesurer ce qui compte",
+   "d": "Systèmes de S&E, revues à mi-parcours, tableaux de bord hebdomadaires et mesure d'impact. Des données qui remontent du terrain jusqu'aux comités de pilotage.",
+   "tags": [
+    "S&E",
+    "RMP",
+    "Dashboards",
+    "Impact"
+   ]
+  },
+  {
+   "k": "Numérique et formation",
+   "s": "numerique-et-formation",
+   "th": "Numérique",
+   "h1": "E-learning et contenus de formation au Tchad",
+   "st": "E-learning et contenus de formation au Tchad · Synergie Sahel",
+   "sd": "Plateformes e-learning, modules multimédias et séries de sensibilisation conçus pour les zones à faible connectivité du Tchad, dont HUB JEUNE et la série Karima.",
+   "t": "Apprendre à grande échelle",
+   "d": "Plateformes e-learning, contenus pédagogiques multimédias et séries de sensibilisation. Des dispositifs conçus pour les zones à faible connectivité.",
+   "tags": [
+    "E-learning",
+    "Contenus",
+    "Vidéo",
+    "Relais communautaires"
+   ]
+  },
+  {
+   "k": "Genre et cohésion sociale",
+   "s": "genre-et-cohesion-sociale",
+   "th": "Genre et cohésion sociale",
+   "h1": "Genre, VBG et cohésion sociale au Tchad",
+   "st": "Genre, VBG et cohésion sociale au Tchad · Synergie Sahel",
+   "sd": "Analyses genre, prévention des conflits, protection et sauvegarde EAS/HS au Tchad, avec une veille des conflits et des services de prise en charge des VBG.",
+   "t": "Le genre dans chaque indicateur",
+   "d": "Analyses genre, prévention des conflits, protection et sauvegarde EAS/HS. Une lecture sensible au genre intégrée à chaque diagnostic et à chaque programme.",
+   "tags": [
+    "Analyse genre",
+    "Résolution 1325",
+    "Protection",
+    "MGP"
+   ]
+  }
+ ],
+ "projets": [
+  {
+   "t": "Étude des marchés de produits locaux à N'Djaména",
+   "th": "Études et enquêtes",
+   "an": "2026",
+   "cl": "Coopération suisse (DDC)",
+   "zo": "N'Djaména et alentours",
+   "prov": [
+    "N'Djaména"
+   ],
+   "d": "Étude diagnostique et prospective des marchés de produits maraîchers frais et agroalimentaires transformés localement : six à huit sites, prix ramenés au kilogramme par pesée, pertes mesurées sur les étals, trois scénarios comparés à trois à cinq ans.",
+   "re": "Mission en cours : trois experts pour 65 jours-experts, deux consultants d'appui, collecte sur Zottle"
+  },
+  {
+   "t": "Chad Conflict and Violence Tracker (C-VIT) : veille des conflits et des VBG",
+   "th": "Numérique",
+   "an": "2026",
+   "cl": "Produit de Synergie Sahel · données du CRASH",
+   "zo": "Logone Oriental, Mandoul, Moyen-Chari, puis 23 provinces à partir de 2027",
+   "prov": [
+    "Logone Oriental",
+    "Mandoul",
+    "Moyen-Chari"
+   ],
+   "d": "Plateforme conçue et développée par Synergie Sahel. Les incidents recensés par le CRASH sont géolocalisés au village et qualifiés par leurs acteurs ; les relais de terrain saisissent les nouveaux cas, publiés après validation. Les violences basées sur le genre sont suivies au même rang que les autres conflits, avec la cartographie des services de prise en charge.",
+   "re": "378 événements recensés depuis novembre 2021, 135 localités géolocalisées, 3 provinces sous veille continue",
+   "u": [
+    "Ouvrir la plateforme",
+    "https://www.cvit.synergiesahel.org/"
+   ]
+  },
+  {
+   "t": "Zottle : collecte, validation et tableaux de bord",
+   "th": "Numérique",
+   "an": "2026",
+   "cl": "Produit de Synergie Sahel",
+   "zo": "N'Djaména, étude des marchés de produits locaux",
+   "prov": [
+    "N'Djaména"
+   ],
+   "d": "Plateforme conçue et développée par Synergie Sahel : formulaires utilisables sans réseau, contrôles de cohérence à la saisie, check-in géolocalisé des agents, tableaux de bord hebdomadaires pour les décideurs. Compatible ODK et KoboCollect, interopérable avec DHIS2. Elle reprend les fonctions de l'ancienne Console.",
+   "re": "Outil de collecte de l'étude des marchés de N'Djaména pour la Coopération suisse",
+   "u": [
+    "Ouvrir zottle.org",
+    "https://zottle.org/"
+   ]
+  },
+  {
+   "t": "RENFORT : entrepreneuriat agropastoral des jeunes et des femmes",
+   "th": "Entrepreneuriat",
+   "an": "2025-2026",
+   "cl": "FIDA · GEF · UE",
+   "zo": "Salamat, Chari-Baguirmi, N'Djaména et 6 autres provinces",
+   "prov": [
+    "Salamat",
+    "Chari-Baguirmi",
+    "N'Djaména"
+   ],
+   "d": "Incubation et accélération de 480 agri-preneurs au Salamat, formation de 780 bénéficiaires autour de N'Djaména. Coaching in situ, formalisation et accès au financement.",
+   "re": "240 entreprises formalisées, 480 agri-preneurs éligibles au financement",
+   "feat": true
+  },
+  {
+   "t": "HUB JEUNE : plateforme de renforcement thématique",
+   "th": "Numérique",
+   "an": "2025-2028",
+   "cl": "SWEDD+ · Banque mondiale",
+   "zo": "17 provinces d'intervention du SWEDD+",
+   "prov": [
+    "Barh El Gazel",
+    "Batha",
+    "Borkou",
+    "Chari-Baguirmi",
+    "Ennedi-Est",
+    "Ennedi-Ouest",
+    "Guéra",
+    "Hadjer-Lamis",
+    "Kanem",
+    "Lac",
+    "Mandoul",
+    "Mayo-Kebbi Est",
+    "Mayo-Kebbi Ouest",
+    "Ouaddaï",
+    "Salamat",
+    "Tandjilé",
+    "Wadi Fira"
+   ],
+   "d": "Conception de la plateforme, puis production de 23 modules pédagogiques multimédias : alphabétisation, VBG, formation professionnelle, gestion des AVEC. Réseau de 50 relais communautaires.",
+   "re": "40 000 apprenantes actives, 23 modules, 17 provinces",
+   "feat": true
+  },
+  {
+   "t": "Tadrib & Khidmè : accompagnement RSE de 20 entreprises",
+   "th": "Entrepreneuriat",
+   "an": "2026-2028",
+   "cl": "AICS · ACRA · Tanalah",
+   "zo": "N'Djaména, Moundou, Sarh",
+   "prov": [
+    "N'Djaména",
+    "Logone Occidental",
+    "Moyen-Chari"
+   ],
+   "d": "Étude de référence et accompagnement de 20 entreprises sur 24 mois vers des pratiques de responsabilité sociale. Mandataire, avec BECK SARL en co-traitance.",
+   "re": "Rapport de démarrage et outils de collecte livrés",
+   "feat": true
+  },
+  {
+   "t": "Participation des femmes aux mécanismes de prévention des conflits",
+   "th": "Genre et cohésion sociale",
+   "an": "2025-2026",
+   "cl": "SWEDD+ · Banque mondiale",
+   "zo": "17 provinces d'intervention du SWEDD+",
+   "prov": [
+    "Barh El Gazel",
+    "Batha",
+    "Borkou",
+    "Chari-Baguirmi",
+    "Ennedi-Est",
+    "Ennedi-Ouest",
+    "Guéra",
+    "Hadjer-Lamis",
+    "Kanem",
+    "Lac",
+    "Mandoul",
+    "Mayo-Kebbi Est",
+    "Mayo-Kebbi Ouest",
+    "Ouaddaï",
+    "Salamat",
+    "Tandjilé",
+    "Wadi Fira"
+   ],
+   "d": "Étude nationale sur les mécanismes locaux de prévention des conflits et la place des femmes. Échantillonnage stratifié, 2 405 répondantes consentantes.",
+   "re": "Rapport de 60 pages et cartographie des acteurs"
+  },
+  {
+   "t": "Série animée Karima",
+   "th": "Numérique",
+   "an": "2024-2026",
+   "cl": "SWEDD II et SWEDD+ · Banque mondiale",
+   "zo": "17 provinces d'intervention du SWEDD+",
+   "prov": [
+    "Barh El Gazel",
+    "Batha",
+    "Borkou",
+    "Chari-Baguirmi",
+    "Ennedi-Est",
+    "Ennedi-Ouest",
+    "Guéra",
+    "Hadjer-Lamis",
+    "Kanem",
+    "Lac",
+    "Mandoul",
+    "Mayo-Kebbi Est",
+    "Mayo-Kebbi Ouest",
+    "Ouaddaï",
+    "Salamat",
+    "Tandjilé",
+    "Wadi Fira"
+   ],
+   "d": "Quatre saisons d'une série animée de sensibilisation au bien-être féminin, diffusée à la télévision et en ligne. Elle est suivie au-delà des frontières du Tchad, dans le Sahel.",
+   "re": "Plus de 1,1 million de vues certifiées",
+   "u": [
+    "Lire l'article du bureau régional du SWEDD",
+    "https://www.sweddafrica.org/en/karima-new-animated-series-sparks-dialogue-girls-rights-chad"
+   ],
+   "feat": true
+  },
+  {
+   "t": "Opérationnalisation de la SNEF et du CNEF",
+   "th": "Assistance technique",
+   "an": "2025",
+   "cl": "Expertise France · AFD (AT EDIFIS)",
+   "zo": "Atelier national, 23 provinces",
+   "nat": true,
+   "d": "Assistance technique à la stratégie nationale d'entrepreneuriat féminin, atelier national et note conceptuelle du programme PNEF.",
+   "re": "Note conceptuelle validée, feuille de route 2026-2030",
+   "feat": true
+  },
+  {
+   "t": "Cartographie de 99 OCB et OSC, projet LAPIA",
+   "th": "Études et enquêtes",
+   "an": "2025-2026",
+   "cl": "Coginta · Union européenne",
+   "zo": "Logone Oriental, Mandoul, Moyen-Chari",
+   "prov": [
+    "Logone Oriental",
+    "Mandoul",
+    "Moyen-Chari"
+   ],
+   "d": "Cartographie SIG et diagnostic organisationnel des organisations communautaires engagées dans la cohésion sociale.",
+   "re": "99 organisations cartographiées, indice de maturité organisationnelle"
+  },
+  {
+   "t": "Étude de base GraduJeunes",
+   "th": "Études et enquêtes",
+   "an": "2025",
+   "cl": "BOMA",
+   "zo": "Zones d'accueil et de réfugiés",
+   "prov": [],
+   "d": "Étude de base complémentaire sur les dynamiques économiques, le genre et l'accès aux services.",
+   "re": "24 groupes de discussion, 10 entretiens clés, rapport livré"
+  },
+  {
+   "t": "Renforcement de 216 associations villageoises",
+   "th": "Entrepreneuriat",
+   "an": "2024-2025",
+   "cl": "OLAM · Solidaridad",
+   "zo": "Tchad, Côte d'Ivoire, Togo",
+   "nat": true,
+   "d": "Renforcement des capacités administratives, organisationnelles et financières de 216 associations villageoises.",
+   "re": "216 associations renforcées"
+  },
+  {
+   "t": "Politique nationale d'entrepreneuriat des jeunes",
+   "th": "Assistance technique",
+   "an": "2024",
+   "cl": "SWEDD II · Banque mondiale",
+   "zo": "Nationale",
+   "nat": true,
+   "d": "Coordination de l'équipe d'experts et rédaction du document de politique nationale visant 500 000 entreprises.",
+   "re": "Politique validée, plan d'action et note de plaidoyer"
+  },
+  {
+   "t": "Prodoc transparence climatique, Accord de Paris",
+   "th": "Assistance technique",
+   "an": "2024",
+   "cl": "PNUD",
+   "zo": "Nationale",
+   "nat": true,
+   "d": "Document de projet de renforcement des capacités de transparence climatique, avec analyse genre.",
+   "re": "Prodoc validé, théorie du changement, budget"
+  },
+  {
+   "t": "Transparence du secteur extractif",
+   "th": "Études et enquêtes",
+   "an": "2023-2024",
+   "cl": "CRH-OTFIP",
+   "zo": "7 provinces",
+   "prov": [],
+   "d": "Collecte et analyse de données sur le secteur extractif, formation des OSC et des médias.",
+   "re": "Deux analyses sectorielles publiées"
+  },
+  {
+   "t": "Formation et réinsertion de 20 groupements vulnérables",
+   "th": "Genre et cohésion sociale",
+   "an": "2024-2025",
+   "cl": "Ambassade de France",
+   "zo": "Moyen-Chari",
+   "prov": [
+    "Moyen-Chari"
+   ],
+   "d": "Formation technique, accompagnement psychosocial et création d'activités génératrices de revenus.",
+   "re": "20 groupements accompagnés"
+  },
+  {
+   "t": "Accompagnement de 450 producteurs, maraîchage et aviculture",
+   "th": "Entrepreneuriat",
+   "an": "2021-2025",
+   "cl": "Job Booster (Woord en Daad)",
+   "zo": "Tandjilé, Logone Occidental",
+   "prov": [
+    "Tandjilé",
+    "Logone Occidental"
+   ],
+   "d": "Coaching de proximité et appui technique aux producteurs.",
+   "re": "Chiffre d'affaires en hausse de 15 %"
+  },
+  {
+   "t": "Formation et insertion de 225 jeunes",
+   "th": "Entrepreneuriat",
+   "an": "2021-2025",
+   "cl": "Job Booster (Woord en Daad)",
+   "zo": "Nationale",
+   "nat": true,
+   "d": "150 jeunes entrepreneurs formés et coachés, 75 jeunes accompagnés vers l'insertion professionnelle.",
+   "re": "225 jeunes accompagnés"
+  },
+  {
+   "t": "Étude économétrique : sensibilité du secteur financier au genre",
+   "th": "Études et enquêtes",
+   "an": "2022",
+   "cl": "PNUD",
+   "zo": "Nationale",
+   "nat": true,
+   "d": "Analyse économétrique de l'accès des femmes aux services financiers et recommandations de politique.",
+   "re": "Rapport et plan d'action pour l'équité financière"
+  },
+  {
+   "t": "Prodoc Initiative 50 000 emplois",
+   "th": "Assistance technique",
+   "an": "2020-2021",
+   "cl": "Ministères du Plan et de la Jeunesse",
+   "zo": "Nationale",
+   "nat": true,
+   "d": "Cadre stratégique et opérationnel pour la création de 50 000 emplois décents pour les jeunes.",
+   "re": "Prodoc validé, cadre logique et budget"
+  },
+  {
+   "t": "Assistance technique au dialogue public-privé",
+   "th": "Assistance technique",
+   "an": "2019-2020",
+   "cl": "Union européenne",
+   "zo": "Nationale",
+   "nat": true,
+   "d": "Appui au développement du secteur privé et à l'institutionnalisation du dialogue public-privé.",
+   "re": "Dialogue public-privé renforcé"
+  }
+ ],
+ "plateformes": [
+  {
+   "ic": "target",
+   "k": "Chad Conflict and Violence Tracker · veille des conflits",
+   "t": "Veille des conflits et des violences au Tchad.",
+   "d": "Le Chad Conflict and Violence Tracker cartographie les incidents du Tchad méridional recensés par le Centre de recherches en anthropologie et sciences humaines (CRASH), géolocalisés au village et qualifiés par leurs acteurs. Synergie Sahel a conçu la plateforme, où les relais de terrain saisissent les nouveaux incidents, publiés après validation. Les violences basées sur le genre y sont suivies au même rang que les autres conflits, avec la cartographie des services de prise en charge.",
+   "pts": [
+    "Logone Oriental, Mandoul et Moyen-Chari sous veille continue",
+    "Neuf modules : tendances, thématiques, carte, foyers de conflit, saisonnalité, escalade, provinces, dyades d'acteurs, journal",
+    "Saisie continue par les relais de terrain, publiée après validation",
+    "Export CSV du journal des événements"
+   ],
+   "ctx": "Veille du Tchad méridional",
+   "kpi": [
+    [
+     "378",
+     "événements recensés depuis novembre 2021"
+    ],
+    [
+     "135",
+     "localités géolocalisées au village"
+    ],
+    [
+     "3",
+     "provinces sous veille continue"
+    ]
+   ],
+   "l": [
+    "Ouvrir la plateforme",
+    "https://www.cvit.synergiesahel.org/",
+    1
+   ]
+  },
+  {
+   "ic": "phone",
+   "k": "Zottle · collecte, validation et tableaux de bord",
+   "t": "Collecte hors ligne et suivi hebdomadaire du terrain.",
+   "d": "Zottle réunit la collecte et le suivi : les formulaires fonctionnent sans réseau, les soumissions sont validées, et les tableaux de bord hebdomadaires arrivent aux décideurs. La plateforme est compatible ODK et interopérable avec DHIS2. Elle reprend les fonctions de l'ancienne Console.",
+   "pts": [
+    "Compatible ODK et KoboCollect, interopérable DHIS2",
+    "Contrôles de cohérence à la saisie et alertes sur les anomalies",
+    "Check-in et check-out géolocalisés des agents de terrain",
+    "Tableaux de bord et rapports livrés aux comités de pilotage"
+   ],
+   "ctx": "Étude des marchés de produits locaux, N'Djaména",
+   "kpi": [
+    [
+     "6 à 8",
+     "sites de marché"
+    ],
+    [
+     "3",
+     "experts mobilisés"
+    ],
+    [
+     "65",
+     "jours-experts"
+    ]
+   ],
+   "l": [
+    "Ouvrir zottle.org",
+    "https://zottle.org/",
+    1
+   ]
+  },
+  {
+   "ic": "book",
+   "k": "HUB JEUNE · apprentissage à grande échelle",
+   "t": "23 modules, 17 provinces, 40 000 apprenantes.",
+   "d": "Plateforme de renforcement thématique financée par SWEDD+ et la Banque mondiale. Ses contenus multimédias portent sur l'alphabétisation, les violences basées sur le genre, la formation professionnelle et la gestion des AVEC, relayés par 50 relais communautaires.",
+   "pts": [
+    "Pédagogie active et apprentissage par les pairs",
+    "Contenus accessibles à faible débit et en langues locales",
+    "Suivi de la progression des apprenantes par province",
+    "Série animée Karima en complément, 1,1 million de vues"
+   ],
+   "ctx": "Plateforme SWEDD+",
+   "kpi": [
+    [
+     "23",
+     "modules"
+    ],
+    [
+     "17",
+     "provinces"
+    ],
+    [
+     "50",
+     "relais communautaires"
+    ]
+   ],
+   "l": [
+    "Demander une présentation",
+    "/contact/",
+    0
+   ]
+  }
+ ],
+ "cartographie": {
+  "projets": [
+   {
+    "dm": [
+     "Agriculture et agroalimentaire",
+     "Élevage et pastoralisme",
+     "Jeunes et femmes"
+    ],
+    "s": "RENFORT",
+    "t": "Projet de renforcement de l'innovation dans l'entrepreneuriat agropastoral des jeunes et des femmes du Tchad",
+    "b": [
+     "FIDA",
+     "Union européenne",
+     "FEM"
+    ],
+    "op": "Ministère de la Production et de la Transformation agricole",
+    "m": "115,74 millions USD, dont 59,7 millions du FIDA",
+    "an": "2021-2029",
+    "st": "En cours",
+    "ty": "Agropastoral",
+    "prov": [
+     "Lac",
+     "Chari-Baguirmi",
+     "Mayo-Kebbi Est",
+     "Moyen-Chari",
+     "Mandoul",
+     "Tandjilé",
+     "Salamat",
+     "N'Djaména"
+    ],
+    "zo": "9 provinces annoncées, 8 nommées par la presse",
+    "c": "82 000 bénéficiaires directs, dont 70 % de jeunes et 30 % de femmes",
+    "d": "Micro, petites et moyennes entreprises agropastorales de jeunes et de femmes dans les chaînes de valeur agro-sylvo-pastorales et halieutiques.",
+    "src": [
+     [
+      "Fiche projet du FIDA",
+      "https://www.ifad.org/en/w/projects/2000003305"
+     ],
+     [
+      "Tchadinfos, lancement du 4 avril 2023",
+      "https://tchadinfos.com/2023/04/04/le-projet-renfort-fruit-de-la-cooperation-tchad-fida-est-lance/"
+     ]
+    ],
+    "ss": true,
+    "ct": [
+     "Rachel Harifetra Senn, contact du projet au FIDA",
+     "https://www.ifad.org/en/w/projects/2000003305"
+    ]
+   },
+   {
+    "dm": [
+     "Secteur privé",
+     "Finance et microfinance"
+    ],
+    "s": "Projet MPME",
+    "t": "Projet de développement et d'accès au financement des micro, petites et moyennes entreprises",
+    "b": [
+     "Banque mondiale (IDA)"
+    ],
+    "op": "",
+    "m": "100 millions USD (don)",
+    "an": "Approuvé le 31 octobre 2025",
+    "st": "En cours",
+    "ty": "Financement et microfinance",
+    "nat": true,
+    "zo": "Ensemble du pays",
+    "c": "8 000 MPME pour l'accès au crédit, 2 000 MPME suivies par le Centre de développement des entreprises, 200 000 personnes en éducation financière",
+    "d": "Climat des affaires, création d'un Centre de développement des entreprises, fonds de garantie et programme d'éducation financière.",
+    "src": [
+     [
+      "Communiqué de la Banque mondiale",
+      "https://www.banquemondiale.org/fr/news/press-release/2025/10/31/world-bank-supports-growth-and-financing-of-micro-small-and-medium-enterprises-in-chad"
+     ],
+     [
+      "Tchadinfos, 10 novembre 2025",
+      "https://tchadinfos.com/2025/11/10/la-banque-mondiale-injecte-100-millions-de-dollars-pour-booster-les-entreprises-au-tchad/"
+     ]
+    ],
+    "ct": [
+     "Madjiasra Nako, contact de la Banque mondiale au Tchad cité dans le communiqué",
+     "https://www.banquemondiale.org/fr/news/press-release/2025/10/31/world-bank-supports-growth-and-financing-of-micro-small-and-medium-enterprises-in-chad"
+    ]
+   },
+   {
+    "dm": [
+     "Finance et microfinance",
+     "Jeunes et femmes"
+    ],
+    "s": "PDMFI/FJ",
+    "t": "Projet d'appui au développement de la microfinance en soutien à l'entrepreneuriat des femmes et des jeunes, phase I",
+    "b": [
+     "BAD",
+     "ADFI"
+    ],
+    "op": "",
+    "m": "13,6 millions USD (don de la Facilité d'appui à la transition)",
+    "an": "2021-2026",
+    "st": "En cours",
+    "ty": "Financement et microfinance",
+    "prov": [],
+    "zo": "Milieu rural, zones non précisées par la source",
+    "c": "",
+    "d": "Accès des femmes et des jeunes aux services financiers. Un don de 650 000 USD de la Facilité pour l'inclusion financière numérique en Afrique (ADFI) étend les services numériques aux femmes et aux jeunes entrepreneurs.",
+    "src": [
+     [
+      "Communiqué de la BAD, 10 décembre 2021",
+      "https://www.afdb.org/fr/news-and-events/press-releases/tchad-la-banque-africaine-de-developpement-fait-un-don-de-plus-de-13-millions-de-dollars-pour-developper-la-microfinance-et-soutenir-lentrepreneuriat-des-femmes-et-des-jeunes-47836"
+     ],
+     [
+      "Communiqué de la BAD sur le don de l'ADFI",
+      "https://www.afdb.org/fr/news-and-events/press-releases/la-banque-africaine-de-developpement-et-le-tchad-signent-un-accord-de-don-de-650-000-dollars-pour-etendre-les-services-financiers-et-non-financiers-numeriques-aux-femmes-et-aux-jeunes-61953"
+     ]
+    ],
+    "ct": [
+     "Taibatou Sidibé, économiste du travail, contact technique de la BAD dans le communiqué de 2021",
+     "https://www.afdb.org/fr/news-and-events/press-releases/tchad-la-banque-africaine-de-developpement-fait-un-don-de-plus-de-13-millions-de-dollars-pour-developper-la-microfinance-et-soutenir-lentrepreneuriat-des-femmes-et-des-jeunes-47836"
+    ]
+   },
+   {
+    "dm": [
+     "Jeunes et femmes",
+     "Secteur privé"
+    ],
+    "s": "",
+    "t": "Projet d'appui à la résilience des entreprises des jeunes dans les pays du G5 Sahel",
+    "b": [
+     "BAD"
+    ],
+    "op": "Secrétariat exécutif du G5 Sahel",
+    "m": "4 millions USD pour cinq pays (fonds YEI MDTF)",
+    "an": "Lancé le 18 janvier 2022",
+    "st": "Statut non publié",
+    "ty": "Incubation et accompagnement",
+    "nat": true,
+    "zo": "Régional : Burkina Faso, Mali, Mauritanie, Niger et Tchad",
+    "c": "",
+    "d": "Réponse aux jeunes entrepreneurs dont l'activité a été touchée par la pandémie de Covid-19.",
+    "src": [
+     [
+      "Communiqué de la BAD",
+      "https://www.afdb.org/en/news-and-events/press-releases/la-banque-africaine-de-developpement-lance-le-projet-dappui-la-resilience-des-entreprises-des-jeunes-dans-les-pays-du-g5-sahel-49005"
+     ]
+    ]
+   },
+   {
+    "dm": [
+     "Formation et emploi"
+    ],
+    "s": "Bab Al Amal",
+    "t": "Projet de soutien à l'insertion socioprofessionnelle des jeunes Tchadiens en situation de vulnérabilité",
+    "b": [
+     "Union européenne",
+     "AFD"
+    ],
+    "op": "AFD et partenaires, dont ESSOR",
+    "m": "9 626 169 EUR (Fonds fiduciaire d'urgence de l'UE)",
+    "an": "Convention du 11 mai 2017, durée de 5 ans",
+    "st": "Achevé",
+    "ty": "Formation et insertion",
+    "prov": [
+     "N'Djaména",
+     "Mayo-Kebbi Est",
+     "Logone Occidental",
+     "Moyen-Chari",
+     "Ouaddaï",
+     "Lac"
+    ],
+    "zo": "N'Djaména, Bongor, Moundou, Sarh, Abéché et Bol",
+    "c": "",
+    "d": "Formation qualifiante, bureaux de formation et d'emploi, partenariats pour l'entrepreneuriat des jeunes peu ou non scolarisés. Évaluation finale validée en avril 2025.",
+    "src": [
+     [
+      "Fiche projet de l'AFD",
+      "https://www.afd.fr/fr/porte-de-lemploi-un-projet-pour-soutenir-linsertion-socioeconomique-des-jeunes-vulnerables"
+     ],
+     [
+      "Évaluation du projet, AFD",
+      "https://www.afd.fr/fr/ressources/evaluation-du-projet-bab-al-amal-tchad-ctd1190"
+     ]
+    ]
+   },
+   {
+    "dm": [
+     "Formation et emploi",
+     "Jeunes et femmes"
+    ],
+    "s": "JED",
+    "t": "Projet Jeunesse vers l'emploi durable",
+    "b": [
+     "AFD"
+    ],
+    "op": "ESSOR et Bet Al Nadjah",
+    "m": "8 000 000 EUR",
+    "an": "2022-2026",
+    "st": "Achevé",
+    "ty": "Incubation et accompagnement",
+    "prov": [
+     "N'Djaména"
+    ],
+    "zo": "N'Djaména et principales villes secondaires",
+    "c": "17 000 jeunes à accompagner, 8 OSC appuyées",
+    "d": "Formation et insertion dans cinq villes, chèques services et prêts d'honneur de Bet Al Nadjah pour l'auto-emploi et la création d'entreprise.",
+    "src": [
+     [
+      "Fiche projet de l'AFD",
+      "https://www.afd.fr/fr/projets/projet-jeunesse-vers-emploi-durable"
+     ]
+    ]
+   },
+   {
+    "dm": [
+     "Secteur privé"
+    ],
+    "s": "PAPE",
+    "t": "Projet d'appui à la petite entreprise",
+    "b": [
+     "AFD"
+    ],
+    "op": "Association Bet Al Nadjah",
+    "m": "1 500 000 EUR",
+    "an": "",
+    "st": "En cours",
+    "ty": "Incubation et accompagnement",
+    "prov": [
+     "N'Djaména"
+    ],
+    "zo": "N'Djaména",
+    "c": "",
+    "d": "Création de la Maison de la petite entreprise, qui accompagne les porteurs de projets de création ou de développement d'entreprise.",
+    "src": [
+     [
+      "Fiche projet de l'AFD",
+      "https://www.afd.fr/fr/projets/projet-dappui-la-petite-entreprise-pape"
+     ]
+    ]
+   },
+   {
+    "dm": [
+     "Agriculture et agroalimentaire"
+    ],
+    "s": "PEA, volet AFD",
+    "t": "Projet d'entrepreneuriat agroalimentaire",
+    "b": [
+     "Union européenne",
+     "AFD"
+    ],
+    "op": "AFDI, ESSOR et partenaires en consortium",
+    "m": "16 500 000 EUR (fonds délégués de l'UE)",
+    "an": "2025-2030",
+    "st": "En cours",
+    "ty": "Agropastoral",
+    "prov": [
+     "Logone Occidental",
+     "Logone Oriental",
+     "Mandoul",
+     "Moyen-Chari",
+     "N'Djaména"
+    ],
+    "zo": "Logone Occidental, Logone Oriental, Mandoul, Moyen-Chari et N'Djaména",
+    "c": "Programme d'ensemble : 183 000 personnes dans 11 provinces",
+    "d": "Chaînes de valeur des farines alimentaires enrichies et formation professionnelle dans les filières agroalimentaires.",
+    "src": [
+     [
+      "Fiche projet de l'AFD",
+      "https://www.afd.fr/fr/projets/projet-entreprenariat-agroalimentaire-tchad"
+     ],
+     [
+      "Délégation de l'UE au Tchad",
+      "https://www.eeas.europa.eu/delegations/tchad/c%C3%A9r%C3%A9monie-de-signature-des-contrats-de-mise-en-%C5%93uvre-du-programme_fr"
+     ]
+    ]
+   },
+   {
+    "dm": [
+     "Agriculture et agroalimentaire"
+    ],
+    "s": "PEA, volet GIZ",
+    "t": "Programme d'entrepreneuriat agroalimentaire, zone nord",
+    "b": [
+     "Union européenne",
+     "BMZ"
+    ],
+    "op": "GIZ",
+    "m": "",
+    "an": "Programme lancé le 20 mai 2025",
+    "st": "En cours",
+    "ty": "Agropastoral",
+    "prov": [
+     "Lac",
+     "Barh El Gazel",
+     "Kanem"
+    ],
+    "zo": "Lac, Barh El Gazel et Kanem",
+    "c": "Programme d'ensemble : 183 000 personnes dans 11 provinces",
+    "d": "Appui aux acteurs des chaînes de valeur agroalimentaires. Atelier interprovincial de lancement tenu à Mao en février 2026.",
+    "src": [
+     [
+      "Alwihda Info, 26 février 2026",
+      "https://www.alwihdainfo.com/Tchad-lancement-a-Mao-du-Programme-d-entrepreneuriat-agroalimentaire_a148370.html"
+     ],
+     [
+      "Délégation de l'UE au Tchad",
+      "https://www.eeas.europa.eu/delegations/tchad/c%C3%A9r%C3%A9monie-de-signature-des-contrats-de-mise-en-%C5%93uvre-du-programme_fr"
+     ]
+    ]
+   },
+   {
+    "dm": [
+     "Jeunes et femmes"
+    ],
+    "s": "SWEDD+",
+    "t": "Projet pour l'autonomisation des femmes et le dividende démographique en Afrique subsaharienne Plus",
+    "b": [
+     "Banque mondiale"
+    ],
+    "op": "",
+    "m": "",
+    "an": "",
+    "st": "En cours",
+    "ty": "Entrepreneuriat féminin",
+    "prov": [
+     "Barh El Gazel",
+     "Batha",
+     "Borkou",
+     "Chari-Baguirmi",
+     "Ennedi-Est",
+     "Ennedi-Ouest",
+     "Guéra",
+     "Hadjer-Lamis",
+     "Kanem",
+     "Lac",
+     "Mandoul",
+     "Mayo-Kebbi Est",
+     "Mayo-Kebbi Ouest",
+     "Ouaddaï",
+     "Salamat",
+     "Tandjilé",
+     "Wadi Fira"
+    ],
+    "zo": "17 provinces d'intervention",
+    "c": "50 000 jeunes femmes et filles à former en entrepreneuriat ou en alphabétisation, 15 000 à appuyer par des crédits, des subventions et des formations",
+    "d": "Autonomisation des adolescentes et des jeunes femmes, avec un volet de formation à l'entrepreneuriat et d'appui financier.",
+    "src": [
+     [
+      "Tchadinfos, lancement du projet",
+      "https://tchadinfos.com/?p=319307"
+     ],
+     [
+      "Tchadinfos, 24 septembre 2025",
+      "https://tchadinfos.com/?p=361066"
+     ]
+    ],
+    "ss": true
+   },
+   {
+    "dm": [
+     "Formation et emploi"
+    ],
+    "s": "Tadrib & Khidmè",
+    "t": "Formation, travail et droits pour les jeunes et les femmes au Tchad",
+    "b": [
+     "AICS"
+    ],
+    "op": "Fondation ACRA",
+    "m": "",
+    "an": "",
+    "st": "En cours",
+    "ty": "Formation et insertion",
+    "prov": [
+     "N'Djaména",
+     "Logone Occidental",
+     "Moyen-Chari"
+    ],
+    "zo": "N'Djaména, Moundou et Sarh",
+    "c": "280 jeunes à former en centres de formation technique et professionnelle",
+    "d": "Approche formation-emploi : appui aux centres de formation, kits d'insertion et accompagnement d'entreprises vers la responsabilité sociale.",
+    "src": [
+     [
+      "Termes de référence publiés par ACRA",
+      "https://acra.it/images/allegati/tender/TCDFOR/TCDFOR_A.3.2.2-TDRs_accompagnement_RSE.pdf"
+     ],
+     [
+      "Alwihda Info, campagne de Moundou",
+      "https://www.alwihdainfo.com/tchad-le-projet-tadrib-kidme-ouvre-la-voie-a-lemploi-pour-les-jeunes-a-moundou/"
+     ]
+    ],
+    "ss": true
+   },
+   {
+    "dm": [
+     "Jeunes et femmes"
+    ],
+    "s": "",
+    "t": "Projet d'appui au développement de l'entrepreneuriat féminin et à l'expérimentation des solutions innovantes",
+    "b": [
+     "PNUD"
+    ],
+    "op": "PNUD, avec des universités, le secteur privé et des incubateurs",
+    "m": "Près de 500 millions FCFA mobilisés en 2022",
+    "an": "2022",
+    "st": "Statut non publié",
+    "ty": "Entrepreneuriat féminin",
+    "prov": [],
+    "zo": "Zone non précisée par la source",
+    "c": "15 entreprises portées par des femmes",
+    "d": "Appui technique et financier à des cheffes d'entreprise sélectionnées.",
+    "src": [
+     [
+      "PNUD Tchad, 11 octobre 2022",
+      "https://www.undp.org/fr/node/358081"
+     ]
+    ]
+   },
+   {
+    "dm": [
+     "Formation et emploi",
+     "Agriculture et agroalimentaire"
+    ],
+    "s": "ProFIEJ",
+    "t": "Programme de formation et d'insertion pour l'entrepreneuriat des jeunes",
+    "b": [
+     "FONAP"
+    ],
+    "op": "Fonds national d'appui à la formation professionnelle",
+    "m": "46,7 milliards FCFA (coût global révisé)",
+    "an": "Validé le 13 octobre 2025",
+    "st": "En préparation",
+    "ty": "Formation et insertion",
+    "nat": true,
+    "zo": "23 provinces",
+    "c": "59 000 jeunes déscolarisés ou non scolarisés de 14 à 35 ans",
+    "d": "Formation et insertion par l'entrepreneuriat agropastoral et l'énergie solaire.",
+    "src": [
+     [
+      "Tchadinfos, 13 octobre 2025",
+      "https://tchadinfos.com/2025/10/13/tchad-connexion-2030-le-fonap-valide-un-programme-de-formation-en-entrepreneuriat-agropastoral-et-energie-solaire-en-faveur-des-jeunes/"
+     ]
+    ]
+   },
+   {
+    "dm": [
+     "Finance et microfinance",
+     "Jeunes et femmes"
+    ],
+    "s": "",
+    "t": "Fonds pour l'entrepreneuriat des jeunes et des femmes",
+    "b": [
+     "État tchadien"
+    ],
+    "op": "Ministère des Finances, avec des banques de la place",
+    "m": "30 milliards FCFA annoncés",
+    "an": "",
+    "st": "Statut non publié",
+    "ty": "Financement et microfinance",
+    "nat": true,
+    "zo": "Ensemble du pays",
+    "c": "819 projets présélectionnés pour 1,4 milliard FCFA lors d'une première vague",
+    "d": "Financement bancaire de projets de jeunes et de femmes. Une remise de chèques à de nouveaux emprunteurs a eu lieu le 3 octobre 2023.",
+    "src": [
+     [
+      "Alwihda Info, sélection des 819 projets",
+      "https://www.alwihdainfo.com/Tchad-entrepreneuriat-des-jeunes-819-projets-selectionnes-pour-14-Mds-Fcfa_a86561.html"
+     ],
+     [
+      "Tchadinfos, 3 octobre 2023",
+      "https://tchadinfos.com/?p=266300"
+     ]
+    ]
+   },
+   {
+    "dm": [
+     "Jeunes et femmes"
+    ],
+    "s": "PROJIACE",
+    "t": "Projet jeunes d'incubation et d'accélération d'entreprises",
+    "b": [
+     "ONAPE"
+    ],
+    "op": "Office national pour la promotion de l'emploi, en partenariat avec l'OIM",
+    "m": "",
+    "an": "Lancé le 7 mars 2026",
+    "st": "En cours",
+    "ty": "Incubation et accompagnement",
+    "nat": true,
+    "zo": "Candidatures de tout le pays",
+    "c": "25 projets retenus sur plus de 600 candidatures",
+    "d": "Compétition nationale suivie de quatre mois d'incubation et d'accélération. Le partenariat avec l'OIM prévoit l'incubation de 25 autres projets.",
+    "src": [
+     [
+      "Alwihda Info, lancement du 7 mars 2026",
+      "https://www.alwihdainfo.com/tchad-l-onape-lance-le-projet-d-incubation-et-d-acceleration-d-entreprises-pour-la-jeunesse-a148540/"
+     ],
+     [
+      "Alwihda Info, sélection des 25 lauréats",
+      "https://www.alwihdainfo.com/lonape-selectionne-25-jeunes-entrepreneurs-un-pari-sur-lavenir-du-tchad/"
+     ]
+    ]
+   },
+   {
+    "dm": [
+     "Finance et microfinance",
+     "Jeunes et femmes"
+    ],
+    "s": "",
+    "t": "Convention ONAPE, Fondation Tony Elumelu et UBA Tchad",
+    "b": [
+     "Fondation Tony Elumelu",
+     "UBA Tchad",
+     "ONAPE"
+    ],
+    "op": "Office national pour la promotion de l'emploi",
+    "m": "",
+    "an": "Signée le 16 décembre 2025",
+    "st": "En cours",
+    "ty": "Financement et microfinance",
+    "nat": true,
+    "zo": "Ensemble du pays",
+    "c": "",
+    "d": "Formation et financement de projets de jeunes, en lien avec le projet d'incubation et d'accélération de l'ONAPE.",
+    "src": [
+     [
+      "Tchadinfos, 16 décembre 2025",
+      "https://tchadinfos.com/2025/12/16/entrepreneuriat-des-jeunes-lonape-uba-tchad-et-la-fondation-tony-elumelu-scellent-un-partenariat-strategique/"
+     ]
+    ]
+   },
+   {
+    "dm": [
+     "Jeunes et femmes"
+    ],
+    "s": "PPEJ",
+    "t": "Programme de promotion de l'entrepreneuriat des jeunes",
+    "b": [
+     "Ministère de la Jeunesse et des Sports"
+    ],
+    "op": "Ministère de la Jeunesse et des Sports",
+    "m": "",
+    "an": "Édition 2025",
+    "st": "Statut non publié",
+    "ty": "Incubation et accompagnement",
+    "nat": true,
+    "zo": "Ensemble du pays",
+    "c": "",
+    "d": "Appel à projets pour de jeunes porteurs d'idées dans le numérique, l'agropastoral, le textile et le développement durable.",
+    "src": [
+     [
+      "Tchadinfos, appel à projets 2025",
+      "https://tchadinfos.com/?p=347284"
+     ]
+    ]
+   },
+   {
+    "dm": [
+     "Formation et emploi",
+     "Jeunes et femmes"
+    ],
+    "s": "",
+    "t": "Programme d'excellence entrepreneuriale Tchad-Maroc",
+    "b": [
+     "Ministère de la Jeunesse et des Sports",
+     "UPSSA (Maroc)"
+    ],
+    "op": "Agadir Private School of Business and Management",
+    "m": "Contribution de l'UPSSA évaluée à 1 milliard FCFA",
+    "an": "Annoncé en août 2026, sur 3 ans",
+    "st": "En préparation",
+    "ty": "Formation et insertion",
+    "nat": true,
+    "zo": "Jeunes des 23 provinces, formation à Agadir",
+    "c": "100 jeunes",
+    "d": "Formation de jeunes entrepreneurs tchadiens au Maroc, avec une sélection annoncée dans chaque province.",
+    "src": [
+     [
+      "Tchadinfos, 5 août 2026",
+      "https://tchadinfos.com/2026/08/05/entrepreneuriat-100-jeunes-tchadiens-issus-des-23-provinces-seront-formes-au-maroc/"
+     ]
+    ]
+   },
+   {
+    "dm": [
+     "Jeunes et femmes"
+    ],
+    "s": "YouthConnekt Tchad",
+    "t": "Programme YouthConnekt Tchad",
+    "b": [
+     "PNUD"
+    ],
+    "op": "Coordination nationale YouthConnekt Tchad",
+    "m": "",
+    "an": "",
+    "st": "En cours",
+    "ty": "Incubation et accompagnement",
+    "nat": true,
+    "zo": "Ensemble du pays",
+    "c": "Plus de 600 jeunes de N'Djaména réunis pour une phase de formation",
+    "d": "Engagement citoyen, promotion de l'entrepreneuriat, compétences et leadership des jeunes. N'Djaména a accueilli YouthConnekt Sahel du 13 au 15 octobre 2025.",
+    "src": [
+     [
+      "Tchadinfos, table ronde du programme",
+      "https://tchadinfos.com/?p=243815"
+     ],
+     [
+      "Bulletin du PNUD Tchad, août-novembre 2025",
+      "https://www.undp.org/sites/g/files/zskgke326/files/2025-12/newsletter-pnud-tchad-2025-ok.pdf"
+     ]
+    ]
+   },
+   {
+    "dm": [
+     "Jeunes et femmes",
+     "Formation et emploi"
+    ],
+    "s": "Job Booster Chad",
+    "t": "Job Booster Chad, entreprise sociale",
+    "b": [
+     "Woord en Daad"
+    ],
+    "op": "Job Booster Chad",
+    "m": "",
+    "an": "",
+    "st": "En cours",
+    "ty": "Incubation et accompagnement",
+    "prov": [
+     "N'Djaména"
+    ],
+    "zo": "N'Djaména",
+    "c": "Cohorte lancée en juin 2025 avec YALI Tchad : 25 jeunes en idéation et 15 en amorçage",
+    "d": "Formation à l'entrepreneuriat, coaching individuel et accès au financement pour de jeunes entrepreneurs ; préparation de demandeurs d'emploi.",
+    "src": [
+     [
+      "Alwihda Info, 28 juin 2025",
+      "https://www.alwihdainfo.com/tchad-yali-tchad-et-job-booster-lancent-un-programme-de-formation-pour-l-auto-emploi-des-jeunes-a142122/"
+     ]
+    ]
+   },
+   {
+    "dm": [
+     "Formation et emploi",
+     "Réfugiés et résilience"
+    ],
+    "s": "",
+    "t": "De meilleures perspectives d'avenir pour les jeunes du nord et de l'est du Tchad",
+    "b": [
+     "BMZ"
+    ],
+    "op": "GIZ",
+    "m": "6 500 000 EUR",
+    "an": "De mai 2026 à avril 2029",
+    "st": "En cours",
+    "ty": "Formation et insertion",
+    "prov": [],
+    "zo": "Quatre communes du nord et de l'est, non nommées par la source",
+    "c": "",
+    "d": "Inclusion socioéconomique de jeunes, dont des femmes, des réfugiés et des migrants de retour du Soudan qui travaillent hors de l'économie officielle.",
+    "src": [
+     [
+      "Fiche projet de la GIZ",
+      "https://www.giz.de/de/projects/de-meilleures-perspectives-davenir-pour-les-jeunes-du-nord-et-de-lest-du-tchad"
+     ]
+    ],
+    "ct": [
+     "Steve Seifert, GIZ ; formulaire de contact sur la fiche projet",
+     "https://www.giz.de/de/projects/de-meilleures-perspectives-davenir-pour-les-jeunes-du-nord-et-de-lest-du-tchad"
+    ]
+   },
+   {
+    "dm": [
+     "Réfugiés et résilience"
+    ],
+    "s": "NexSud",
+    "t": "Résilience socioéconomique des populations autochtones, réfugiées et retournées au sud du Tchad",
+    "b": [
+     "AFD",
+     "Union européenne"
+    ],
+    "op": "Caritas Suisse, IHDL et APLFT",
+    "m": "20 000 000 EUR, dont 13 000 000 EUR de l'AFD",
+    "an": "2024-2029",
+    "st": "En cours",
+    "ty": "Réfugiés et communautés hôtes",
+    "prov": [],
+    "zo": "Sud du Tchad, provinces non nommées par la source",
+    "c": "",
+    "d": "Protection face aux chocs et autonomisation économique des populations déplacées et des communautés hôtes, en particulier des femmes.",
+    "src": [
+     [
+      "Fiche projet de l'AFD",
+      "https://www.afd.fr/fr/projets/resilience-socio-economique-des-populations-tchad"
+     ]
+    ]
+   },
+   {
+    "dm": [
+     "Réfugiés et résilience",
+     "Jeunes et femmes"
+    ],
+    "s": "GraduJeunes",
+    "t": "GraduJeunes",
+    "b": [
+     "BOMA"
+    ],
+    "op": "BOMA et IHDL",
+    "m": "",
+    "an": "",
+    "st": "Statut non publié",
+    "ty": "Réfugiés et communautés hôtes",
+    "prov": [],
+    "zo": "Cinq localités, non nommées par la source",
+    "c": "",
+    "d": "Moyens d'existence pour des jeunes vulnérables et des communautés réfugiées, hôtes et retournées.",
+    "src": [
+     [
+      "Page programme de BOMA",
+      "https://www.boma.ngo/our-solutions/reap-for-youth/"
+     ]
+    ],
+    "ss": true
+   },
+   {
+    "dm": [
+     "Agriculture et agroalimentaire"
+    ],
+    "s": "PROFISEM",
+    "t": "Opérationnalisation de la filière semencière au Tchad",
+    "b": [
+     "DDC"
+    ],
+    "op": "",
+    "m": "",
+    "an": "Phase 2 décrite en janvier 2024",
+    "st": "Statut non publié",
+    "ty": "Agropastoral",
+    "prov": [],
+    "zo": "Zones non précisées par la source",
+    "c": "",
+    "d": "Multiplication de semences par les exploitations familiales, source d'auto-emploi pour les femmes et les jeunes.",
+    "src": [
+     [
+      "Fiche projet de la DDC",
+      "https://www.eda.admin.ch/dezaprojects/SDC/en/2013/7F08691/phase2.html"
+     ]
+    ],
+    "ss": true
+   },
+   {
+    "dm": [
+     "Agriculture et agroalimentaire",
+     "Secteur privé",
+     "Réfugiés et résilience"
+    ],
+    "s": "ProAGRI",
+    "t": "Projet d'agrobusiness et de transformation rurale inclusive au Tchad",
+    "b": [
+     "Banque mondiale (IDA)"
+    ],
+    "op": "Gouvernement du Tchad, avec le PAM et l'UNOPS pour certains volets",
+    "m": "150 millions USD",
+    "an": "Approuvé le 25 avril 2024, durée de 6 ans",
+    "st": "En cours",
+    "ty": "Agropastoral",
+    "prov": [],
+    "zo": "11 provinces, non nommées par les sources consultées",
+    "c": "1 120 000 personnes, dont 192 000 réfugiés et membres des communautés d'accueil ; au moins 30 % de femmes",
+    "d": "Compétitivité et inclusion des chaînes de valeur agricoles : appui aux agro-entrepreneurs, aux MPME et aux coopératives de production, de transformation et de commercialisation, renforcement de la chambre de commerce. Un volet de 24,6 millions USD est confié au PAM dans cinq provinces.",
+    "src": [
+     [
+      "Communiqué de la Banque mondiale, 25 avril 2024",
+      "https://www.banquemondiale.org/fr/news/press-release/2024/04/25/world-bank-increases-the-competitiveness-and-inclusiveness-of-chads-agricultural-value-chains"
+     ],
+     [
+      "Tchadinfos, signature du 19 juillet 2024",
+      "https://tchadinfos.com/2024/07/19/tchad-la-banque-mondiale-sengage-a-financer-un-projet-de-renforcement-de-la-competitivite-et-linclusion-des-chaines-de-valeur-agricoles/"
+     ]
+    ],
+    "ct": [
+     "Madjiasra Nako, contact de la Banque mondiale au Tchad cité dans le communiqué",
+     "https://www.banquemondiale.org/fr/news/press-release/2024/04/25/world-bank-increases-the-competitiveness-and-inclusiveness-of-chads-agricultural-value-chains"
+    ]
+   },
+   {
+    "dm": [
+     "Agriculture et agroalimentaire",
+     "Réfugiés et résilience"
+    ],
+    "s": "PRSA",
+    "t": "Programme de résilience du système alimentaire en Afrique de l'Ouest, phase 2",
+    "b": [
+     "Banque mondiale (IDA)"
+    ],
+    "op": "Ministère chargé de l'agriculture, avec l'UNOPS",
+    "m": "315 millions USD pour trois pays (Tchad, Ghana, Sierra Leone)",
+    "an": "Approuvé le 29 juillet 2022",
+    "st": "En cours",
+    "ty": "Agropastoral",
+    "prov": [
+     "Kanem",
+     "Barh El Gazel",
+     "Batha",
+     "Borkou",
+     "Ennedi-Est",
+     "Ennedi-Ouest",
+     "Tibesti",
+     "Wadi Fira"
+    ],
+    "zo": "Deux blocs ; le premier couvre Kanem, Barh El Gazel, Batha, Borkou, Ennedi-Est, Ennedi-Ouest, Tibesti et Wadi Fira",
+    "c": "",
+    "d": "Prévention de l'insécurité alimentaire et résilience des acteurs du système alimentaire. Les sources consultées ne détaillent pas le volet entreprises ; l'UNOPS gère 21,6 millions USD d'équipements et d'assistance technique.",
+    "src": [
+     [
+      "Communiqué de la Banque mondiale, 29 juillet 2022",
+      "https://www.banquemondiale.org/fr/news/press-release/2022/07/29/world-bank-scales-up-its-financing-for-food-security-to-strengthen-the-resilience-of-food-systems-across-west-africa"
+     ],
+     [
+      "Page Tchad du programme régional",
+      "https://fsrp.araa.org/en/stakeholders/countries/tchad"
+     ]
+    ],
+    "ct": [
+     "Ousman Saleh, coordonnateur national, ministère de l'Agriculture, BP 441, N'Djaména",
+     "https://fsrp.araa.org/en/stakeholders/countries/tchad"
+    ]
+   },
+   {
+    "dm": [
+     "Élevage et pastoralisme",
+     "Secteur privé"
+    ],
+    "s": "PRAPS-2",
+    "t": "Projet régional d'appui au pastoralisme au Sahel, phase 2",
+    "b": [
+     "Banque mondiale (IDA)"
+    ],
+    "op": "Ministère de l'Élevage et des Productions animales",
+    "m": "100 millions USD pour le Tchad, sur 375 millions pour six pays",
+    "an": "Lancé le 10 janvier 2023, durée de 6 ans",
+    "st": "En cours",
+    "ty": "Agropastoral",
+    "prov": [],
+    "zo": "13 provinces, liste non reprise par les sources consultées",
+    "c": "",
+    "d": "Santé animale, ressources pastorales, marchés à bétail et activités rémunératrices. Le projet finance des sous-projets d'organisations professionnelles de l'élevage et d'investisseurs privés : 199 152 000 FCFA attribués dans le Ouaddaï en février 2025.",
+    "src": [
+     [
+      "Tchadinfos, lancement du 10 janvier 2023",
+      "https://tchadinfos.com/2023/01/10/tchad-le-ministere-de-lelevage-lance-la-deuxieme-phase-du-projet-regional-dappui-au-pastoralisme-au-sahel/"
+     ],
+     [
+      "Tchadinfos, sous-projets du Ouaddaï",
+      "https://tchadinfos.com/2025/02/13/le-projet-regional-dappui-au-pastoralisme-au-sahel-octroie-pres-de-200-millions-pour-le-financement-de-projets-dans-le-ouaddai/"
+     ]
+    ],
+    "ct": [
+     "Yacoub Ibrahim Djouma, coordonnateur national au lancement de janvier 2023",
+     "https://tchadinfos.com/2023/01/10/tchad-le-ministere-de-lelevage-lance-la-deuxieme-phase-du-projet-regional-dappui-au-pastoralisme-au-sahel/"
+    ]
+   },
+   {
+    "dm": [
+     "Élevage et pastoralisme",
+     "Secteur privé"
+    ],
+    "s": "PAPCV-VL",
+    "t": "Projet d'appui à la productivité et à la compétitivité des chaînes de valeur viande et lait",
+    "b": [
+     "BAD"
+    ],
+    "op": "Ministère de l'Élevage et des Productions animales",
+    "m": "21,5 millions USD de la BAD, pour un coût total de 24,3 millions",
+    "an": "2021-2027",
+    "st": "En cours",
+    "ty": "Agropastoral",
+    "prov": [],
+    "zo": "Zones non précisées par les sources consultées",
+    "c": "",
+    "d": "Productivité et compétitivité des filières viande et lait, emplois et revenus des acteurs de ces chaînes de valeur. Atelier de lancement tenu le 6 juillet 2023.",
+    "src": [
+     [
+      "Tchadinfos, lancement du 6 juillet 2023",
+      "https://tchadinfos.com/2023/07/06/tchad-le-ministere-de-lelevage-lance-le-projet-dappui-a-la-productivite-et-a-la-competitivite-des-chaines-de-valeur-viande-et-lait/"
+     ],
+     [
+      "Avis de projet GTAI",
+      "https://www.gtai.de/resource/blob/718810/bcfa02a7c7d7cfa23322d9c2ff455184/PRO20210928718808.pdf"
+     ]
+    ]
+   },
+   {
+    "dm": [
+     "Agriculture et agroalimentaire"
+    ],
+    "s": "PADIR-CVA",
+    "t": "Projet d'appui au développement des infrastructures rurales et de la promotion des chaînes de valeur agricoles",
+    "b": [
+     "BAD"
+    ],
+    "op": "",
+    "m": "11,53 millions USD (don du Fonds africain de développement)",
+    "an": "De février 2025 à décembre 2029",
+    "st": "En cours",
+    "ty": "Agropastoral",
+    "prov": [
+     "Mayo-Kebbi Est"
+    ],
+    "zo": "Mayo-Kebbi Est",
+    "c": "",
+    "d": "Périmètre irrigué de 240 hectares avec maîtrise totale de l'eau et développement de la chaîne de valeur du riz.",
+    "src": [
+     [
+      "APA News, don du 17 décembre 2024",
+      "https://fr.apanews.net/tchad/tchad-115-millions-de-dollars-pour-booster-la-production-rizicole/"
+     ],
+     [
+      "Avis de projet GTAI",
+      "https://www.gtai.de/resource/blob/1853738/43852c26491eb4815ee4feb3f4396060/PRO202501081853730.pdf"
+     ]
+    ]
+   },
+   {
+    "dm": [
+     "Agriculture et agroalimentaire",
+     "Élevage et pastoralisme"
+    ],
+    "s": "RePER",
+    "t": "Projet de renforcement de la productivité des exploitations agropastorales familiales et résilience",
+    "b": [
+     "FIDA"
+    ],
+    "op": "Ministère chargé de l'agriculture",
+    "m": "80,84 millions USD, dont 62,9 millions du FIDA",
+    "an": "",
+    "st": "Achevé",
+    "ty": "Agropastoral",
+    "prov": [
+     "Guéra",
+     "Hadjer-Lamis",
+     "Batha",
+     "Chari-Baguirmi",
+     "Salamat"
+    ],
+    "zo": "Guéra, Hadjer-Lamis, Batha, Chari-Baguirmi et Salamat",
+    "c": "",
+    "d": "Investissements productifs dans les exploitations agropastorales familiales, accès aux marchés et finance rurale. Rapport d'achèvement publié par le FIDA.",
+    "src": [
+     [
+      "Fiche projet du FIDA",
+      "https://www.ifad.org/en/w/projects/2000001060"
+     ]
+    ],
+    "ct": [
+     "Rachel Senn, chargée de programme pays du FIDA selon le rapport d'achèvement",
+     "https://www.ifad.org/en/w/projects/2000001060"
+    ]
+   },
+   {
+    "dm": [
+     "Agriculture et agroalimentaire"
+    ],
+    "s": "ProPAD",
+    "t": "Projet de renforcement de la résilience climatique et de la productivité agricole durable",
+    "b": [
+     "Banque mondiale (IDA)"
+    ],
+    "op": "Ministère chargé de l'agriculture",
+    "m": "41 millions USD (don)",
+    "an": "Approuvé en avril 2018",
+    "st": "Achevé",
+    "ty": "Agropastoral",
+    "prov": [
+     "Mandoul",
+     "Moyen-Chari",
+     "Salamat"
+    ],
+    "zo": "Mandoul, Moyen-Chari et Salamat",
+    "c": "360 000 personnes, en priorité des exploitants de 1 à 5 hectares",
+    "d": "Adoption de technologies agricoles améliorées et résilience climatique des systèmes de production. Clôture opérationnelle célébrée à Am-Timan.",
+    "src": [
+     [
+      "Communiqué de la Banque mondiale, 30 avril 2018",
+      "https://www.worldbank.org/en/news/press-release/2018/04/30/chad-world-bank-grants-41-million-to-promote-adoption-of-new-agricultural-technologies-and-boost-productivity"
+     ],
+     [
+      "Tchadinfos, clôture du projet",
+      "https://tchadinfos.com/?p=278772"
+     ]
+    ]
+   },
+   {
+    "dm": [
+     "Élevage et pastoralisme"
+    ],
+    "s": "PASTOR",
+    "t": "Programme d'appui structurant de développement pastoral",
+    "b": [
+     "AFD",
+     "Union européenne"
+    ],
+    "op": "Ministère de l'Élevage et des Productions animales",
+    "m": "28 000 000 EUR de l'AFD",
+    "an": "Durée de 6 ans",
+    "st": "Statut non publié",
+    "ty": "Agropastoral",
+    "prov": [],
+    "zo": "Régions du Sud, du Centre et de l'Est",
+    "c": "",
+    "d": "Développement durable de l'élevage pastoral, dans le prolongement des projets d'hydraulique pastorale Almy Bahaïm et Almy Al Afia.",
+    "src": [
+     [
+      "Fiche projet de l'AFD",
+      "https://www.afd.fr/fr/projets/projet-pastor-structurer-le-developpement-pastoral"
+     ]
+    ]
+   },
+   {
+    "dm": [
+     "Élevage et pastoralisme",
+     "Jeunes et femmes"
+    ],
+    "s": "PREPAS",
+    "t": "Renforcement de l'élevage pastoral au Tchad, phase 3",
+    "b": [
+     "DDC"
+    ],
+    "op": "",
+    "m": "",
+    "an": "2014-2026",
+    "st": "En cours",
+    "ty": "Agropastoral",
+    "prov": [],
+    "zo": "Régions sahélo-sahariennes, dont l'Ennedi-Ouest",
+    "c": "",
+    "d": "Élevage pastoral et perspectives économiques pour les jeunes dans leur terroir ; groupements de femmes dans la transformation, par exemple la viande séchée.",
+    "src": [
+     [
+      "Fiche de projet de la DDC, janvier 2024",
+      "https://www.dfae.admin.ch/content/dam/countries/countries-content/chad/fr/fiche-de-projet-tchad-prepas_FR.pdf"
+     ]
+    ],
+    "ct": [
+     "Bureau de la coopération suisse au Tchad ; contact indiqué sur la fiche de projet",
+     "https://www.dfae.admin.ch/content/dam/countries/countries-content/chad/fr/fiche-de-projet-tchad-prepas_FR.pdf"
+    ]
+   },
+   {
+    "dm": [
+     "Élevage et pastoralisme"
+    ],
+    "s": "",
+    "t": "Programme régional d'appui au développement de l'économie pastorale, composante Lac Tchad",
+    "b": [
+     "Union européenne",
+     "BMZ"
+    ],
+    "op": "GIZ et agences européennes, sous la coordination du CILSS",
+    "m": "21,5 millions EUR, soit 14 milliards FCFA",
+    "an": "Actif depuis 2025, durée de 5 ans",
+    "st": "En cours",
+    "ty": "Agropastoral",
+    "prov": [
+     "Lac"
+    ],
+    "zo": "Zone du lac Tchad, aux frontières du Cameroun, du Nigéria et du Niger",
+    "c": "",
+    "d": "Développement de la filière pastorale (viande, lait et autres produits) et cohésion sociale pour les communautés pastorales du lac Tchad.",
+    "src": [
+     [
+      "Délégation de l'UE au Tchad",
+      "https://www.eeas.europa.eu/delegations/tchad/un-partenariat-team-europe-pour-le-lac-tchad_fr"
+     ]
+    ]
+   }
+  ],
+  "mise_a_jour": "7 décembre 2026",
+  "domaines": [
+   "Agriculture et agroalimentaire",
+   "Élevage et pastoralisme",
+   "Finance et microfinance",
+   "Formation et emploi",
+   "Jeunes et femmes",
+   "Secteur privé",
+   "Réfugiés et résilience"
+  ]
+ },
+ "histoire": [
+  {
+   "an": "2019",
+   "lieu": "N'Djaména, autour d'une table",
+   "nat": true,
+   "ch": [
+    "2",
+    "ministères commanditaires"
+   ],
+   "tx": "Le premier mandat porte sur la façon dont l'État et les entreprises se parlent. En 2019 et 2020, une assistance technique financée par l'Union européenne appuie le dialogue public-privé. Les ministères du Plan et de la Jeunesse commandent ensuite le document de projet de l'Initiative 50 000 emplois, avec son cadre logique et son budget."
+  },
+  {
+   "an": "2021",
+   "lieu": "Tandjilé et Logone Occidental, dans les jardins",
+   "prov": [
+    "Tandjilé",
+    "Logone Occidental"
+   ],
+   "ch": [
+    "+15 %",
+    "de chiffre d'affaires pour 450 producteurs"
+   ],
+   "tx": "Pendant quatre ans, 450 producteurs de maraîchage et d'aviculture sont suivis pour Job Booster (Woord en Daad). À la fin du mandat, leur chiffre d'affaires a progressé de 15 %. Sur la même période, 225 jeunes sont formés et insérés."
+  },
+  {
+   "an": "2024",
+   "lieu": "Des textes qui engagent",
+   "nat": true,
+   "ch": [
+    "23",
+    "provinces réunies en atelier national"
+   ],
+   "tx": "La Politique nationale d'entrepreneuriat des jeunes est validée avec son plan d'action et sa note de plaidoyer. L'année suivante, l'atelier national sur l'entrepreneuriat féminin réunit les 23 provinces. Il en sort une note conceptuelle validée et une feuille de route pour 2026-2030."
+  },
+  {
+   "an": "2025",
+   "lieu": "Am-Timan, au bureau du Salamat",
+   "prov": [
+    "Salamat",
+    "Chari-Baguirmi",
+    "N'Djaména"
+   ],
+   "ch": [
+    "240",
+    "entreprises agropastorales formalisées"
+   ],
+   "tx": "Avec RENFORT, le conseil descend sur les parcelles. Les coachs suivent les jeunes et les femmes qui montent une entreprise agropastorale dans le Salamat, le Chari-Baguirmi, N'Djaména et six autres provinces. Le mandat compte 240 entreprises formalisées et 480 agri-preneurs éligibles au financement."
+  },
+  {
+   "an": "2025",
+   "lieu": "Dans les provinces du SWEDD+, des voix de femmes",
+   "prov": [
+    "Barh El Gazel",
+    "Batha",
+    "Borkou",
+    "Chari-Baguirmi",
+    "Ennedi-Est",
+    "Ennedi-Ouest",
+    "Guéra",
+    "Hadjer-Lamis",
+    "Kanem",
+    "Lac",
+    "Mandoul",
+    "Mayo-Kebbi Est",
+    "Mayo-Kebbi Ouest",
+    "Ouaddaï",
+    "Salamat",
+    "Tandjilé",
+    "Wadi Fira"
+   ],
+   "ch": [
+    "2 701",
+    "femmes interrogées"
+   ],
+   "tx": "L'enquête sur la participation des femmes aux mécanismes de prévention des conflits interroge 2 701 femmes pour le SWEDD+, dont les projets couvrent 17 provinces. Le rapport de 60 pages est remis avec une cartographie des acteurs. Dans trois provinces du Sud, 99 organisations communautaires sont recensées et notées selon un indice de maturité."
+  },
+  {
+   "an": "2025",
+   "lieu": "Sur les écrans, dans 17 provinces",
+   "prov": [
+    "Barh El Gazel",
+    "Batha",
+    "Borkou",
+    "Chari-Baguirmi",
+    "Ennedi-Est",
+    "Ennedi-Ouest",
+    "Guéra",
+    "Hadjer-Lamis",
+    "Kanem",
+    "Lac",
+    "Mandoul",
+    "Mayo-Kebbi Est",
+    "Mayo-Kebbi Ouest",
+    "Ouaddaï",
+    "Salamat",
+    "Tandjilé",
+    "Wadi Fira"
+   ],
+   "ch": [
+    "1,1 million",
+    "de vues certifiées pour Karima"
+   ],
+   "tx": "La série animée Karima dépasse 1,1 million de vues certifiées et se regarde au-delà des frontières du Tchad, dans le Sahel. HUB JEUNE porte 23 modules dans 17 provinces et compte 40 000 apprenantes actives.",
+   "u": [
+    "Lire l'article du bureau régional du SWEDD",
+    "https://www.sweddafrica.org/en/karima-new-animated-series-sparks-dialogue-girls-rights-chad"
+   ]
+  },
+  {
+   "an": "2026",
+   "lieu": "Les marchés de N'Djaména",
+   "prov": [
+    "N'Djaména"
+   ],
+   "ch": [
+    "65",
+    "jours-experts pour l'étude des marchés"
+   ],
+   "tx": "À N'Djaména, l'étude des marchés de produits locaux commence pour la Coopération suisse. Les prix y sont ramenés au kilogramme par pesée et les pertes mesurées sur les étals, avec une collecte sur Zottle."
+  }
+ ],
+ "photos": {
+  "expertises/entrepreneuriat-et-incubation": [
+   {
+    "f": "suivi-maraicher.jpg",
+    "alt": "Un conseiller de Synergie Sahel, carnet en main, auprès d'un jeune maraîcher penché sur ses planches de laitue",
+    "l": "Coaching de proximité : le conseiller relève les pratiques sur la parcelle.",
+    "c": "Photo Synergie Sahel",
+    "w": 750,
+    "h": 1000
+   }
+  ]
+ },
+ "equipe": {
+  "_aide": "Équipe du site. sections : Direction, Board consultatif, Équipe. Chaque profil : fonction, nom, parcours (deux ou trois phrases), linkedin (adresse, facultatif), photo (fichier dans assets/equipe/, facultatif). consultants : par domaine, nom, specialite, mission (facultatif).",
+  "sections": [
+   {
+    "titre": "Direction",
+    "profils": [
+     {
+      "fonction": "CEO",
+      "nom": "Kadidja Kadi Kriga",
+      "parcours": "Juriste, titulaire d'un master 2 en gestion globale des risques et des crises de l'Université Senghor. À Synergie Sahel depuis octobre 2024, elle a supervisé l'enquête « Genre et conflits » du SWEDD+ auprès de 2 701 femmes dans dix provinces et la cartographie des organisations du projet LAPIA.",
+      "linkedin": "https://www.linkedin.com/in/kadidja-kadi-kriga-46375b16b/",
+      "photo": "kadidja-kadi-kriga.jpg"
+     },
+     {
+      "fonction": "Directeur des programmes",
+      "nom": "Ibrahim Kabo Gari Togbao",
+      "parcours": "Économiste-statisticien, diplômé de l'Université Cheikh Anta Diop de Dakar en économétrie et en banque et finance. Il a coordonné la Politique nationale de l'entrepreneuriat des jeunes et dirige en 2026 l'étude des marchés de produits locaux à N'Djaména pour la Coopération suisse.",
+      "linkedin": "https://www.linkedin.com/in/ibrahim-kabo-b36235108/",
+      "photo": "ibrahim-kabo-gari.jpg"
+     },
+     {
+      "fonction": "Responsable des programmes numériques",
+      "nom": "Nadia Traoré",
+      "parcours": "Elle a la charge des programmes numériques de Synergie Sahel et contribue à la rédaction des offres techniques et financières du cabinet."
+     }
+    ]
+   },
+   {
+    "titre": "Board consultatif",
+    "profils": [
+     {
+      "fonction": "Membre du board consultatif",
+      "nom": "Dr Kanika Djam Nargaye",
+      "parcours": "Médecin de santé publique, docteur en médecine (Donetsk, 1987) et titulaire d'une maîtrise en santé publique de l'Institut de médecine tropicale d'Anvers (1993). Trente-huit ans d'expérience, du district sanitaire à l'administration centrale. Spécialiste en santé publique du programme Sécurité alimentaire et nutritionnelle du 11e FED de 2020 à 2025."
+     },
+     {
+      "fonction": "Membre du board consultatif",
+      "nom": "Walendom Koulamnodji Abel",
+      "parcours": "Architecte-urbaniste, plus de trente ans en planification urbaine et en infrastructures. Ancien secrétaire général du ministère chargé de l'urbanisme, ancien directeur de programme-pays d'ONU-Habitat en RDC. Expert en aménagement urbain de l'étude des marchés de N'Djaména pour la Coopération suisse."
+     },
+     {
+      "fonction": "Membre du board consultatif",
+      "nom": "Dr Djibrine Kiram",
+      "parcours": "Docteur vétérinaire, formé à Kiev. Ancien secrétaire général du ministère de l'Élevage et des Productions animales (2018), directeur général du développement de l'élevage de 2011 à 2013 et conseiller technique au cabinet du ministre de 2020 à 2022. Santé animale, pastoralisme et hydraulique pastorale."
+     }
+    ]
+   },
+   {
+    "titre": "Équipe",
+    "profils": [
+     {
+      "fonction": "Responsable qualité des données",
+      "nom": "Rakya Atchala Ogueye",
+      "parcours": "Contrôle qualité des enquêtes, triangulation des données et supervision des équipes de collecte."
+     },
+     {
+      "fonction": "Consultant senior",
+      "nom": "Hamid Kiram Kou",
+      "parcours": "Ingénieur d'État en agronomie de l'École nationale d'agriculture de Meknès. Plus de dix ans de projets financés par le FIDA et la Banque mondiale au Tchad : PRAPS, PARSAT, RePER, RENFORT et ProAGRI.",
+      "linkedin": "https://www.linkedin.com/in/kiram-hamid-961176101/",
+      "photo": "hamid-kiram-kou.jpg"
+     },
+     {
+      "fonction": "Consultante en gestion de projets",
+      "nom": "Ronel Nathalie Ngueita",
+      "parcours": "Titulaire d'un master en management des organisations et des projets du CERAP, Université jésuite d'Abidjan. À Synergie Sahel depuis avril 2026 : termes de référence, cadres logiques, rapports d'évaluation et formations en gestion de projets.",
+      "linkedin": "https://www.linkedin.com/in/nathalie-ngueita-ronel-4a0520233/"
+     },
+     {
+      "fonction": "Consultant en gestion de projets",
+      "nom": "Hassane Kaingui Dari",
+      "parcours": "Formé à l'Institut des relations internationales du Cameroun. Notes conceptuelles, offres techniques et financières, suivi des indicateurs et contrôle qualité des livrables.",
+      "linkedin": "https://www.linkedin.com/in/hassane-kaingui-dari-323265161/",
+      "photo": "hassane-kaingui-dari.jpg"
+     },
+     {
+      "fonction": "Contrôle de gestion et finances",
+      "nom": "Hapsita Kabo Gari",
+      "parcours": "Titulaire d'un master en audit et contrôle de gestion du CESAG de Dakar. Chargée du contrôle interne et du budget d'Inclusive World de 2022 à 2024.",
+      "linkedin": "https://www.linkedin.com/in/hapsita-kabo-gari-aa5459336/"
+     },
+     {
+      "fonction": "Consultant en données",
+      "nom": "Mitterand Mbayamnoudji",
+      "parcours": "Consultant du cabinet, formé à l'Université Toulouse 1 Capitole.",
+      "linkedin": "https://www.linkedin.com/in/mitterand-mbayamnoudji-5748111b4/",
+      "photo": "mitterand-mbayamnoudji.jpg"
+     },
+     {
+      "fonction": "Consultant",
+      "nom": "Papin Miantom",
+      "parcours": "Agronome, douze ans d'expérience en développement agricole et rural. Il a encadré plus de 10 000 producteurs de coton pour CotonTchad et formé les leaders de 216 associations villageoises pour Solidaridad et OLAM."
+     },
+     {
+      "fonction": "Sarh, Abéché, Am-Timan",
+      "nom": "Équipe provinciale",
+      "parcours": "Enquêteurs, coachs et superviseurs formés à nos outils, mobilisables dans chaque province."
+     }
+    ]
+   }
+  ],
+  "consultants": [
+   {
+    "domaine": "Agronomie, élevage et agroalimentaire",
+    "profils": [
+     {
+      "nom": "Seid Ahmat Djarma",
+      "specialite": "Ingénieur du développement rural et économiste agricole, vingt ans dans les filières agricoles",
+      "mission": "Étude DDC 2026"
+     },
+     {
+      "nom": "Sylvain Adembeye",
+      "specialite": "Biologiste, conseiller national ISO 22000 en sécurité sanitaire des aliments",
+      "mission": "Étude DDC 2026"
+     },
+     {
+      "nom": "Damba Todou",
+      "specialite": "Ingénieur agronome en protection des végétaux, formateur en agroécologie",
+      "mission": "Étude DDC 2026"
+     },
+     {
+      "nom": "Dr Herbert Chingnabé Deudibé",
+      "specialite": "Docteur vétérinaire, aviculture et santé animale",
+      "mission": "RENFORT"
+     },
+     {
+      "nom": "Manemon Mapouki",
+      "specialite": "Ingénieur des techniques agricoles, agro-élevage et entrepreneuriat rural"
+     },
+     {
+      "nom": "Innocent Akonyang Boulmon",
+      "specialite": "Conseiller d'entreprise, entrepreneuriat agropastoral, formateur GERME"
+     }
+    ]
+   },
+   {
+    "domaine": "Business coachs, Salamat",
+    "profils": [
+     {
+      "nom": "Djimet Garang Oueddo",
+      "specialite": "Organisations de producteurs et formalisation des agro-entreprises",
+      "mission": "RENFORT"
+     },
+     {
+      "nom": "Abdelkerim Hissein Sabre",
+      "specialite": "Ingénieur des techniques d'élevage",
+      "mission": "RENFORT"
+     },
+     {
+      "nom": "Ali Abakar Abbazene",
+      "specialite": "Spécialiste en productions avicoles",
+      "mission": "RENFORT"
+     },
+     {
+      "nom": "Babakar Ousman Ahmat",
+      "specialite": "Technicien agricole et animateur communautaire",
+      "mission": "RENFORT"
+     }
+    ]
+   },
+   {
+    "domaine": "Entrepreneuriat, économie et finances",
+    "profils": [
+     {
+      "nom": "Parfait Djimnadé",
+      "specialite": "Agribusiness, entrepreneuriat des jeunes et accompagnement des MPME"
+     },
+     {
+      "nom": "Todonane Lorangué",
+      "specialite": "Entrepreneuriat et gestion de projets"
+     },
+     {
+      "nom": "Marius Doual Ribar",
+      "specialite": "Économiste du développement : agribusiness, chaînes de valeur et appui aux MPME"
+     },
+     {
+      "nom": "Windvinningdo Ahmed Louis Armel Sedgo",
+      "specialite": "Économiste, stratégies RSE et développement durable"
+     }
+    ]
+   },
+   {
+    "domaine": "Données, statistique et SIG",
+    "profils": [
+     {
+      "nom": "Kriga Ouagal Kadi",
+      "specialite": "Ingénieur informaticien, bases de données et applications de collecte"
+     },
+     {
+      "nom": "Saleh Djomgoun",
+      "specialite": "Enquêtes de terrain, SIG, cartographie et planification urbaine"
+     },
+     {
+      "nom": "Philippe Mogombaye",
+      "specialite": "Spécialiste SIG et hydrogéologue"
+     },
+     {
+      "nom": "Lazaki Ouassalbé",
+      "specialite": "Ingénieur en hydrogéologie et SIG"
+     },
+     {
+      "nom": "Hubert Nadjingar",
+      "specialite": "Ingénieur hydrologue-hydrogéologue, cartographie des risques hydrologiques"
+     },
+     {
+      "nom": "Hounsala Djonmbe",
+      "specialite": "Ingénieur en hydrogéologie, SIG et environnement"
+     },
+     {
+      "nom": "Eliav Mbaiadoum",
+      "specialite": "Technicien supérieur en informatique"
+     }
+    ]
+   },
+   {
+    "domaine": "Urbanisme, eau et infrastructures",
+    "profils": [
+     {
+      "nom": "Benjamin Morbé",
+      "specialite": "Urbaniste, aménagement urbain et infrastructures de marché"
+     },
+     {
+      "nom": "Josué Kidwang",
+      "specialite": "Urbaniste, planification territoriale et réduction des risques d'inondation"
+     },
+     {
+      "nom": "Ramadan Marne",
+      "specialite": "Ingénieur hydraulicien, eau potable, irrigation et assainissement"
+     },
+     {
+      "nom": "Oumar Diar",
+      "specialite": "Ingénieur en génie civil et hydraulique"
+     },
+     {
+      "nom": "Alifa Kadi Kriga",
+      "specialite": "Ingénieur en génie mécanique, chaîne du froid et coordination de terrain"
+     }
+    ]
+   },
+   {
+    "domaine": "Genre, protection, santé et sciences sociales",
+    "profils": [
+     {
+      "nom": "Pascale Laoukounda Milamem",
+      "specialite": "Juriste, genre, normes sociales et enquête qualitative"
+     },
+     {
+      "nom": "Koussei Ramata Katchiri",
+      "specialite": "Juriste spécialisée dans la protection"
+     },
+     {
+      "nom": "Solange Mandekode",
+      "specialite": "Géographe, protection et redevabilité"
+     },
+     {
+      "nom": "Dr Nadine Tamkimadji",
+      "specialite": "Médecin épidémiologiste"
+     },
+     {
+      "nom": "Pascal Peurngar Kouladoum",
+      "specialite": "Socio-anthropologue, évaluateur de projets et de politiques publiques"
+     }
+    ]
+   },
+   {
+    "domaine": "Éducation et formation",
+    "profils": [
+     {
+      "nom": "Sakine Ramat",
+      "specialite": "Alphabétisation et éducation non formelle"
+     },
+     {
+      "nom": "Noël Ouaimane",
+      "specialite": "Éducation et formation de formateurs"
+     },
+     {
+      "nom": "Hoinathy Rimingaye",
+      "specialite": "Formation professionnelle et insertion des jeunes"
+     }
+    ]
+   },
+   {
+    "domaine": "Contenus, audiovisuel et communication",
+    "profils": [
+     {
+      "nom": "Némonguel Thierry Djakingabeye",
+      "specialite": "Projets numériques et communication digitale"
+     },
+     {
+      "nom": "Sioudina Mandibaye",
+      "specialite": "Traducteur-interprète, enseignant-chercheur"
+     }
+    ]
+   },
+   {
+    "domaine": "Appui aux programmes",
+    "profils": [
+     {
+      "nom": "Haoua Garba Mounkaila",
+      "specialite": "Assistante de programme, administration et finances de projets"
+     }
+    ]
+   }
+  ]
+ },
+ "impact": {
+  "recits": [
+   {
+    "slug": "femmes-et-paix",
+    "publie": true,
+    "titre": "Les femmes gèrent les tensions au quotidien, mais restent écartées des décisions de paix",
+    "chapo": "Entre novembre 2025 et janvier 2026, nous avons interrogé 2 405 femmes dans dix provinces pour le projet SWEDD+. L'enquête établit la situation de départ de leur participation aux mécanismes de prévention et de règlement des conflits, et chiffre ce qu'il faudrait investir pour la faire progresser.",
+    "programme": "SWEDD+",
+    "partenaires": "Banque mondiale, Gouvernement du Tchad",
+    "zone": "Dix provinces",
+    "periode": "Novembre 2025 à janvier 2026",
+    "une": {
+     "n": "18,0 %",
+     "l": "des femmes interrogées ont une participation active aux mécanismes de prévention des conflits"
+    },
+    "chiffres": [
+     {
+      "n": "18,0 %",
+      "l": "des femmes interrogées ont une participation active aux mécanismes de prévention ou de règlement des conflits.",
+      "d": "42,5 % n'y jouent qu'un rôle marginal et 39,6 % en sont absentes."
+     },
+     {
+      "n": "3,5 %",
+      "l": "savent qu'une femme médiatrice est officiellement reconnue dans leur localité.",
+      "d": "Les femmes gèrent les tensions au quotidien, mais ce rôle reste rarement reconnu."
+     },
+     {
+      "n": "1,2 milliard",
+      "l": "de FCFA sur trois ans, montant indicatif des cinq investissements recommandés.",
+      "d": "Corps de médiatrices, comités mixtes, alphabétisation, alerte précoce pilotée par des femmes et suivi du PAN 1325."
+     }
+    ],
+    "sections": [
+     {
+      "h": "Ce que l'enquête a mesuré",
+      "p": [
+       "Le questionnaire a été administré à 2 405 femmes de 18 à 49 ans, avec une marge d'erreur de 2 points au seuil de confiance de 95 %. Des entretiens avec les institutions, des groupes de discussion et une revue documentaire complètent les réponses.",
+       "Les violences domestiques et familiales dominent les signalements (63,0 %), devant les conflits intercommunautaires (55,0 %), pastoraux (51,1 %) et fonciers (40,5 %). Dans 62,8 % des cas, la dernière crise rapportée date de moins de deux ans."
+      ]
+     },
+     {
+      "h": "Où et comment se règlent les conflits",
+      "p": [
+       "Le règlement des conflits reste informel dans 66,1 % des cas. Il passe par les chefferies traditionnelles et les leaders religieux, dont l'ouverture aux femmes varie d'une localité à l'autre et repose rarement sur une règle écrite.",
+       "Les écarts entre provinces sont considérables : 66,2 % de participation active au Lac, aucune déclarée au Batha et au Mayo-Kebbi Est. La participation progresse là où l'urgence sécuritaire a redistribué les rôles, où des autorités locales l'ont légitimée et où un appui organisationnel existe."
+      ]
+     },
+     {
+      "h": "Les freins cités par les femmes",
+      "p": [
+       "Les obstacles relèvent de registres différents, culturels, institutionnels et politiques, qui appellent des réponses distinctes."
+      ],
+      "table": {
+       "head": [
+        "Obstacle cité",
+        "Part des enquêtées"
+       ],
+       "rows": [
+        [
+         "Normes culturelles",
+         "69,1 %"
+        ],
+        [
+         "Faible niveau d'instruction",
+         "65,6 %"
+        ],
+        [
+         "Manque de ressources",
+         "41,6 %"
+        ],
+        [
+         "Absence de représentation",
+         "40,6 %"
+        ],
+        [
+         "Absence d'espaces dédiés",
+         "35,6 %"
+        ],
+        [
+         "Insécurité",
+         "34,4 %"
+        ]
+       ]
+      }
+     },
+     {
+      "h": "Ce que l'enquête rend possible",
+      "p": [
+       "Les valeurs mesurées servent de référence au projet : les mêmes indicateurs, mesurés à nouveau, montreront si la place des femmes dans la médiation progresse, province par province.",
+       "Les recommandations sont classées par niveau de responsabilité et chiffrées à environ 1,2 milliard de FCFA sur trois ans. Le rapport pose une condition à leur durabilité : l'inscription progressive de ces dépenses dans les budgets publics."
+      ]
+     }
+    ],
+    "source": "Rapport final de l'enquête de référence sur les mécanismes locaux et nationaux de prévention des conflits et la participation des femmes, projet SWEDD+, 2026."
+   },
+   {
+    "slug": "qualite-emploi-entreprises",
+    "publie": true,
+    "titre": "Dix-huit entreprises mesurent la qualité de leurs emplois et préparent un plan d'action",
+    "chapo": "Pour le projet Tadrib & Khidmè, financé par l'AICS et mis en œuvre par la Fondation ACRA, notre groupement avec BECK SARL accompagne des entreprises de N'Djaména, Moundou et Sarh. Les employés ont d'abord été interrogés ; leurs réponses fondent le plan d'action que chaque direction prépare avec nous.",
+    "programme": "Tadrib & Khidmè",
+    "partenaires": "AICS, Fondation ACRA, BECK SARL, Tanalah Monitoring",
+    "zone": "N'Djaména, Moundou, Sarh",
+    "periode": "Juillet à décembre 2026",
+    "une": {
+     "n": "18",
+     "l": "plans d'action préparés avec les directions d'entreprises de N'Djaména, Moundou et Sarh"
+    },
+    "chiffres": [
+     {
+      "n": "160",
+      "l": "employés interrogés sur la qualité de leur emploi.",
+      "d": "Revenu, conditions matérielles, temps de travail, protections sociales, voix et représentation, satisfaction : chaque dimension est notée sur 10."
+     },
+     {
+      "n": "0,8 sur 10",
+      "l": "note moyenne des protections sociales dans les entreprises du projet.",
+      "d": "C'est la dimension la plus basse de l'enquête et un chantier commun à toutes les entreprises accompagnées."
+     },
+     {
+      "n": "107",
+      "l": "participants aux 17 séances de formation tenues dans les entreprises.",
+      "d": "Du 16 novembre au 2 décembre 2026, à N'Djaména, Moundou et Sarh."
+     }
+    ],
+    "sections": [
+     {
+      "h": "Des entreprises volontaires",
+      "p": [
+       "Les entreprises du projet se sont engagées d'elles-mêmes dans une démarche de responsabilité sociale. Elles travaillent dans le bâtiment, l'agro-industrie, les services numériques, l'énergie solaire, la mécanique, la coiffure ou la formation professionnelle. Onze sont installées à N'Djaména, trois à Moundou et quatre à Sarh."
+      ]
+     },
+     {
+      "h": "Ce que nous avons fait",
+      "p": [
+       "En octobre et en novembre 2026, l'équipe a mené un entretien avec la direction de chacune des dix-huit entreprises et interrogé 160 employés. Chaque entreprise a reçu un diagnostic établi sur les sept questions centrales de la norme ISO 26000, avec quatre niveaux de maturité, de « à initier » à « consolidé ».",
+       "Du 16 novembre au 2 décembre 2026, un formateur a tenu dans chaque entreprise une séance qui associe formation managériale, sensibilisation des équipes et atelier de co-construction du plan d'action. Dix-sept séances ont eu lieu ; la dix-huitième est à replanifier."
+      ]
+     },
+     {
+      "h": "Ce que disent les employés",
+      "p": [
+       "Dans l'ensemble du projet, 91 % des employés interrogés jugent leur entreprise intègre et autant estiment que chacun y est traité équitablement. La protection sociale reste le point faible partagé, avec une note moyenne de 0,8 sur 10."
+      ]
+     },
+     {
+      "h": "Ce qui change",
+      "p": [
+       "Chaque direction reçoit un projet de plan d'action dans les trois jours ouvrés qui suivent la séance. Au 3 décembre 2026, les dix-huit projets ont été envoyés et deux ont déjà été validés par les directions.",
+       "Une seconde enquête, en fin de projet, mesurera ce qui a changé pour les employés, avec les mêmes questions."
+      ]
+     }
+    ],
+    "source": "Tableau de suivi de la mission d'accompagnement, situation au 3 décembre 2026 ; synthèse de la couverture de l'enquête qualité de l'emploi ; diagnostics RSE établis selon la norme ISO 26000, octobre et novembre 2026."
+   },
+   {
+    "slug": "renfort-salamat",
+    "publie": true,
+    "titre": "Au Salamat, le coaching des agri-preneurs se fait sur leur exploitation",
+    "chapo": "Le projet RENFORT, financé par le Gouvernement du Tchad et le FIDA, vise à accroître les revenus en milieu rural en accompagnant des jeunes et des femmes qui produisent et transforment. Depuis Am Timan, notre centre d'incubation a d'abord diagnostiqué 58 entrepreneurs, puis organisé un coaching au plus près de leurs activités.",
+    "programme": "RENFORT",
+    "partenaires": "FIDA, Gouvernement du Tchad",
+    "zone": "Province du Salamat",
+    "periode": "Depuis janvier 2026",
+    "une": {
+     "n": "58",
+     "l": "agri-preneurs du Salamat diagnostiqués puis accompagnés sur leur exploitation, dont 67 % de femmes"
+    },
+    "chiffres": [
+     {
+      "n": "67 %",
+      "l": "de femmes parmi les 58 entrepreneurs de la première cohorte.",
+      "d": "Très présentes dans le maraîchage, elles sont moins souvent formalisées que les hommes : 3,4 % contre 10,3 %."
+     },
+     {
+      "n": "72 %",
+      "l": "des entrepreneurs n'avaient aucun document administratif au départ.",
+      "d": "Le coût de la formalisation, 36 000 FCFA, et l'absence de services de l'État à proximité sont les premiers freins cités."
+     },
+     {
+      "n": "8 binômes",
+      "l": "de coachs, en technique et en agribusiness, encadrés par 2 superviseurs basés à Am Timan.",
+      "d": "Méthode « voir, faire, analyser » et suivi des visites par GPS."
+     }
+    ],
+    "sections": [
+     {
+      "h": "Ce que le diagnostic a montré",
+      "p": [
+       "En janvier 2026, 58 des 60 entrepreneurs de la première cohorte ont répondu à un questionnaire complet. Ils ont 33,8 ans en moyenne et 6,5 ans d'expérience. L'élevage (47 %) et le maraîchage (43 %) dominent, loin devant la transformation (5 %).",
+       "La gestion financière est le point faible commun : 24 % ont un compte dédié, en banque ou en mobile money, et 96,6 % financent leur activité sur fonds propres. Le mélange des finances du ménage et de l'entreprise empêche de constituer un fonds de roulement pour la campagne suivante."
+      ]
+     },
+     {
+      "h": "Ce que nous avons fait",
+      "p": [
+       "Le coaching se tient sur l'exploitation, ce qui permet aux femmes qui ne peuvent pas s'absenter du foyer d'en bénéficier.",
+       "Un module suivi par tous porte sur la formalisation, avec le montage du dossier et l'accompagnement au guichet, sur la gestion, avec un cahier de caisse en images conçu pour les personnes peu lettrées, et sur le numérique, avec la configuration de WhatsApp Business.",
+       "Les maraîchers travaillent l'irrigation, le stockage des oignons en cases aérées et la vente groupée vers Am Timan. Les éleveurs travaillent la vaccination, les rations et le calendrier de vente autour de la Tabaski et du Ramadan."
+      ]
+     },
+     {
+      "h": "Ce qui change",
+      "p": [
+       "La deuxième cohorte, à Am Timan et dans le département d'Aboudeïa, suit le même parcours. Les indicateurs suivis chaque mois, ventilés par sexe et par âge, comptent les entrepreneurs accompagnés, les plans d'appui validés, les séances de coaching et les plans d'affaires produits. Ils diront, à la fin de chaque cohorte, ce que le coaching a produit."
+      ]
+     }
+    ],
+    "source": "Rapport de diagnostic et stratégie opérationnelle de coaching, projet RENFORT, cohorte 1, janvier 2026 ; listes de la cohorte 2 ; modèle de rapport d'avancement mensuel."
+   },
+   {
+    "slug": "swedd-communication",
+    "publie": true,
+    "titre": "536 394 personnes touchées en cinq mois par les messages du SWEDD+ sur Facebook",
+    "chapo": "Nous animons la communication digitale du projet SWEDD+ Tchad. De janvier à mai 2026, sans aucun budget publicitaire, la page Facebook du projet a enregistré près de 1,2 million de vues sur la scolarisation des filles, l'autonomisation économique des femmes et la santé de la reproduction.",
+    "programme": "SWEDD+",
+    "partenaires": "Banque mondiale, Gouvernement du Tchad",
+    "zone": "Tchad",
+    "periode": "Janvier à octobre 2026",
+    "une": {
+     "n": "536 394",
+     "l": "personnes touchées en cinq mois par les messages du SWEDD+ sur Facebook, sans publicité payante"
+    },
+    "chiffres": [
+     {
+      "n": "536 394",
+      "l": "spectateurs uniques sur Facebook, du 1er janvier au 23 mai 2026.",
+      "d": "Pour 1 196 637 vues et 20 759 réactions, commentaires et partages, sans aucune publication sponsorisée."
+     },
+     {
+      "n": "32 043",
+      "l": "abonnés à la page au 23 mai 2026.",
+      "d": "Meta place la page au-dessus des pages comparables, qui comptent 6 818 abonnés en moyenne."
+     },
+     {
+      "n": "38,2 %",
+      "l": "d'audience féminine sur Instagram.",
+      "d": "Lancé comme canal secondaire, Instagram vise la jeunesse connectée et une audience plus mixte que celle de Facebook."
+     }
+    ],
+    "sections": [
+     {
+      "h": "Une ligne éditoriale ancrée dans les provinces",
+      "p": [
+       "Les publications montrent les activités des ONG partenaires dans les provinces et rendent compte des actions menées. Janvier 2026 reste le mois de référence, avec 426 647 vues et 8 086 interactions portées par des contenus de terrain.",
+       "La fréquence de publication, 81 contenus sur 28 jours, est jugée au-dessus de la moyenne des pages comparables par Meta."
+      ]
+     },
+     {
+      "h": "Karima, une série pour parler aux familles",
+      "p": [
+       "Depuis août 2026, la chaîne YouTube du projet héberge la saison 2 de la série animée Karima, consacrée à la scolarisation des filles et à la prévention des mariages précoces. Neuf épisodes ont été publiés entre le 12 août et le 26 octobre 2026, avec sept reportages sur les activités des ONG partenaires."
+      ]
+     },
+     {
+      "h": "Ce que nous en tirons",
+      "p": [
+       "L'audience Facebook reste majoritairement masculine, et les liens vers les ressources externes n'ont été cliqués que cinq fois entre janvier et mai.",
+       "Depuis le 24 mai 2026, trois campagnes de publications sponsorisées ont été lancées pour la première fois, pour un budget total de 66,10 dollars US. La féminisation de l'audience fait partie des axes retenus pour la suite."
+      ]
+     }
+    ],
+    "source": "Rapport de performance de la communication digitale du SWEDD+ Tchad, 1er janvier au 31 octobre 2026."
+   }
+  ]
+ }
+};
