@@ -45,7 +45,11 @@ for (const [g, l] of Object.entries(groupes)) provinces(`provinces.json, groupe 
 const orga = json("content/organisation.json");
 if (orga) {
   (orga.offices || []).forEach((o, i) => { requis(`organisation.json, offices[${i}]`, o, ["c", "p", "prov"]); if (!PROVINCES.has(o.prov)) erreur(`organisation.json, offices[${i}]`, `province inconnue « ${o.prov} »`); });
-  (orga.funders || []).forEach((f, i) => { if (!Array.isArray(f) || f.length !== 2 || !texte(f[0])) erreur(`organisation.json, funders[${i}]`, "paire [nom, précision] attendue"); });
+  (orga.funders || []).forEach((f, i) => {
+    const ou = `organisation.json, funders[${i}]`;
+    if (!Array.isArray(f) || f.length < 2 || f.length > 3 || !texte(f[0])) return erreur(ou, "[nom, précision, logo] attendu (précision et logo peuvent être vides)");
+    if (f[2] && !existsSync(join(RACINE, "assets/logos", f[2]))) erreur(ou, `logo introuvable : assets/logos/${f[2]}`);
+  });
   (orga.how || []).forEach((h, i) => requis(`organisation.json, how[${i}]`, h, ["b", "t", "d"]));
 }
 

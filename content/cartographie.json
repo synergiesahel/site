@@ -1,14 +1,4 @@
 {
-  "mise_a_jour": "7 décembre 2026",
-  "domaines": [
-    "Agriculture et agroalimentaire",
-    "Élevage et pastoralisme",
-    "Finance et microfinance",
-    "Formation et emploi",
-    "Jeunes et femmes",
-    "Secteur privé",
-    "Réfugiés et résilience"
-  ],
   "projets": [
     {
       "dm": [
@@ -1060,5 +1050,15 @@
         ]
       ]
     }
+  ],
+  "mise_a_jour": "7 décembre 2026",
+  "domaines": [
+    "Agriculture et agroalimentaire",
+    "Élevage et pastoralisme",
+    "Finance et microfinance",
+    "Formation et emploi",
+    "Jeunes et femmes",
+    "Secteur privé",
+    "Réfugiés et résilience"
   ]
 }

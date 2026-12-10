@@ -20,15 +20,15 @@ function listeImpact(list) {
 }
 const unes = () => IMPACT.filter(a => a.une.n).slice(0, 4).map(a => ({ n: a.une.n, l: a.une.l, href: "/impact/" + a.slug + "/" }));
 export const blocImpactAccueil = () => IMPACT.length ? `<section class="sec pb-xl">
-<div class="head"><div><div class="eyebrow">Impact</div><h2 class="h2">Ce que nos dernières missions ont mesuré.</h2></div><a class="link-arrow" href="/impact/">Tous les récits ${ARR}</a></div>
+<div class="head"><div><h2 class="h2">Résultats de nos dernières missions</h2></div><a class="link-arrow" href="/impact/">Tous les récits ${ARR}</a></div>
 ${chiffresImpact(unes(), "im-figs--4")}
 </section>` : "";
 export function pageImpact() {
   return tete("Résultats de nos missions.", "Chaque récit part d'un chiffre mesuré sur le terrain, explique comment il a été obtenu et ce qu'il change pour les personnes et les institutions concernées. Le document source figure au bas de chaque récit.", 18) + (IMPACT.length ? `
 <section class="sec pb-xl">${chiffresImpact(unes(), "im-figs--4")}</section>
-<section class="sec pb-xl"><div class="eyebrow eyebrow--sec">Tous les récits</div>${listeImpact(IMPACT)}</section>` : `
+<section class="sec pb-xl"><h2 class="h2 h2--sec">Tous les récits</h2>${listeImpact(IMPACT)}</section>` : `
 <section class="sec pb-xl"><p class="page-lede">Les récits sont en cours de mise à jour.</p></section>`) + `
-${bande("Faire mesurer les résultats d'un programme au Tchad.", "Nous contacter", "/contact/")}`;
+${bande("Faire mesurer les résultats d'un programme au Tchad", "Nous contacter", "/contact/")}`;
 }
 export function pageArticle(a) {
   const autres = IMPACT.filter(x => x !== a);
@@ -43,8 +43,8 @@ ${chiffresImpact(a.chiffres)}
 <div class="im-body">${a.sections.map(s => `${s.h ? `<h2>${esc(s.h)}</h2>` : ""}${(s.p || []).map(t => `<p>${esc(t)}</p>`).join("")}${table(s.table)}`).join("")}</div>
 ${a.source ? `<p class="im-source">Source : ${esc(a.source)}</p>` : ""}
 </article>
-${autres.length ? `<section class="sec pb-xl"><div class="eyebrow eyebrow--sec">Autres récits</div>${listeImpact(autres)}</section>` : ""}
-${bande("Faire mesurer les résultats d'un programme au Tchad.", "Nous contacter", "/contact/")}`;
+${autres.length ? `<section class="sec pb-xl"><h2 class="h2 h2--sec">Autres récits</h2>${listeImpact(autres)}</section>` : ""}
+${bande("Faire mesurer les résultats d'un programme au Tchad", "Nous contacter", "/contact/")}`;
 }
 
 /* Récits de la dernière génération, disponibles tout de suite (et seuls utilisés par outils/generer.mjs). */

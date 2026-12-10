@@ -35,7 +35,7 @@ Navigateur : <adresse>/index.html ──► assets/js/main.js ──► chargerI
 | `outils.js` | Échappement HTML (`esc`), typographie française (`typo`), raccourci de description (`resume`), empreinte, navigation (`aller`), constantes (`SITE`, `SYNEX`, `ARR`). |
 | `icones.js` | Pictogrammes au trait, une entrée par pictogramme. |
 
-Les modules s'importent entre eux par des chemins relatifs (`import { esc } from "./outils.js"`). Aucun module ne touche au navigateur au moment de son chargement : c'est ce qui permet à `outils/generer.mjs` de les exécuter dans Node. Les accès à `document`, `window`, `location` ou `history` se trouvent seulement dans les fonctions `lie*()`, dans `carte.js` (survol et clic) et dans `routeur.js`.
+Les modules s'importent entre eux par des chemins relatifs (`import { esc } from "./outils.js"`). Aucun module ne touche au navigateur au moment de son chargement : c'est ce qui permet à `outils/generer.mjs` de les exécuter dans Node. Les accès à `document`, `window`, `location` ou `history` se trouvent seulement dans les fonctions `lie*()`, dans `carte.js` (survol et clic), dans `animations.js` et dans `routeur.js`.
 
 ## Premier affichage et navigation
 

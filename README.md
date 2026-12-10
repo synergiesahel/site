@@ -22,7 +22,9 @@ assets/
     routeur.js        navigation sans rechargement
     pages.js          table des pages : adresse, titre, description, rendu
     pages/            un fichier par rubrique (accueil.js, projets.js, cartographie.js…)
-    composants.js     blocs HTML partagés (en-tête de page, bandeau, ligne de projet)
+    composants.js     blocs HTML partagés (en-tête de page, bandeau, ligne de projet, logos)
+    habillage.js      transitions entre sections, en-têtes animés, bloc « Voir aussi »
+    animations.js     carrousel, bande de logos, apparitions au défilement
     carte.js          cartes du Tchad ; carte-tchad.js contient les contours des provinces
     donnees.js        accès au contenu ; contenu.js est généré, à ne pas modifier
     outils.js         échappement HTML, typographie française, constantes
@@ -43,8 +45,8 @@ index.html            page d'accueil générée, qui sert aussi de gabarit à to
 | --- | --- |
 | Références de Synergie Sahel (page Projets, cartes, accueil) | `content/projets.json` |
 | Expertises, avec le titre et la description de leur page | `content/expertises.json` |
-| Bureaux, bailleurs de référence, méthode | `content/organisation.json` |
-| Plateformes (Synex, Zottle, HUB JEUNE) | `content/plateformes.json` |
+| Bureaux, bailleurs de référence (avec leur logo dans `assets/logos/`), méthode | `content/organisation.json` |
+| Plateformes (Chad Conflict and Violence Tracker, Zottle, HUB JEUNE) | `content/plateformes.json` |
 | Cartographie de l'appui à l'entrepreneuriat | `content/cartographie.json` |
 | Page « Notre histoire » | `content/histoire.json` |
 | Équipe et consultants associés | `content/equipe.json`, portraits dans `assets/equipe/` |
@@ -54,9 +56,36 @@ index.html            page d'accueil générée, qui sert aussi de gabarit à to
 | Titre et description d'une rubrique pour les moteurs de recherche | `assets/js/pages.js` |
 | Textes fixes d'une rubrique (titres, paragraphes, formulaires) | `assets/js/pages/<rubrique>.js` |
 | En-tête, menu, pied de page | `index.html` (gabarit) |
+| Carrousel de photos de l'accueil | liste `DIAPOS` de `assets/js/pages/accueil.js`, photos dans `assets/photos/` |
+| Transitions animées entre sections, en-têtes animés, bloc « Voir aussi » | `assets/js/habillage.js`, fichiers SVG dans `assets/motions/` |
+| Animations au défilement, carrousel, bande de logos, filtres repliés sur mobile | `assets/js/animations.js` |
 | Mise en forme | `assets/site.css` |
 
 Après chaque modification, lancer `npm run generer` puis `npm run verifier`, et regarder le résultat avec `npm run serveur`.
+
+## Animations et habillage
+
+- Animations de fond : fichiers SVG de `assets/motions/`, sans texte, figés si le visiteur a demandé moins d'animations. Fonction `MOTION` dans `assets/js/composants.js`.
+- En-têtes animés des pages intérieures : table `MOTIONS_PAGES` de `assets/js/habillage.js` (fichier et variante « sombre » ou « clair »).
+- Transitions entre sections : insérées automatiquement par `transitions()` dans `assets/js/habillage.js`, une bande animée à chaque changement de fond (blanc, crème, sombre, brun du pied de page), un séparateur Fil ou Points entre deux sections de même fond.
+- Bloc « Voir aussi » : tables `VERS` et `SUITES` de `assets/js/habillage.js`, trois pages proposées avant le bandeau final.
+- Carrousel de l'accueil : liste `DIAPOS` de `assets/js/pages/accueil.js` (photo, rubrique, lien, légende), photos en deux tailles (`-800.jpg`, `-1600.jpg`) dans `assets/photos/`. Défilement toutes les deux secondes, arrêt au survol, au focus clavier, hors écran et avec le bouton pause ; pas de défilement automatique si le visiteur a demandé moins d'animations.
+- Blocs de couleur de la page Expertises : ils montent et prennent leur teinte au fil du défilement (`defilerBlocs` dans `assets/js/animations.js`).
+
+## Charte graphique
+
+- Logo : or `#B18403` (couleur du fichier officiel), utilisé tel quel dans l'en-tête, le favicon et l'image de partage.
+- Accent du site : marron `#7A3B17`, survol `#5E2C10`, teinte de fond `#F8F4F1`.
+- Texte : `#1E1916` ; texte secondaire : `#6A615B` ; fond : blanc.
+- Fonds sombres (ouverture de l'accueil, résultats, bandeau final) : brun `#24150C` ; pied de page `#3A2416`. Trait d'accent des liens : `#C8622B`.
+- Police : Plus Jakarta Sans (titres en graisse 800, chiffres en graisse 300), chargée depuis Google Fonts dans `index.html`.
+- Pictogrammes au trait d'une seule couleur : `assets/js/icones.js`.
+
+Logos sans mention de province dans `assets/` : `logo-horizontal.svg`, `logo-vertical.svg`, `symbole.svg`. Favicon : `favicon.svg`, `favicon.ico`, `apple-touch-icon.png`. Image de partage : `assets/partage.png`.
+
+## Chad Conflict and Violence Tracker
+
+Le Chad Conflict and Violence Tracker, anciennement Synex, dispose de son propre site, https://www.cvit.synergiesahel.org (constante `SYNEX` de `assets/js/outils.js`). Le dossier `synex/` de ce dépôt ne contient plus qu'une redirection, pour les anciens liens.
 
 ## Publier une modification
 
@@ -75,15 +104,3 @@ Pour annuler une publication, utiliser le bouton Revert de la demande de fusion 
 - `docs/administration.md` : page d'administration des récits Impact et accès des administrateurs.
 - `CHANGELOG.md` : journal des modifications visibles sur le site.
 
-## Charte graphique
-
-- Logo : or `#B18403` (couleur du fichier officiel), utilisé tel quel dans l'en-tête, le favicon et l'image de partage.
-- Accent du site : marron `#7A3B17`, survol `#5E2C10`, teinte de fond `#F8F4F1`.
-- Texte : `#1E1916` ; texte secondaire : `#6A615B` ; fond : blanc.
-- Pictogrammes au trait d'une seule couleur : `assets/js/icones.js`.
-
-Logos sans mention de province dans `assets/` : `logo-horizontal.svg`, `logo-vertical.svg`, `symbole.svg`. Favicon : `favicon.svg`, `favicon.ico`, `apple-touch-icon.png`. Image de partage : `assets/partage.png`.
-
-## Synex
-
-Synex dispose de son propre site, https://www.synex.synergiesahel.org (dépôt `synergiesahel/synex`). Le dossier `synex/` de ce dépôt ne contient plus qu'une redirection vers cette adresse, pour les anciens liens.

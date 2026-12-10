@@ -15,6 +15,7 @@
 import { DATA, PHOTOS } from "./donnees.js";
 import { blocPhotos } from "./composants.js";
 import { resume } from "./outils.js";
+import { avecTransitions, avecSuite, avecMotion, MOTIONS_PAGES } from "./habillage.js";
 import { pageHome, lieAccueil } from "./pages/accueil.js";
 import { pageExpertises, pageExpertise } from "./pages/expertises.js";
 import { pageProjets, lieProjets } from "./pages/projets.js";
@@ -42,12 +43,12 @@ export const PAGES = {
     d: "Résultats mesurés de nos missions au Tchad, récit par récit : le chiffre obtenu sur le terrain, la méthode suivie, ce qu'il change et le document source." },
   "plateformes": { r: pagePlateformes, nav: "plateformes", nom: "Plateformes",
     t: "Plateformes de données et de collecte au Tchad · Synergie Sahel",
-    d: "Zottle (compatible ODK, interopérable DHIS2), HUB JEUNE et Synex : collecte hors ligne, tableaux de bord et e-learning conçus à N'Djaména." },
+    d: "Zottle (compatible ODK, interopérable DHIS2), HUB JEUNE et le Chad Conflict and Violence Tracker : collecte hors ligne, tableaux de bord et e-learning conçus à N'Djaména." },
   "cartographie": { r: pageCordis, b: lieCordis, nav: "cartographie", nom: "Cartographie",
     t: "Cartographie · Projets d'appui à l'entrepreneuriat et au secteur privé au Tchad",
     d: "Cartographie des projets d'appui à l'entrepreneuriat et au secteur privé au Tchad : bailleurs, montants publiés, provinces, contacts et sources, avec carte filtrable et téléchargeable." },
   "histoire": { r: pageHistoire, nav: "histoire", nom: "Notre histoire",
-    t: "Notre histoire · Sept lieux pour raconter Synergie Sahel",
+    t: "Notre histoire · Notre parcours, de 2019 à 2026",
     d: "De 2019 à 2026, les mandats de Synergie Sahel racontés par leurs lieux : N'Djaména, Tandjilé, Am-Timan, Salamat, Sila." },
   "equipe": { r: pageEquipe, nav: "equipe", nom: "Équipe",
     t: "Équipe · Économistes, data scientists et enquêteurs au Tchad",
@@ -66,12 +67,18 @@ DATA.expertises.forEach(e => { PAGES["expertises/" + e.s] = { r: () => pageExper
 /* Photos d'action (content/photos.json) : insérées après la première section des pages concernées. */
 Object.keys(PAGES).forEach(k => { if (!PHOTOS[k]) return; const r0 = PAGES[k].r; PAGES[k].r = q => { const h = r0(q), n = h.indexOf("</section>") + 10; return h.slice(0, n) + blocPhotos(k) + h.slice(n); }; });
 
+/* Bloc « Voir aussi » avant le bandeau final de chaque page. */
+Object.keys(PAGES).forEach(k => { PAGES[k].r = avecSuite(k, PAGES[k].r); });
+
 /** Une page par récit Impact publié : /impact/<slug>/. À relancer quand la liste des récits change. */
 export function majPagesImpact() {
   Object.keys(PAGES).forEach(k => { if (k.indexOf("impact/") === 0) delete PAGES[k]; });
-  IMPACT.forEach(a => { PAGES["impact/" + a.slug] = { r: () => pageArticle(a), nav: "impact", nom: a.titre, parent: "impact", t: a.titre + " · Synergie Sahel", d: resume(a.chapo) }; });
+  IMPACT.forEach(a => { PAGES["impact/" + a.slug] = { r: avecTransitions(avecSuite("impact/" + a.slug, () => pageArticle(a))), nav: "impact", nom: a.titre, parent: "impact", t: a.titre + " · Synergie Sahel", d: resume(a.chapo) }; });
 }
 majPagesImpact();
 
+/* En-têtes animés des pages intérieures, puis transitions entre sections sur toutes les pages. */
+Object.keys(PAGES).forEach(k => { if (MOTIONS_PAGES[k]) PAGES[k].r = avecMotion(MOTIONS_PAGES[k], PAGES[k].r); PAGES[k].r = avecTransitions(PAGES[k].r); });
+
 /** Page affichée pour une adresse inconnue. */
-export const P404 = { r: page404, nav: null, nom: "Page introuvable", t: "Page introuvable · Synergie Sahel", d: "" };
+export const P404 = { r: avecTransitions(avecMotion(MOTIONS_PAGES["404"], page404)), nav: null, nom: "Page introuvable", t: "Page introuvable · Synergie Sahel", d: "" };

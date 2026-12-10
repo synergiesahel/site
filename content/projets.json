@@ -12,6 +12,40 @@
     "re": "Mission en cours : trois experts pour 65 jours-experts, deux consultants d'appui, collecte sur Zottle"
   },
   {
+    "t": "Chad Conflict and Violence Tracker (C-VIT) : veille des conflits et des VBG",
+    "th": "Numérique",
+    "an": "2026",
+    "cl": "Produit de Synergie Sahel · données du CRASH",
+    "zo": "Logone Oriental, Mandoul, Moyen-Chari, puis 23 provinces à partir de 2027",
+    "prov": [
+      "Logone Oriental",
+      "Mandoul",
+      "Moyen-Chari"
+    ],
+    "d": "Plateforme conçue et développée par Synergie Sahel. Les incidents recensés par le CRASH sont géolocalisés au village et qualifiés par leurs acteurs ; les relais de terrain saisissent les nouveaux cas, publiés après validation. Les violences basées sur le genre sont suivies au même rang que les autres conflits, avec la cartographie des services de prise en charge.",
+    "re": "378 événements recensés depuis novembre 2021, 135 localités géolocalisées, 3 provinces sous veille continue",
+    "u": [
+      "Ouvrir la plateforme",
+      "https://www.cvit.synergiesahel.org/"
+    ]
+  },
+  {
+    "t": "Zottle : collecte, validation et tableaux de bord",
+    "th": "Numérique",
+    "an": "2026",
+    "cl": "Produit de Synergie Sahel",
+    "zo": "N'Djaména, étude des marchés de produits locaux",
+    "prov": [
+      "N'Djaména"
+    ],
+    "d": "Plateforme conçue et développée par Synergie Sahel : formulaires utilisables sans réseau, contrôles de cohérence à la saisie, check-in géolocalisé des agents, tableaux de bord hebdomadaires pour les décideurs. Compatible ODK et KoboCollect, interopérable avec DHIS2. Elle reprend les fonctions de l'ancienne Console.",
+    "re": "Outil de collecte de l'étude des marchés de N'Djaména pour la Coopération suisse",
+    "u": [
+      "Ouvrir zottle.org",
+      "https://zottle.org/"
+    ]
+  },
+  {
     "t": "RENFORT : entrepreneuriat agropastoral des jeunes et des femmes",
     "th": "Entrepreneuriat",
     "an": "2025-2026",
@@ -35,20 +69,6 @@
     "prov": "SWEDD+",
     "d": "Conception de la plateforme, puis production de 23 modules pédagogiques multimédias : alphabétisation, VBG, formation professionnelle, gestion des AVEC. Réseau de 50 relais communautaires.",
     "re": "40 000 apprenantes actives, 23 modules, 17 provinces",
-    "feat": true
-  },
-  {
-    "t": "Enquête de couverture vaccinale, Salamat et Sila",
-    "th": "Études et enquêtes",
-    "an": "2026",
-    "cl": "Asante Research · CCDI",
-    "zo": "Salamat, Sila",
-    "prov": [
-      "Salamat",
-      "Sila"
-    ],
-    "d": "Enquête par grappes sur la couverture vaccinale : 259 grappes, 1 813 entretiens, supervision numérique et contrôle qualité en temps réel.",
-    "re": "Dispositif de 259 grappes et 7 équipes conçu et budgété",
     "feat": true
   },
   {
@@ -115,53 +135,6 @@
     ],
     "d": "Cartographie SIG et diagnostic organisationnel des organisations communautaires engagées dans la cohésion sociale.",
     "re": "99 organisations cartographiées, indice de maturité organisationnelle"
-  },
-  {
-    "t": "Analyses de filières agropastorales, projet PARCOURS",
-    "th": "Études et enquêtes",
-    "an": "2025",
-    "cl": "COOPI · Union européenne",
-    "zo": "Guéra, Moyen-Chari, Mandoul, Salamat",
-    "prov": [
-      "Guéra",
-      "Moyen-Chari",
-      "Mandoul",
-      "Salamat"
-    ],
-    "d": "Analyses de chaînes de valeur agropastorales et identification des opportunités d'emploi pour les jeunes.",
-    "re": "Rapports de filières et recommandations opérationnelles"
-  },
-  {
-    "t": "PROFISEM III : transformation des coopératives semencières",
-    "th": "Entrepreneuriat",
-    "an": "2025",
-    "cl": "DDC · NIRAS",
-    "zo": "5 provinces",
-    "prov": [],
-    "d": "Appui à la transformation de coopératives semencières en entreprises viables, gouvernance et modèle économique.",
-    "re": "Diagnostics et plans de transformation"
-  },
-  {
-    "t": "Évaluation des besoins de protection",
-    "th": "Genre et cohésion sociale",
-    "an": "2025",
-    "cl": "Médecins du Monde Belgique",
-    "zo": "6 provinces",
-    "prov": [],
-    "d": "Évaluation multisectorielle des besoins de protection, approche mixte et sensible au genre.",
-    "re": "Rapport d'évaluation et recommandations programmatiques"
-  },
-  {
-    "t": "REPAR II, Batha",
-    "th": "Suivi-évaluation",
-    "an": "2025",
-    "cl": "Caritas Suisse",
-    "zo": "Batha",
-    "prov": [
-      "Batha"
-    ],
-    "d": "Appui au suivi-évaluation et à la collecte de données du programme de résilience.",
-    "re": "Outils de collecte et rapports livrés"
   },
   {
     "t": "Étude de base GraduJeunes",

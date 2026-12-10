@@ -2,39 +2,43 @@
   "funders": [
     [
       "FIDA",
-      "Fonds international de développement agricole"
+      "RENFORT",
+      "fida.png"
     ],
     [
       "Banque mondiale",
-      "SWEDD II et SWEDD+"
+      "SWEDD II et SWEDD+",
+      "banque-mondiale.png"
     ],
     [
       "Union européenne",
-      "Coginta, COOPI"
+      "Coginta",
+      "union-europeenne.png"
     ],
     [
       "AFD · Expertise France",
-      "AT EDIFIS"
+      "AT EDIFIS",
+      "afd.png"
     ],
     [
       "Coopération suisse (DDC)",
-      "NIRAS, Caritas Suisse"
+      "",
+      "cooperation-suisse.png"
     ],
     [
       "PNUD",
-      "Gouvernance et inclusion financière"
+      "",
+      "pnud.png"
     ],
     [
       "AICS",
-      "ACRA, Tanalah"
+      "ACRA, Tanalah",
+      "aics.png"
     ],
     [
       "Job Booster (Woord en Daad)",
-      "Entrepreneuriat et insertion"
-    ],
-    [
-      "Médecins du Monde",
-      "Belgique"
+      "",
+      "woord-en-daad.png"
     ]
   ],
   "how": [

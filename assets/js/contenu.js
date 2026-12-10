@@ -4,39 +4,43 @@ export default {
   "funders": [
    [
     "FIDA",
-    "Fonds international de développement agricole"
+    "RENFORT",
+    "fida.png"
    ],
    [
     "Banque mondiale",
-    "SWEDD II et SWEDD+"
+    "SWEDD II et SWEDD+",
+    "banque-mondiale.png"
    ],
    [
     "Union européenne",
-    "Coginta, COOPI"
+    "Coginta",
+    "union-europeenne.png"
    ],
    [
     "AFD · Expertise France",
-    "AT EDIFIS"
+    "AT EDIFIS",
+    "afd.png"
    ],
    [
     "Coopération suisse (DDC)",
-    "NIRAS, Caritas Suisse"
+    "",
+    "cooperation-suisse.png"
    ],
    [
     "PNUD",
-    "Gouvernance et inclusion financière"
+    "",
+    "pnud.png"
    ],
    [
     "AICS",
-    "ACRA, Tanalah"
+    "ACRA, Tanalah",
+    "aics.png"
    ],
    [
     "Job Booster (Woord en Daad)",
-    "Entrepreneuriat et insertion"
-   ],
-   [
-    "Médecins du Monde",
-    "Belgique"
+    "",
+    "woord-en-daad.png"
    ]
   ],
   "how": [
@@ -196,6 +200,40 @@ export default {
    "re": "Mission en cours : trois experts pour 65 jours-experts, deux consultants d'appui, collecte sur Zottle"
   },
   {
+   "t": "Chad Conflict and Violence Tracker (C-VIT) : veille des conflits et des VBG",
+   "th": "Numérique",
+   "an": "2026",
+   "cl": "Produit de Synergie Sahel · données du CRASH",
+   "zo": "Logone Oriental, Mandoul, Moyen-Chari, puis 23 provinces à partir de 2027",
+   "prov": [
+    "Logone Oriental",
+    "Mandoul",
+    "Moyen-Chari"
+   ],
+   "d": "Plateforme conçue et développée par Synergie Sahel. Les incidents recensés par le CRASH sont géolocalisés au village et qualifiés par leurs acteurs ; les relais de terrain saisissent les nouveaux cas, publiés après validation. Les violences basées sur le genre sont suivies au même rang que les autres conflits, avec la cartographie des services de prise en charge.",
+   "re": "378 événements recensés depuis novembre 2021, 135 localités géolocalisées, 3 provinces sous veille continue",
+   "u": [
+    "Ouvrir la plateforme",
+    "https://www.cvit.synergiesahel.org/"
+   ]
+  },
+  {
+   "t": "Zottle : collecte, validation et tableaux de bord",
+   "th": "Numérique",
+   "an": "2026",
+   "cl": "Produit de Synergie Sahel",
+   "zo": "N'Djaména, étude des marchés de produits locaux",
+   "prov": [
+    "N'Djaména"
+   ],
+   "d": "Plateforme conçue et développée par Synergie Sahel : formulaires utilisables sans réseau, contrôles de cohérence à la saisie, check-in géolocalisé des agents, tableaux de bord hebdomadaires pour les décideurs. Compatible ODK et KoboCollect, interopérable avec DHIS2. Elle reprend les fonctions de l'ancienne Console.",
+   "re": "Outil de collecte de l'étude des marchés de N'Djaména pour la Coopération suisse",
+   "u": [
+    "Ouvrir zottle.org",
+    "https://zottle.org/"
+   ]
+  },
+  {
    "t": "RENFORT : entrepreneuriat agropastoral des jeunes et des femmes",
    "th": "Entrepreneuriat",
    "an": "2025-2026",
@@ -237,20 +275,6 @@ export default {
    ],
    "d": "Conception de la plateforme, puis production de 23 modules pédagogiques multimédias : alphabétisation, VBG, formation professionnelle, gestion des AVEC. Réseau de 50 relais communautaires.",
    "re": "40 000 apprenantes actives, 23 modules, 17 provinces",
-   "feat": true
-  },
-  {
-   "t": "Enquête de couverture vaccinale, Salamat et Sila",
-   "th": "Études et enquêtes",
-   "an": "2026",
-   "cl": "Asante Research · CCDI",
-   "zo": "Salamat, Sila",
-   "prov": [
-    "Salamat",
-    "Sila"
-   ],
-   "d": "Enquête par grappes sur la couverture vaccinale : 259 grappes, 1 813 entretiens, supervision numérique et contrôle qualité en temps réel.",
-   "re": "Dispositif de 259 grappes et 7 équipes conçu et budgété",
    "feat": true
   },
   {
@@ -353,53 +377,6 @@ export default {
    ],
    "d": "Cartographie SIG et diagnostic organisationnel des organisations communautaires engagées dans la cohésion sociale.",
    "re": "99 organisations cartographiées, indice de maturité organisationnelle"
-  },
-  {
-   "t": "Analyses de filières agropastorales, projet PARCOURS",
-   "th": "Études et enquêtes",
-   "an": "2025",
-   "cl": "COOPI · Union européenne",
-   "zo": "Guéra, Moyen-Chari, Mandoul, Salamat",
-   "prov": [
-    "Guéra",
-    "Moyen-Chari",
-    "Mandoul",
-    "Salamat"
-   ],
-   "d": "Analyses de chaînes de valeur agropastorales et identification des opportunités d'emploi pour les jeunes.",
-   "re": "Rapports de filières et recommandations opérationnelles"
-  },
-  {
-   "t": "PROFISEM III : transformation des coopératives semencières",
-   "th": "Entrepreneuriat",
-   "an": "2025",
-   "cl": "DDC · NIRAS",
-   "zo": "5 provinces",
-   "prov": [],
-   "d": "Appui à la transformation de coopératives semencières en entreprises viables, gouvernance et modèle économique.",
-   "re": "Diagnostics et plans de transformation"
-  },
-  {
-   "t": "Évaluation des besoins de protection",
-   "th": "Genre et cohésion sociale",
-   "an": "2025",
-   "cl": "Médecins du Monde Belgique",
-   "zo": "6 provinces",
-   "prov": [],
-   "d": "Évaluation multisectorielle des besoins de protection, approche mixte et sensible au genre.",
-   "re": "Rapport d'évaluation et recommandations programmatiques"
-  },
-  {
-   "t": "REPAR II, Batha",
-   "th": "Suivi-évaluation",
-   "an": "2025",
-   "cl": "Caritas Suisse",
-   "zo": "Batha",
-   "prov": [
-    "Batha"
-   ],
-   "d": "Appui au suivi-évaluation et à la collecte de données du programme de résilience.",
-   "re": "Outils de collecte et rapports livrés"
   },
   {
    "t": "Étude de base GraduJeunes",
@@ -520,14 +497,14 @@ export default {
  "plateformes": [
   {
    "ic": "target",
-   "k": "Synex · veille des conflits",
-   "t": "Le conflit, lisible avant la crise.",
-   "d": "Synex cartographie les incidents du Tchad méridional recensés par le Centre de recherches en anthropologie et sciences humaines (CRASH), géolocalisés au village et qualifiés par leurs acteurs. Synergie Sahel en assure la visualisation. Les violences basées sur le genre y sont suivies au même rang que les autres conflits, avec la cartographie des services de prise en charge.",
+   "k": "Chad Conflict and Violence Tracker · veille des conflits",
+   "t": "Veille des conflits et des violences au Tchad.",
+   "d": "Le Chad Conflict and Violence Tracker cartographie les incidents du Tchad méridional recensés par le Centre de recherches en anthropologie et sciences humaines (CRASH), géolocalisés au village et qualifiés par leurs acteurs. Synergie Sahel a conçu la plateforme, où les relais de terrain saisissent les nouveaux incidents, publiés après validation. Les violences basées sur le genre y sont suivies au même rang que les autres conflits, avec la cartographie des services de prise en charge.",
    "pts": [
     "Logone Oriental, Mandoul et Moyen-Chari sous veille continue",
-    "Neuf modules : filtres croisés, cartes, tendances, matrice des acteurs, journal",
-    "Cartographie des CISM et des structures relais",
-    "Export Excel intégral du journal des événements"
+    "Neuf modules : tendances, thématiques, carte, foyers de conflit, saisonnalité, escalade, provinces, dyades d'acteurs, journal",
+    "Saisie continue par les relais de terrain, publiée après validation",
+    "Export CSV du journal des événements"
    ],
    "ctx": "Veille du Tchad méridional",
    "kpi": [
@@ -545,15 +522,15 @@ export default {
     ]
    ],
    "l": [
-    "Ouvrir Synex",
-    "https://www.synex.synergiesahel.org/",
+    "Ouvrir la plateforme",
+    "https://www.cvit.synergiesahel.org/",
     1
    ]
   },
   {
    "ic": "phone",
    "k": "Zottle · collecte, validation et tableaux de bord",
-   "t": "Collecter hors ligne, suivre le terrain chaque semaine.",
+   "t": "Collecte hors ligne et suivi hebdomadaire du terrain.",
    "d": "Zottle réunit la collecte et le suivi : les formulaires fonctionnent sans réseau, les soumissions sont validées, et les tableaux de bord hebdomadaires arrivent aux décideurs. La plateforme est compatible ODK et interopérable avec DHIS2. Elle reprend les fonctions de l'ancienne Console.",
    "pts": [
     "Compatible ODK et KoboCollect, interopérable DHIS2",
@@ -561,19 +538,19 @@ export default {
     "Check-in et check-out géolocalisés des agents de terrain",
     "Tableaux de bord et rapports livrés aux comités de pilotage"
    ],
-   "ctx": "Enquête vaccinale, Salamat et Sila",
+   "ctx": "Étude des marchés de produits locaux, N'Djaména",
    "kpi": [
     [
-     "259",
-     "grappes"
+     "6 à 8",
+     "sites de marché"
     ],
     [
-     "1 813",
-     "entretiens prévus"
+     "3",
+     "experts mobilisés"
     ],
     [
-     "7",
-     "équipes terrain"
+     "65",
+     "jours-experts"
     ]
    ],
    "l": [
@@ -616,16 +593,6 @@ export default {
   }
  ],
  "cartographie": {
-  "mise_a_jour": "7 décembre 2026",
-  "domaines": [
-   "Agriculture et agroalimentaire",
-   "Élevage et pastoralisme",
-   "Finance et microfinance",
-   "Formation et emploi",
-   "Jeunes et femmes",
-   "Secteur privé",
-   "Réfugiés et résilience"
-  ],
   "projets": [
    {
     "dm": [
@@ -1695,6 +1662,16 @@ export default {
      ]
     ]
    }
+  ],
+  "mise_a_jour": "7 décembre 2026",
+  "domaines": [
+   "Agriculture et agroalimentaire",
+   "Élevage et pastoralisme",
+   "Finance et microfinance",
+   "Formation et emploi",
+   "Jeunes et femmes",
+   "Secteur privé",
+   "Réfugiés et résilience"
   ]
  },
  "histoire": [
@@ -1807,30 +1784,18 @@ export default {
   },
   {
    "an": "2026",
-   "lieu": "Salamat, Sila et les marchés de N'Djaména",
+   "lieu": "Les marchés de N'Djaména",
    "prov": [
-    "Salamat",
-    "Sila",
     "N'Djaména"
    ],
    "ch": [
-    "259",
-    "grappes pour l'enquête vaccinale"
+    "65",
+    "jours-experts pour l'étude des marchés"
    ],
-   "tx": "Le dispositif de l'enquête de couverture vaccinale du Salamat et du Sila est conçu et budgété : 259 grappes et 7 équipes. À N'Djaména, l'étude des marchés de produits locaux commence pour la Coopération suisse. Les prix y sont ramenés au kilogramme par pesée et les pertes mesurées sur les étals, avec une collecte sur Zottle."
+   "tx": "À N'Djaména, l'étude des marchés de produits locaux commence pour la Coopération suisse. Les prix y sont ramenés au kilogramme par pesée et les pertes mesurées sur les étals, avec une collecte sur Zottle."
   }
  ],
  "photos": {
-  "": [
-   {
-    "f": "suivi-maraicher.jpg",
-    "alt": "Un conseiller de Synergie Sahel, carnet en main, auprès d'un jeune maraîcher penché sur ses planches de laitue",
-    "l": "Suivi de terrain d'un jeune maraîcher accompagné, carnet de relevés en main.",
-    "c": "Photo Synergie Sahel",
-    "w": 750,
-    "h": 1000
-   }
-  ],
   "expertises/entrepreneuriat-et-incubation": [
    {
     "f": "suivi-maraicher.jpg",

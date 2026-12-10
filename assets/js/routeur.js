@@ -3,6 +3,7 @@
 // (même empreinte data-h) : seuls les comportements sont branchés. Navigateur seulement.
 import { PAGES, P404 } from "./pages.js";
 import { $, SITE, empreinte } from "./outils.js";
+import { lancerCarrousel, lancerLogos, animer } from "./animations.js";
 
 /** Clé de PAGES correspondant à une adresse (« projets », « expertises/suivi-evaluation »), ou null. */
 const cle = (chemin = location.pathname) => { const p = decodeURIComponent(chemin).replace(/index\.html$/, "").replace(/^\/+|\/+$/g, ""); return p in PAGES ? p : null; };
@@ -20,8 +21,11 @@ function route() {
   const md = $('meta[name="description"]'); if (md && page.d) md.setAttribute("content", page.d);
   const lc = $('link[rel="canonical"]'); if (lc && k !== null) lc.setAttribute("href", SITE + "/" + (k ? k + "/" : ""));
   if (page.b) page.b(q);
+  lancerCarrousel();
+  lancerLogos();
   if (!premier) { window.scrollTo(0, 0); const t = $(".page-title-anchor"); if (t) t.focus({ preventScroll: true }); }
   premier = false;
+  animer();
 }
 /** Convertit les anciennes adresses en #/, intercepte les clics sur les liens internes, affiche la page. */
 export function demarrer() {

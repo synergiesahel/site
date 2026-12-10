@@ -1,6 +1,6 @@
 // Candidature au vivier (/candidature/) : même principe que le formulaire de contact, le bouton prépare un courriel.
 import { MAP } from "../carte-tchad.js";
-import { tete } from "../composants.js";
+import { tete, bande } from "../composants.js";
 import { $, esc, ARR } from "../outils.js";
 
 export function pageCandidature() {
@@ -26,7 +26,8 @@ export function pageCandidature() {
 <div><button class="btn btn-primary" id="k-send" type="button">Préparer ma candidature ${ARR}</button></div>
 <p class="note">Le bouton ouvre votre messagerie avec la candidature préremplie ; joignez-y votre CV. Aucune donnée n'est stockée sur ce site.</p>
 </div>
-</div></section>`;
+</div></section>` + `
+${bande("Confier un mandat à Synergie Sahel", "Nous contacter", "/contact/")}`;
 }
 export function lieCandidature() {
   $("#k-send").addEventListener("click", () => {

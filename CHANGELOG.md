@@ -2,8 +2,51 @@
 
 Une ligne par changement visible sur le site, la plus récente en haut.
 
+## 10 décembre 2026
+
+- Technique : fusion de la nouvelle structure du code (modules dans `assets/js/`, contenu dans `content/`, documentation dans `docs/`), mise à jour avec toutes les modifications publiées depuis le 7 décembre. Deux modules s'ajoutent : `habillage.js` (transitions, en-têtes animés, « Voir aussi ») et `animations.js` (carrousel, logos, animations au défilement). Les pages produites sont identiques à la version précédente.
+- Ton institutionnel sur tout le site : titres de pages déclaratifs (« Nos domaines d'expertise », « Nos plateformes numériques », « Contacter Synergie Sahel », « Notre parcours, de 2019 à 2026 »), bandeaux d'appel à l'action sans question adressée au visiteur, intertitres « Nos engagements », « Résultats de nos dernières missions », « Principaux enseignements du registre » et « Voir aussi ».
+- Accueil : le titre « Que venez-vous chercher ? », jugé abrupt en français, devient « En savoir plus ? ».
+- Équipe : le titre « Des économistes, des data scientists et des gens de terrain » devient « Nous allons chercher l'information là où elle se trouve ».
+- Expertises : les blocs de couleur montent et prennent leur teinte au fil du défilement, colonne après colonne (effet désactivé si le visiteur a demandé moins d'animations).
+- Expertises : les six domaines passent en blocs de couleur jointifs, trois par ligne, du brun sombre au crème, sur le modèle du Chad Conflict and Violence Tracker ; ils remplacent la liste en lignes.
+- Bas de page : frise de rayures obliques retirée entre le bandeau final et le pied de page, qui se raccordent désormais bord à bord ; la vague au-dessus du bandeau final est conservée.
+
+## 9 décembre 2026
+
+- Logos des huit bailleurs dans la bande défilante (sources : Wikimedia Commons pour l'Union européenne, la Confédération suisse, l'AFD, le PNUD et le FIDA ; sites officiels de l'AICS et de Woord en Daad ; Drive pour la Banque mondiale), affichés en gris et en couleur au survol.
+- « Ils nous font confiance » : bande de logos qui défile en continu ; toutes les dix secondes, le nom du bailleur et le projet apparaissent sous chaque logo pendant deux secondes. Logo de la Banque mondiale en place ; les autres bailleurs restent écrits en toutes lettres jusqu'à réception de leurs fichiers.
+- « Ils nous font confiance » : FIDA présenté avec RENFORT ; mentions retirées sous Coopération suisse (DDC), PNUD et Job Booster (Woord en Daad).
+- Accueil : carrousel de sept photos de terrain (Semaine d'informations sur les résultats du projet SWEDD, bénéficiaires du SWEDD Tchad, programme d'insertion professionnelle), une toutes les deux secondes, chacune liée à une rubrique ; il remplace le bloc photo unique.
+- Transitions automatiques entre toutes les sections de toutes les pages, choisies d'après les fonds qu'elles relient ; bandeau final ajouté sur Expertises, Projets, Plateformes, Contact, Candidature et la page introuvable pour que chaque page se termine sur la frise du pied de page.
+- « Faire mesurer les résultats… » devient « Mesurer les résultats d'un programme au Tchad ? ».
+- Apparition au défilement limitée au contenu des bandes colorées, pour que les fonds restent raccordés ; bouton « Nous contacter » de l'en-tête masqué sur petit écran.
+- Animations de fond tirées du catalogue « Designs animés » : aube sur le Sahel dans l'ouverture de l'accueil, réseau derrière les résultats, diagonales derrière le bandeau final, transitions « Lever » et « Dunes » entre les sections de l'accueil, frise oblique au-dessus du pied de page, désormais brun.
+- En-têtes animés sur les pages intérieures : Convergence (Expertises, Assistance technique), La piste (Projets), Réseau (Cartographie, Plateformes), Ligne de progression (Impact), Braises (Notre histoire), Orbites (Équipe), Constellation (Candidature), Nuit étoilée (Contact), Grille (Études et enquêtes, Suivi-évaluation), Les pousses (Entrepreneuriat et incubation), Mosaïque (Numérique et formation), Arcs (Genre et cohésion sociale), L'arbre qui pousse (page introuvable).
+- Références : ajout du Chad Conflict and Violence Tracker et de Zottle, présentés comme produits de Synergie Sahel avec un lien vers chaque plateforme.
+- Références retirées : enquête de couverture vaccinale (Salamat et Sila), analyses de filières PARCOURS, PROFISEM III, évaluation des besoins de protection, REPAR II (Batha). Retraits liés : Médecins du Monde dans « Ils nous font confiance », COOPI, NIRAS et Caritas Suisse dans les bailleurs, exemple de l'enquête vaccinale sur Zottle et dans Notre histoire.
+- Mise en page alignée sur le Chad Conflict and Violence Tracker, aux couleurs de Synergie Sahel : police Plus Jakarta Sans, titres en graisse 800, chiffres en graisse fine.
+- Accueil : ouverture sur fond brun sombre à trame de points, lien « Confier un mandat » à droite ; bloc partagé texte et photo pleine hauteur, avec légende sur la photo.
+- Bande « Résultats depuis 2018 » sur fond sombre ; bandeau final avec flèche encadrée ; pied de page sombre.
+- En-tête : onglets en pastille et bouton « Nous contacter » plein ; l'adresse électronique remplace le lien de contact dans la barre du haut.
+- Liens soulignés d'un trait d'accent, flèches à la place des chevrons.
+- Lien vers la veille des conflits mis à jour vers www.cvit.synergiesahel.org.
+
+## 8 décembre 2026
+
+- Mise en page refondue sur le modèle sobre d'UBA Tchad : titres pleins, police Fira Sans, angles nets, en-tête blanc sans flou, menu souligné.
+- Retrait des marques de site généré : pastille « Cabinet de conseil et bureau d'études · N'Djaména, Tchad », devise « Conseil · terrain · données », mot en italique coloré, étiquettes au-dessus des titres, flèches dans des cercles, points finaux des intertitres.
+- Blocs de couleur pleine largeur pour marquer les transitions (fond teinté en alternance, bloc final sombre), avec apparition au défilement.
+- Appels à l'action discrets : barre de liens rapides en haut de page (Histoire, Plateformes, Rejoindre le vivier, Nous contacter), carte « Un mandat à confier » dans l'ouverture, bloc « Que venez-vous chercher ? » sur l'accueil.
+- Bloc « Poursuivre la visite » en fin de chaque page, avec trois pages proposées, pour limiter les sorties du site après une seule page.
+- Cartographie et Projets : filtres en colonne latérale (domaine et statut en liste avec compteurs mis à jour, bouton « Effacer les filtres »), repliés sous un bouton sur mobile.
+- Retrait des textes de mode d'emploi (« La carte suit les filtres… », « Cliquez sur une province… », sous-titre « Quatre entrées… », consigne de l'infobulle de la carte).
+
 ## 7 décembre 2026
 
+- Synex devient « Chad Conflict and Violence Tracker » : page Plateformes, accueil, description du site, lien du pied de page et redirection `/synex/`. La fiche Plateformes décrit les neuf modules du nouveau tableau de bord et la saisie par les relais.
+- Menu principal réduit à Expertises, Projets, Cartographie, Impact et Équipe ; Plateformes, Synex, Histoire et Nous contacter passent en pied de page.
+- Les pages intérieures ouvrent sur leur titre seul : les chapeaux d'introduction sont retirés.
 - Technique : code du site réparti en modules (`assets/js/`), contenu rangé dans `content/`, documentation pour les développeurs (`docs/`), vérification automatique du contenu et des liens à chaque demande de fusion. Aucun changement visible sur le site.
 - La rubrique CORDIS Entrepreneuriat devient « Cartographie » (`/cartographie/`), avec une entrée dans le menu ; l'ancienne adresse redirige.
 - Série Karima : mention de son audience dans le Sahel et lien vers l'article du bureau régional du SWEDD (pages Projets et Notre histoire).

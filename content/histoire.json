@@ -72,16 +72,14 @@
   },
   {
     "an": "2026",
-    "lieu": "Salamat, Sila et les marchés de N'Djaména",
+    "lieu": "Les marchés de N'Djaména",
     "prov": [
-      "Salamat",
-      "Sila",
       "N'Djaména"
     ],
     "ch": [
-      "259",
-      "grappes pour l'enquête vaccinale"
+      "65",
+      "jours-experts pour l'étude des marchés"
     ],
-    "tx": "Le dispositif de l'enquête de couverture vaccinale du Salamat et du Sila est conçu et budgété : 259 grappes et 7 équipes. À N'Djaména, l'étude des marchés de produits locaux commence pour la Coopération suisse. Les prix y sont ramenés au kilogramme par pesée et les pertes mesurées sur les étals, avec une collecte sur Zottle."
+    "tx": "À N'Djaména, l'étude des marchés de produits locaux commence pour la Coopération suisse. Les prix y sont ramenés au kilogramme par pesée et les pertes mesurées sur les étals, avec une collecte sur Zottle."
   }
 ]

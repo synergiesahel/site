@@ -2,7 +2,7 @@
 // Aucune ne touche au navigateur au chargement du module : outils/generer.mjs les exécute aussi dans Node.
 
 export const SITE = "https://www.synergiesahel.org";
-export const SYNEX = "https://www.synex.synergiesahel.org/";
+export const SYNEX = "https://www.cvit.synergiesahel.org/";
 
 /** Flèche décorative placée après le texte d'un lien ou d'un bouton. */
 export const ARR = '<span class="arrow" aria-hidden="true">&#8594;</span>';

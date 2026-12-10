@@ -1,10 +1,10 @@
 // Page Contact (/contact/). Le formulaire ne transmet rien : le bouton ouvre la messagerie avec le message prérempli.
 import { DATA } from "../donnees.js";
-import { tete } from "../composants.js";
+import { tete, bande } from "../composants.js";
 import { $, esc, ARR } from "../outils.js";
 
 export function pageContact() {
-  return tete("Parlons de votre prochain mandat.", "Décrivez votre besoin en quelques lignes. Nous revenons vers vous sous 48 heures avec une première lecture et une proposition de cadrage.", 15) + `
+  return tete("Contacter Synergie Sahel.", "Décrivez votre besoin en quelques lignes. Nous revenons vers vous sous 48 heures avec une première lecture et une proposition de cadrage.", 15) + `
 <section class="sec pb-xxl"><div class="split">
 <div><div class="contacts">
 <div class="contact"><div><div class="contact-name">Courriel</div><div class="contact-desc"><a href="mailto:salamat@synergiesahel.org">salamat@synergiesahel.org</a></div></div></div>
@@ -20,7 +20,8 @@ export function pageContact() {
 <div><button class="btn btn-primary" id="c-send" type="button">Préparer le courriel ${ARR}</button></div>
 <p class="note">Le bouton ouvre votre messagerie avec le message prérempli. Aucune donnée n'est stockée sur ce site.</p>
 </div>
-</div></section>`;
+</div></section>` + `
+${bande("Proposer sa candidature comme enquêteur, superviseur ou consultant", "Rejoindre le vivier", "/candidature/")}`;
 }
 export function lieContact() {
   $("#c-send").addEventListener("click", () => {

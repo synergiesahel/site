@@ -1,5 +1,5 @@
 // Blocs HTML réutilisés par plusieurs pages.
-import { PHOTOS } from "./donnees.js";
+import { PHOTOS, DATA } from "./donnees.js";
 import { esc, typo, ARR } from "./outils.js";
 
 /** Ligne d'une référence de Synergie Sahel. lien : version courte cliquable (accueil) ; i : index, pour le bouton « Voir sur la carte ». */
@@ -15,11 +15,12 @@ ${lien ? '<span class="news-arrow" aria-hidden="true">&#8594;</span>' : "<span
 
 /** Bandeau d'appel à l'action en bas de page : titre t, libellé l, adresse h. */
 export function bande(t, l, h) {
-  return `<section class="cta-band"><a class="cta-band-link" href="${h}"><div class="cta-band-inner"><div class="cta-band-title">${t}</div><div class="cta-band-action"><span class="cta-band-label">${l}</span><span class="cta-band-circle" aria-hidden="true">&#8594;</span></div></div></a></section>`;
+  return `<section class="cta-band">${MOTION("i7-diagonales", "cta-fond")}<div class="cta-band-inner"><p class="cta-band-title">${t}</p><a class="cta-band-link" href="${h}">${l} <span aria-hidden="true">&#8594;</span></a></div></section>`;
 }
 /** En-tête de page : titre t (h1), chapô l, largeur maximale du titre mw en caractères. */
 export function tete(t, l, mw) {
-  return `<section class="sec pt-page pb-md"><h1 class="page-title page-title-anchor mw" style="--mw:${mw || 17}ch" tabindex="-1">${t}</h1><p class="page-lede mw" style="--mw:58ch">${l}</p></section>`;
+  t = String(t).replace(/\.$/, "");
+  return `<section class="sec pt-page pb-md"><h1 class="page-title page-title-anchor mw" style="--mw:${mw || 17}ch" tabindex="-1">${t}</h1></section>`;
 }
 
 /* Encart Zottle : plateforme de collecte de Synergie Sahel, présentée sur zottle.org */
@@ -41,3 +42,13 @@ export function pubZottle() {
 
 /** Photos d'action de la page k (deux au plus), insérées après la première section par pages.js. */
 export const blocPhotos = k => { const l = (PHOTOS[k] || []).slice(0, 2); return l.length ? `<section class="sec pb-lg"><div class="shots shots--${l.length}">${l.map(x => `<figure class="shot"><img src="/assets/photos/${esc(x.f)}" alt="${esc(x.alt)}" width="${x.w}" height="${x.h}" loading="lazy" decoding="async"><figcaption>${esc(typo(x.l))} <span>${esc(x.c)}</span></figcaption></figure>`).join("")}</div></section>` : ""; };
+
+/** Animation de fond : fichier SVG de assets/motions/, sans texte, figé si le visiteur a demandé moins d'animations. */
+export const MOTION = (f, cls, eager) => `<div class="motion ${cls || ""}" aria-hidden="true"><img src="/assets/motions/${f}.svg" alt="" width="1600" height="${f[0] === "t" ? 160 : 700}"${eager ? "" : ' loading="lazy"'} decoding="async"></div>`;
+
+/* Bande des bailleurs : les logos défilent en continu ; toutes les dix secondes, les noms apparaissent sous chaque logo pendant deux secondes.
+   Un bailleur sans fichier dans assets/logos/ est écrit en toutes lettres. */
+export function bandeLogos() {
+  const un = (x, cache) => `<li class="logo"${cache ? ' aria-hidden="true"' : ""}><span class="logo-marque">${x[2] ? `<img src="/assets/logos/${x[2]}" alt="${cache ? "" : esc(x[0])}" height="48" loading="lazy" decoding="async">` : `<span class="logo-texte">${esc(x[0])}</span>`}</span><span class="logo-nom">${x[2] ? `<b>${esc(x[0])}</b>` : ""}${x[1] ? `<span>${esc(x[1])}</span>` : ""}</span></li>`;
+  return `<div class="logos" role="region" aria-label="Bailleurs et partenaires"><ul class="logos-piste">${DATA.funders.map(x => un(x)).join("")}${DATA.funders.map(x => un(x, 1)).join("")}</ul></div>`;
+}
