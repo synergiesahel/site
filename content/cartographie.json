@@ -422,6 +422,10 @@
           "PNUD Tchad, 11 octobre 2022",
           "https://www.undp.org/fr/node/358081"
         ]
+      ],
+      "ct": [
+        "Francis James, représentant résident du PNUD au Tchad",
+        "https://www.undp.org/fr/chad/leadership"
       ]
     },
     {
@@ -482,6 +486,10 @@
           "Tchadinfos, 3 octobre 2023",
           "https://tchadinfos.com/?p=266300"
         ]
+      ],
+      "ct": [
+        "Tahir Hamid Nguilin, ministre d'État, ministre des Finances, président du comité de suivi du Fonds",
+        "https://www.alwihdainfo.com/tchad-l-operationnalisation-du-fonds-de-l-entrepreneuriat-des-jeunes-se-precise-a96563/"
       ]
     },
     {
@@ -564,7 +572,7 @@
       "st": "Statut non publié",
       "ty": "Incubation et accompagnement",
       "nat": true,
-      "zo": "Ensemble du pays",
+      "zo": "Ensemble du pays (programme national)",
       "c": "",
       "d": "Appel à projets pour de jeunes porteurs d'idées dans le numérique, l'agropastoral, le textile et le développement durable.",
       "src": [
@@ -572,6 +580,10 @@
           "Tchadinfos, appel à projets 2025",
           "https://tchadinfos.com/?p=347284"
         ]
+      ],
+      "ct": [
+        "Coordination nationale du PPEJ, ministère de la Jeunesse et des Sports ; ministre : Naïr Abakar",
+        "https://tchadinfos.com/2026/04/01/tchad-7-departs-pour-8-arrivees-dans-le-nouveau-gouvernement/"
       ]
     },
     {
@@ -599,6 +611,10 @@
           "Tchadinfos, 5 août 2026",
           "https://tchadinfos.com/2026/08/05/entrepreneuriat-100-jeunes-tchadiens-issus-des-23-provinces-seront-formes-au-maroc/"
         ]
+      ],
+      "ct": [
+        "Naïr Abakar, ministre de la Jeunesse et des Sports",
+        "https://tchadinfos.com/2026/08/05/entrepreneuriat-100-jeunes-tchadiens-issus-des-23-provinces-seront-formes-au-maroc/"
       ]
     },
     {
@@ -640,11 +656,11 @@
         "Formation et emploi"
       ],
       "s": "Job Booster Chad",
-      "t": "Job Booster Chad, entreprise sociale",
+      "t": "Projet Job Booster Chad (Woord en Daad)",
       "b": [
         "Woord en Daad"
       ],
-      "op": "Job Booster Chad",
+      "op": "Projet Job Booster Chad",
       "m": "",
       "an": "",
       "st": "En cours",
@@ -654,12 +670,56 @@
       ],
       "zo": "N'Djaména",
       "c": "Cohorte lancée en juin 2025 avec YALI Tchad : 25 jeunes en idéation et 15 en amorçage",
-      "d": "Formation à l'entrepreneuriat, coaching individuel et accès au financement pour de jeunes entrepreneurs ; préparation de demandeurs d'emploi.",
+      "d": "Projet de l'ONG néerlandaise Woord en Daad pour l'accès des jeunes à l'emploi salarié et à l'auto-emploi : techniques de recherche d'emploi, formation à l'entrepreneuriat, coaching et accès au financement. Il a précédé la création de l'entreprise sociale Job Booster Chad Entreprise, qui est une entité distincte.",
       "src": [
         [
           "Alwihda Info, 28 juin 2025",
           "https://www.alwihdainfo.com/tchad-yali-tchad-et-job-booster-lancent-un-programme-de-formation-pour-l-auto-emploi-des-jeunes-a142122/"
+        ],
+        [
+          "Alwihda Info, programme d'emploi salarié",
+          "https://www.alwihdainfo.com/n-djamena-job-booster-chad-forme-125-jeunes-en-techniques-de-recherche-d-emploi-a118632/"
         ]
+      ],
+      "ct": [
+        "Léonard Soulgan, directeur général de Job Booster Tchad",
+        "https://www.alwihdainfo.com/tchad-yali-tchad-et-job-booster-lancent-un-programme-de-formation-pour-l-auto-emploi-des-jeunes-a142122/"
+      ]
+    },
+    {
+      "dm": [
+        "Secteur privé",
+        "Jeunes et femmes"
+      ],
+      "s": "Job Booster Chad Entreprise",
+      "t": "Job Booster Chad Entreprise, entreprise sociale",
+      "b": [
+        "OIM (programme BoostClimat)"
+      ],
+      "op": "Job Booster Chad Entreprise",
+      "m": "",
+      "an": "",
+      "st": "En cours",
+      "ty": "Incubation et accompagnement",
+      "prov": [
+        "N'Djaména"
+      ],
+      "zo": "N'Djaména (siège)",
+      "c": "Phase 2 de BoostClimat lancée le 19 octobre 2026 : 40 jeunes entrepreneurs",
+      "d": "Entreprise sociale née du projet Job Booster Chad, prestataire d'accompagnement de jeunes entrepreneurs pour des organismes publics et des ONG ; programme BoostClimat avec l'OIM et concours GENIUS.",
+      "src": [
+        [
+          "Tchadinfos, BoostClimat phase 2, 19 octobre 2026",
+          "https://tchadinfos.com/2026/10/19/job-booster-chad-entreprise-et-loim-lancent-la-phase-2-du-programme-boostclimat/"
+        ],
+        [
+          "Tchadinfos, concours GENIUS, 30 décembre 2025",
+          "https://tchadinfos.com/2025/12/30/trois-laureats-beneficient-des-prix-du-concours-du-projet-genius-de-jobs-booster-entreprises/"
+        ]
+      ],
+      "ct": [
+        "Hyacinthe Ndolenodji, président-directeur général de Job Booster Chad Entreprise",
+        "https://tchadinfos.com/2026/10/19/job-booster-chad-entreprise-et-loim-lancent-la-phase-2-du-programme-boostclimat/"
       ]
     },
     {
@@ -781,7 +841,11 @@
           "https://www.eda.admin.ch/dezaprojects/SDC/en/2013/7F08691/phase2.html"
         ]
       ],
-      "ss": true
+      "ss": true,
+      "ct": [
+        "Bureau de la Coopération suisse au Tchad, +235 22 51 73 14, ndjamena@eda.admin.ch",
+        "https://www.dfae.admin.ch/dam/countries/countries-content/chad/fr/Fiches_de_projets.pdf"
+      ]
     },
     {
       "dm": [
