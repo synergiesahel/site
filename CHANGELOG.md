@@ -4,6 +4,7 @@ Une ligne par changement visible sur le site, la plus récente en haut.
 
 ## 10 décembre 2026
 
+- Photos de terrain de Synergie Sahel ajoutées : carrousel de l'accueil (formation en aviculture), récit RENFORT Salamat, page Impact, expertises Entrepreneuriat et incubation, Numérique et formation, Genre et cohésion sociale, pages Histoire et Équipe.
 - Photos : quatre photos des ateliers de dissémination OTFIP de 2024 (Pala, Bol, Faya), deux sur la page Études et enquêtes et deux sur la page Assistance technique, au format portrait et avec des légendes construites comme celles des autres photos du site.
 - Projets : cinq blocs de couleur en ouverture, un par domaine, avec le nombre de mandats et un exemple ; un clic filtre la liste des références. Cartographie : les trois chiffres d'ouverture passent en blocs de couleur. Les deux séries suivent l'animation au défilement de la page Expertises.
 - Cartographie : Job Booster présenté en deux fiches distinctes, le projet Job Booster Chad de Woord en Daad et l'entreprise sociale Job Booster Chad Entreprise, avec le responsable de chacun ; le registre compte désormais 35 fiches.

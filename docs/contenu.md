@@ -117,7 +117,7 @@ Cartographie de l'appui à l'entrepreneuriat et au secteur privé (`/cartographi
 
 ## photos.json
 
-Photos d'action, deux au plus par page. La clé est l'adresse de la page sans barres obliques : `""` pour l'accueil, `"expertises/entrepreneuriat-et-incubation"` pour une expertise.
+Photos d'action, deux au plus par page. La clé est l'adresse de la page sans barres obliques : `""` pour l'accueil, `"expertises/entrepreneuriat-et-incubation"` pour une expertise, `"impact/renfort-salamat"` pour un récit Impact.
 
 | Champ | Contenu |
 | --- | --- |

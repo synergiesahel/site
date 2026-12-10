@@ -7,6 +7,14 @@
       "c": "Photo Synergie Sahel",
       "w": 750,
       "h": 1000
+    },
+    {
+      "f": "accompagnement-incubation-1000.jpg",
+      "alt": "Des coachs de dos, gilets marqués « Leader dans l'incubation et l'accélération au Salamat », face à une table de participants",
+      "l": "Séance d'accompagnement animée par les coachs du centre d'incubation du Salamat.",
+      "c": "Photo Synergie Sahel",
+      "w": 1000,
+      "h": 750
     }
   ],
   "expertises/etudes-et-enquetes": [
@@ -43,6 +51,98 @@
       "c": "Photo OTFIP",
       "w": 750,
       "h": 1000
+    }
+  ],
+  "impact/renfort-salamat": [
+    {
+      "f": "demonstration-couveuse-1000.jpg",
+      "alt": "Des coachs en gilet Synergie Sahel montrent une couveuse et des abreuvoirs à des bénéficiaires, en plein air",
+      "l": "Coaching sur l'exploitation : démonstration d'une couveuse avec les aviculteurs.",
+      "c": "Photo Synergie Sahel",
+      "w": 1000,
+      "h": 750
+    },
+    {
+      "f": "elevage-petits-ruminants-1000.jpg",
+      "alt": "Un éleveur debout dans son enclos, entouré de chèvres et de moutons",
+      "l": "Visite d'un élevage de petits ruminants accompagné par le centre d'incubation.",
+      "c": "Photo Synergie Sahel",
+      "w": 1000,
+      "h": 750
+    }
+  ],
+  "expertises/numerique-et-formation": [
+    {
+      "f": "formation-salle-entrepreneuriat-1000.jpg",
+      "alt": "Un formateur debout dans une salle de classe, devant des participantes et des participants assis",
+      "l": "Session de formation en entrepreneuriat agro-pastoral.",
+      "c": "Photo Synergie Sahel",
+      "w": 1000,
+      "h": 750
+    },
+    {
+      "f": "travail-en-groupe-femmes-1000.jpg",
+      "alt": "Des participantes et des participants travaillent en petits groupes autour de tables d'école",
+      "l": "Travail en groupe pendant une session de formation.",
+      "c": "Photo Synergie Sahel",
+      "w": 1000,
+      "h": 749
+    }
+  ],
+  "expertises/genre-et-cohesion-sociale": [
+    {
+      "f": "formation-gestion-tableau-1000.jpg",
+      "alt": "Un formateur écrit au tableau à côté d'une bannière « Autonomisation des jeunes et des femmes au Tchad »",
+      "l": "Formation en gestion pour l'autonomisation des jeunes et des femmes.",
+      "c": "Photo Synergie Sahel",
+      "w": 1000,
+      "h": 450
+    },
+    {
+      "f": "femme-eleveuse-ovins-1000.jpg",
+      "alt": "Une femme en voile noir et gilet orange se tient près de son troupeau de moutons, dans un enclos grillagé",
+      "l": "Une entrepreneure accompagnée devant son troupeau d'ovins.",
+      "c": "Photo Synergie Sahel",
+      "w": 1000,
+      "h": 750
+    }
+  ],
+  "histoire": [
+    {
+      "f": "ceremonie-cloture-groupe-1000.jpg",
+      "alt": "Photo de groupe d'une centaine de bénéficiaires et d'encadrants, dont beaucoup en gilet orange ou jaune",
+      "l": "Cérémonie de clôture d'une cohorte de bénéficiaires.",
+      "c": "Photo Synergie Sahel",
+      "w": 1000,
+      "h": 450
+    },
+    {
+      "f": "rencontre-partenaires-autorites-1000.jpg",
+      "alt": "Une vingtaine de femmes et d'hommes en tenue de ville et traditionnelle posent dans une salle",
+      "l": "Rencontre avec les autorités et les partenaires d'un projet.",
+      "c": "Photo Synergie Sahel",
+      "w": 1000,
+      "h": 749
+    }
+  ],
+  "equipe": [
+    {
+      "f": "equipe-beneficiaires-gilets-1000.jpg",
+      "alt": "Une quinzaine de personnes en gilets Synergie Sahel orange, jaunes et gris posent devant un bâtiment",
+      "l": "L'équipe de terrain et des bénéficiaires en gilets Synergie Sahel.",
+      "c": "Photo Synergie Sahel",
+      "w": 1000,
+      "h": 750
+    }
+  ],
+  "impact": [
+    {
+      "f": "groupe-pilier-agro-pastoral-1000.jpg",
+      "alt": "Des bénéficiaires et des encadrants posent autour d'une bannière « Pilier de l'entrepreneuriat agro-pastoral au Salamat »",
+      "l": "Bénéficiaires du centre d'incubation et de formation agro-pastoral du Salamat.",
+      "c": "Photo Synergie Sahel",
+      "w": 1000,
+      "h": 462
     }
   ]
 }

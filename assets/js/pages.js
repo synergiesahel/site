@@ -65,7 +65,8 @@ export const PAGES = {
 DATA.expertises.forEach(e => { PAGES["expertises/" + e.s] = { r: () => pageExpertise(e), nav: "expertises", nom: e.k, parent: "expertises", t: e.st, d: e.sd, expertise: e }; });
 
 /* Photos d'action (content/photos.json) : insérées après la première section des pages concernées. */
-Object.keys(PAGES).forEach(k => { if (!PHOTOS[k]) return; const r0 = PAGES[k].r; PAGES[k].r = q => { const h = r0(q), n = h.indexOf("</section>") + 10; return h.slice(0, n) + blocPhotos(k) + h.slice(n); }; });
+const avecPhotos = (k, r0) => !PHOTOS[k] ? r0 : q => { const h = r0(q), n = h.indexOf("</section>") + 10; return h.slice(0, n) + blocPhotos(k) + h.slice(n); };
+Object.keys(PAGES).forEach(k => { PAGES[k].r = avecPhotos(k, PAGES[k].r); });
 
 /* Bloc « Voir aussi » avant le bandeau final de chaque page. */
 Object.keys(PAGES).forEach(k => { PAGES[k].r = avecSuite(k, PAGES[k].r); });
@@ -73,7 +74,7 @@ Object.keys(PAGES).forEach(k => { PAGES[k].r = avecSuite(k, PAGES[k].r); });
 /** Une page par récit Impact publié : /impact/<slug>/. À relancer quand la liste des récits change. */
 export function majPagesImpact() {
   Object.keys(PAGES).forEach(k => { if (k.indexOf("impact/") === 0) delete PAGES[k]; });
-  IMPACT.forEach(a => { PAGES["impact/" + a.slug] = { r: avecTransitions(avecSuite("impact/" + a.slug, () => pageArticle(a))), nav: "impact", nom: a.titre, parent: "impact", t: a.titre + " · Synergie Sahel", d: resume(a.chapo) }; });
+  IMPACT.forEach(a => { PAGES["impact/" + a.slug] = { r: avecTransitions(avecSuite("impact/" + a.slug, avecPhotos("impact/" + a.slug, () => pageArticle(a)))), nav: "impact", nom: a.titre, parent: "impact", t: a.titre + " · Synergie Sahel", d: resume(a.chapo) }; });
 }
 majPagesImpact();
 
