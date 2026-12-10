@@ -20,10 +20,10 @@ import { pageHome, lieAccueil } from "./pages/accueil.js";
 import { pageExpertises, pageExpertise } from "./pages/expertises.js";
 import { pageProjets, lieProjets } from "./pages/projets.js";
 import { IMPACT, pageImpact, pageArticle } from "./pages/impact.js";
-import { pagePlateformes } from "./pages/plateformes.js";
+import { pagePlateformes, liePlateformes } from "./pages/plateformes.js";
 import { pageCordis, lieCordis } from "./pages/cartographie.js";
 import { pageHistoire } from "./pages/histoire.js";
-import { pageEquipe } from "./pages/equipe.js";
+import { pageEquipe, lieEquipe } from "./pages/equipe.js";
 import { pageCandidature, lieCandidature } from "./pages/candidature.js";
 import { pageContact, lieContact } from "./pages/contact.js";
 import { page404 } from "./pages/introuvable.js";
@@ -41,7 +41,7 @@ export const PAGES = {
   "impact": { r: pageImpact, nav: "impact", nom: "Impact",
     t: "Impact · Résultats mesurés de nos missions au Tchad",
     d: "Résultats mesurés de nos missions au Tchad, récit par récit : le chiffre obtenu sur le terrain, la méthode suivie, ce qu'il change et le document source." },
-  "plateformes": { r: pagePlateformes, nav: "plateformes", nom: "Plateformes",
+  "plateformes": { r: pagePlateformes, b: liePlateformes, nav: "plateformes", nom: "Plateformes",
     t: "Plateformes de données et de collecte au Tchad · Synergie Sahel",
     d: "Zottle (compatible ODK, interopérable DHIS2), HUB JEUNE et le Chad Conflict and Violence Tracker : collecte hors ligne, tableaux de bord et e-learning conçus à N'Djaména." },
   "cartographie": { r: pageCordis, b: lieCordis, nav: "cartographie", nom: "Cartographie",
@@ -50,7 +50,7 @@ export const PAGES = {
   "histoire": { r: pageHistoire, nav: "histoire", nom: "Notre histoire",
     t: "Notre histoire · Notre parcours, de 2019 à 2026",
     d: "De 2019 à 2026, les mandats de Synergie Sahel racontés par leurs lieux : N'Djaména, Tandjilé, Am-Timan, Salamat, Sila." },
-  "equipe": { r: pageEquipe, nav: "equipe", nom: "Équipe",
+  "equipe": { r: pageEquipe, b: lieEquipe, nav: "equipe", nom: "Équipe",
     t: "Équipe · Économistes, data scientists et enquêteurs au Tchad",
     d: "Une équipe à N'Djaména et trois bureaux provinciaux (Sarh, Abéché, Am-Timan), avec un vivier d'enquêteurs, de coachs et de superviseurs dans les 23 provinces." },
   "candidature": { r: pageCandidature, b: lieCandidature, nav: "equipe", nom: "Candidature", parent: "equipe",

@@ -4,6 +4,8 @@ Une ligne par changement visible sur le site, la plus récente en haut.
 
 ## 10 décembre 2026
 
+- Plateformes : la gamme est présentée dans une scène à barre latérale. Sur grand écran, la scène reste fixe et chaque plateforme prend le relais au défilement, avec une jauge par plateforme ; un clic dans la barre y mène directement. Chaque fiche est un bloc de couleur avec ses trois chiffres en blocs. Sur mobile, la barre devient horizontale (clic ou glissé du doigt).
+- Équipe : la liste verticale est remplacée par quatre blocs de couleur servant d'onglets (Direction, Board consultatif, Équipe, Consultants associés). Une barre horizontale de profils choisit la fiche affichée dans un panneau de la même couleur ; les fiches défilent seules (jauge de progression), s'arrêtent au survol et au premier clic, et se pilotent aussi au clavier. Les consultants associés se parcourent par domaine.
 - Impact, récit RENFORT Salamat : 480 agri-preneurs accompagnés au Salamat (le chiffre de 58 correspond à la première cohorte diagnostiquée) ; chiffre clé, chapô et carrousel corrigés.
 - Équipe : nouvelles biographies de la direction (Kadidja Kadi Kriga, directrice générale ; Ibrahim Kabo Gari Togbao, directeur des programmes ; Nadia Traoré, directrice des programmes numériques). Le site parle désormais de Synergie Sahel comme d'une « organisation » et non plus d'un « cabinet » (titres, descriptions, image de partage, fiches de l'équipe).
 - Impact : carrousel de photos de terrain (chaque photo ouvre son récit), chiffres clés en quatre blocs de couleur et récits en blocs sur deux colonnes, sur le modèle du C-VIT. Photo retirée de la page Équipe.
