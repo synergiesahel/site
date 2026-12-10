@@ -817,3 +817,15 @@ main > .transition{margin-inline:0;width:100%}
 .blocs-defil .bloc{--p:1;opacity:calc(.15 + .85 * var(--p));transform:translateY(calc((1 - var(--p)) * 60px)) scale(calc(.94 + .06 * var(--p)));will-change:transform,opacity}
 .blocs-defil .bloc > *{opacity:calc((var(--p) - .45) * 2)}
 .blocs-grille{overflow:hidden}
+
+/* Blocs de couleur des Projets (cinq domaines : trois puis deux) et chiffres de la Cartographie */
+.blocs-grille--5{grid-template-columns:repeat(6,minmax(0,1fr))}
+.blocs-grille--5 .bloc:nth-child(-n+3){grid-column:span 2}
+.blocs-grille--5 .bloc:nth-child(n+4){grid-column:span 3}
+.blocs-grille--5 .bloc--5{background:#E9D6C7;color:var(--text)}
+.blocs-grille--5 .bloc--4{background:#9A4F25}
+.bloc--chiffre{min-height:clamp(200px,18vw,240px);justify-content:flex-end;padding-bottom:clamp(28px,3vw,44px)}
+.bloc-n{font-weight:300;font-size:clamp(48px,6vw,76px);line-height:1;letter-spacing:-.03em}
+.bloc--chiffre .bloc-d{font-size:16px;opacity:.9;margin:0}
+@media (max-width:900px){.blocs-grille--5{grid-template-columns:repeat(2,minmax(0,1fr))}.blocs-grille--5 .bloc:nth-child(n){grid-column:auto}}
+@media (max-width:560px){.blocs-grille--5{grid-template-columns:1fr}}

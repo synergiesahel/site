@@ -46,11 +46,12 @@ export function pageCordis() {
   const rang = Object.keys(MAP.paths).map(k => [k, cLocal(k).length]).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], "fr"));
   const vides = rang.filter(r => !r[1]).map(r => r[0]), flou = CORDIS.filter(p => !p.nat && !(p.prov || []).length).length;
   return tete("Cartographie de l'appui à l'entrepreneuriat.", `Qui finance quoi, où et jusqu'à quand : ${CORDIS.length} projets et dispositifs qui appuient l'entrepreneuriat et le secteur privé au Tchad, dont les projets agricoles et d'élevage à composante entreprise, avec leur bailleur, leur montant publié, leur zone et le lien vers la source.`, 16) + `
-<section class="sec pb-md"><div class="stats cx-stats">
-<div class="stat"><span class="stat-num">${CORDIS.length}</span><span class="stat-label">projets et dispositifs recensés</span></div>
-<div class="stat"><span class="stat-num">${cBailleurs.length}</span><span class="stat-label">bailleurs et institutions de financement</span></div>
-<div class="stat"><span class="stat-num">${cProvs.size}/23</span><span class="stat-label">provinces nommées par au moins une source</span></div>
+<section class="blocs"><div class="blocs-grille">
+<div class="bloc bloc--chiffre bloc--1"><span class="bloc-n">${CORDIS.length}</span><p class="bloc-d">projets et dispositifs recensés</p></div>
+<div class="bloc bloc--chiffre bloc--3"><span class="bloc-n">${cBailleurs.length}</span><p class="bloc-d">bailleurs et institutions de financement</p></div>
+<div class="bloc bloc--chiffre bloc--5"><span class="bloc-n">${cProvs.size}/23</span><p class="bloc-d">provinces nommées par au moins une source</p></div>
 </div></section>
+<div class="pt-xl"></div>
 <section class="sec sec--large pb-xl"><div class="proj proj--3">
 <aside class="filtres" aria-label="Filtres du registre"><details class="filtres-box" open><summary>Filtrer le registre</summary>
 <label class="fld"><span>Recherche</span><input id="cx-q" type="search" placeholder="Sigle, bailleur, ville, filière" autocomplete="off"></label>

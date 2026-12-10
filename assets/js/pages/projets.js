@@ -1,16 +1,27 @@
 // Rubrique Projets (/projets/) : références filtrables par domaine, par province (carte) ou par projet.
 // Paramètres d'adresse : ?p=<province> présélectionne une province, ?projet=<index> un projet.
 import { DATA } from "../donnees.js";
+import { ICO } from "../icones.js";
 import { carte, lieCarte, peindreProjet, choixProjet } from "../carte.js";
 import { tete, ligneProjet, pubZottle, bande } from "../composants.js";
 import { $, esc, ARR } from "../outils.js";
 import { replierFiltres } from "../animations.js";
 
+/* Blocs de couleur des domaines, en ouverture de page : chacun filtre la liste des références. */
+const ICO_DOM = { "Études et enquêtes": "chart", "Entrepreneuriat": "sprout", "Assistance technique": "doc", "Suivi-évaluation": "target", "Numérique": "screen", "Genre et cohésion sociale": "people" };
+function blocsDomaines(th, nb) {
+  return `<section class="blocs"><div class="blocs-grille blocs-grille--${th.length}">${th.map((t, i) => {
+    const p = DATA.projets.find(x => x.th === t), n = nb(t);
+    return `<a class="bloc bloc--${i + 1}" href="/projets/#references" data-t="${esc(t)}">${ICO[ICO_DOM[t]] || ""}<h2 class="bloc-t">${esc(t)}</h2><p class="bloc-d">${n} mandat${n > 1 ? "s" : ""}, dont « ${esc(p.t)} ».</p><span class="bloc-l" aria-hidden="true">&#8594;</span></a>`;
+  }).join("")}</div></section>
+<div class="pt-xl"></div>`;
+}
+
 export function pageProjets() {
   const th = ["Tous", ...new Set(DATA.projets.map(p => p.th))];
   const nb = t => t === "Tous" ? DATA.projets.length : DATA.projets.filter(p => p.th === t).length;
-  return tete(`${DATA.projets.length} références, 23 provinces`, "") + `
-<section class="sec sec--large pb-xxl"><div class="proj proj--3">
+  return tete(`${DATA.projets.length} références, 23 provinces`, "") + blocsDomaines(th.slice(1), nb) + `
+<section class="sec sec--large pb-xxl" id="references"><div class="proj proj--3">
 <aside class="filtres" aria-label="Filtres des références"><details class="filtres-box" open><summary>Filtrer les références</summary>
 <p class="filtres-t">Domaine</p>
 <div class="facets" id="pills">${th.map(t => `<button type="button" class="pill facet${t === "Tous" ? " on" : ""}" data-t="${esc(t)}"><span>${esc(t === "Tous" ? "Tous les domaines" : t)}</span><span class="facet-n">${nb(t)}</span></button>`).join("")}</div>
@@ -43,6 +54,11 @@ export function lieProjets(q) {
     document.querySelectorAll("#pills .pill").forEach(x => x.classList.toggle("on", x === b));
     theme = b.dataset.t; sel = ""; $("#psel").value = ""; draw();
   });
+  document.querySelectorAll(".bloc[data-t]").forEach(b => b.addEventListener("click", e => {
+    e.preventDefault();
+    const pill = [...document.querySelectorAll("#pills .pill")].find(x => x.dataset.t === b.dataset.t); if (pill) pill.click();
+    document.getElementById("references").scrollIntoView({ behavior: "smooth", block: "start" });
+  }));
   $("#psel").addEventListener("change", e => { sel = e.target.value; prov = ""; draw(); });
   $("#plist").addEventListener("click", e => { const b = e.target.closest(".row-map"); if (!b) return; choisir(b.dataset.i); document.getElementById("carte-proj").scrollIntoView({ block: "nearest", behavior: "smooth" }); });
   $("#count").addEventListener("click", e => { const a = e.target.closest("[data-clr]"); if (!a) return; e.preventDefault(); if (a.dataset.clr === "p") prov = ""; else { sel = ""; $("#psel").value = ""; } history.replaceState(null, "", "/projets/"); draw(); });
