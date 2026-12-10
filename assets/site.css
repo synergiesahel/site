@@ -945,3 +945,4 @@ main > .transition{margin-inline:0;width:100%}
  .pf-fiche{grid-template-columns:1fr;padding:28px var(--gutter) 36px}
 }
 @media (prefers-reduced-motion:reduce){.pf-fiche{animation:none}}
+.eq-onglet{justify-content:flex-end}
