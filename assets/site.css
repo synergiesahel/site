@@ -809,3 +809,6 @@ main > .transition{margin-inline:0;width:100%}
 @media (max-width:900px){.blocs-grille{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:560px){.blocs-grille{grid-template-columns:1fr}.bloc{min-height:0}}
 .bloc svg,.bloc svg *{color:inherit;stroke:currentColor}
+.blocs-defil .bloc{--p:1;opacity:calc(.15 + .85 * var(--p));transform:translateY(calc((1 - var(--p)) * 60px)) scale(calc(.94 + .06 * var(--p)));will-change:transform,opacity}
+.blocs-defil .bloc > *{opacity:calc((var(--p) - .45) * 2)}
+.blocs-grille{overflow:hidden}

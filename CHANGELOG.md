@@ -4,6 +4,7 @@ Une ligne par changement visible sur le site, la plus récente en haut.
 
 ## 10 décembre 2026
 
+- Expertises : les blocs de couleur montent et prennent leur teinte au fil du défilement, colonne après colonne (effet désactivé si le visiteur a demandé moins d'animations).
 - Expertises : les six domaines passent en blocs de couleur jointifs, trois par ligne, du brun sombre au crème, sur le modèle du Chad Conflict and Violence Tracker ; ils remplacent la liste en lignes.
 - Bas de page : frise de rayures obliques retirée entre le bandeau final et le pied de page, qui se raccordent désormais bord à bord ; la vague au-dessus du bandeau final est conservée.
 
