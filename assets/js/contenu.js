@@ -1979,6 +1979,42 @@ export default {
     "w": 750,
     "h": 1000
    }
+  ],
+  "expertises/etudes-et-enquetes": [
+   {
+    "f": "otfip-pala-restitution.jpg",
+    "alt": "Participants assis dans une salle aux murs orange, le rapport d'étude ouvert sur les genoux",
+    "l": "Restitution des études : les acteurs de Pala lisent le rapport sur l'or, le natron et le pétrole.",
+    "c": "Photo OTFIP",
+    "w": 750,
+    "h": 1000
+   },
+   {
+    "f": "otfip-bol-presentation.jpg",
+    "alt": "Un intervenant, micro en main, désigne un graphique projeté au mur",
+    "l": "Présentation des résultats : l'étude sur le natron exposée aux acteurs de Bol.",
+    "c": "Photo OTFIP",
+    "w": 750,
+    "h": 1000
+   }
+  ],
+  "expertises/assistance-technique": [
+   {
+    "f": "otfip-faya-salle.jpg",
+    "alt": "Une salle de réunion remplie de participants, hommes et femmes, pendant un atelier",
+    "l": "Atelier de dissémination : les acteurs de Faya examinent les résultats sur le natron.",
+    "c": "Photo OTFIP",
+    "w": 750,
+    "h": 1000
+   },
+   {
+    "f": "otfip-pala-intervenant.jpg",
+    "alt": "Un intervenant en tenue traditionnelle, un document à la main, s'adresse à la salle",
+    "l": "Animation des travaux : un intervenant ouvre la séance de l'atelier de Pala.",
+    "c": "Photo OTFIP",
+    "w": 750,
+    "h": 1000
+   }
   ]
  },
  "equipe": {
