@@ -178,8 +178,8 @@ function liaison(a, b, n) {
     "creme>sombre": BANDE_T("t2-vague"), "sombre>creme": BANDE_T(n === 0 ? "t7-lever" : "t2-vague", n === 0 ? "" : "transition--inverse"),
     "blanc>sombre": BANDE_T(clair, "transition--demi") + BANDE_T("t2-vague", "transition--demi"),
     "sombre>blanc": BANDE_T("t2-vague", "transition--inverse transition--demi") + BANDE_T(clair, "transition--inverse transition--demi"),
-    "sombre>brun": BANDE_T("t4-diagonales", "transition--pied"), "creme>brun": BANDE_T("t2-vague", "transition--demi") + BANDE_T("t4-diagonales", "transition--pied"),
-    "blanc>brun": BANDE_T(clair, "transition--demi") + BANDE_T("t2-vague", "transition--demi") + BANDE_T("t4-diagonales", "transition--pied"),
+    "sombre>brun": "", "creme>brun": BANDE_T("t2-vague"),
+    "blanc>brun": BANDE_T(clair, "transition--demi") + BANDE_T("t2-vague", "transition--demi"),
     "blanc>blanc": BANDE_T("t3-fil", "transition--fil"), "creme>creme": BANDE_T("t8-points", "transition--fil")
   };
   return R[a + ">" + b] || "";
@@ -344,7 +344,8 @@ function tete(t, l, mw) {
 /* Expertises */
 function pageExpertises() {
   return tete("Concevoir, mesurer, accompagner.", "Nous réunissons trois savoir-faire : la conduite d'opérations de terrain à grande échelle, l'analyse économique et l'ingénierie des données.") + `
-<section class="sec pb-xl"><div class="rows">${DATA.expertises.map((e, i) => `<a class="row has-ico" href="/expertises/${e.s}/">${ICO[["chart","sprout","doc","target","screen","people"][i]]}<div><h2 class="row-title">${esc(e.k)}</h2><div class="row-desc">${esc(e.d)}</div><div class="row-tags">${e.tags.map(esc).join(" · ")}</div></div><span class="row-arrow" aria-hidden="true">&#8594;</span></a>`).join("")}</div></section>
+<section class="blocs"><div class="blocs-grille">${DATA.expertises.map((e, i) => `<a class="bloc bloc--${i + 1}" href="/expertises/${e.s}/">${ICO[["chart","sprout","doc","target","screen","people"][i]]}<h2 class="bloc-t">${esc(e.k)}</h2><p class="bloc-d">${esc(e.d)}</p><p class="bloc-tags">${e.tags.map(esc).join(" · ")}</p><span class="bloc-l" aria-hidden="true">&#8594;</span></a>`).join("")}</div></section>
+<div class="pt-xl"></div>
 <section class="sec pb-xl">
 <h2 class="h2 h2--sec">Méthode</h2>
 <div class="thresholds">${DATA.how.map((h, i) => `<div class="th th--plain">${ICO[["route","people","clock","person"][i]] || ""}<div class="th-num">${esc(h.b)}</div><div class="th-name">${esc(h.t)}</div><p class="th-desc">${esc(h.d)}</p></div>`).join("")}</div>

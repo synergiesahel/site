@@ -791,3 +791,21 @@ main > .transition{margin-inline:0;width:100%}
 .logo-marque img[src*="fida"]{max-height:40px}
 .logo-marque img[src*="aics"]{max-height:38px}
 .logo-marque img[src*="cooperation-suisse"]{max-height:40px}
+
+/* Expertises en blocs de couleur jointifs, dégradés du brun sombre au crème (modèle C-VIT) */
+.blocs{width:100vw;margin-inline:calc(50% - 50vw)}
+.blocs-grille{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.bloc{position:relative;display:flex;flex-direction:column;gap:10px;min-height:clamp(260px,24vw,320px);padding:clamp(28px,3.4vw,48px) clamp(24px,3vw,44px) 64px;color:#fff;transition:filter .2s var(--ease)}
+.bloc svg{width:26px;height:26px;color:currentColor;opacity:.85;margin-bottom:6px}
+.bloc-t{font-weight:800;font-size:clamp(21px,2.1vw,26px);line-height:1.15;letter-spacing:-.02em;color:inherit}
+.bloc-d{font-size:15px;line-height:1.55;opacity:.85;max-width:42ch}
+.bloc-tags{font-size:13px;font-weight:600;opacity:.75;margin-top:auto}
+.bloc-l{position:absolute;right:clamp(24px,3vw,44px);bottom:24px;font-size:22px;line-height:1;transition:transform .3s var(--ease)}
+.bloc:hover{filter:brightness(1.08)}
+.bloc:hover .bloc-l{transform:translateX(5px)}
+.bloc--1{background:#1E1916}.bloc--2{background:#3B2215}.bloc--3{background:#5E2C10}
+.bloc--4{background:#7A3B17}.bloc--5{background:#E9D6C7;color:var(--text)}.bloc--6{background:#F6EEE8;color:var(--text)}
+.bloc--5:hover,.bloc--6:hover{filter:brightness(.97)}
+@media (max-width:900px){.blocs-grille{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.blocs-grille{grid-template-columns:1fr}.bloc{min-height:0}}
+.bloc svg,.bloc svg *{color:inherit;stroke:currentColor}

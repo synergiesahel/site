@@ -2,6 +2,11 @@
 
 Une ligne par changement visible sur le site, la plus récente en haut.
 
+## 10 décembre 2026
+
+- Expertises : les six domaines passent en blocs de couleur jointifs, trois par ligne, du brun sombre au crème, sur le modèle du Chad Conflict and Violence Tracker ; ils remplacent la liste en lignes.
+- Bas de page : frise de rayures obliques retirée entre le bandeau final et le pied de page, qui se raccordent désormais bord à bord ; la vague au-dessus du bandeau final est conservée.
+
 ## 9 décembre 2026
 
 - Logos des huit bailleurs dans la bande défilante (sources : Wikimedia Commons pour l'Union européenne, la Confédération suisse, l'AFD, le PNUD et le FIDA ; sites officiels de l'AICS et de Woord en Daad ; Drive pour la Banque mondiale), affichés en gris et en couleur au survol.
