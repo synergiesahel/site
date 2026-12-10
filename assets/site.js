@@ -281,7 +281,7 @@ ${MOTION("01-aube", "hero-fond", 1)}
 </div></div></section>
 ${carrousel()}
 <section class="sec band band--tint pb-xl">
-<div class="head"><div><h2 class="h2">Que venez-vous chercher ?</h2></div></div>
+<div class="head"><div><h2 class="h2">En savoir plus ?</h2></div></div>
 <div class="tiles">${[
     ["Vérifier nos références", `${DATA.projets.length} mandats, avec leurs bailleurs, leurs provinces et leurs résultats.`, "/projets/"],
     ["Explorer la cartographie", `${CORDIS.length} projets d'appui à l'entrepreneuriat au Tchad, filtrables par domaine et par province.`, "/cartographie/"],
