@@ -124,25 +124,5 @@
       "w": 1000,
       "h": 749
     }
-  ],
-  "equipe": [
-    {
-      "f": "equipe-beneficiaires-gilets-1000.jpg",
-      "alt": "Une quinzaine de personnes en gilets Synergie Sahel orange, jaunes et gris posent devant un bâtiment",
-      "l": "L'équipe de terrain et des bénéficiaires en gilets Synergie Sahel.",
-      "c": "Photo Synergie Sahel",
-      "w": 1000,
-      "h": 750
-    }
-  ],
-  "impact": [
-    {
-      "f": "groupe-pilier-agro-pastoral-1000.jpg",
-      "alt": "Des bénéficiaires et des encadrants posent autour d'une bannière « Pilier de l'entrepreneuriat agro-pastoral au Salamat »",
-      "l": "Bénéficiaires du centre d'incubation et de formation agro-pastoral du Salamat.",
-      "c": "Photo Synergie Sahel",
-      "w": 1000,
-      "h": 462
-    }
   ]
 }

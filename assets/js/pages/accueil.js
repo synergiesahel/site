@@ -2,7 +2,7 @@
 import { DATA, PLATS, CORDIS } from "../donnees.js";
 import { ICO } from "../icones.js";
 import { carte, lieCarte } from "../carte.js";
-import { bande, ligneProjet, MOTION, bandeLogos } from "../composants.js";
+import { bande, ligneProjet, MOTION, bandeLogos, diaporama } from "../composants.js";
 import { blocImpactAccueil } from "./impact.js";
 import { esc, ARR, SYNEX, typo } from "../outils.js";
 
@@ -83,17 +83,4 @@ const DIAPOS = () => [
   { f: "semaine-swedd-panel", w: 1600, k: "Assistance technique", t: "Appui aux politiques publiques", l: "L'assistance technique", h: "/expertises/assistance-technique/", alt: "Une panéliste prend la parole au micro devant les drapeaux des pays du projet SWEDD", c: "Panel de la Semaine d'informations sur les résultats du projet SWEDD." },
   { f: "insertion-batiment", w: 1080, k: "Cartographie", t: `${CORDIS.length} projets d'appui à l'entrepreneuriat recensés au Tchad`, l: "La cartographie", h: "/cartographie/", alt: "Une trentaine de jeunes femmes en gilet orange posent devant un bâtiment en construction", c: "Jeunes femmes d'un programme d'insertion professionnelle sur un chantier." }
 ];
-function carrousel() {
-  const d = DIAPOS(), n = d.length;
-  return `<section class="diapo" aria-roledescription="carrousel" aria-label="Photos de terrain et rubriques du site">
-<div class="diapo-vues">${d.map((x, i) => `<article class="diapo-vue${i ? "" : " est-active"}" aria-roledescription="diapositive" aria-label="${i + 1} sur ${n}"${i ? ' aria-hidden="true" inert' : ""}>
-<img src="/assets/photos/${x.f}-1600.jpg" srcset="/assets/photos/${x.f}-800.jpg 800w, /assets/photos/${x.f}-1600.jpg ${x.w}w" sizes="100vw" alt="${esc(x.alt)}" width="1600" height="900"${i ? ' loading="lazy"' : ' fetchpriority="high"'} decoding="async">
-<div class="diapo-carte"><p class="diapo-k">${x.k}</p><h2 class="diapo-t">${esc(typo(x.t))}</h2><a class="lien-souligne" href="${x.h}">${x.l} ${ARR}</a></div>
-<p class="diapo-legende">${esc(typo(x.c))}</p></article>`).join("")}</div>
-<div class="diapo-barre" aria-hidden="true"><span></span></div>
-<div class="diapo-ctrl"><p class="diapo-num" aria-live="polite"><b>1</b> / ${n}</p>
-<button type="button" class="diapo-btn" data-diapo="prec" aria-label="Photo précédente"><span aria-hidden="true">&#8592;</span></button>
-<button type="button" class="diapo-btn" data-diapo="pause" aria-label="Mettre en pause le défilement" aria-pressed="false"><span class="ico-pause" aria-hidden="true"></span></button>
-<button type="button" class="diapo-btn" data-diapo="suiv" aria-label="Photo suivante"><span aria-hidden="true">&#8594;</span></button></div>
-</section>`;
-}
+const carrousel = () => diaporama(DIAPOS(), "Photos de terrain et rubriques du site");

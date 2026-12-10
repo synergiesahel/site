@@ -52,3 +52,20 @@ export function bandeLogos() {
   const un = (x, cache) => `<li class="logo"${cache ? ' aria-hidden="true"' : ""}><span class="logo-marque">${x[2] ? `<img src="/assets/logos/${x[2]}" alt="${cache ? "" : esc(x[0])}" height="48" loading="lazy" decoding="async">` : `<span class="logo-texte">${esc(x[0])}</span>`}</span><span class="logo-nom">${x[2] ? `<b>${esc(x[0])}</b>` : ""}${x[1] ? `<span>${esc(x[1])}</span>` : ""}</span></li>`;
   return `<div class="logos" role="region" aria-label="Bailleurs et partenaires"><ul class="logos-piste">${DATA.funders.map(x => un(x)).join("")}${DATA.funders.map(x => un(x, 1)).join("")}</ul></div>`;
 }
+
+/** Carrousel de photos plein écran (accueil, Impact) : une photo toutes les deux secondes, chacune ouvre une page.
+ * d : [{ f (fichiers assets/photos/<f>-800.jpg et -1600.jpg), w, k, t, l, h, alt, c }]. Comportement : lancerCarrousel() (animations.js). */
+export function diaporama(d, label) {
+  const n = d.length; if (!n) return "";
+  return `<section class="diapo" aria-roledescription="carrousel" aria-label="${esc(label)}">
+<div class="diapo-vues">${d.map((x, i) => `<article class="diapo-vue${i ? "" : " est-active"}" aria-roledescription="diapositive" aria-label="${i + 1} sur ${n}"${i ? ' aria-hidden="true" inert' : ""}>
+<img src="/assets/photos/${x.f}-1600.jpg" srcset="/assets/photos/${x.f}-800.jpg 800w, /assets/photos/${x.f}-1600.jpg ${x.w}w" sizes="100vw" alt="${esc(x.alt)}" width="1600" height="900"${i ? ' loading="lazy"' : ' fetchpriority="high"'} decoding="async">
+<div class="diapo-carte"><p class="diapo-k">${x.k}</p><h2 class="diapo-t">${esc(typo(x.t))}</h2><a class="lien-souligne" href="${x.h}">${x.l} ${ARR}</a></div>
+<p class="diapo-legende">${esc(typo(x.c))}</p></article>`).join("")}</div>
+<div class="diapo-barre" aria-hidden="true"><span></span></div>
+<div class="diapo-ctrl"><p class="diapo-num" aria-live="polite"><b>1</b> / ${n}</p>
+<button type="button" class="diapo-btn" data-diapo="prec" aria-label="Photo précédente"><span aria-hidden="true">&#8592;</span></button>
+<button type="button" class="diapo-btn" data-diapo="pause" aria-label="Mettre en pause le défilement" aria-pressed="false"><span class="ico-pause" aria-hidden="true"></span></button>
+<button type="button" class="diapo-btn" data-diapo="suiv" aria-label="Photo suivante"><span aria-hidden="true">&#8594;</span></button></div>
+</section>`;
+}

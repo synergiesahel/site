@@ -829,3 +829,13 @@ main > .transition{margin-inline:0;width:100%}
 .bloc--chiffre .bloc-d{font-size:16px;opacity:.9;margin:0}
 @media (max-width:900px){.blocs-grille--5{grid-template-columns:repeat(2,minmax(0,1fr))}.blocs-grille--5 .bloc:nth-child(n){grid-column:auto}}
 @media (max-width:560px){.blocs-grille--5{grid-template-columns:1fr}}
+
+/* Page Impact : chiffres des récits en quatre blocs, récits en deux colonnes */
+.blocs-grille--4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.blocs-grille--4 .bloc-n{font-size:clamp(40px,4.2vw,62px)}
+.blocs-grille--2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.bloc--recit{min-height:clamp(240px,22vw,300px)}
+.bloc--recit .bloc-d{max-width:60ch;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.bloc--recit .bloc-tags{padding-right:40px}
+@media (max-width:900px){.blocs-grille--4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.blocs-grille--4,.blocs-grille--2{grid-template-columns:1fr}}

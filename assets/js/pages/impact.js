@@ -1,7 +1,7 @@
 // Rubrique Impact (/impact/ et /impact/<slug>/) : récits de mission chiffrés, lus dans content/impact.json
 // et modifiables depuis /admin/. Les espaces insécables du français sont ajoutés ici (typoTout).
 import { RECITS } from "../donnees.js";
-import { bande, tete } from "../composants.js";
+import { bande, tete, diaporama } from "../composants.js";
 import { esc, typoTout, ARR } from "../outils.js";
 
 /** Récits publiés, dans l'ordre du fichier. Mis à jour par chargerImpact() ; pages.js en tire une page par récit. */
@@ -18,6 +18,23 @@ function chiffresImpact(list, cls) {
 function listeImpact(list) {
   return `<div class="rows">${list.map(a => `<a class="row" href="/impact/${a.slug}/"><div><div class="im-meta">${[a.programme, a.zone, lecture(a) + " min de lecture"].filter(Boolean).map(esc).join(" · ")}</div><div class="row-title">${esc(a.titre)}</div><div class="row-desc">${esc(a.chapo)}</div></div><span class="row-arrow" aria-hidden="true">&#8594;</span></a>`).join("")}</div>`;
 }
+/* Couleur des blocs : brun sombre vers brun clair pour les chiffres, crème en damier pour les récits (modèle C-VIT). */
+function blocsUnes(list) {
+  return `<section class="blocs" aria-label="Chiffres clés des récits"><div class="blocs-grille blocs-grille--4">${list.map((a, i) => `<a class="bloc bloc--chiffre bloc--${i + 1}" href="/impact/${a.slug}/"><span class="bloc-n">${esc(a.une.n)}</span><p class="bloc-d">${esc(a.une.l)}</p><p class="bloc-tags">${esc(a.programme)}</p><span class="bloc-l" aria-hidden="true">&#8594;</span></a>`).join("")}</div></section>`;
+}
+function blocsRecits(list) {
+  const teinte = i => (Math.floor(i / 2) + i) % 2 ? 5 : 6;
+  return `<section class="blocs"><div class="blocs-grille blocs-grille--2">${list.map((a, i) => `<a class="bloc bloc--recit bloc--${teinte(i)}" href="/impact/${a.slug}/"><h3 class="bloc-t">${esc(a.titre)}</h3><p class="bloc-d">${esc(a.chapo)}</p><p class="bloc-tags">${[a.programme, a.zone, lecture(a) + " min de lecture"].filter(Boolean).map(esc).join(" · ")}</p><span class="bloc-l" aria-hidden="true">&#8594;</span></a>`).join("")}</div></section>`;
+}
+/* Photos de terrain de la page Impact : chaque diapositive ouvre le récit correspondant, s'il est publié. */
+const DIAPOS_IMPACT = [
+  { slug: "renfort-salamat", f: "groupe-pilier-agro-pastoral", w: 1600, k: "RENFORT · Salamat", t: "58 agri-preneurs accompagnés sur leur exploitation", alt: "Des bénéficiaires et des encadrants posent autour d'une bannière « Pilier de l'entrepreneuriat agro-pastoral au Salamat »", c: "Bénéficiaires du centre d'incubation et de formation agro-pastoral du Salamat." },
+  { slug: "femmes-et-paix", f: "swedd-entretien-terrain", w: 1600, k: "SWEDD+ · Dix provinces", t: "2 405 femmes interrogées sur leur place dans la prévention des conflits", alt: "Une bénéficiaire du SWEDD Tchad en tenue de chantier répond à un entretien, son casque posé sur les genoux", c: "Entretien avec une bénéficiaire du SWEDD Tchad." },
+  { slug: "renfort-salamat", f: "demonstration-couveuse", w: 1600, k: "RENFORT · Salamat", t: "Le coaching se tient sur l'exploitation", alt: "Des coachs en gilet Synergie Sahel montrent une couveuse et des abreuvoirs à des bénéficiaires, en plein air", c: "Démonstration d'une couveuse avec les aviculteurs." },
+  { slug: "swedd-communication", f: "semaine-swedd-salle", w: 1600, k: "SWEDD+ · Communication", t: "536 394 personnes touchées en cinq mois sur Facebook", alt: "Participants assis dans une salle de conférence, écharpes de la Semaine d'informations du projet SWEDD", c: "Semaine d'informations sur les résultats du projet SWEDD." },
+  { slug: "renfort-salamat", f: "accompagnement-incubation", w: 1600, k: "RENFORT · Am Timan", t: "8 binômes de coachs, en technique et en agribusiness", alt: "Des coachs de dos, gilets marqués « Leader dans l'incubation et l'accélération au Salamat », face à une table de participants", c: "Séance d'accompagnement des coachs du centre d'incubation du Salamat." }
+];
+const diaposImpact = () => DIAPOS_IMPACT.filter(x => IMPACT.some(a => a.slug === x.slug)).map(x => ({ ...x, l: "Lire le récit", h: "/impact/" + x.slug + "/" }));
 const unes = () => IMPACT.filter(a => a.une.n).slice(0, 4).map(a => ({ n: a.une.n, l: a.une.l, href: "/impact/" + a.slug + "/" }));
 export const blocImpactAccueil = () => IMPACT.length ? `<section class="sec pb-xl">
 <div class="head"><div><h2 class="h2">Résultats de nos dernières missions</h2></div><a class="link-arrow" href="/impact/">Tous les récits ${ARR}</a></div>
@@ -25,8 +42,10 @@ ${chiffresImpact(unes(), "im-figs--4")}
 </section>` : "";
 export function pageImpact() {
   return tete("Résultats de nos missions.", "Chaque récit part d'un chiffre mesuré sur le terrain, explique comment il a été obtenu et ce qu'il change pour les personnes et les institutions concernées. Le document source figure au bas de chaque récit.", 18) + (IMPACT.length ? `
-<section class="sec pb-xl">${chiffresImpact(unes(), "im-figs--4")}</section>
-<section class="sec pb-xl"><h2 class="h2 h2--sec">Tous les récits</h2>${listeImpact(IMPACT)}</section>` : `
+${diaporama(diaposImpact(), "Photos de terrain des missions")}
+${blocsUnes(IMPACT.filter(a => a.une.n).slice(0, 4))}
+<section class="sec pt-page"><h2 class="h2 h2--sec">Tous les récits</h2></section>
+${blocsRecits(IMPACT)}` : `
 <section class="sec pb-xl"><p class="page-lede">Les récits sont en cours de mise à jour.</p></section>`) + `
 ${bande("Faire mesurer les résultats d'un programme au Tchad", "Nous contacter", "/contact/")}`;
 }
