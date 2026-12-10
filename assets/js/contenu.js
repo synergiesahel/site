@@ -614,6 +614,7 @@ export default {
     "ty": "Agropastoral",
     "prov": [
      "Lac",
+     "Hadjer-Lamis",
      "Chari-Baguirmi",
      "Mayo-Kebbi Est",
      "Moyen-Chari",
@@ -622,7 +623,7 @@ export default {
      "Salamat",
      "N'Djaména"
     ],
-    "zo": "9 provinces annoncées, 8 nommées par la presse",
+    "zo": "9 provinces nommées au lancement du projet",
     "c": "82 000 bénéficiaires directs, dont 70 % de jeunes et 30 % de femmes",
     "d": "Micro, petites et moyennes entreprises agropastorales de jeunes et de femmes dans les chaînes de valeur agro-sylvo-pastorales et halieutiques.",
     "src": [
@@ -633,12 +634,16 @@ export default {
      [
       "Tchadinfos, lancement du 4 avril 2023",
       "https://tchadinfos.com/2023/04/04/le-projet-renfort-fruit-de-la-cooperation-tchad-fida-est-lance/"
+     ],
+     [
+      "Alwihda Info, lancement du 4 avril 2023",
+      "https://www.alwihdainfo.com/le-tchad-lance-un-nouveau-projet-pour-renforcer-l-entrepreneuriat-agropastoral-des-jeunes-et-des-femmes-a122453/"
      ]
     ],
     "ss": true,
     "ct": [
-     "Rachel Harifetra Senn, contact du projet au FIDA",
-     "https://www.ifad.org/en/w/projects/2000003305"
+     "Onetangarti née Madjibeye Odette, coordinatrice nationale du projet",
+     "https://www.alwihdainfo.com/tchad-aumandoul-inauguration-du-batiment-renfort-un-projet-soutenu-par-le-fida/"
     ]
    },
    {
@@ -671,8 +676,8 @@ export default {
      ]
     ],
     "ct": [
-     "Madjiasra Nako, contact de la Banque mondiale au Tchad cité dans le communiqué",
-     "https://www.banquemondiale.org/fr/news/press-release/2025/10/31/world-bank-supports-growth-and-financing-of-micro-small-and-medium-enterprises-in-chad"
+     "Madjiasra Nako, chargée de communication de la Banque mondiale au Tchad ; l'unité de gestion du projet n'est pas encore publiée",
+     "https://www.banquemondiale.org/fr/news/press-release/2026/06/18/banque-mondiale-soutient-efforts-tchad-ameliorer-acces-eau-et-renforcer-adaptation-popupulations-changement-climatique"
     ]
    },
    {
@@ -691,8 +696,10 @@ export default {
     "an": "2021-2026",
     "st": "En cours",
     "ty": "Financement et microfinance",
-    "prov": [],
-    "zo": "Milieu rural, zones non précisées par la source",
+    "prov": [
+     "N'Djaména"
+    ],
+    "zo": "8 provinces, non nommées par la source, et la ville de N'Djaména",
     "c": "",
     "d": "Accès des femmes et des jeunes aux services financiers. Un don de 650 000 USD de la Facilité pour l'inclusion financière numérique en Afrique (ADFI) étend les services numériques aux femmes et aux jeunes entrepreneurs.",
     "src": [
@@ -703,11 +710,15 @@ export default {
      [
       "Communiqué de la BAD sur le don de l'ADFI",
       "https://www.afdb.org/fr/news-and-events/press-releases/la-banque-africaine-de-developpement-et-le-tchad-signent-un-accord-de-don-de-650-000-dollars-pour-etendre-les-services-financiers-et-non-financiers-numeriques-aux-femmes-et-aux-jeunes-61953"
+     ],
+     [
+      "Tchadinfos, lancement de la phase I",
+      "https://tchadinfos.com/?p=263354"
      ]
     ],
     "ct": [
-     "Taibatou Sidibé, économiste du travail, contact technique de la BAD dans le communiqué de 2021",
-     "https://www.afdb.org/fr/news-and-events/press-releases/tchad-la-banque-africaine-de-developpement-fait-un-don-de-plus-de-13-millions-de-dollars-pour-developper-la-microfinance-et-soutenir-lentrepreneuriat-des-femmes-et-des-jeunes-47836"
+     "Mikail Abakar Ibrahim, coordonnateur du projet",
+     "https://www.alwihdainfo.com/tchad-entrepreneuriat-et-inclusion-financiere-le-pdmfi-outille-la-jeunesse-a148792/"
     ]
    },
    {
@@ -771,6 +782,10 @@ export default {
       "Évaluation du projet, AFD",
       "https://www.afd.fr/fr/ressources/evaluation-du-projet-bab-al-amal-tchad-ctd1190"
      ]
+    ],
+    "ct": [
+     "Agence AFD de N'Djaména, afdndjamena@afd.fr",
+     "https://www.afd.fr/fr/projets/projet-jeunesse-vers-emploi-durable"
     ]
    },
    {
@@ -799,6 +814,10 @@ export default {
       "Fiche projet de l'AFD",
       "https://www.afd.fr/fr/projets/projet-jeunesse-vers-emploi-durable"
      ]
+    ],
+    "ct": [
+     "Hervé Pizeube Gabdoulbe, directeur pays de l'ONG ESSOR",
+     "https://tchadinfos.com/?p=368929"
     ]
    },
    {
@@ -826,6 +845,10 @@ export default {
       "Fiche projet de l'AFD",
       "https://www.afd.fr/fr/projets/projet-dappui-la-petite-entreprise-pape"
      ]
+    ],
+    "ct": [
+     "Allaramadji Natoïtra, directeur général de Bet Al Nadjah",
+     "https://tchadinfos.com/?p=391658"
     ]
    },
    {
@@ -862,6 +885,10 @@ export default {
       "Délégation de l'UE au Tchad",
       "https://www.eeas.europa.eu/delegations/tchad/c%C3%A9r%C3%A9monie-de-signature-des-contrats-de-mise-en-%C5%93uvre-du-programme_fr"
      ]
+    ],
+    "ct": [
+     "Djamadjbeye Djasrangar, coordonnateur technique d'Afdi au Tchad, chef de file du consortium",
+     "https://www.alwihdainfo.com/tchad-a-moundou-un-atelier-pour-renforcer-la-concertation-dans-le-secteur-agroalimentaire/"
     ]
    },
    {
@@ -944,7 +971,11 @@ export default {
       "https://tchadinfos.com/?p=361066"
      ]
     ],
-    "ss": true
+    "ss": true,
+    "ct": [
+     "Youssouf Aware Neïssa, coordonnateur national ; unité de gestion : (+235) 22 53 10 56, sweddtchad@gmail.com",
+     "https://www.gtai.de/de/trade/tschad/ausschreibungen-projekte/consulting-kommunikationsdienstleistungen-frauenfoerderung--2022158"
+    ]
    },
    {
     "dm": [
@@ -1029,6 +1060,10 @@ export default {
       "Tchadinfos, 13 octobre 2025",
       "https://tchadinfos.com/2025/10/13/tchad-connexion-2030-le-fonap-valide-un-programme-de-formation-en-entrepreneuriat-agropastoral-et-energie-solaire-en-faveur-des-jeunes/"
      ]
+    ],
+    "ct": [
+     "Hamid Yamouda Djorbo, directeur général du FONAP",
+     "https://tchadinfos.com/2025/10/13/tchad-connexion-2030-le-fonap-valide-un-programme-de-formation-en-entrepreneuriat-agropastoral-et-energie-solaire-en-faveur-des-jeunes/"
     ]
    },
    {
@@ -1088,6 +1123,10 @@ export default {
       "Alwihda Info, sélection des 25 lauréats",
       "https://www.alwihdainfo.com/lonape-selectionne-25-jeunes-entrepreneurs-un-pari-sur-lavenir-du-tchad/"
      ]
+    ],
+    "ct": [
+     "Djikoloum Frédéric, chef de la cellule PROJIACE à l'ONAPE",
+     "https://www.alwihdainfo.com/tchad-l-onape-organise-une-journee-d-information-et-d-orientation-a-l-intention-des-jeunes-porteurs-de-projets-a148794/"
     ]
    },
    {
@@ -1116,6 +1155,10 @@ export default {
       "Tchadinfos, 16 décembre 2025",
       "https://tchadinfos.com/2025/12/16/entrepreneuriat-des-jeunes-lonape-uba-tchad-et-la-fondation-tony-elumelu-scellent-un-partenariat-strategique/"
      ]
+    ],
+    "ct": [
+     "Nassouradine Abakar Kessou, directeur général de l'ONAPE",
+     "https://www.alwihdainfo.com/tchad-onape-la-direction-generale-fait-le-point-sur-la-performance-et-fixe-le-cap/"
     ]
    },
    {
@@ -1197,6 +1240,10 @@ export default {
       "Bulletin du PNUD Tchad, août-novembre 2025",
       "https://www.undp.org/sites/g/files/zskgke326/files/2025-12/newsletter-pnud-tchad-2025-ok.pdf"
      ]
+    ],
+    "ct": [
+     "Alhafiz Hassan Ahmat, coordinateur de YouthConnekt Tchad",
+     "https://tchadinfos.com/?p=360630"
     ]
    },
    {
@@ -1272,15 +1319,27 @@ export default {
     "an": "2024-2029",
     "st": "En cours",
     "ty": "Réfugiés et communautés hôtes",
-    "prov": [],
-    "zo": "Sud du Tchad, provinces non nommées par la source",
+    "prov": [
+     "Mandoul",
+     "Logone Oriental",
+     "Moyen-Chari"
+    ],
+    "zo": "Mandoul (Barh Sara), Logone Oriental (Nya-Pendé, Monts de Lam) et Moyen-Chari",
     "c": "",
     "d": "Protection face aux chocs et autonomisation économique des populations déplacées et des communautés hôtes, en particulier des femmes.",
     "src": [
      [
       "Fiche projet de l'AFD",
       "https://www.afd.fr/fr/projets/resilience-socio-economique-des-populations-tchad"
+     ],
+     [
+      "Caritas Suisse, dossier d'appel d'offres NexSud, avril 2026",
+      "https://www.lesopportunites.com/wp-content/uploads/2026/04/NexSud_DAO_Realisation-2em-systeme-forage-solaire_VF.pdf"
      ]
+    ],
+    "ct": [
+     "Caritas Suisse au Tchad, chef de file du consortium, bureau de N'Djaména",
+     "https://www.lesopportunites.com/?p=151469"
     ]
    },
    {
@@ -1352,8 +1411,14 @@ export default {
     "an": "Approuvé le 25 avril 2024, durée de 6 ans",
     "st": "En cours",
     "ty": "Agropastoral",
-    "prov": [],
-    "zo": "11 provinces, non nommées par les sources consultées",
+    "prov": [
+     "Lac",
+     "Logone Oriental",
+     "Wadi Fira",
+     "Ouaddaï",
+     "Sila"
+    ],
+    "zo": "11 provinces ; le volet confié au PAM couvre le Lac, le Logone Oriental, le Wadi Fira, le Ouaddaï et le Sila",
     "c": "1 120 000 personnes, dont 192 000 réfugiés et membres des communautés d'accueil ; au moins 30 % de femmes",
     "d": "Compétitivité et inclusion des chaînes de valeur agricoles : appui aux agro-entrepreneurs, aux MPME et aux coopératives de production, de transformation et de commercialisation, renforcement de la chambre de commerce. Un volet de 24,6 millions USD est confié au PAM dans cinq provinces.",
     "src": [
@@ -1364,11 +1429,15 @@ export default {
      [
       "Tchadinfos, signature du 19 juillet 2024",
       "https://tchadinfos.com/2024/07/19/tchad-la-banque-mondiale-sengage-a-financer-un-projet-de-renforcement-de-la-competitivite-et-linclusion-des-chaines-de-valeur-agricoles/"
+     ],
+     [
+      "Tchadinfos, accord avec le PAM, 28 avril 2025",
+      "https://tchadinfos.com/2025/04/28/tchad-246-millions-de-dollars-pour-soutenir-lagriculture-durable-et-accroitre-la-resilience-des-communautes-vulnerables-dans-5-provinces/"
      ]
     ],
     "ct": [
-     "Madjiasra Nako, contact de la Banque mondiale au Tchad cité dans le communiqué",
-     "https://www.banquemondiale.org/fr/news/press-release/2024/04/25/world-bank-increases-the-competitiveness-and-inclusiveness-of-chads-agricultural-value-chains"
+     "Mahamat Abdallah Goroumi, coordonnateur national du ProAGRI",
+     "https://world.zhaobiao.cn/view_1_0_501bb6cedffaf25fbf55a5f625422a4b.html"
     ]
    },
    {
@@ -1387,16 +1456,23 @@ export default {
     "st": "En cours",
     "ty": "Agropastoral",
     "prov": [
-     "Kanem",
      "Barh El Gazel",
      "Batha",
      "Borkou",
+     "Chari-Baguirmi",
      "Ennedi-Est",
      "Ennedi-Ouest",
+     "Hadjer-Lamis",
+     "Kanem",
+     "Lac",
+     "Logone Oriental",
+     "Mayo-Kebbi Ouest",
+     "Ouaddaï",
+     "Sila",
      "Tibesti",
      "Wadi Fira"
     ],
-    "zo": "Deux blocs ; le premier couvre Kanem, Barh El Gazel, Batha, Borkou, Ennedi-Est, Ennedi-Ouest, Tibesti et Wadi Fira",
+    "zo": "Deux blocs : le premier couvre Kanem, Barh El Gazel, Batha, Borkou, Ennedi-Est, Ennedi-Ouest, Tibesti et Wadi Fira ; le second Sila, Ouaddaï, Hadjer-Lamis, Chari-Baguirmi, Lac, Mayo-Kebbi Ouest et Logone Oriental",
     "c": "",
     "d": "Prévention de l'insécurité alimentaire et résilience des acteurs du système alimentaire. Les sources consultées ne détaillent pas le volet entreprises ; l'UNOPS gère 21,6 millions USD d'équipements et d'assistance technique.",
     "src": [
@@ -1410,8 +1486,8 @@ export default {
      ]
     ],
     "ct": [
-     "Ousman Saleh, coordonnateur national, ministère de l'Agriculture, BP 441, N'Djaména",
-     "https://fsrp.araa.org/en/stakeholders/countries/tchad"
+     "Djelassem Bruno, coordonnateur régional du PRSA-TD ; la coordination nationale est assurée par intérim",
+     "https://tchadinfos.com/2026/05/28/le-prsa-td-a-lecoute-des-refugies-et-communautes-hotes-dans-le-moyen-chari/"
     ]
    },
    {
@@ -1429,8 +1505,22 @@ export default {
     "an": "Lancé le 10 janvier 2023, durée de 6 ans",
     "st": "En cours",
     "ty": "Agropastoral",
-    "prov": [],
-    "zo": "13 provinces, liste non reprise par les sources consultées",
+    "prov": [
+     "Lac",
+     "Hadjer-Lamis",
+     "Kanem",
+     "Barh El Gazel",
+     "Batha",
+     "Guéra",
+     "Borkou",
+     "Ennedi-Est",
+     "Ennedi-Ouest",
+     "Wadi Fira",
+     "Ouaddaï",
+     "Sila",
+     "Chari-Baguirmi"
+    ],
+    "zo": "13 provinces sahéliennes",
     "c": "",
     "d": "Santé animale, ressources pastorales, marchés à bétail et activités rémunératrices. Le projet finance des sous-projets d'organisations professionnelles de l'élevage et d'investisseurs privés : 199 152 000 FCFA attribués dans le Ouaddaï en février 2025.",
     "src": [
@@ -1441,11 +1531,15 @@ export default {
      [
       "Tchadinfos, sous-projets du Ouaddaï",
       "https://tchadinfos.com/2025/02/13/le-projet-regional-dappui-au-pastoralisme-au-sahel-octroie-pres-de-200-millions-pour-le-financement-de-projets-dans-le-ouaddai/"
+     ],
+     [
+      "Alwihda Info, comité de pilotage du 20 février 2024",
+      "https://www.alwihdainfo.com/tchad-planification-strategique-du-praps-ii-pour-ameliorer-la-vie-des-pasteurs-et-agropasteurs-saheliens-a130277/"
      ]
     ],
     "ct": [
-     "Yacoub Ibrahim Djouma, coordonnateur national au lancement de janvier 2023",
-     "https://tchadinfos.com/2023/01/10/tchad-le-ministere-de-lelevage-lance-la-deuxieme-phase-du-projet-regional-dappui-au-pastoralisme-au-sahel/"
+     "Yacoub Ibrahim Djouma, coordonnateur national",
+     "https://www.alwihdainfo.com/tchad-le-praps-2-renforce-la-prevention-des-conflits-agropastoraux-a-moussoro-a142859/"
     ]
    },
    {
@@ -1476,6 +1570,10 @@ export default {
       "Avis de projet GTAI",
       "https://www.gtai.de/resource/blob/718810/bcfa02a7c7d7cfa23322d9c2ff455184/PRO20210928718808.pdf"
      ]
+    ],
+    "ct": [
+     "Dr Adyl Béchir, coordonnateur national",
+     "https://www.alwihdainfo.com/le-tchad-veut-renforcer-la-competitivite-des-filieres-viande-et-lait-avec-un-manuel-de-procedures-a134792/"
     ]
    },
    {
@@ -1495,7 +1593,7 @@ export default {
     "prov": [
      "Mayo-Kebbi Est"
     ],
-    "zo": "Mayo-Kebbi Est",
+    "zo": "Mayo-Kebbi Est, cantons d'Ere et de Komi",
     "c": "",
     "d": "Périmètre irrigué de 240 hectares avec maîtrise totale de l'eau et développement de la chaîne de valeur du riz.",
     "src": [
@@ -1541,8 +1639,8 @@ export default {
      ]
     ],
     "ct": [
-     "Rachel Senn, chargée de programme pays du FIDA selon le rapport d'achèvement",
-     "https://www.ifad.org/en/w/projects/2000001060"
+     "Abdoulaye Mahamat Habit, coordonnateur national",
+     "https://tchadactu.com/economie/2971-tchad-la-quantite-du-mil-dans-un-coin-de-la-maison-ne-montre-pas-qu-on-est-en-securite-alimentaire.html"
     ]
    },
    {
@@ -1556,7 +1654,7 @@ export default {
     ],
     "op": "Ministère chargé de l'agriculture",
     "m": "41 millions USD (don)",
-    "an": "Approuvé en avril 2018",
+    "an": "2018-2023, clôture opérationnelle en décembre 2023",
     "st": "Achevé",
     "ty": "Agropastoral",
     "prov": [
@@ -1575,7 +1673,15 @@ export default {
      [
       "Tchadinfos, clôture du projet",
       "https://tchadinfos.com/?p=278772"
+     ],
+     [
+      "Tchadinfos, clôture au Salamat, 31 décembre 2023",
+      "https://tchadinfos.com/2023/12/31/salamat-le-propad-clot-ses-activites/"
      ]
+    ],
+    "ct": [
+     "Madjibé Dangar, coordonnateur du projet",
+     "https://tchadinfos.com/?p=276206"
     ]
    },
    {
@@ -1602,6 +1708,10 @@ export default {
       "Fiche projet de l'AFD",
       "https://www.afd.fr/fr/projets/projet-pastor-structurer-le-developpement-pastoral"
      ]
+    ],
+    "ct": [
+     "Haroun Moussa, coordonnateur du PASTOR",
+     "https://tchadinfos.com/?p=261731"
     ]
    },
    {
@@ -1663,7 +1773,7 @@ export default {
     ]
    }
   ],
-  "mise_a_jour": "7 décembre 2026",
+  "mise_a_jour": "10 décembre 2026",
   "domaines": [
    "Agriculture et agroalimentaire",
    "Élevage et pastoralisme",
