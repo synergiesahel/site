@@ -4,14 +4,11 @@ Une ligne par changement visible sur le site, la plus récente en haut.
 
 ## 10 décembre 2026
 
-<<<<<<< HEAD
+- Projets : cinq blocs de couleur en ouverture, un par domaine, avec le nombre de mandats et un exemple ; un clic filtre la liste des références. Cartographie : les trois chiffres d'ouverture passent en blocs de couleur. Les deux séries suivent l'animation au défilement de la page Expertises.
 - Cartographie : Job Booster présenté en deux fiches distinctes, le projet Job Booster Chad de Woord en Daad et l'entreprise sociale Job Booster Chad Entreprise, avec le responsable de chacun ; le registre compte désormais 35 fiches.
 - Cartographie : responsables publics affichés pour le PPEJ (programme national, coordination au ministère de la Jeunesse et des Sports), le Fonds pour l'entrepreneuriat des jeunes et des femmes, le programme Tchad-Maroc, le projet d'entrepreneuriat féminin du PNUD et le PROFISEM.
 - Cartographie : contacts recoupés le 10 décembre 2026 (presse tchadienne, avis de recrutement et d'appels d'offres, documents des bailleurs). Les coordinations de projet remplacent les contacts de bailleurs lorsqu'elles sont publiées : RENFORT (coordinatrice nationale à la place du FIDA), ProAGRI, PDMFI/FJ, PRSA, RePER ; contacts ajoutés pour SWEDD+, YouthConnekt, PROJIACE, PEA (volet AFD), ProFIEJ, convention ONAPE, NexSud, JED, PAPE, Bab Al Amal, PAPCV-VL, ProPAD et PASTOR.
 - Cartographie : couvertures complétées d'après les sources : Hadjer-Lamis ajouté à RENFORT, 13 provinces nommées pour le PRAPS-2, bloc 2 du PRSA, 5 provinces du volet PAM de ProAGRI, 3 provinces de NexSud, N'Djaména pour le PDMFI/FJ ; cantons d'Ere et de Komi pour PADIR-CVA ; clôture du ProPAD en décembre 2023. Date de mise à jour du registre portée au 10 décembre 2026.
-=======
-- Projets : cinq blocs de couleur en ouverture, un par domaine, avec le nombre de mandats et un exemple ; un clic filtre la liste des références. Cartographie : les trois chiffres d'ouverture passent en blocs de couleur. Les deux séries suivent l'animation au défilement de la page Expertises.
->>>>>>> 0f528e4 (Projets et Cartographie : blocs de couleur en ouverture)
 - Technique : fusion de la nouvelle structure du code (modules dans `assets/js/`, contenu dans `content/`, documentation dans `docs/`), mise à jour avec toutes les modifications publiées depuis le 7 décembre. Deux modules s'ajoutent : `habillage.js` (transitions, en-têtes animés, « Voir aussi ») et `animations.js` (carrousel, logos, animations au défilement). Les pages produites sont identiques à la version précédente.
 - Ton institutionnel sur tout le site : titres de pages déclaratifs (« Nos domaines d'expertise », « Nos plateformes numériques », « Contacter Synergie Sahel », « Notre parcours, de 2019 à 2026 »), bandeaux d'appel à l'action sans question adressée au visiteur, intertitres « Nos engagements », « Résultats de nos dernières missions », « Principaux enseignements du registre » et « Voir aussi ».
 - Accueil : le titre « Que venez-vous chercher ? », jugé abrupt en français, devient « En savoir plus ? ».
