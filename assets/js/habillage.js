@@ -29,7 +29,7 @@ function liaisonBase(a, b, n) {
     "sombre>blanc": BANDE_T("t2-vague", "transition--inverse transition--demi") + BANDE_T(clair, "transition--inverse transition--demi"),
     "sombre>brun": "", "creme>brun": BANDE_T("t2-vague"),
     "blanc>brun": BANDE_T(clair, "transition--demi") + BANDE_T("t2-vague", "transition--demi"),
-    "blanc>rouille": BANDE_T("t9-joint-sombre-rouille", "transition--meca transition--joint"), "rouille>sable": BANDE_T("t9-joint-rouille-sable", "transition--meca transition--joint"),
+    "blanc>rouille": BANDE_T("t9-joint-blanc-rouille", "transition--meca transition--joint"), "rouille>sable": BANDE_T("t9-joint-rouille-sable", "transition--meca transition--joint"),
     "sable>sombre": BANDE_T("t9-joint-sable-sombre", "transition--meca transition--joint"),
     "blanc>blanc": BANDE_T("t9-engrenages", "transition--meca"), "creme>creme": BANDE_T("t9-engrenages", "transition--meca")
   };
