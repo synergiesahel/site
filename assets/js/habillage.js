@@ -4,7 +4,8 @@ import { DATA, CORDIS } from "./donnees.js";
 import { esc, typo } from "./outils.js";
 import { MOTION } from "./composants.js";
 
-/* Transitions entre sections : un bloc animé à chaque changement de fond, choisi d'après les deux fonds qu'il relie. */
+/* Transitions entre sections : un bloc animé à chaque changement de fond, choisi d'après les deux fonds qu'il relie ;
+   entre deux sections de même fond, une transition mécanique (engrenages sur une crémaillère, t9-engrenages). */
 const TONS = [[/hero--sombre|\bdiapo\b|band--sombre|cta-band|tete-motion--sombre/, "sombre"], [/band--tint|tete-motion--clair/, "creme"]];
 const tonDe = cls => { for (const [re, t] of TONS) if (re.test(cls)) return t; return "blanc"; };
 const BANDE_T = (f, cls) => `<div class="motion transition${cls ? " " + cls : ""}" aria-hidden="true"><img src="/assets/motions/${f}.svg" alt="" width="1600" height="160" loading="lazy" decoding="async"></div>`;
@@ -17,7 +18,7 @@ function liaison(a, b, n) {
     "sombre>blanc": BANDE_T("t2-vague", "transition--inverse transition--demi") + BANDE_T(clair, "transition--inverse transition--demi"),
     "sombre>brun": "", "creme>brun": BANDE_T("t2-vague"),
     "blanc>brun": BANDE_T(clair, "transition--demi") + BANDE_T("t2-vague", "transition--demi"),
-    "blanc>blanc": BANDE_T("t3-fil", "transition--fil"), "creme>creme": BANDE_T("t8-points", "transition--fil")
+    "blanc>blanc": BANDE_T("t9-engrenages", "transition--meca"), "creme>creme": BANDE_T("t9-engrenages", "transition--meca")
   };
   return R[a + ">" + b] || "";
 }

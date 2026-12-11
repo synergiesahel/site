@@ -722,6 +722,7 @@ main > .transition{margin-inline:0;width:100%}
 #app > .transition,main > .transition{display:block;position:relative;width:100%;margin:0;height:clamp(56px,7vw,104px);overflow:hidden}
 #app > .transition--demi{height:clamp(40px,5vw,72px)}
 #app > .transition--fil{height:clamp(28px,3.5vw,48px)}
+#app > .transition--meca{height:clamp(44px,5vw,80px)}
 #app > .transition--pied{height:clamp(48px,6vw,88px)}
 .transition--inverse img{transform:scaleY(-1)}
 #app > .transition + .sec:not(.band):not(.tete-motion):not(.cta-band):not(.hero){padding-top:clamp(40px,5vw,72px)}

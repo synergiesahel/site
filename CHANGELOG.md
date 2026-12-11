@@ -4,6 +4,7 @@ Une ligne par changement visible sur le site, la plus récente en haut.
 
 ## 11 décembre 2026
 
+- Transitions : entre deux sections de même fond, une transition mécanique (deux engrenages qui tournent sur une crémaillère) remplace le fil et les points, sur toutes les pages. Les vagues de couleur restent aux changements de fond.
 - Équipe : nouvelles biographies d'Ibrahim Kabo Gari Togbao et de Nadia Traoré (formation de Nadia Traoré ajoutée) ; les biographies s'affichent désormais en plusieurs paragraphes.
 
 ## 10 décembre 2026
