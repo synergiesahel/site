@@ -4,6 +4,7 @@ Une ligne par changement visible sur le site, la plus récente en haut.
 
 ## 11 décembre 2026
 
+- Expertises : la section Méthode passe en quatre blocs de couleur, du brun sombre au brun clair (70/30, 23, J+7, 1:1), comme les chiffres clés de la page Impact.
 - Transitions : entre deux sections de même fond, une transition mécanique (deux engrenages qui tournent sur une crémaillère) remplace le fil et les points, sur toutes les pages. Les vagues de couleur restent aux changements de fond.
 - Équipe : nouvelles biographies d'Ibrahim Kabo Gari Togbao et de Nadia Traoré (formation de Nadia Traoré ajoutée) ; les biographies s'affichent désormais en plusieurs paragraphes.
 
