@@ -710,8 +710,8 @@ main > .transition{margin-inline:0;width:100%}
 /* Pied de page brun, précédé d'une frise oblique */
 .footer-transition{height:clamp(48px,6vw,88px)}
 .site-footer{background:var(--dark-2);margin-top:-1px}
-.site-footer .footer-inner,.site-footer .footer-nav{color:#F3E2D6}
-.site-footer .footer-main a[aria-current="page"],.site-footer .ext{color:#FFD2B3}
+.site-footer .footer-inner,.site-footer .footer-nav{color:var(--on-dark)}
+.site-footer .footer-main a[aria-current="page"],.site-footer .ext{color:#F0A26F}
 @media (max-width:700px){.tete-motion{min-height:220px}.hero--sombre{min-height:560px}}
 
 /* ===== Transitions systématiques entre sections (insérées par transitions() dans assets/site.js) =====
@@ -963,11 +963,11 @@ main > .transition{margin-inline:0;width:100%}
 .band--methode .ico{stroke:#F0A26F}
 .band--rouille{background:#7A3B17;box-shadow:0 0 0 100vmax #7A3B17;clip-path:inset(0 -100vmax);color:#fff}
 .band--rouille .split-title{color:#fff}
-.band--rouille .split-lede{color:#F3E2D6}
+.band--rouille .split-lede{color:var(--on-dark)}
 .band--rouille .link-arrow{color:#fff}
-.band--rouille .link-arrow:hover{color:#FFD2B3}
+.band--rouille .link-arrow{border-bottom-color:#F0A26F}
+.band--rouille .link-arrow:hover{color:#F0A26F}
 .band--sable{background:#E9D6C7;box-shadow:0 0 0 100vmax #E9D6C7;clip-path:inset(0 -100vmax)}
-.band--sable .tile-d{color:#5A4F48}
 #app > .band + .band,main > .band + .band{margin-top:0}
 .rv:is(.band--rouille,.band--sable){opacity:1;transform:none}
 .rv.band--rouille{background:#7A3B17;box-shadow:0 0 0 100vmax #7A3B17}
@@ -980,4 +980,6 @@ main > .transition{margin-inline:0;width:100%}
 .transition .jt-tablette,.transition .jt-mobile{display:none}
 @media (max-width:900px){.transition .jt-bureau{display:none}.transition .jt-tablette{display:block}}
 @media (max-width:560px){.transition .jt-tablette{display:none}.transition .jt-mobile{display:block}}
-.band--rouille .note{color:#F3E2D6}
+.band--rouille .note{color:var(--on-dark)}
+/* Cohérence : le crème du bloc 6 se distingue du fond blanc par un filet sable */
+.bloc--6{box-shadow:inset 0 0 0 1px #E9D6C7}
