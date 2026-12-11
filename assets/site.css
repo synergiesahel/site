@@ -948,3 +948,26 @@ main > .transition{margin-inline:0;width:100%}
 @media (prefers-reduced-motion:reduce){.pf-fiche{animation:none}}
 .eq-onglet{justify-content:flex-end}
 .eq-bio + .eq-bio{margin-top:12px}
+
+/* Blocs de couleur : Méthode (brun profond), Engagements de protection (marron), Voir aussi (sable).
+   Deux blocs de couleur qui se suivent se touchent sans frise, à la manière des bandes pleines. */
+.band--methode::before{display:none}
+.band--methode .th{border-top-color:rgba(255,255,255,.2)}
+.band--methode .th-num{color:#F0A26F}
+.band--methode .th-name{color:#fff}
+.band--methode .th-desc{color:var(--on-dark)}
+.band--methode .ico{stroke:#F0A26F}
+.band--rouille{background:#7A3B17;box-shadow:0 0 0 100vmax #7A3B17;clip-path:inset(0 -100vmax);color:#fff}
+.band--rouille .split-title{color:#fff}
+.band--rouille .split-lede{color:#F3E2D6}
+.band--rouille .link-arrow{color:#fff}
+.band--rouille .link-arrow:hover{color:#FFD2B3}
+.band--sable{background:#E9D6C7;box-shadow:0 0 0 100vmax #E9D6C7;clip-path:inset(0 -100vmax)}
+.band--sable .tile-d{color:#5A4F48}
+#app > .band + .band,main > .band + .band{margin-top:0}
+.rv:is(.band--rouille,.band--sable){opacity:1;transform:none}
+.rv.band--rouille{background:#7A3B17;box-shadow:0 0 0 100vmax #7A3B17}
+.rv.band--sable{background:#E9D6C7;box-shadow:0 0 0 100vmax #E9D6C7}
+.rv:is(.band--rouille,.band--sable)>:not(.motion){opacity:0;transform:translateY(18px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.rv.vu:is(.band--rouille,.band--sable)>:not(.motion){opacity:1;transform:none}
+.band--sable + .cta-band,.band--rouille + .cta-band{margin-top:0}

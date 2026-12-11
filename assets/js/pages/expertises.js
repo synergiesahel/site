@@ -8,11 +8,11 @@ export function pageExpertises() {
   return tete("Nos domaines d'expertise.", "Nous réunissons trois savoir-faire : la conduite d'opérations de terrain à grande échelle, l'analyse économique et l'ingénierie des données.") + `
 <section class="blocs"><div class="blocs-grille">${DATA.expertises.map((e, i) => `<a class="bloc bloc--${i + 1}" href="/expertises/${e.s}/">${ICO[["chart","sprout","doc","target","screen","people"][i]]}<h2 class="bloc-t">${esc(e.k)}</h2><p class="bloc-d">${esc(e.d)}</p><p class="bloc-tags">${e.tags.map(esc).join(" · ")}</p><span class="bloc-l" aria-hidden="true">&#8594;</span></a>`).join("")}</div></section>
 <div class="pt-xl"></div>
-<section class="sec pb-xl">
+<section class="sec band band--sombre band--methode pb-xl">
 <h2 class="h2 h2--sec">Méthode</h2>
 <div class="thresholds">${DATA.how.map((h, i) => `<div class="th th--plain">${ICO[["route","people","clock","person"][i]] || ""}<div class="th-num">${esc(h.b)}</div><div class="th-name">${esc(h.t)}</div><p class="th-desc">${esc(h.d)}</p></div>`).join("")}</div>
 </section>
-<section class="sec pb-xxl"><div class="split">
+<section class="sec band band--rouille pb-xl"><div class="split">
 <div><h2 class="split-title">Des engagements de protection sur chaque terrain</h2></div>
 <div><p class="split-lede">Politique de prévention de l'exploitation, des abus et du harcèlement sexuels (EAS/HS), mécanisme de gestion des plaintes, consentement éclairé et protection des données des répondants. Nos enquêteurs sont formés et signent un code de conduite avant chaque déploiement.</p>
 <p class="note"><a class="link-arrow" href="/contact/">Demander nos politiques ${ARR}</a></p></div>

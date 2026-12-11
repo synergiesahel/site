@@ -6,7 +6,7 @@ import { MOTION } from "./composants.js";
 
 /* Transitions entre sections : un bloc animé à chaque changement de fond, choisi d'après les deux fonds qu'il relie ;
    entre deux sections de même fond, une transition mécanique (engrenages sur une crémaillère, t9-engrenages). */
-const TONS = [[/hero--sombre|\bdiapo\b|band--sombre|cta-band|tete-motion--sombre/, "sombre"], [/band--tint|tete-motion--clair/, "creme"]];
+const TONS = [[/hero--sombre|\bdiapo\b|band--sombre|band--rouille|cta-band|tete-motion--sombre/, "sombre"], [/band--sable/, "sable"], [/band--tint|tete-motion--clair/, "creme"]];
 const tonDe = cls => { for (const [re, t] of TONS) if (re.test(cls)) return t; return "blanc"; };
 const BANDE_T = (f, cls) => `<div class="motion transition${cls ? " " + cls : ""}" aria-hidden="true"><img src="/assets/motions/${f}.svg" alt="" width="1600" height="160" loading="lazy" decoding="async"></div>`;
 function liaison(a, b, n) {
@@ -65,7 +65,7 @@ const SUITES = {
 const blocSuite = k => {
   const l = SUITES[k] || SUITES[k.split("/")[0] + "/*"];
   if (!l) return "";
-  return `<section class="sec band band--tint suite pb-xl"><h2 class="h2 h2--sec">Voir aussi</h2><div class="tiles tiles--3">${l.map(c => `<a class="tile" href="/${c}/"><span class="tile-t">${VERS[c][0]}</span><span class="tile-d">${esc(typo(VERS[c][1]))}</span><span class="tile-l" aria-hidden="true">&#8594;</span></a>`).join("")}</div></section>`;
+  return `<section class="sec band band--sable suite pb-xl"><h2 class="h2 h2--sec">Voir aussi</h2><div class="tiles tiles--3">${l.map(c => `<a class="tile" href="/${c}/"><span class="tile-t">${VERS[c][0]}</span><span class="tile-d">${esc(typo(VERS[c][1]))}</span><span class="tile-l" aria-hidden="true">&#8594;</span></a>`).join("")}</div></section>`;
 };
 export const avecSuite = (k, r) => q => { const h = r(q), b = blocSuite(k); if (!b) return h; const n = h.lastIndexOf('<section class="cta-band">'); return n < 0 ? h + b : h.slice(0, n) + b + h.slice(n); };
 
