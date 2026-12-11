@@ -975,3 +975,5 @@ main > .transition{margin-inline:0;width:100%}
 .rv:is(.band--rouille,.band--sable)>:not(.motion){opacity:0;transform:translateY(18px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
 .rv.vu:is(.band--rouille,.band--sable)>:not(.motion){opacity:1;transform:none}
 .band--sable + .cta-band,.band--rouille + .cta-band{margin-top:0}
+/* Jointures mécaniques entre deux blocs de couleur : engrenages à cheval sur la frontière */
+#app > .transition--joint{height:clamp(48px,6vw,88px)}
