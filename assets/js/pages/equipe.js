@@ -21,7 +21,7 @@ function panneauProfils(g, k) {
   const id = "eq-" + slug(g.g);
   return `<div class="eq-panneau eq-c${k}" role="tabpanel" id="${id}" aria-labelledby="${id}-o"${k ? " hidden" : ""}><h2 class="eq-titre">${esc(g.g)}</h2>` +
     barre(id, g.p.map(m => ({ t: m.n, s: m.r, av: avatar(m, "eq-mini") }))) +
-    `<div class="eq-scene">${g.p.map((m, i) => fiche(id, i, `<div class="eq-portrait">${avatar(m, "eq-ph")}</div><div class="eq-texte"><p class="eq-role">${esc(m.r)}</p><h3 class="eq-nom">${esc(m.n)}</h3>${m.bio ? `<p class="eq-bio">${esc(typo(m.bio))}</p>` : ""}${m.li ? `<a class="eq-li" href="${esc(m.li)}" target="_blank" rel="noopener" aria-label="Profil LinkedIn de ${esc(m.n)}">LinkedIn <span aria-hidden="true">&#8599;</span></a>` : ""}</div>`)).join("")}</div></div>`;
+    `<div class="eq-scene">${g.p.map((m, i) => fiche(id, i, `<div class="eq-portrait">${avatar(m, "eq-ph")}</div><div class="eq-texte"><p class="eq-role">${esc(m.r)}</p><h3 class="eq-nom">${esc(m.n)}</h3>${m.bio ? m.bio.split(/\n\s*\n/).map(x => `<p class="eq-bio">${esc(typo(x.trim()))}</p>`).join("") : ""}${m.li ? `<a class="eq-li" href="${esc(m.li)}" target="_blank" rel="noopener" aria-label="Profil LinkedIn de ${esc(m.n)}">LinkedIn <span aria-hidden="true">&#8599;</span></a>` : ""}</div>`)).join("")}</div></div>`;
 }
 function panneauConsultants(k) {
   const id = "eq-consultants";

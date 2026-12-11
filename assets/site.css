@@ -946,3 +946,4 @@ main > .transition{margin-inline:0;width:100%}
 }
 @media (prefers-reduced-motion:reduce){.pf-fiche{animation:none}}
 .eq-onglet{justify-content:flex-end}
+.eq-bio + .eq-bio{margin-top:12px}

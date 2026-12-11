@@ -2113,14 +2113,14 @@ export default {
      {
       "fonction": "Directeur des programmes",
       "nom": "Ibrahim Kabo Gari Togbao",
-      "parcours": "Économiste-statisticien formé à l'Université Cheikh Anta Diop de Dakar en économétrie et en banque et finance, Ibrahim Kabo Gari Togbao dirige les programmes de Synergie Sahel. Ancien fonctionnaire, il a coordonné pour le gouvernement tchadien le développement des zones économiques, élaboré la Politique nationale de l'entrepreneuriat des jeunes et mis à jour la Stratégie nationale de l'entrepreneuriat. À la Delivery Unit du ministère de la Santé publique du Tchad, il a appuyé des programmes d'amélioration des systèmes de santé en Afrique. Son expérience couvre aussi la gestion de projets numériques et le développement du secteur privé au Sahel et en Afrique centrale.",
+      "parcours": "Ibrahim Kabo Gari Togbao dirige les programmes de Synergie Sahel. Il apporte une expérience des politiques publiques, des projets numériques et du développement du secteur privé au Sahel et en Afrique centrale.\n\nÀ la Delivery Unit du ministère de la Santé publique du Tchad, il a appuyé des programmes d'amélioration du système de santé. Avant cela, il a coordonné pour le gouvernement le développement des zones économiques, élaboré la Politique nationale de l'entrepreneuriat des jeunes et mis à jour la Stratégie nationale de l'entrepreneuriat.\n\nÉconomiste-statisticien, il est diplômé de l'Université Cheikh Anta Diop de Dakar en économétrie et en banque et finance.",
       "linkedin": "https://www.linkedin.com/in/ibrahim-kabo-b36235108/",
       "photo": "ibrahim-kabo-gari.jpg"
      },
      {
       "fonction": "Directrice des programmes numériques",
       "nom": "Nadia Traoré",
-      "parcours": "Nadia Traoré dirige les programmes numériques de Synergie Sahel, dont la série animée Karima (plus de 1,1 million de vues) et la plateforme d'apprentissage Hub Jeune (plus de 40 000 utilisateurs). Avant de rejoindre l'organisation, elle était responsable de la communication de projets agricoles en Afrique de l'Est et de l'Ouest. Pour le SWEDD+ Tchad, elle a coordonné les activités digitales et contribue à la présence en ligne du projet. Sur les quatre saisons de Karima et sur Hub Jeune, elle a suivi la production, validé les livrables, piloté le déploiement et mesuré la performance. Elle a aussi coordonné le développement des plateformes de l'organisation, Zottle et le Chad Conflict and Violence Tracker (C-VIT), et participe à la rédaction des offres techniques et financières de Synergie Sahel."
+      "parcours": "Nadia Traoré dirige les programmes numériques de Synergie Sahel. Elle a conduit les quatre saisons de la série animée Karima (plus de 1,1 million de vues) et la plateforme d'apprentissage Hub Jeune (plus de 40 000 utilisateurs), de la production jusqu'à l'évaluation des résultats. Elle a coordonné les plateformes Zottle (pour la collecte et la visualisation des données) et C-VIT (Chad Conflict and Violence Tracker).\n\nAvant de rejoindre Synergie Sahel, elle a été responsable de la communication de projets agricoles en Afrique de l'Est et de l'Ouest.\n\nNadia Traoré est titulaire d'une licence en communication numérique de l'Institut supérieur de la communication et du multimédia et d'un DEUG en lettres modernes de l'Université Norbert Zongo."
      }
     ]
    },

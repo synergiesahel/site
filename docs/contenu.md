@@ -135,7 +135,7 @@ Photos d'action, deux au plus par page. La clé est l'adresse de la page sans ba
 
 Rubrique Équipe. Le champ `_aide` du fichier rappelle ces règles.
 
-- `sections` : blocs Direction, Board consultatif, Équipe. Chaque profil : `fonction`, `nom`, `parcours` (deux ou trois phrases), `linkedin` (adresse, facultatif), `photo` (fichier dans `assets/equipe/`, facultatif ; à défaut, les initiales s'affichent).
+- `sections` : blocs Direction, Board consultatif, Équipe. Chaque profil : `fonction`, `nom`, `parcours` (texte ; une ligne vide, `\n\n` dans le JSON, sépare les paragraphes), `linkedin` (adresse, facultatif), `photo` (fichier dans `assets/equipe/`, facultatif ; à défaut, les initiales s'affichent).
 - `consultants` : consultants associés par `domaine`. Chaque profil : `nom`, `specialite`, `mission` (facultatif).
 
 ## impact.json
