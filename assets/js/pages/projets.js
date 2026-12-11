@@ -10,18 +10,17 @@ import { replierFiltres } from "../animations.js";
 /* Blocs de couleur des domaines, en ouverture de page : chacun filtre la liste des références. */
 const ICO_DOM = { "Études et enquêtes": "chart", "Entrepreneuriat": "sprout", "Assistance technique": "doc", "Suivi-évaluation": "target", "Numérique": "screen", "Genre et cohésion sociale": "people" };
 function blocsDomaines(th, nb) {
-  return `<section class="blocs"><div class="blocs-grille blocs-grille--${th.length}">${th.map((t, i) => {
+  return `<section class="blocs blocs--joint"><div class="blocs-grille blocs-grille--${th.length}">${th.map((t, i) => {
     const p = DATA.projets.find(x => x.th === t), n = nb(t);
     return `<a class="bloc bloc--${i + 1}" href="/projets/#references" data-t="${esc(t)}">${ICO[ICO_DOM[t]] || ""}<h2 class="bloc-t">${esc(t)}</h2><p class="bloc-d">${n} mandat${n > 1 ? "s" : ""}, dont « ${esc(p.t)} ».</p><span class="bloc-l" aria-hidden="true">&#8594;</span></a>`;
-  }).join("")}</div></section>
-<div class="pt-xl"></div>`;
+  }).join("")}</div></section>`;
 }
 
 export function pageProjets() {
   const th = ["Tous", ...new Set(DATA.projets.map(p => p.th))];
   const nb = t => t === "Tous" ? DATA.projets.length : DATA.projets.filter(p => p.th === t).length;
   return tete(`${DATA.projets.length} références, 23 provinces`, "") + blocsDomaines(th.slice(1), nb) + `
-<section class="sec sec--large pb-xxl" id="references"><div class="proj proj--3">
+<section class="sec sec--large joint-blanc pt-xl pb-xxl" id="references"><div class="proj proj--3">
 <aside class="filtres" aria-label="Filtres des références"><details class="filtres-box" open><summary>Filtrer les références</summary>
 <p class="filtres-t">Domaine</p>
 <div class="facets" id="pills">${th.map(t => `<button type="button" class="pill facet${t === "Tous" ? " on" : ""}" data-t="${esc(t)}"><span>${esc(t === "Tous" ? "Tous les domaines" : t)}</span><span class="facet-n">${nb(t)}</span></button>`).join("")}</div>

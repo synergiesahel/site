@@ -977,3 +977,6 @@ main > .transition{margin-inline:0;width:100%}
 .band--sable + .cta-band,.band--rouille + .cta-band{margin-top:0}
 /* Jointures mécaniques entre deux blocs de couleur : engrenages à cheval sur la frontière */
 #app > .transition--joint{height:clamp(48px,6vw,88px)}
+.transition .jt-tablette,.transition .jt-mobile{display:none}
+@media (max-width:900px){.transition .jt-bureau{display:none}.transition .jt-tablette{display:block}}
+@media (max-width:560px){.transition .jt-tablette{display:none}.transition .jt-mobile{display:block}}

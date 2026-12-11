@@ -6,10 +6,21 @@ import { MOTION } from "./composants.js";
 
 /* Transitions entre sections : un bloc animé à chaque changement de fond, choisi d'après les deux fonds qu'il relie ;
    entre deux sections de même fond, une transition mécanique (engrenages sur une crémaillère, t9-engrenages). */
-const TONS = [[/band--rouille/, "rouille"], [/hero--sombre|\bdiapo\b|band--sombre|cta-band|tete-motion--sombre/, "sombre"], [/band--sable/, "sable"], [/band--tint|tete-motion--clair/, "creme"]];
+const TONS = [[/blocs--joint/, "blocsj"], [/joint-blanc/, "blancj"], [/band--rouille/, "rouille"], [/hero--sombre|\bdiapo\b|band--sombre|cta-band|tete-motion--sombre/, "sombre"], [/band--sable/, "sable"], [/band--tint|tete-motion--clair/, "creme"]];
 const tonDe = cls => { for (const [re, t] of TONS) if (re.test(cls)) return t; return "blanc"; };
 const BANDE_T = (f, cls) => `<div class="motion transition${cls ? " " + cls : ""}" aria-hidden="true"><img src="/assets/motions/${f}.svg" alt="" width="1600" height="160" loading="lazy" decoding="async"></div>`;
+/* Jointures propres à la page Projets : bas des blocs de domaines vers les références (une image par mise en page
+   de la grille), puis références vers « Voir aussi ». Les tons suffixés « j » valent « blanc » partout ailleurs. */
+const JOINT_IMG = (f, cls) => `<img class="${cls}" src="/assets/motions/${f}.svg" alt="" width="1600" height="120" loading="lazy" decoding="async">`;
+const JOINTS = {
+  "blocsj>blancj": `<div class="motion transition transition--meca transition--joint" aria-hidden="true">${JOINT_IMG("t9-joint-blocs-blanc", "jt-bureau")}${JOINT_IMG("t9-joint-blocs-blanc-tablette", "jt-tablette")}${JOINT_IMG("t9-joint-sable-blanc", "jt-mobile")}</div>`,
+  "blancj>sable": BANDE_T("t9-joint-blanc-sable", "transition--meca transition--joint")
+};
 function liaison(a, b, n) {
+  if (JOINTS[a + ">" + b]) return JOINTS[a + ">" + b];
+  return liaisonBase(a === "blocsj" || a === "blancj" ? "blanc" : a, b === "blocsj" || b === "blancj" ? "blanc" : b, n);
+}
+function liaisonBase(a, b, n) {
   const clair = n % 2 ? "t6-arcs" : "t1-dunes";
   const R = {
     "blanc>creme": BANDE_T(clair), "creme>blanc": BANDE_T(clair, "transition--inverse"),
