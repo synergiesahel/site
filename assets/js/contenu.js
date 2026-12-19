@@ -2109,7 +2109,7 @@ export default {
     "f": "marches-enqueteur-tablette-1000.jpg",
     "alt": "Un enquêteur accroupi saisit un questionnaire sur sa tablette auprès d'une vendeuse qui dispose ses légumes sur une bâche",
     "l": "Entretien avec une vendeuse installée au bord de la route, réponses saisies sur tablette.",
-    "c": "Photo Synergie Sahel",
+    "c": "Photo Ludovic Failler",
     "w": 1000,
     "h": 750
    },
@@ -2117,7 +2117,7 @@ export default {
     "f": "marches-pertes-oranges-1000.jpg",
     "alt": "Un enquêteur accroupi parmi des oranges abîmées répandues au sol interroge une jeune vendeuse",
     "l": "Relevé des pertes : les fruits invendus sont comptés sur place.",
-    "c": "Photo Synergie Sahel",
+    "c": "Photo Ludovic Failler",
     "w": 1000,
     "h": 750
    }
@@ -2145,7 +2145,7 @@ export default {
     "f": "marches-arrivage-bananes-1000.jpg",
     "alt": "Des manutentionnaires déchargent un camion rempli de régimes de bananes ; un enquêteur au badge orange observe l'arrivage",
     "l": "Étude des marchés de N'Djaména : relevé des arrivages de bananes à l'aube.",
-    "c": "Photo Synergie Sahel",
+    "c": "Photo Ludovic Failler",
     "w": 1000,
     "h": 750
    },
@@ -2153,7 +2153,7 @@ export default {
     "f": "marches-pesee-marche-couvert-1000.jpg",
     "alt": "Trois enquêteurs au badge orange se tiennent près d'un étal en béton d'un marché couvert, une balance posée devant eux",
     "l": "Pesée des achats dans un marché couvert, pour établir le prix au kilogramme.",
-    "c": "Photo Synergie Sahel",
+    "c": "Photo Ludovic Failler",
     "w": 1000,
     "h": 750
    }
