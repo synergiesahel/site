@@ -1,8 +1,8 @@
 // Rubrique Impact (/impact/ et /impact/<slug>/) : récits de mission chiffrés, lus dans content/impact.json
 // et modifiables depuis /admin/. Les espaces insécables du français sont ajoutés ici (typoTout).
-import { RECITS } from "../donnees.js";
+import { RECITS, PHOTOS } from "../donnees.js";
 import { bande, tete, diaporama } from "../composants.js";
-import { esc, typoTout, ARR } from "../outils.js";
+import { esc, typo, typoTout, ARR } from "../outils.js";
 
 /** Récits publiés, dans l'ordre du fichier. Mis à jour par chargerImpact() ; pages.js en tire une page par récit. */
 export let IMPACT = [];
@@ -28,6 +28,9 @@ function blocsRecits(list) {
 }
 /* Photos de terrain de la page Impact : chaque diapositive ouvre le récit correspondant, s'il est publié. */
 const DIAPOS_IMPACT = [
+  { slug: "marches-ndjamena", f: "marches-pesee-tomates", w: 1000, k: "Coopération suisse · N'Djaména", t: "253 personnes interrogées et 56 achats pesés en quatre jours", alt: "Un enquêteur accroupi devant des tas de tomates étalés sur une bâche, une balance électronique posée près des paniers", c: "Pesée des tomates sur un marché de N'Djaména." },
+  { slug: "qualite-emploi-entreprises", f: "tadrib-seance-entreprise", w: 1000, k: "Tadrib & Khidmè · N'Djaména", t: "17 séances de formation tenues dans les entreprises", alt: "Un formateur debout dans une salle de réunion, devant un écran qui affiche une diapositive du projet Tadrib & Khidmè", c: "Séance en entreprise chez Challenger BTP." },
+  { slug: "marches-ndjamena", f: "marches-oranges-arrivage", w: 1000, k: "Coopération suisse · N'Djaména", t: "Les arrivages relevés à l'aube, chargement par chargement", alt: "Un amas d'oranges déversé d'un camion sur une bâche, des acheteurs penchés sur les fruits", c: "Arrivage d'oranges sur un marché de N'Djaména." },
   { slug: "renfort-salamat", f: "groupe-pilier-agro-pastoral", w: 1600, k: "RENFORT · Salamat", t: "480 agri-preneurs accompagnés au Salamat", alt: "Des bénéficiaires et des encadrants posent autour d'une bannière « Pilier de l'entrepreneuriat agro-pastoral au Salamat »", c: "Bénéficiaires du centre d'incubation et de formation agro-pastoral du Salamat." },
   { slug: "femmes-et-paix", f: "swedd-entretien-terrain", w: 1600, k: "SWEDD+ · Dix provinces", t: "2 405 femmes interrogées sur leur place dans la prévention des conflits", alt: "Une bénéficiaire du SWEDD Tchad en tenue de chantier répond à un entretien, son casque posé sur les genoux", c: "Entretien avec une bénéficiaire du SWEDD Tchad." },
   { slug: "renfort-salamat", f: "demonstration-couveuse", w: 1600, k: "RENFORT · Salamat", t: "Le coaching se tient sur l'exploitation", alt: "Des coachs en gilet Synergie Sahel montrent une couveuse et des abreuvoirs à des bénéficiaires, en plein air", c: "Démonstration d'une couveuse avec les aviculteurs." },
@@ -49,6 +52,8 @@ ${blocsRecits(IMPACT)}` : `
 <section class="sec pb-xl"><p class="page-lede">Les récits sont en cours de mise à jour.</p></section>`) + `
 ${bande("Faire mesurer les résultats d'un programme au Tchad", "Nous contacter", "/contact/")}`;
 }
+/* Photos du récit (content/photos.json, clé "impact/<slug>") : placées sous les chiffres clés, avant le corps du texte. */
+const photosArticle = slug => { const l = (PHOTOS["impact/" + slug] || []).slice(0, 2); return l.length ? `<div class="shots shots--${l.length} im-shots">${l.map(x => `<figure class="shot"><img src="/assets/photos/${esc(x.f)}" alt="${esc(x.alt)}" width="${x.w}" height="${x.h}" loading="lazy" decoding="async"><figcaption>${esc(typo(x.l))} <span>${esc(x.c)}</span></figcaption></figure>`).join("")}</div>` : ""; };
 export function pageArticle(a) {
   const autres = IMPACT.filter(x => x !== a);
   const faits = [["Programme", a.programme], ["Partenaires", a.partenaires], ["Zone", a.zone], ["Période", a.periode]].filter(f => f[1]);
@@ -59,6 +64,7 @@ export function pageArticle(a) {
 ${a.chapo ? `<p class="im-art-chapo">${esc(a.chapo)}</p>` : ""}
 ${faits.length ? `<dl class="im-facts">${faits.map(f => `<div><dt>${f[0]}</dt><dd>${esc(f[1])}</dd></div>`).join("")}</dl>` : ""}
 ${chiffresImpact(a.chiffres)}
+${photosArticle(a.slug)}
 <div class="im-body">${a.sections.map(s => `${s.h ? `<h2>${esc(s.h)}</h2>` : ""}${(s.p || []).map(t => `<p>${esc(t)}</p>`).join("")}${table(s.table)}`).join("")}</div>
 ${a.source ? `<p class="im-source">Source : ${esc(a.source)}</p>` : ""}
 </article>

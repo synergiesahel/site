@@ -37,7 +37,7 @@ function provinces(ou, o, groupes) {
 }
 
 // Contenu
-const lienExterne = (ou, o) => { if (o.u !== undefined && (!Array.isArray(o.u) || !texte(o.u[0]) || !/^https?:\/\//.test(o.u[1] || ""))) erreur(ou, "« u » : [libellé, adresse http(s)] attendu"); };
+const lienExterne = (ou, o) => { if (o.u !== undefined && (!Array.isArray(o.u) || !texte(o.u[0]) || !/^(https?:\/\/|\/[a-z0-9-]+\/)/.test(o.u[1] || ""))) erreur(ou, "« u » : [libellé, adresse http(s) ou /rubrique/] attendu"); };
 const provincesJson = json("content/provinces.json") || { groupes: {} };
 const groupes = provincesJson.groupes || {};
 for (const [g, l] of Object.entries(groupes)) provinces(`provinces.json, groupe ${g}`, { prov: l }, {});

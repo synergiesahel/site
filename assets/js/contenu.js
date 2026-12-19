@@ -197,7 +197,11 @@ export default {
     "N'Djaména"
    ],
    "d": "Étude diagnostique et prospective des marchés de produits maraîchers frais et agroalimentaires transformés localement : six à huit sites, prix ramenés au kilogramme par pesée, pertes mesurées sur les étals, trois scénarios comparés à trois à cinq ans.",
-   "re": "Mission en cours : trois experts pour 65 jours-experts, deux consultants d'appui, collecte sur Zottle"
+   "re": "Mission en cours : 253 personnes interrogées et 56 achats pesés du 2 au 5 décembre 2026, collecte sur Zottle, trois experts pour 65 jours-experts",
+   "u": [
+    "Lire le récit",
+    "/impact/marches-ndjamena/"
+   ]
   },
   {
    "t": "Chad Conflict and Violence Tracker (C-VIT) : veille des conflits et des VBG",
@@ -211,7 +215,7 @@ export default {
     "Moyen-Chari"
    ],
    "d": "Plateforme conçue et développée par Synergie Sahel. Les incidents recensés par le CRASH sont géolocalisés au village et qualifiés par leurs acteurs ; les relais de terrain saisissent les nouveaux cas, publiés après validation. Les violences basées sur le genre sont suivies au même rang que les autres conflits, avec la cartographie des services de prise en charge.",
-   "re": "378 événements recensés depuis novembre 2021, 135 localités géolocalisées, 3 provinces sous veille continue",
+   "re": "400 événements recensés depuis mai 2021, 134 localités géolocalisées, 3 provinces sous veille continue",
    "u": [
     "Ouvrir la plateforme",
     "https://www.cvit.synergiesahel.org/"
@@ -289,8 +293,12 @@ export default {
     "Moyen-Chari"
    ],
    "d": "Étude de référence et accompagnement de 20 entreprises sur 24 mois vers des pratiques de responsabilité sociale. Mandataire, avec BECK SARL en co-traitance.",
-   "re": "Rapport de démarrage et outils de collecte livrés",
-   "feat": true
+   "re": "160 employés interrogés, 18 diagnostics RSE, 17 séances en entreprise avec 107 participants",
+   "feat": true,
+   "u": [
+    "Lire le récit",
+    "/impact/qualite-emploi-entreprises/"
+   ]
   },
   {
    "t": "Participation des femmes aux mécanismes de prévention des conflits",
@@ -2095,6 +2103,60 @@ export default {
     "w": 1000,
     "h": 749
    }
+  ],
+  "impact/marches-ndjamena": [
+   {
+    "f": "marches-enqueteur-tablette-1000.jpg",
+    "alt": "Un enquêteur accroupi saisit un questionnaire sur sa tablette auprès d'une vendeuse qui dispose ses légumes sur une bâche",
+    "l": "Entretien avec une vendeuse installée au bord de la route, réponses saisies sur tablette.",
+    "c": "Photo Synergie Sahel",
+    "w": 1000,
+    "h": 750
+   },
+   {
+    "f": "marches-pertes-oranges-1000.jpg",
+    "alt": "Un enquêteur accroupi parmi des oranges abîmées répandues au sol interroge une jeune vendeuse",
+    "l": "Relevé des pertes : les fruits invendus sont comptés sur place.",
+    "c": "Photo Synergie Sahel",
+    "w": 1000,
+    "h": 750
+   }
+  ],
+  "impact/qualite-emploi-entreprises": [
+   {
+    "f": "tadrib-seance-challenger-btp-1000.jpg",
+    "alt": "Un formateur debout dans une salle de réunion, devant un écran qui affiche la diapositive « Votre rôle au quotidien » du projet Tadrib & Khidmè",
+    "l": "Séance en entreprise : sensibilisation des équipes chez Challenger BTP, à N'Djaména.",
+    "c": "Photo Synergie Sahel",
+    "w": 1000,
+    "h": 750
+   },
+   {
+    "f": "tadrib-visite-darna-food-1000.jpg",
+    "alt": "Cinq personnes posent devant des étagères de produits alimentaires emballés, dans la boutique d'une entreprise",
+    "l": "Visite de Darna Food, entreprise agroalimentaire accompagnée à N'Djaména.",
+    "c": "Photo Synergie Sahel",
+    "w": 1000,
+    "h": 750
+   }
+  ],
+  "projets": [
+   {
+    "f": "marches-arrivage-bananes-1000.jpg",
+    "alt": "Des manutentionnaires déchargent un camion rempli de régimes de bananes ; un enquêteur au badge orange observe l'arrivage",
+    "l": "Étude des marchés de N'Djaména : relevé des arrivages de bananes à l'aube.",
+    "c": "Photo Synergie Sahel",
+    "w": 1000,
+    "h": 750
+   },
+   {
+    "f": "marches-pesee-marche-couvert-1000.jpg",
+    "alt": "Trois enquêteurs au badge orange se tiennent près d'un étal en béton d'un marché couvert, une balance posée devant eux",
+    "l": "Pesée des achats dans un marché couvert, pour établir le prix au kilogramme.",
+    "c": "Photo Synergie Sahel",
+    "w": 1000,
+    "h": 750
+   }
   ]
  },
  "equipe": {
@@ -2405,6 +2467,232 @@ export default {
  "impact": {
   "recits": [
    {
+    "slug": "marches-ndjamena",
+    "publie": true,
+    "titre": "Sur les marchés de N'Djaména, les prix des produits frais sont mesurés au kilo, balance en main",
+    "chapo": "Pour le Bureau de la coopération suisse au Tchad, nous menons une étude diagnostique et prospective des marchés de produits maraîchers frais et agroalimentaires transformés à N'Djaména. Du 2 au 5 décembre 2026, nos équipes ont interrogé 253 personnes et acheté puis pesé 56 lots de produits pour établir les prix réels.",
+    "programme": "Étude des marchés de produits locaux",
+    "partenaires": "Coopération suisse (DDC)",
+    "zone": "N'Djaména et alentours",
+    "periode": "Depuis novembre 2026",
+    "une": {
+     "n": "253",
+     "l": "vendeurs, consommateurs, producteurs, transporteurs et transformatrices interrogés en quatre jours sur les marchés de N'Djaména"
+    },
+    "chiffres": [
+     {
+      "n": "253",
+      "l": "personnes interrogées du 2 au 5 décembre 2026.",
+      "d": "Vendeurs de produits frais, consommateurs, producteurs, chauffeurs et grossistes aux arrivages, vendeuses de fruits et transformatrices."
+     },
+     {
+      "n": "56",
+      "l": "achats pesés pour ramener au kilogramme le prix de sept produits suivis.",
+      "d": "Tomate, oignon, banane, laitue, oseille, huile d'arachide artisanale et beurre de karité."
+     },
+     {
+      "n": "8",
+      "l": "marchés décrits par une fiche d'organisation.",
+      "d": "Gestion des places, redevances, équipements et services rendus aux vendeurs."
+     }
+    ],
+    "sections": [
+     {
+      "h": "Ce que le Bureau veut savoir",
+      "p": [
+       "Le Bureau de la coopération suisse veut savoir comment fonctionnent les marchés où se vendent les légumes frais et les produits transformés localement, ce que perdent les vendeurs faute de stockage, et quels aménagements seraient viables. L'étude compare trois scénarios d'évolution à trois à cinq ans."
+      ]
+     },
+     {
+      "h": "Comment nous mesurons",
+      "p": [
+       "Les assistants de collecte, formés le 23 novembre 2026, saisissent les questionnaires sur Zottle, la plateforme de collecte de Synergie Sahel. Les prix ne sont pas déclarés : chaque lot est acheté puis pesé, et son prix ramené au kilogramme ou au litre. Les pertes sont relevées sur les étals, produit par produit.",
+       "Aux points d'arrivée des marchandises, les équipes relèvent à l'aube l'origine, l'emballage, l'état et le coût de transport des chargements. Les données remises au Bureau ne contiennent ni nom ni téléphone, et la position des personnes interrogées est arrondie à environ 100 m."
+      ],
+      "table": {
+       "head": [
+        "Groupe interrogé",
+        "Personnes"
+       ],
+       "rows": [
+        [
+         "Vendeurs de produits frais",
+         "101"
+        ],
+        [
+         "Consommateurs",
+         "74"
+        ],
+        [
+         "Chauffeurs et grossistes aux arrivages",
+         "26"
+        ],
+        [
+         "Producteurs",
+         "24"
+        ],
+        [
+         "Vendeuses de fruits devant les administrations",
+         "22"
+        ],
+        [
+         "Transformatrices",
+         "6"
+        ],
+        [
+         "Total",
+         "253"
+        ]
+       ]
+      }
+     },
+     {
+      "h": "Ce qui suit",
+      "p": [
+       "Les relevés en supérette, au dépôt de gros de Dombolo et chez les producteurs des alentours complètent la collecte de décembre. Les résultats nourriront le calcul des trois scénarios, dont un service de stockage payé à la caisse dans les marchés existants."
+      ]
+     }
+    ],
+    "source": "Rapport de mission de collecte des données, premiers résultats, 7 décembre 2026 ; rapport de démarrage révisé, décembre 2026."
+   },
+   {
+    "slug": "veille-conflits-c-vit",
+    "publie": true,
+    "titre": "400 événements de conflit géolocalisés au village dans trois provinces du Sud",
+    "chapo": "Le Chad Conflict and Violence Tracker (C-VIT), conçu et développé par Synergie Sahel, rassemble les incidents recensés par le CRASH au Logone Oriental, au Mandoul et au Moyen-Chari depuis 2021. Chaque événement est daté, placé sur la carte et rattaché à ses acteurs, pour que bailleurs et agences lisent les tensions là où elles se produisent.",
+    "programme": "C-VIT",
+    "partenaires": "CRASH (série 2021 à 2026)",
+    "zone": "Logone Oriental, Mandoul, Moyen-Chari",
+    "periode": "Mai 2021 à février 2026",
+    "une": {
+     "n": "400",
+     "l": "événements de conflit et de violence géolocalisés au Logone Oriental, au Mandoul et au Moyen-Chari"
+    },
+    "chiffres": [
+     {
+      "n": "400",
+      "l": "événements validés dans la base, de mai 2021 à février 2026.",
+      "d": "Chaque fiche indique la date, la localité, les acteurs et le bilan humain rapporté."
+     },
+     {
+      "n": "55 %",
+      "l": "des événements opposent des éleveurs et des agriculteurs.",
+      "d": "220 événements sur 400, devant les conflits communautaires (98)."
+     },
+     {
+      "n": "134",
+      "l": "localités placées sur la carte.",
+      "d": "Les incidents sont géolocalisés au village, et non au chef-lieu de département."
+     }
+    ],
+    "sections": [
+     {
+      "h": "Ce que fait la plateforme",
+      "p": [
+       "Le C-VIT reprend la série historique du Centre de recherches en anthropologie et sciences humaines (CRASH) et la présente sous forme de carte, de tableau de bord et de fiches d'événements. Les violences basées sur le genre y sont suivies au même rang que les autres conflits, avec la cartographie des services de prise en charge.",
+       "Des relais de terrain saisissent les nouveaux cas, y compris sans connexion : la fiche part au retour du réseau. Aucun cas n'est publié avant sa validation par l'administrateur de la plateforme."
+      ]
+     },
+     {
+      "h": "Ce que montrent les données",
+      "p": [
+       "Le Logone Oriental concentre plus de la moitié des événements recensés. Les bilans rapportés dans les fiches totalisent 385 morts, 219 blessés et 2 259 personnes déplacées sur la période."
+      ],
+      "table": {
+       "head": [
+        "Province",
+        "Événements recensés"
+       ],
+       "rows": [
+        [
+         "Logone Oriental",
+         "211"
+        ],
+        [
+         "Moyen-Chari",
+         "99"
+        ],
+        [
+         "Mandoul",
+         "90"
+        ],
+        [
+         "Total",
+         "400"
+        ]
+       ]
+      }
+     },
+     {
+      "h": "Ce qui change en 2027",
+      "p": [
+       "À partir du 1er janvier 2027, le C-VIT collecte lui-même ses données et étend sa veille aux 23 provinces du pays. Les radios communautaires et les associations de lutte contre les violences deviennent les relais de cette couverture nationale. La plateforme est consultable sur www.cvit.synergiesahel.org."
+      ]
+     }
+    ],
+    "source": "Base de données du C-VIT, extraction du 19 décembre 2026 ; série historique du CRASH, mai 2021 à février 2026."
+   },
+   {
+    "slug": "qualite-emploi-entreprises",
+    "publie": true,
+    "titre": "Dix-huit entreprises mesurent la qualité de leurs emplois et préparent un plan d'action",
+    "chapo": "Pour le projet Tadrib & Khidmè, financé par l'AICS et mis en œuvre par la Fondation ACRA, notre groupement avec BECK SARL accompagne des entreprises de N'Djaména, Moundou et Sarh. Les employés ont d'abord été interrogés ; leurs réponses fondent le plan d'action que chaque direction prépare avec nous.",
+    "programme": "Tadrib & Khidmè",
+    "partenaires": "AICS, Fondation ACRA, BECK SARL, Tanalah Monitoring",
+    "zone": "N'Djaména, Moundou, Sarh",
+    "periode": "Juillet à décembre 2026",
+    "une": {
+     "n": "18",
+     "l": "plans d'action préparés avec les directions d'entreprises de N'Djaména, Moundou et Sarh"
+    },
+    "chiffres": [
+     {
+      "n": "160",
+      "l": "employés interrogés sur la qualité de leur emploi.",
+      "d": "Revenu, conditions matérielles, temps de travail, protections sociales, voix et représentation, satisfaction : chaque dimension est notée sur 10."
+     },
+     {
+      "n": "0,8 sur 10",
+      "l": "note moyenne des protections sociales dans les entreprises du projet.",
+      "d": "C'est la dimension la plus basse de l'enquête et un chantier commun à toutes les entreprises accompagnées."
+     },
+     {
+      "n": "107",
+      "l": "participants aux 17 séances de formation tenues dans les entreprises.",
+      "d": "Du 16 novembre au 2 décembre 2026, à N'Djaména, Moundou et Sarh."
+     }
+    ],
+    "sections": [
+     {
+      "h": "Des entreprises volontaires",
+      "p": [
+       "Les entreprises du projet se sont engagées d'elles-mêmes dans une démarche de responsabilité sociale. Elles travaillent dans le bâtiment, l'agro-industrie, les services numériques, l'énergie solaire, la mécanique, la coiffure ou la formation professionnelle. Onze sont installées à N'Djaména, trois à Moundou et quatre à Sarh."
+      ]
+     },
+     {
+      "h": "Ce que nous avons fait",
+      "p": [
+       "En octobre et en novembre 2026, l'équipe a mené un entretien avec la direction de chacune des dix-huit entreprises et interrogé 160 employés. Chaque entreprise a reçu un diagnostic établi sur les sept questions centrales de la norme ISO 26000, avec quatre niveaux de maturité, de « à initier » à « consolidé ».",
+       "Du 16 novembre au 2 décembre 2026, un formateur a tenu dans chaque entreprise une séance qui associe formation managériale, sensibilisation des équipes et atelier de co-construction du plan d'action. Dix-sept séances ont eu lieu ; la dix-huitième est à replanifier."
+      ]
+     },
+     {
+      "h": "Ce que disent les employés",
+      "p": [
+       "Dans l'ensemble du projet, 91 % des employés interrogés jugent leur entreprise intègre et autant estiment que chacun y est traité équitablement. La protection sociale reste le point faible partagé, avec une note moyenne de 0,8 sur 10."
+      ]
+     },
+     {
+      "h": "Ce qui change",
+      "p": [
+       "Chaque direction reçoit un projet de plan d'action dans les trois jours ouvrés qui suivent la séance. Au 3 décembre 2026, les dix-huit projets ont été envoyés et deux ont déjà été validés par les directions.",
+       "Une seconde enquête, en fin de projet, mesurera ce qui a changé pour les employés, avec les mêmes questions."
+      ]
+     }
+    ],
+    "source": "Tableau de suivi de la mission d'accompagnement, situation au 3 décembre 2026 ; synthèse de la couverture de l'enquête qualité de l'emploi ; diagnostics RSE établis selon la norme ISO 26000, octobre et novembre 2026."
+   },
+   {
     "slug": "femmes-et-paix",
     "publie": true,
     "titre": "Les femmes gèrent les tensions au quotidien, mais restent écartées des décisions de paix",
@@ -2496,66 +2784,6 @@ export default {
      }
     ],
     "source": "Rapport final de l'enquête de référence sur les mécanismes locaux et nationaux de prévention des conflits et la participation des femmes, projet SWEDD+, 2026."
-   },
-   {
-    "slug": "qualite-emploi-entreprises",
-    "publie": true,
-    "titre": "Dix-huit entreprises mesurent la qualité de leurs emplois et préparent un plan d'action",
-    "chapo": "Pour le projet Tadrib & Khidmè, financé par l'AICS et mis en œuvre par la Fondation ACRA, notre groupement avec BECK SARL accompagne des entreprises de N'Djaména, Moundou et Sarh. Les employés ont d'abord été interrogés ; leurs réponses fondent le plan d'action que chaque direction prépare avec nous.",
-    "programme": "Tadrib & Khidmè",
-    "partenaires": "AICS, Fondation ACRA, BECK SARL, Tanalah Monitoring",
-    "zone": "N'Djaména, Moundou, Sarh",
-    "periode": "Juillet à décembre 2026",
-    "une": {
-     "n": "18",
-     "l": "plans d'action préparés avec les directions d'entreprises de N'Djaména, Moundou et Sarh"
-    },
-    "chiffres": [
-     {
-      "n": "160",
-      "l": "employés interrogés sur la qualité de leur emploi.",
-      "d": "Revenu, conditions matérielles, temps de travail, protections sociales, voix et représentation, satisfaction : chaque dimension est notée sur 10."
-     },
-     {
-      "n": "0,8 sur 10",
-      "l": "note moyenne des protections sociales dans les entreprises du projet.",
-      "d": "C'est la dimension la plus basse de l'enquête et un chantier commun à toutes les entreprises accompagnées."
-     },
-     {
-      "n": "107",
-      "l": "participants aux 17 séances de formation tenues dans les entreprises.",
-      "d": "Du 16 novembre au 2 décembre 2026, à N'Djaména, Moundou et Sarh."
-     }
-    ],
-    "sections": [
-     {
-      "h": "Des entreprises volontaires",
-      "p": [
-       "Les entreprises du projet se sont engagées d'elles-mêmes dans une démarche de responsabilité sociale. Elles travaillent dans le bâtiment, l'agro-industrie, les services numériques, l'énergie solaire, la mécanique, la coiffure ou la formation professionnelle. Onze sont installées à N'Djaména, trois à Moundou et quatre à Sarh."
-      ]
-     },
-     {
-      "h": "Ce que nous avons fait",
-      "p": [
-       "En octobre et en novembre 2026, l'équipe a mené un entretien avec la direction de chacune des dix-huit entreprises et interrogé 160 employés. Chaque entreprise a reçu un diagnostic établi sur les sept questions centrales de la norme ISO 26000, avec quatre niveaux de maturité, de « à initier » à « consolidé ».",
-       "Du 16 novembre au 2 décembre 2026, un formateur a tenu dans chaque entreprise une séance qui associe formation managériale, sensibilisation des équipes et atelier de co-construction du plan d'action. Dix-sept séances ont eu lieu ; la dix-huitième est à replanifier."
-      ]
-     },
-     {
-      "h": "Ce que disent les employés",
-      "p": [
-       "Dans l'ensemble du projet, 91 % des employés interrogés jugent leur entreprise intègre et autant estiment que chacun y est traité équitablement. La protection sociale reste le point faible partagé, avec une note moyenne de 0,8 sur 10."
-      ]
-     },
-     {
-      "h": "Ce qui change",
-      "p": [
-       "Chaque direction reçoit un projet de plan d'action dans les trois jours ouvrés qui suivent la séance. Au 3 décembre 2026, les dix-huit projets ont été envoyés et deux ont déjà été validés par les directions.",
-       "Une seconde enquête, en fin de projet, mesurera ce qui a changé pour les employés, avec les mêmes questions."
-      ]
-     }
-    ],
-    "source": "Tableau de suivi de la mission d'accompagnement, situation au 3 décembre 2026 ; synthèse de la couverture de l'enquête qualité de l'emploi ; diagnostics RSE établis selon la norme ISO 26000, octobre et novembre 2026."
    },
    {
     "slug": "renfort-salamat",
