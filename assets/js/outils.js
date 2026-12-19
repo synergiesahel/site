@@ -17,16 +17,21 @@ export const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").r
  * Typographie française : espace insécable dans les nombres (« 2 405 ») et avant « : ; ? ! % » ;
  * espace insécable après « ». Les fichiers de src/data/ gardent des espaces ordinaires.
  */
-export const typo = t => String(t == null ? "" : t)
-  .replace(/(\d) (?=\d{3}(?!\d))/g, "$1 ")
-  .replace(/ ([:;?!%»])/g, " $1")
-  .replace(/« /g, "« ");
+export const typo = t =>
+  String(t == null ? "" : t)
+    .replace(/(\d) (?=\d{3}(?!\d))/g, "$1 ")
+    .replace(/ ([:;?!%»])/g, " $1")
+    .replace(/« /g, "« ");
 
 /** Applique typo() à toutes les chaînes d'un objet ou d'un tableau, sauf aux clés « slug ». */
-export const typoTout = x => typeof x === "string" ? typo(x)
-  : Array.isArray(x) ? x.map(typoTout)
-  : (x && typeof x === "object") ? Object.fromEntries(Object.entries(x).map(([k, v]) => [k, k === "slug" ? v : typoTout(v)]))
-  : x;
+export const typoTout = x =>
+  typeof x === "string"
+    ? typo(x)
+    : Array.isArray(x)
+      ? x.map(typoTout)
+      : x && typeof x === "object"
+        ? Object.fromEntries(Object.entries(x).map(([k, v]) => [k, k === "slug" ? v : typoTout(v)]))
+        : x;
 
 /** Raccourcit un texte à 158 caractères au plus, sur une fin de mot (descriptions pour les moteurs de recherche). */
 export const resume = t => {
@@ -42,7 +47,10 @@ export const resume = t => {
  */
 export const empreinte = s => {
   let h = 0x811c9dc5;
-  for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 0x01000193); }
+  for (let i = 0; i < s.length; i++) {
+    h ^= s.charCodeAt(i);
+    h = Math.imul(h, 0x01000193);
+  }
   return (h >>> 0).toString(36);
 };
 

@@ -46,8 +46,13 @@ export function pubZottle() {
   let w = "";
   for (let k = 0; k < 7; k++) {
     let d = "";
-    for (let x = 0; x <= 320; x += 8) d += (x ? " L" : "M") + x + " " + (46 + k * 5 + Math.sin(x / 34 + k * .55) * (15 - k * 1.4) * Math.sin(x / 102 + .6)).toFixed(1);
-    w += `<path d="${d}" opacity="${(.2 + k * .11).toFixed(2)}"/>`;
+    for (let x = 0; x <= 320; x += 8)
+      d +=
+        (x ? " L" : "M") +
+        x +
+        " " +
+        (46 + k * 5 + Math.sin(x / 34 + k * 0.55) * (15 - k * 1.4) * Math.sin(x / 102 + 0.6)).toFixed(1);
+    w += `<path d="${d}" opacity="${(0.2 + k * 0.11).toFixed(2)}"/>`;
   }
   return `<a class="zottle" href="https://zottle.org/" target="_blank" rel="noopener" aria-label="Zottle, collecte de données de terrain : ouvrir zottle.org dans un nouvel onglet">
 <svg class="zottle-art" viewBox="0 0 320 110" preserveAspectRatio="none" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1">${w}</g><circle cx="204" cy="46" r="3.2" fill="currentColor"/><circle cx="204" cy="46" r="9" fill="none" stroke="currentColor" opacity=".35"/></svg>
@@ -59,27 +64,42 @@ export function pubZottle() {
 }
 
 /** Photos d'action de la page k (deux au plus), insérées après la première section par pages.js. */
-export const blocPhotos = k => { const l = (PHOTOS[k] || []).slice(0, 2); return l.length ? `<section class="sec pb-lg"><div class="shots shots--${l.length}">${l.map(x => `<figure class="shot"><img src="/assets/photos/${esc(x.f)}" alt="${esc(x.alt)}" width="${x.w}" height="${x.h}" loading="lazy" decoding="async"><figcaption>${esc(typo(x.l))} <span>${esc(x.c)}</span></figcaption></figure>`).join("")}</div></section>` : ""; };
+export const blocPhotos = k => {
+  const l = (PHOTOS[k] || []).slice(0, 2);
+  return l.length
+    ? `<section class="sec pb-lg"><div class="shots shots--${l.length}">${l.map(x => `<figure class="shot"><img src="/assets/photos/${esc(x.f)}" alt="${esc(x.alt)}" width="${x.w}" height="${x.h}" loading="lazy" decoding="async"><figcaption>${esc(typo(x.l))} <span>${esc(x.c)}</span></figcaption></figure>`).join("")}</div></section>`
+    : "";
+};
 
 /** Animation de fond : fichier SVG de assets/motions/, sans texte, figé si le visiteur a demandé moins d'animations. */
-export const MOTION = (f, cls, eager) => `<div class="motion ${cls || ""}" aria-hidden="true"><img src="/assets/motions/${f}.svg" alt="" width="1600" height="${f[0] === "t" ? 160 : 700}"${eager ? "" : ' loading="lazy"'} decoding="async"></div>`;
+export const MOTION = (f, cls, eager) =>
+  `<div class="motion ${cls || ""}" aria-hidden="true"><img src="/assets/motions/${f}.svg" alt="" width="1600" height="${f[0] === "t" ? 160 : 700}"${eager ? "" : ' loading="lazy"'} decoding="async"></div>`;
 
 /* Bande des bailleurs : les logos défilent en continu ; toutes les dix secondes, les noms apparaissent sous chaque logo pendant deux secondes.
    Un bailleur sans fichier dans assets/logos/ est écrit en toutes lettres. */
 export function bandeLogos() {
-  const un = (x, cache) => `<li class="logo"${cache ? ' aria-hidden="true"' : ""}><span class="logo-marque">${x[2] ? `<img src="/assets/logos/${x[2]}" alt="${cache ? "" : esc(x[0])}" height="48" loading="lazy" decoding="async">` : `<span class="logo-texte">${esc(x[0])}</span>`}</span><span class="logo-nom">${x[2] ? `<b>${esc(x[0])}</b>` : ""}${x[1] ? `<span>${esc(x[1])}</span>` : ""}</span></li>`;
+  const un = (x, cache) =>
+    `<li class="logo"${cache ? ' aria-hidden="true"' : ""}><span class="logo-marque">${x[2] ? `<img src="/assets/logos/${x[2]}" alt="${cache ? "" : esc(x[0])}" height="48" loading="lazy" decoding="async">` : `<span class="logo-texte">${esc(x[0])}</span>`}</span><span class="logo-nom">${x[2] ? `<b>${esc(x[0])}</b>` : ""}${x[1] ? `<span>${esc(x[1])}</span>` : ""}</span></li>`;
   return `<div class="logos" role="region" aria-label="Bailleurs et partenaires"><ul class="logos-piste">${DATA.funders.map(x => un(x)).join("")}${DATA.funders.map(x => un(x, 1)).join("")}</ul></div>`;
 }
 
 /** Carrousel de photos plein écran (accueil, Impact) : une photo toutes les deux secondes, chacune ouvre une page.
  * d : [{ f (fichiers assets/photos/<f>-800.jpg et -1600.jpg), w, k, t, l, h, alt, c }]. Comportement : lancerCarrousel() (animations.js). */
 export function diaporama(d, label) {
-  const n = d.length; if (!n) return "";
+  const n = d.length;
+  if (!n) return "";
   return `<section class="diapo" aria-roledescription="carrousel" aria-label="${esc(label)}">
-<div class="diapo-vues">${d.map((x, i) => `<article class="diapo-vue${i ? "" : " est-active"}" aria-roledescription="diapositive" aria-label="${i + 1} sur ${n}"${i ? ' aria-hidden="true" inert' : ""}>
+<div class="diapo-vues">${d
+    .map(
+      (
+        x,
+        i
+      ) => `<article class="diapo-vue${i ? "" : " est-active"}" aria-roledescription="diapositive" aria-label="${i + 1} sur ${n}"${i ? ' aria-hidden="true" inert' : ""}>
 <img src="/assets/photos/${x.f}-1600.jpg" srcset="/assets/photos/${x.f}-800.jpg 800w, /assets/photos/${x.f}-1600.jpg ${x.w}w" sizes="100vw" alt="${esc(x.alt)}" width="1600" height="900"${i ? ' loading="lazy"' : ' fetchpriority="high"'} decoding="async">
 <div class="diapo-carte"><p class="diapo-k">${x.k}</p><h2 class="diapo-t">${esc(typo(x.t))}</h2><a class="lien-souligne" href="${x.h}">${x.l} ${ARR}</a></div>
-<p class="diapo-legende">${esc(typo(x.c))}</p></article>`).join("")}</div>
+<p class="diapo-legende">${esc(typo(x.c))}</p></article>`
+    )
+    .join("")}</div>
 <div class="diapo-barre" aria-hidden="true"><span></span></div>
 <div class="diapo-ctrl"><p class="diapo-num" aria-live="polite"><b>1</b> / ${n}</p>
 <button type="button" class="diapo-btn" data-diapo="prec" aria-label="Photo précédente"><span aria-hidden="true">&#8592;</span></button>

@@ -10,12 +10,18 @@ import { fileURLToPath, pathToFileURL } from "node:url";
 
 const RACINE = join(dirname(fileURLToPath(import.meta.url)), "..");
 const lire = f => readFileSync(join(RACINE, f), "utf8");
-const erreurs = [], avertissements = [];
+const erreurs = [],
+  avertissements = [];
 const erreur = (ou, msg) => erreurs.push(`${ou} : ${msg}`);
 const avert = (ou, msg) => avertissements.push(`${ou} : ${msg}`);
 
 function json(f) {
-  try { return JSON.parse(lire(f)); } catch (e) { erreur(f, "JSON illisible (" + e.message + ")"); return null; }
+  try {
+    return JSON.parse(lire(f));
+  } catch (e) {
+    erreur(f, "JSON illisible (" + e.message + ")");
+    return null;
+  }
 }
 const { MAP } = await import(pathToFileURL(join(RACINE, "assets/js/carte-tchad.js")).href);
 const { ICO } = await import(pathToFileURL(join(RACINE, "assets/js/icones.js")).href);
@@ -31,23 +37,37 @@ function requis(ou, o, champs) {
 /** Vérifie un champ « prov » : liste de provinces connues, ou nom d'un groupe de src/data/provinces.json. */
 function provinces(ou, o, groupes) {
   if (o.prov === undefined) return;
-  if (typeof o.prov === "string") { if (!groupes[o.prov]) erreur(ou, `groupe de provinces inconnu « ${o.prov} »`); return; }
-  if (!Array.isArray(o.prov)) { erreur(ou, "« prov » doit être une liste de provinces ou le nom d'un groupe"); return; }
-  for (const p of o.prov) if (!PROVINCES.has(p)) erreur(ou, `province inconnue « ${p} » (orthographe de carte-tchad.js attendue)`);
+  if (typeof o.prov === "string") {
+    if (!groupes[o.prov]) erreur(ou, `groupe de provinces inconnu « ${o.prov} »`);
+    return;
+  }
+  if (!Array.isArray(o.prov)) {
+    erreur(ou, "« prov » doit être une liste de provinces ou le nom d'un groupe");
+    return;
+  }
+  for (const p of o.prov)
+    if (!PROVINCES.has(p)) erreur(ou, `province inconnue « ${p} » (orthographe de carte-tchad.js attendue)`);
 }
 
 // Contenu
-const lienExterne = (ou, o) => { if (o.u !== undefined && (!Array.isArray(o.u) || !texte(o.u[0]) || !/^https?:\/\//.test(o.u[1] || ""))) erreur(ou, "« u » : [libellé, adresse http(s)] attendu"); };
+const lienExterne = (ou, o) => {
+  if (o.u !== undefined && (!Array.isArray(o.u) || !texte(o.u[0]) || !/^https?:\/\//.test(o.u[1] || "")))
+    erreur(ou, "« u » : [libellé, adresse http(s)] attendu");
+};
 const provincesJson = json("src/data/provinces.json") || { groupes: {} };
 const groupes = provincesJson.groupes || {};
 for (const [g, l] of Object.entries(groupes)) provinces(`provinces.json, groupe ${g}`, { prov: l }, {});
 
 const orga = json("src/data/organisation.json");
 if (orga) {
-  (orga.offices || []).forEach((o, i) => { requis(`organisation.json, offices[${i}]`, o, ["c", "p", "prov"]); if (!PROVINCES.has(o.prov)) erreur(`organisation.json, offices[${i}]`, `province inconnue « ${o.prov} »`); });
+  (orga.offices || []).forEach((o, i) => {
+    requis(`organisation.json, offices[${i}]`, o, ["c", "p", "prov"]);
+    if (!PROVINCES.has(o.prov)) erreur(`organisation.json, offices[${i}]`, `province inconnue « ${o.prov} »`);
+  });
   (orga.funders || []).forEach((f, i) => {
     const ou = `organisation.json, funders[${i}]`;
-    if (!Array.isArray(f) || f.length < 2 || f.length > 3 || !texte(f[0])) return erreur(ou, "[nom, précision, logo] attendu (précision et logo peuvent être vides)");
+    if (!Array.isArray(f) || f.length < 2 || f.length > 3 || !texte(f[0]))
+      return erreur(ou, "[nom, précision, logo] attendu (précision et logo peuvent être vides)");
     if (f[2] && !existsSync(join(RACINE, "assets/logos", f[2]))) erreur(ou, `logo introuvable : assets/logos/${f[2]}`);
   });
   (orga.how || []).forEach((h, i) => requis(`organisation.json, how[${i}]`, h, ["b", "t", "d"]));
@@ -60,7 +80,8 @@ expertises.forEach((e, i) => {
   const ou = `expertises.json[${i}] ${e.k || ""}`;
   requis(ou, e, ["k", "s", "th", "h1", "st", "sd", "t", "d"]);
   if (!slug(e.s)) erreur(ou, "« s » doit être une adresse en minuscules, chiffres et tirets");
-  if (slugsExp.has(e.s)) erreur(ou, `adresse « ${e.s} » en double`); slugsExp.add(e.s);
+  if (slugsExp.has(e.s)) erreur(ou, `adresse « ${e.s} » en double`);
+  slugsExp.add(e.s);
   if (!Array.isArray(e.tags) || !e.tags.length) erreur(ou, "« tags » : liste attendue");
   if (texte(e.sd) && e.sd.length > 170) avert(ou, `description de ${e.sd.length} caractères (160 conseillés)`);
 });
@@ -81,8 +102,10 @@ plats.forEach((p, i) => {
   requis(ou, p, ["ic", "k", "t", "d", "ctx"]);
   if (texte(p.ic) && !ICO[p.ic]) erreur(ou, `pictogramme « ${p.ic} » absent de assets/js/icones.js`);
   if (!Array.isArray(p.pts)) erreur(ou, "« pts » : liste attendue");
-  if (!Array.isArray(p.kpi) || p.kpi.some(k => !Array.isArray(k) || k.length !== 2)) erreur(ou, "« kpi » : liste de paires [chiffre, libellé] attendue");
-  if (!Array.isArray(p.l) || p.l.length !== 3 || !adresse(p.l[1])) erreur(ou, "« l » : [libellé, adresse, 1 si site externe sinon 0] attendu");
+  if (!Array.isArray(p.kpi) || p.kpi.some(k => !Array.isArray(k) || k.length !== 2))
+    erreur(ou, "« kpi » : liste de paires [chiffre, libellé] attendue");
+  if (!Array.isArray(p.l) || p.l.length !== 3 || !adresse(p.l[1]))
+    erreur(ou, "« l » : [libellé, adresse, 1 si site externe sinon 0] attendu");
 });
 
 const STATUTS = ["En cours", "Achevé", "En préparation", "Statut non publié"];
@@ -98,8 +121,13 @@ if (carto) {
     if (!Array.isArray(p.dm) || !p.dm.length) erreur(ou, "« dm » (domaines) : liste non vide attendue");
     else for (const d of p.dm) if (!doms.has(d)) erreur(ou, `domaine « ${d} » absent de la liste « domaines »`);
     if (!Array.isArray(p.src) || !p.src.length) erreur(ou, "« src » : au moins une source [titre, adresse] attendue");
-    else p.src.forEach((s, j) => { if (!Array.isArray(s) || !texte(s[0]) || !/^https?:\/\//.test(s[1] || "")) erreur(ou, `source ${j + 1} : [titre, adresse http(s)] attendu`); });
-    if (p.ct !== undefined && (!Array.isArray(p.ct) || !texte(p.ct[0]) || !/^https?:\/\//.test(p.ct[1] || ""))) erreur(ou, "« ct » : [contact, adresse de la page source] attendu");
+    else
+      p.src.forEach((s, j) => {
+        if (!Array.isArray(s) || !texte(s[0]) || !/^https?:\/\//.test(s[1] || ""))
+          erreur(ou, `source ${j + 1} : [titre, adresse http(s)] attendu`);
+      });
+    if (p.ct !== undefined && (!Array.isArray(p.ct) || !texte(p.ct[0]) || !/^https?:\/\//.test(p.ct[1] || "")))
+      erreur(ou, "« ct » : [contact, adresse de la page source] attendu");
     provinces(ou, p, groupes);
   });
 }
@@ -116,12 +144,17 @@ histoire.forEach((h, i) => {
 
 const equipe = json("src/data/equipe.json");
 if (equipe) {
-  (equipe.sections || []).forEach(s => (s.profils || []).forEach(m => {
-    const ou = `equipe.json, ${s.titre} : ${m.nom || "?"}`;
-    requis(ou, m, ["fonction", "nom"]);
-    if (m.photo && !existsSync(join(RACINE, "assets/equipe", m.photo))) erreur(ou, `portrait introuvable : assets/equipe/${m.photo}`);
-  }));
-  (equipe.consultants || []).forEach(g => (g.profils || []).forEach(c => requis(`equipe.json, consultants ${g.domaine}`, c, ["nom", "specialite"])));
+  (equipe.sections || []).forEach(s =>
+    (s.profils || []).forEach(m => {
+      const ou = `equipe.json, ${s.titre} : ${m.nom || "?"}`;
+      requis(ou, m, ["fonction", "nom"]);
+      if (m.photo && !existsSync(join(RACINE, "assets/equipe", m.photo)))
+        erreur(ou, `portrait introuvable : assets/equipe/${m.photo}`);
+    })
+  );
+  (equipe.consultants || []).forEach(g =>
+    (g.profils || []).forEach(c => requis(`equipe.json, consultants ${g.domaine}`, c, ["nom", "specialite"]))
+  );
 }
 
 const impact = json("src/data/impact.json");
@@ -130,7 +163,8 @@ if (impact) {
   (impact.recits || []).forEach((a, i) => {
     const ou = `impact.json, récit ${i + 1} ${a.slug || ""}`;
     if (!slug(a.slug)) erreur(ou, "« slug » : minuscules, chiffres et tirets attendus");
-    if (vus.has(a.slug)) erreur(ou, "« slug » en double"); vus.add(a.slug);
+    if (vus.has(a.slug)) erreur(ou, "« slug » en double");
+    vus.add(a.slug);
     if (a.publie !== false) requis(ou, a, ["titre", "chapo", "source"]);
   });
 }
@@ -140,7 +174,11 @@ const { PAGES } = await import(pathToFileURL(join(RACINE, "assets/js/pages.js"))
 const photos = json("src/data/photos.json") || {};
 for (const [k, l] of Object.entries(photos)) {
   if (!(k in PAGES)) erreur(`photos.json, « ${k} »`, "aucune page à cette adresse");
-  l.forEach(x => { if (!existsSync(join(RACINE, "assets/photos", x.f))) erreur(`photos.json, « ${k} »`, `fichier introuvable : assets/photos/${x.f}`); if (!texte(x.alt)) erreur(`photos.json, « ${k} »`, "texte alternatif (alt) manquant"); });
+  l.forEach(x => {
+    if (!existsSync(join(RACINE, "assets/photos", x.f)))
+      erreur(`photos.json, « ${k} »`, `fichier introuvable : assets/photos/${x.f}`);
+    if (!texte(x.alt)) erreur(`photos.json, « ${k} »`, "texte alternatif (alt) manquant");
+  });
 }
 
 const existe = chemin => {
@@ -149,16 +187,20 @@ const existe = chemin => {
   return statSync(p).isDirectory() ? existsSync(join(p, "index.html")) : true;
 };
 const titres = new Map();
-const fichiersHtml = [...Object.keys(PAGES).map(k => k ? k + "/index.html" : "index.html"), "404.html"];
+const fichiersHtml = [...Object.keys(PAGES).map(k => (k ? k + "/index.html" : "index.html")), "404.html"];
 for (const f of fichiersHtml) {
-  if (!existsSync(join(RACINE, f))) { erreur(f, "page absente : lancer npm run generer"); continue; }
+  if (!existsSync(join(RACINE, f))) {
+    erreur(f, "page absente : lancer npm run generer");
+    continue;
+  }
   const h = lire(f);
   const t = (h.match(/<title>([^<]*)<\/title>/) || [])[1];
   if (!t) erreur(f, "balise title absente");
   if (f !== "404.html") {
     if (!/<meta name="description" content="[^"]+">/.test(h)) erreur(f, "description absente");
     if (!/<link rel="canonical" href="[^"]+">/.test(h)) erreur(f, "adresse canonique absente");
-    if (t && titres.has(t)) erreur(f, `titre identique à celui de ${titres.get(t)}`); else if (t) titres.set(t, f);
+    if (t && titres.has(t)) erreur(f, `titre identique à celui de ${titres.get(t)}`);
+    else if (t) titres.set(t, f);
   }
   for (const m of h.matchAll(/(?:href|src)="(\/[^"/][^"]*|\/)"/g)) {
     const chemin = m[1].split(/[?#]/)[0];
@@ -171,5 +213,7 @@ if (!modules.includes("contenu.js")) erreur("assets/js/contenu.js", "absent : la
 // Bilan
 for (const a of avertissements) console.log("Avertissement · " + a);
 for (const e of erreurs) console.log("Erreur · " + e);
-console.log(`${fichiersHtml.length} pages et ${projets.length + (carto ? carto.projets.length : 0)} fiches vérifiées : ${erreurs.length} erreur(s), ${avertissements.length} avertissement(s).`);
+console.log(
+  `${fichiersHtml.length} pages et ${projets.length + (carto ? carto.projets.length : 0)} fiches vérifiées : ${erreurs.length} erreur(s), ${avertissements.length} avertissement(s).`
+);
 process.exit(erreurs.length ? 1 : 0);

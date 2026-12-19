@@ -12,11 +12,14 @@ export const natN = DATA.projets.filter(p => p.nat).length;
 export function carte(id) {
   let o = "";
   DATA.offices.forEach(of => {
-    const c = MAP.cent[of.prov]; if (!c) return;
+    const c = MAP.cent[of.prov];
+    if (!c) return;
     o += `<circle class="office" cx="${c[0]}" cy="${c[1]}" r="7"/><text class="olbl" x="${c[0] + 13}" y="${c[1] + 6}">${esc(of.c)}</text>`;
   });
   let g = "";
-  Object.entries(MAP.paths).forEach(([n, d]) => { g += `<path class="pv hot${local(n).length ? " on" : ""}" data-p="${esc(n)}" d="${d}"><title>${esc(n)}</title></path>`; });
+  Object.entries(MAP.paths).forEach(([n, d]) => {
+    g += `<path class="pv hot${local(n).length ? " on" : ""}" data-p="${esc(n)}" d="${d}"><title>${esc(n)}</title></path>`;
+  });
   return `<div class="map-fig nat" id="${id}">
 <svg viewBox="-10 -10 ${MAP.w + 20} ${MAP.h + 20}" role="img" aria-label="Carte des 23 provinces du Tchad avec les zones d'intervention et les bureaux de Synergie Sahel"><g>${g}</g><g>${o}</g></svg>
 <div class="tip" id="${id}-tip" role="status"></div></div>
@@ -24,25 +27,36 @@ export function carte(id) {
 }
 /** Info-bulle au survol et clic sur les provinces d'une carte affichée (par défaut : liste des projets de la province). */
 export function lieCarte(id, clic, info) {
-  const box = document.getElementById(id); if (!box) return;
+  const box = document.getElementById(id);
+  if (!box) return;
   const tip = document.getElementById(id + "-tip");
   box.querySelectorAll(".pv").forEach(p => {
     const n = p.dataset.p;
     p.addEventListener("mouseenter", () => {
-      const l = local(n), tot = l.length + natN;
-      tip.innerHTML = info ? info(n) : `<b>${esc(n)}</b><span class="n">${tot} mandat${tot > 1 ? "s" : ""}</span>` +
-        (l.length ? `<ul>${l.slice(0, 4).map(x => `<li>${esc(x.t)}</li>`).join("")}</ul>` : "") +
-        `<ul><li>${natN} programmes à couverture nationale</li></ul>`;
+      const l = local(n),
+        tot = l.length + natN;
+      tip.innerHTML = info
+        ? info(n)
+        : `<b>${esc(n)}</b><span class="n">${tot} mandat${tot > 1 ? "s" : ""}</span>` +
+          (l.length
+            ? `<ul>${l
+                .slice(0, 4)
+                .map(x => `<li>${esc(x.t)}</li>`)
+                .join("")}</ul>`
+            : "") +
+          `<ul><li>${natN} programmes à couverture nationale</li></ul>`;
       tip.classList.add("on");
     });
     p.addEventListener("mousemove", e => {
       const r = box.getBoundingClientRect();
-      let x = e.clientX - r.left + 14; const y = e.clientY - r.top + 14;
+      let x = e.clientX - r.left + 14;
+      const y = e.clientY - r.top + 14;
       if (x + 260 > r.width) x = e.clientX - r.left - 270;
-      tip.style.left = Math.max(0, x) + "px"; tip.style.top = y + "px";
+      tip.style.left = Math.max(0, x) + "px";
+      tip.style.top = y + "px";
     });
     p.addEventListener("mouseleave", () => tip.classList.remove("on"));
-    p.addEventListener("click", () => clic ? clic(n) : aller("/projets/?p=" + encodeURIComponent(n)));
+    p.addEventListener("click", () => (clic ? clic(n) : aller("/projets/?p=" + encodeURIComponent(n))));
   });
 }
 
@@ -60,19 +74,34 @@ export function carteGen(id, compte, legende, aria) {
 }
 /* Affiche sur une carte les provinces d'un seul projet (p), ou revient à la vue d'ensemble (p nul). */
 export function peindreProjet(id, p, noteId) {
-  const box = document.getElementById(id); if (!box) return;
+  const box = document.getElementById(id);
+  if (!box) return;
   box.classList.toggle("focus", !!p);
   box.classList.toggle("focus-nat", !!(p && p.nat));
-  box.querySelectorAll(".pv").forEach(x => x.classList.toggle("in", !!p && !p.nat && (p.prov || []).includes(x.dataset.p)));
-  const note = document.getElementById(noteId); if (!note) return;
-  if (!p) { note.textContent = ""; return; }
+  box
+    .querySelectorAll(".pv")
+    .forEach(x => x.classList.toggle("in", !!p && !p.nat && (p.prov || []).includes(x.dataset.p)));
+  const note = document.getElementById(noteId);
+  if (!note) return;
+  if (!p) {
+    note.textContent = "";
+    return;
+  }
   const n = (p.prov || []).length;
-  note.innerHTML = p.nat ? `<b>${esc(p.s || p.t)}</b>${typo(" : couverture nationale. " + (p.zo || ""))}`
-    : n ? `<b>${esc(p.s || p.t)}</b>${typo(" : " + n + " province" + (n > 1 ? "s" : "") + " sur la carte. " + (p.zo || ""))}`
-    : `<b>${esc(p.s || p.t)}</b>${typo(" : aucune province nommée. " + (p.zo || ""))}`;
+  note.innerHTML = p.nat
+    ? `<b>${esc(p.s || p.t)}</b>${typo(" : couverture nationale. " + (p.zo || ""))}`
+    : n
+      ? `<b>${esc(p.s || p.t)}</b>${typo(" : " + n + " province" + (n > 1 ? "s" : "") + " sur la carte. " + (p.zo || ""))}`
+      : `<b>${esc(p.s || p.t)}</b>${typo(" : aucune province nommée. " + (p.zo || ""))}`;
 }
 /** Liste déroulante « Projet affiché sur la carte ». */
-export const choixProjet = (id, liste, nom) => `<label class="fld"><span>Projet affiché sur la carte</span><select id="${id}"><option value="">Tous les projets</option>${liste.map((p, i) => `<option value="${i}">${esc(nom(p))}</option>`).join("")}</select></label>`;
+export const choixProjet = (id, liste, nom) =>
+  `<label class="fld"><span>Projet affiché sur la carte</span><select id="${id}"><option value="">Tous les projets</option>${liste.map((p, i) => `<option value="${i}">${esc(nom(p))}</option>`).join("")}</select></label>`;
 
 /** Mini-carte d'une étape de la page « Notre histoire ». */
-export const miniCarte = h => `<svg class="hi-map" viewBox="-10 -10 ${MAP.w + 20} ${MAP.h + 20}" role="img" aria-label="${esc(h.nat ? "Carte du Tchad, mandat de portée nationale" : "Carte du Tchad, provinces concernées : " + h.prov.join(", "))}">${Object.entries(MAP.paths).map(([n, d]) => `<path class="${h.nat ? "nat" : (h.prov || []).includes(n) ? "in" : ""}" d="${d}"/>`).join("")}</svg>`;
+export const miniCarte = h =>
+  `<svg class="hi-map" viewBox="-10 -10 ${MAP.w + 20} ${MAP.h + 20}" role="img" aria-label="${esc(h.nat ? "Carte du Tchad, mandat de portée nationale" : "Carte du Tchad, provinces concernées : " + h.prov.join(", "))}">${Object.entries(
+    MAP.paths
+  )
+    .map(([n, d]) => `<path class="${h.nat ? "nat" : (h.prov || []).includes(n) ? "in" : ""}" d="${d}"/>`)
+    .join("")}</svg>`;

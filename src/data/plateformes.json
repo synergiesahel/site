@@ -12,24 +12,11 @@
     ],
     "ctx": "Veille du Tchad méridional",
     "kpi": [
-      [
-        "378",
-        "événements recensés depuis novembre 2021"
-      ],
-      [
-        "135",
-        "localités géolocalisées au village"
-      ],
-      [
-        "3",
-        "provinces sous veille continue"
-      ]
+      ["378", "événements recensés depuis novembre 2021"],
+      ["135", "localités géolocalisées au village"],
+      ["3", "provinces sous veille continue"]
     ],
-    "l": [
-      "Ouvrir la plateforme",
-      "https://www.cvit.synergiesahel.org/",
-      1
-    ]
+    "l": ["Ouvrir la plateforme", "https://www.cvit.synergiesahel.org/", 1]
   },
   {
     "ic": "phone",
@@ -44,24 +31,11 @@
     ],
     "ctx": "Étude des marchés de produits locaux, N'Djaména",
     "kpi": [
-      [
-        "6 à 8",
-        "sites de marché"
-      ],
-      [
-        "3",
-        "experts mobilisés"
-      ],
-      [
-        "65",
-        "jours-experts"
-      ]
+      ["6 à 8", "sites de marché"],
+      ["3", "experts mobilisés"],
+      ["65", "jours-experts"]
     ],
-    "l": [
-      "Ouvrir zottle.org",
-      "https://zottle.org/",
-      1
-    ]
+    "l": ["Ouvrir zottle.org", "https://zottle.org/", 1]
   },
   {
     "ic": "book",
@@ -76,23 +50,10 @@
     ],
     "ctx": "Plateforme SWEDD+",
     "kpi": [
-      [
-        "23",
-        "modules"
-      ],
-      [
-        "17",
-        "provinces"
-      ],
-      [
-        "50",
-        "relais communautaires"
-      ]
+      ["23", "modules"],
+      ["17", "provinces"],
+      ["50", "relais communautaires"]
     ],
-    "l": [
-      "Demander une présentation",
-      "/contact/",
-      0
-    ]
+    "l": ["Demander une présentation", "/contact/", 0]
   }
 ]

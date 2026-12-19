@@ -5,9 +5,21 @@ import { $, esc, ARR } from "../outils.js";
 
 export function pageCandidature() {
   const provs = Object.keys(MAP.paths).sort((a, b) => a.localeCompare(b, "fr"));
-  const profils = ["Enquêteur ou enquêtrice", "Superviseur ou superviseuse", "Coach d'entrepreneurs", "Analyste de données", "Consultant thématique"];
+  const profils = [
+    "Enquêteur ou enquêtrice",
+    "Superviseur ou superviseuse",
+    "Coach d'entrepreneurs",
+    "Analyste de données",
+    "Consultant thématique"
+  ];
   const langues = ["Français", "Arabe tchadien", "Ngambaye", "Sara", "Anglais"];
-  return tete("Rejoindre le vivier.", "Enquêteurs, superviseurs, coachs, analystes et consultants : indiquez votre profil et votre province. Nous vous contactons quand un mandat correspond.", 14) + `
+  return (
+    tete(
+      "Rejoindre le vivier.",
+      "Enquêteurs, superviseurs, coachs, analystes et consultants : indiquez votre profil et votre province. Nous vous contactons quand un mandat correspond.",
+      14
+    ) +
+    `
 <section class="sec pb-xxl"><div class="split">
 <div><div class="contacts">
 <div class="contact"><div><div class="contact-name">Qui peut candidater</div><div class="contact-desc">Toute personne qui réside dans l'une des 23 provinces et a une expérience de collecte, de supervision, de coaching ou d'analyse.</div></div></div>
@@ -26,13 +38,18 @@ export function pageCandidature() {
 <div><button class="btn btn-primary" id="k-send" type="button">Préparer ma candidature ${ARR}</button></div>
 <p class="note">Le bouton ouvre votre messagerie avec la candidature préremplie ; joignez-y votre CV. Aucune donnée n'est stockée sur ce site.</p>
 </div>
-</div></section>` + `
-${bande("Confier un mandat à Synergie Sahel", "Nous contacter", "/contact/")}`;
+</div></section>` +
+    `
+${bande("Confier un mandat à Synergie Sahel", "Nous contacter", "/contact/")}`
+  );
 }
 export function lieCandidature() {
   $("#k-send").addEventListener("click", () => {
     const v = id => ((document.getElementById(id) || {}).value || "").trim();
-    const lg = [...document.querySelectorAll('input[name="k-l"]:checked')].map(x => x.value).concat(v("k-la") ? [v("k-la")] : []).join(", ");
+    const lg = [...document.querySelectorAll('input[name="k-l"]:checked')]
+      .map(x => x.value)
+      .concat(v("k-la") ? [v("k-la")] : [])
+      .join(", ");
     const body = `Nom et prénom : ${v("k-n")}\nTéléphone : ${v("k-tel")}\nCourriel : ${v("k-e")}\nProvince de résidence : ${v("k-p")}\nProfil : ${v("k-pr")}\nAnnées d'expérience : ${v("k-a")}\nDiplôme : ${v("k-d")}\nLangues : ${lg}\nOutils : ${v("k-o")}\n\nExpériences récentes :\n${v("k-m")}\n\nCV en pièce jointe.`;
     location.href = `mailto:salamat@synergiesahel.org?subject=${encodeURIComponent("Candidature au vivier : " + v("k-pr") + ", " + v("k-p"))}&body=${encodeURIComponent(body)}`;
   });

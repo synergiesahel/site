@@ -11,8 +11,20 @@ export const DATA = {
   expertises: contenu.expertises,
   projets: contenu.projets,
   /* Équipe (src/data/equipe.json) : sections de profils, puis consultants associés par domaine */
-  team: (equipe.sections || []).map(g => ({ g: g.titre, p: (g.profils || []).map(m => ({ r: m.fonction, n: m.nom, bio: m.parcours || "", li: m.linkedin || "", img: m.photo || "" })) })),
-  assoc: (equipe.consultants || []).map(g => [g.domaine, (g.profils || []).map(c => [c.nom, c.specialite, c.mission || ""])])
+  team: (equipe.sections || []).map(g => ({
+    g: g.titre,
+    p: (g.profils || []).map(m => ({
+      r: m.fonction,
+      n: m.nom,
+      bio: m.parcours || "",
+      li: m.linkedin || "",
+      img: m.photo || ""
+    }))
+  })),
+  assoc: (equipe.consultants || []).map(g => [
+    g.domaine,
+    (g.profils || []).map(c => [c.nom, c.specialite, c.mission || ""])
+  ])
 };
 
 /** Plateformes présentées sur /plateformes/ et sur l'accueil (src/data/plateformes.json). */
