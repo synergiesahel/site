@@ -1,11 +1,11 @@
 # Site de Synergie Sahel
 
-Code source de https://www.synergiesahel.org. Le site est statique et publié par GitHub Pages depuis la branche `main`. Chaque page est écrite en HTML à l'avance par un script Node, à partir du contenu rangé dans `content/` ; un module JavaScript ajoute ensuite dans le navigateur la navigation sans rechargement, les filtres et les cartes. Aucun framework, aucune dépendance à installer : Node 18 ou plus suffit.
+Code source de https://www.synergiesahel.org. Le site est statique et publié par GitHub Pages depuis la branche `main`. Chaque page est écrite en HTML à l'avance par un script Node, à partir du contenu rangé dans `src/data/` ; un module JavaScript ajoute ensuite dans le navigateur la navigation sans rechargement, les filtres et les cartes. Aucun framework, aucune dépendance à installer : Node 18 ou plus suffit.
 
 ## Démarrage rapide
 
 ```
-npm run generer    # écrit les pages à partir de content/ et assets/js/
+npm run generer    # écrit les pages à partir de src/data/ et assets/js/
 npm run verifier   # contrôle le contenu, les titres, les descriptions et les liens internes
 npm run serveur    # sert le site sur http://localhost:8000/
 ```
@@ -15,7 +15,7 @@ Le site doit être ouvert par le serveur local et non en double-cliquant sur un 
 ## Organisation du dépôt
 
 ```
-content/              contenu modifiable, en JSON (voir docs/contenu.md)
+src/data/              contenu modifiable, en JSON (voir docs/contenu.md)
 assets/
   js/                 code du site, un module par rôle (voir docs/architecture.md)
     main.js           point d'entrée dans le navigateur
@@ -43,16 +43,16 @@ index.html            page d'accueil générée, qui sert aussi de gabarit à to
 
 | Ce qui change | Fichier |
 | --- | --- |
-| Références de Synergie Sahel (page Projets, cartes, accueil) | `content/projets.json` |
-| Expertises, avec le titre et la description de leur page | `content/expertises.json` |
-| Bureaux, bailleurs de référence (avec leur logo dans `assets/logos/`), méthode | `content/organisation.json` |
-| Plateformes (Chad Conflict and Violence Tracker, Zottle, HUB JEUNE) | `content/plateformes.json` |
-| Cartographie de l'appui à l'entrepreneuriat | `content/cartographie.json` |
-| Page « Notre histoire » | `content/histoire.json` |
-| Équipe et consultants associés | `content/equipe.json`, portraits dans `assets/equipe/` |
-| Récits Impact | `content/impact.json`, ou la page `/admin/` |
-| Photos d'action (deux au plus par page) | `content/photos.json`, fichiers dans `assets/photos/` |
-| Groupes de provinces (les 17 provinces du SWEDD+) | `content/provinces.json` |
+| Références de Synergie Sahel (page Projets, cartes, accueil) | `src/data/projets.json` |
+| Expertises, avec le titre et la description de leur page | `src/data/expertises.json` |
+| Bureaux, bailleurs de référence (avec leur logo dans `assets/logos/`), méthode | `src/data/organisation.json` |
+| Plateformes (Chad Conflict and Violence Tracker, Zottle, HUB JEUNE) | `src/data/plateformes.json` |
+| Cartographie de l'appui à l'entrepreneuriat | `src/data/cartographie.json` |
+| Page « Notre histoire » | `src/data/histoire.json` |
+| Équipe et consultants associés | `src/data/equipe.json`, portraits dans `assets/equipe/` |
+| Récits Impact | `src/data/impact.json`, ou la page `/admin/` |
+| Photos d'action (deux au plus par page) | `src/data/photos.json`, fichiers dans `assets/photos/` |
+| Groupes de provinces (les 17 provinces du SWEDD+) | `src/data/provinces.json` |
 | Titre et description d'une rubrique pour les moteurs de recherche | `assets/js/pages.js` |
 | Textes fixes d'une rubrique (titres, paragraphes, formulaires) | `assets/js/pages/<rubrique>.js` |
 | En-tête, menu, pied de page | `index.html` (gabarit) |
@@ -100,7 +100,7 @@ Pour annuler une publication, utiliser le bouton Revert de la demande de fusion 
 ## Documentation
 
 - `docs/architecture.md` : fonctionnement du site, rôle de chaque module, ajout d'une page, conventions de code.
-- `docs/contenu.md` : description de chaque fichier de `content/`, champ par champ.
+- `docs/contenu.md` : description de chaque fichier de `src/data/`, champ par champ.
 - `docs/administration.md` : page d'administration des récits Impact et accès des administrateurs.
 - `CHANGELOG.md` : journal des modifications visibles sur le site.
 

@@ -1,8 +1,8 @@
-// Rubrique Impact (/impact/ et /impact/<slug>/) : récits de mission chiffrés, lus dans content/impact.json
+// Rubrique Impact (/impact/ et /impact/<slug>/) : récits de mission chiffrés, lus dans src/data/impact.json
 // et modifiables depuis /admin/. Les espaces insécables du français sont ajoutés ici (typoTout).
 import { RECITS } from "../donnees.js";
-import { bande, tete, diaporama } from "../composants.js";
-import { esc, typoTout, ARR } from "../outils.js";
+import { bande, tete, diaporama, enteteSection, lienFleche, ligne } from "../composants.js";
+import { esc, typoTout } from "../outils.js";
 
 /** Récits publiés, dans l'ordre du fichier. Mis à jour par chargerImpact() ; pages.js en tire une page par récit. */
 export let IMPACT = [];
@@ -16,7 +16,7 @@ function chiffresImpact(list, cls) {
   return `<div class="im-figs${cls ? " " + cls : ""}">${(list || []).filter(c => c && c.n).map(c => `<div class="im-fig"><p class="im-num">${esc(c.n)}</p><p class="im-lab">${esc(c.l || "")}</p>${c.d ? `<p class="im-det">${esc(c.d)}</p>` : ""}${c.href ? `<a class="im-more" href="${c.href}">Lire le récit</a>` : ""}</div>`).join("")}</div>`;
 }
 function listeImpact(list) {
-  return `<div class="rows">${list.map(a => `<a class="row" href="/impact/${a.slug}/"><div><div class="im-meta">${[a.programme, a.zone, lecture(a) + " min de lecture"].filter(Boolean).map(esc).join(" · ")}</div><div class="row-title">${esc(a.titre)}</div><div class="row-desc">${esc(a.chapo)}</div></div><span class="row-arrow" aria-hidden="true">&#8594;</span></a>`).join("")}</div>`;
+  return `<div class="rows">${list.map(a => ligne({ h: `/impact/${a.slug}/`, meta: [a.programme, a.zone, lecture(a) + " min de lecture"].filter(Boolean).map(esc).join(" · "), titre: esc(a.titre), desc: esc(a.chapo) })).join("")}</div>`;
 }
 /* Couleur des blocs : brun sombre vers brun clair pour les chiffres, crème en damier pour les récits (modèle C-VIT). */
 function blocsUnes(list) {
@@ -37,7 +37,7 @@ const DIAPOS_IMPACT = [
 const diaposImpact = () => DIAPOS_IMPACT.filter(x => IMPACT.some(a => a.slug === x.slug)).map(x => ({ ...x, l: "Lire le récit", h: "/impact/" + x.slug + "/" }));
 const unes = () => IMPACT.filter(a => a.une.n).slice(0, 4).map(a => ({ n: a.une.n, l: a.une.l, href: "/impact/" + a.slug + "/" }));
 export const blocImpactAccueil = () => IMPACT.length ? `<section class="sec pb-xl">
-<div class="head"><div><h2 class="h2">Résultats de nos dernières missions</h2></div><a class="link-arrow" href="/impact/">Tous les récits ${ARR}</a></div>
+${enteteSection("Résultats de nos dernières missions", lienFleche("Tous les récits", "/impact/"))}
 ${chiffresImpact(unes(), "im-figs--4")}
 </section>` : "";
 export function pageImpact() {
@@ -70,11 +70,11 @@ ${bande("Faire mesurer les résultats d'un programme au Tchad", "Nous contacter"
 preparerImpact(RECITS);
 
 /**
- * Relit content/impact.json en ligne, pour afficher les modifications faites depuis /admin/ avant la régénération
+ * Relit src/data/impact.json en ligne, pour afficher les modifications faites depuis /admin/ avant la régénération
  * des pages. En cas d'échec, les récits de la dernière génération restent affichés.
  */
 export function chargerImpact() {
-  return fetch("/content/impact.json?v=" + Date.now(), { cache: "no-store" })
+  return fetch("/src/data/impact.json?v=" + Date.now(), { cache: "no-store" })
     .then(r => { if (!r.ok) throw new Error(String(r.status)); return r.json(); })
     .then(d => preparerImpact(d))
     .catch(() => {});

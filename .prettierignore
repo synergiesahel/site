@@ -1,0 +1,19 @@
+# Fichiers que Prettier ne reformate pas (npm run format).
+node_modules/
+package-lock.json
+# Pages et fichiers générés par outils/generer.mjs
+*.html
+404.html
+sitemap.xml
+robots.txt
+assets/js/contenu.js
+# Gabarit et composants HTML : leur mise en forme est reprise telle quelle dans les pages ;
+# un reformatage changerait les pages générées.
+src/gabarit/
+src/composants/
+# Récits Impact : fichier réécrit par la page /admin/ (JSON.stringify, retrait de deux espaces).
+src/data/impact.json
+# Textes rédigés à la main
+*.md
+# Page d'administration (écrite à la main, hors du gabarit)
+admin/

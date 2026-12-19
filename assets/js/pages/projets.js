@@ -3,8 +3,8 @@
 import { DATA } from "../donnees.js";
 import { ICO } from "../icones.js";
 import { carte, lieCarte, peindreProjet, choixProjet } from "../carte.js";
-import { tete, ligneProjet, pubZottle, bande } from "../composants.js";
-import { $, esc, ARR } from "../outils.js";
+import { tete, ligneProjet, pubZottle, bande, lienFleche } from "../composants.js";
+import { $, esc } from "../outils.js";
 import { replierFiltres } from "../animations.js";
 
 /* Blocs de couleur des domaines, en ouverture de page : chacun filtre la liste des références. */
@@ -26,7 +26,7 @@ export function pageProjets() {
 <div class="facets" id="pills">${th.map(t => `<button type="button" class="pill facet${t === "Tous" ? " on" : ""}" data-t="${esc(t)}"><span>${esc(t === "Tous" ? "Tous les domaines" : t)}</span><span class="facet-n">${nb(t)}</span></button>`).join("")}</div>
 </details></aside>
 <div class="liste"><div class="count" id="count" aria-live="polite">${DATA.projets.length} mandats</div><div class="rows" id="plist">${DATA.projets.map((p, i) => ligneProjet(p, false, i)).join("")}</div>
-<p class="note"><a class="link-arrow" href="/cartographie/">Cartographie : les projets d'appui à l'entrepreneuriat au Tchad, tous bailleurs confondus ${ARR}</a></p></div>
+<p class="note">${lienFleche("Cartographie : les projets d'appui à l'entrepreneuriat au Tchad, tous bailleurs confondus", "/cartographie/")}</p></div>
 <div class="side"><div class="map-card">${choixProjet("psel", DATA.projets, p => p.t)}${carte("carte-proj")}<p class="map-note" id="pnote" aria-live="polite"></p></div>
 ${pubZottle()}</div>
 </div></section>` + `

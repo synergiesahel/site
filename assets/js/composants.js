@@ -4,13 +4,31 @@ import { esc, typo, ARR } from "./outils.js";
 
 /** Ligne d'une référence de Synergie Sahel. lien : version courte cliquable (accueil) ; i : index, pour le bouton « Voir sur la carte ». */
 export function ligneProjet(p, lien, i) {
-  const tag = lien ? "a" : "article";
-  return `<${tag} class="news-row${lien ? "" : " pr"}"${lien ? ' href="/projets/"' : ""}>
+  const tag = lien ? "a" : "article";
+  return `<${tag} class="news-row${lien ? "" : " pr"}"${lien ? ' href="/projets/"' : ""}>
 <div class="news-date">${esc(p.an)}</div>
-<div><h3 class="news-title">${esc(p.t)}</h3>${lien ? "" : `<p class="news-desc">${esc(p.d)}</p>`}
-<p class="news-res">${esc(p.re)}</p>${!lien && p.u ? `<p class="news-ext"><a class="link-arrow" href="${p.u[1]}" target="_blank" rel="noopener">${esc(p.u[0])} ${ARR}</a></p>` : ""}
+<div><h3 class="news-title">${esc(p.t)}</h3>${lien ? "" : `<p class="news-desc">${esc(p.d)}</p>`}
+<p class="news-res">${esc(p.re)}</p>${!lien && p.u ? `<p class="news-ext">${lienFleche(esc(p.u[0]), p.u[1], { externe: true })}</p>` : ""}
 <div class="news-meta"><b>${esc(p.th)}</b> · ${esc(p.cl)} · ${esc(p.zo)}</div>${i === undefined ? "" : `<button class="row-map" type="button" data-i="${i}">Voir sur la carte</button>`}</div>
-${lien ? '<span class="news-arrow" aria-hidden="true">&#8594;</span>' : "<span></span>"}</${tag}>`;
+${lien ? '<span class="news-arrow" aria-hidden="true">&#8594;</span>' : "<span></span>"}</${tag}>`;
+}
+
+/** Lien suivi d'une flèche : libellé l (HTML), adresse h ; o.cls ajoute une classe, o.externe ouvre un nouvel onglet. */
+export const lienFleche = (l, h, o = {}) =>
+  `<a class="link-arrow${o.cls ? " " + o.cls : ""}" href="${h}"${o.externe ? ' target="_blank" rel="noopener"' : ""}>${l} ${ARR}</a>`;
+
+/** En-tête de section : titre t (h2, HTML), lien facultatif l (HTML, en général lienFleche) aligné à droite. */
+export const enteteSection = (t, l) => `<div class="head"><div><h2 class="h2">${t}</h2></div>${l || ""}</div>`;
+
+/** Tuile cliquable (accueil, bloc « Voir aussi ») : titre t et description d (HTML déjà échappé), adresse h. */
+export const tuile = (t, d, h) =>
+  `<a class="tile" href="${h}"><span class="tile-t">${t}</span><span class="tile-d">${d}</span><span class="tile-l" aria-hidden="true">&#8594;</span></a>`;
+
+/** Ligne cliquable d'une liste <div class="rows"> : adresse h, titre et description desc (HTML déjà échappé, desc
+ * facultative), variante « compact » ou « lead », pictogramme ico (icones.js), ligne meta au-dessus du titre. */
+export function ligne({ h, titre, desc, variante, ico, meta }) {
+  const cls = "row" + (variante ? " row--" + variante : "") + (ico ? " has-ico" : "");
+  return `<a class="${cls}" href="${h}">${ico || ""}<div>${meta ? `<div class="im-meta">${meta}</div>` : ""}<div class="row-title">${titre}</div>${desc === undefined ? "" : `<div class="row-desc">${desc}</div>`}</div><span class="row-arrow" aria-hidden="true">&#8594;</span></a>`;
 }
 
 /** Bandeau d'appel à l'action en bas de page : titre t, libellé l, adresse h. */

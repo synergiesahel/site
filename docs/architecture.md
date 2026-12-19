@@ -4,14 +4,14 @@
 
 Le site est un ensemble de pages statiques servies par GitHub Pages. Il n'y a ni serveur d'application, ni base de données, ni framework.
 
-1. Le contenu est rangé dans `content/*.json`.
+1. Le contenu est rangé dans `src/data/*.json`.
 2. `outils/generer.mjs` recopie ce contenu dans `assets/js/contenu.js`, exécute les modules de `assets/js/` dans Node et écrit une page HTML complète par adresse (`/projets/index.html`, `/impact/femmes-et-paix/index.html`, etc.), avec le titre, la description, l'adresse canonique et les données structurées pour les moteurs de recherche.
 3. Dans le navigateur, `assets/js/main.js` reprend la main : la page affichée est déjà complète, le script ajoute la navigation sans rechargement, les filtres, les cartes interactives et les exports.
 
 Une page reste lisible sans JavaScript, et Google lit le contenu sans exécuter de script.
 
 ```
-content/*.json ──► outils/generer.mjs ──► assets/js/contenu.js
+src/data/*.json ──► outils/generer.mjs ──► assets/js/contenu.js
                           │
                           ├─ importe assets/js/pages.js (même code que le navigateur)
                           └─► <adresse>/index.html, 404.html, sitemap.xml, robots.txt
@@ -31,7 +31,7 @@ Navigateur : <adresse>/index.html ──► assets/js/main.js ──► chargerI
 | `carte.js` | Cartes SVG du Tchad : carte des mandats, carte générique de la cartographie, mise en évidence d'un projet, mini-cartes de la page Histoire. |
 | `carte-tchad.js` | Contours des 23 provinces et position des étiquettes. Données géographiques, à ne modifier que pour corriger un tracé. |
 | `donnees.js` | Accès au contenu (`DATA`, `PLATS`, `CORDIS`, `HISTOIRE`, `PHOTOS`, `RECITS`), sous la forme qu'attendent les pages. |
-| `contenu.js` | Généré par `outils/generer.mjs` à partir de `content/`. Ne pas le modifier. |
+| `contenu.js` | Généré par `outils/generer.mjs` à partir de `src/data/`. Ne pas le modifier. |
 | `outils.js` | Échappement HTML (`esc`), typographie française (`typo`), raccourci de description (`resume`), empreinte, navigation (`aller`), constantes (`SITE`, `SYNEX`, `ARR`). |
 | `icones.js` | Pictogrammes au trait, une entrée par pictogramme. |
 
@@ -60,7 +60,7 @@ Pour une ancienne adresse à conserver, ajouter la correspondance dans `REDIRECT
 
 ## Ajouter un champ de contenu
 
-1. Ajouter le champ dans le fichier de `content/` concerné et le décrire dans `docs/contenu.md`.
+1. Ajouter le champ dans le fichier de `src/data/` concerné et le décrire dans `docs/contenu.md`.
 2. L'utiliser dans la page (`assets/js/pages/…`), toujours à travers `esc()`, et `typo()` pour un texte en français.
 3. S'il est obligatoire ou limité à certaines valeurs, ajouter le contrôle dans `outils/verifier.mjs`.
 
@@ -75,10 +75,10 @@ Pour une ancienne adresse à conserver, ajouter la correspondance dans `REDIRECT
 
 ## Vérification
 
-`npm run verifier` contrôle les fichiers de `content/` (champs obligatoires, statuts et domaines autorisés, provinces orthographiées comme dans `carte-tchad.js`, images présentes) et les pages générées (titre, description, adresse canonique, titres uniques, liens internes). Le workflow `.github/workflows/generer-pages.yml` lance la génération et la vérification sur chaque demande de fusion et sur `main`.
+`npm run verifier` contrôle les fichiers de `src/data/` (champs obligatoires, statuts et domaines autorisés, provinces orthographiées comme dans `carte-tchad.js`, images présentes) et les pages générées (titre, description, adresse canonique, titres uniques, liens internes). Le workflow `.github/workflows/generer-pages.yml` lance la génération et la vérification sur chaque demande de fusion et sur `main`.
 
 ## Points connus
 
 - Les champs du contenu hérités de la première version ont des noms courts (`t`, `th`, `cl`, `zo`…). Leur signification est donnée dans `docs/contenu.md` ; les renommer demande de modifier en même temps le contenu et les pages qui les lisent.
-- Les textes fixes des rubriques (titres, paragraphes d'introduction, formulaires) sont écrits dans `assets/js/pages/*.js`, pas dans `content/`.
+- Les textes fixes des rubriques (titres, paragraphes d'introduction, formulaires) sont écrits dans `assets/js/pages/*.js`, pas dans `src/data/`.
 - Sur l'accueil, la ligne de Synex et les chiffres de couverture sont écrits dans `assets/js/pages/accueil.js`.

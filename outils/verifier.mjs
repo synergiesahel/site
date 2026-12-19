@@ -1,4 +1,4 @@
-// Vérifie le contenu (content/*.json) et les pages générées, sans dépendance.
+// Vérifie le contenu (src/data/*.json) et les pages générées, sans dépendance.
 // Usage : npm run verifier   (après npm run generer). Code de sortie 1 s'il reste une erreur.
 //
 // Contenu : champs obligatoires, valeurs autorisées, provinces connues, fichiers d'image présents.
@@ -28,7 +28,7 @@ const adresse = v => typeof v === "string" && (/^https?:\/\//.test(v) || v.start
 function requis(ou, o, champs) {
   for (const c of champs) if (!texte(o[c])) erreur(ou, `champ « ${c} » manquant ou vide`);
 }
-/** Vérifie un champ « prov » : liste de provinces connues, ou nom d'un groupe de content/provinces.json. */
+/** Vérifie un champ « prov » : liste de provinces connues, ou nom d'un groupe de src/data/provinces.json. */
 function provinces(ou, o, groupes) {
   if (o.prov === undefined) return;
   if (typeof o.prov === "string") { if (!groupes[o.prov]) erreur(ou, `groupe de provinces inconnu « ${o.prov} »`); return; }
@@ -38,11 +38,11 @@ function provinces(ou, o, groupes) {
 
 // Contenu
 const lienExterne = (ou, o) => { if (o.u !== undefined && (!Array.isArray(o.u) || !texte(o.u[0]) || !/^https?:\/\//.test(o.u[1] || ""))) erreur(ou, "« u » : [libellé, adresse http(s)] attendu"); };
-const provincesJson = json("content/provinces.json") || { groupes: {} };
+const provincesJson = json("src/data/provinces.json") || { groupes: {} };
 const groupes = provincesJson.groupes || {};
 for (const [g, l] of Object.entries(groupes)) provinces(`provinces.json, groupe ${g}`, { prov: l }, {});
 
-const orga = json("content/organisation.json");
+const orga = json("src/data/organisation.json");
 if (orga) {
   (orga.offices || []).forEach((o, i) => { requis(`organisation.json, offices[${i}]`, o, ["c", "p", "prov"]); if (!PROVINCES.has(o.prov)) erreur(`organisation.json, offices[${i}]`, `province inconnue « ${o.prov} »`); });
   (orga.funders || []).forEach((f, i) => {
@@ -53,7 +53,7 @@ if (orga) {
   (orga.how || []).forEach((h, i) => requis(`organisation.json, how[${i}]`, h, ["b", "t", "d"]));
 }
 
-const expertises = json("content/expertises.json") || [];
+const expertises = json("src/data/expertises.json") || [];
 const themes = new Set(expertises.map(e => e.th));
 const slugsExp = new Set();
 expertises.forEach((e, i) => {
@@ -65,7 +65,7 @@ expertises.forEach((e, i) => {
   if (texte(e.sd) && e.sd.length > 170) avert(ou, `description de ${e.sd.length} caractères (160 conseillés)`);
 });
 
-const projets = json("content/projets.json") || [];
+const projets = json("src/data/projets.json") || [];
 projets.forEach((p, i) => {
   const ou = `projets.json[${i}] ${(p.t || "").slice(0, 40)}`;
   requis(ou, p, ["t", "th", "an", "cl", "zo", "d", "re"]);
@@ -75,7 +75,7 @@ projets.forEach((p, i) => {
   if (!p.nat && p.prov === undefined) avert(ou, "ni « prov » ni « nat » : le projet n'apparaît sur aucune carte");
 });
 
-const plats = json("content/plateformes.json") || [];
+const plats = json("src/data/plateformes.json") || [];
 plats.forEach((p, i) => {
   const ou = `plateformes.json[${i}] ${p.k || ""}`;
   requis(ou, p, ["ic", "k", "t", "d", "ctx"]);
@@ -86,7 +86,7 @@ plats.forEach((p, i) => {
 });
 
 const STATUTS = ["En cours", "Achevé", "En préparation", "Statut non publié"];
-const carto = json("content/cartographie.json");
+const carto = json("src/data/cartographie.json");
 if (carto) {
   if (!texte(carto.mise_a_jour)) erreur("cartographie.json", "« mise_a_jour » manquant");
   const doms = new Set(carto.domaines || []);
@@ -104,7 +104,7 @@ if (carto) {
   });
 }
 
-const histoire = json("content/histoire.json") || [];
+const histoire = json("src/data/histoire.json") || [];
 histoire.forEach((h, i) => {
   const ou = `histoire.json[${i}] ${h.an || ""}`;
   requis(ou, h, ["an", "lieu", "tx"]);
@@ -114,7 +114,7 @@ histoire.forEach((h, i) => {
   if (!h.nat && !h.prov) erreur(ou, "« prov » ou « nat » attendu (mini-carte)");
 });
 
-const equipe = json("content/equipe.json");
+const equipe = json("src/data/equipe.json");
 if (equipe) {
   (equipe.sections || []).forEach(s => (s.profils || []).forEach(m => {
     const ou = `equipe.json, ${s.titre} : ${m.nom || "?"}`;
@@ -124,7 +124,7 @@ if (equipe) {
   (equipe.consultants || []).forEach(g => (g.profils || []).forEach(c => requis(`equipe.json, consultants ${g.domaine}`, c, ["nom", "specialite"])));
 }
 
-const impact = json("content/impact.json");
+const impact = json("src/data/impact.json");
 if (impact) {
   const vus = new Set();
   (impact.recits || []).forEach((a, i) => {
@@ -137,7 +137,7 @@ if (impact) {
 
 // Pages générées
 const { PAGES } = await import(pathToFileURL(join(RACINE, "assets/js/pages.js")).href);
-const photos = json("content/photos.json") || {};
+const photos = json("src/data/photos.json") || {};
 for (const [k, l] of Object.entries(photos)) {
   if (!(k in PAGES)) erreur(`photos.json, « ${k} »`, "aucune page à cette adresse");
   l.forEach(x => { if (!existsSync(join(RACINE, "assets/photos", x.f))) erreur(`photos.json, « ${k} »`, `fichier introuvable : assets/photos/${x.f}`); if (!texte(x.alt)) erreur(`photos.json, « ${k} »`, "texte alternatif (alt) manquant"); });

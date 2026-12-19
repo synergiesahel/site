@@ -5,7 +5,7 @@ import { DATA } from "./donnees.js";
 import { esc, typo, aller } from "./outils.js";
 
 /** Projets propres à la province n (hors programmes nationaux), et nombre de programmes nationaux. */
-export const local = n => DATA.projets.filter(p => !p.nat && (p.prov || []).includes(n));
+export const local = n => DATA.projets.filter(p => !p.nat && (p.prov || []).includes(n));
 export const natN = DATA.projets.filter(p => p.nat).length;
 
 /** Carte des mandats : provinces où Synergie Sahel a conduit un projet, et ses bureaux. */
@@ -30,8 +30,8 @@ export function lieCarte(id, clic, info) {
     const n = p.dataset.p;
     p.addEventListener("mouseenter", () => {
       const l = local(n), tot = l.length + natN;
-      tip.innerHTML = info ? info(n) : `<b>${esc(n)}</b><span class="n">${tot} mandat${tot > 1 ? "s" : ""}</span>` +
-        (l.length ? `<ul>${l.slice(0, 4).map(x => `<li>${esc(x.t)}</li>`).join("")}</ul>` : "") +
+      tip.innerHTML = info ? info(n) : `<b>${esc(n)}</b><span class="n">${tot} mandat${tot > 1 ? "s" : ""}</span>` +
+        (l.length ? `<ul>${l.slice(0, 4).map(x => `<li>${esc(x.t)}</li>`).join("")}</ul>` : "") +
         `<ul><li>${natN} programmes à couverture nationale</li></ul>`;
       tip.classList.add("on");
     });
@@ -42,7 +42,7 @@ export function lieCarte(id, clic, info) {
       tip.style.left = Math.max(0, x) + "px"; tip.style.top = y + "px";
     });
     p.addEventListener("mouseleave", () => tip.classList.remove("on"));
-    p.addEventListener("click", () => clic ? clic(n) : aller("/projets/?p=" + encodeURIComponent(n)));
+    p.addEventListener("click", () => clic ? clic(n) : aller("/projets/?p=" + encodeURIComponent(n)));
   });
 }
 

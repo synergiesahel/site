@@ -64,7 +64,7 @@ export const PAGES = {
 /* Une page par expertise : /expertises/<slug>/ */
 DATA.expertises.forEach(e => { PAGES["expertises/" + e.s] = { r: () => pageExpertise(e), nav: "expertises", nom: e.k, parent: "expertises", t: e.st, d: e.sd, expertise: e }; });
 
-/* Photos d'action (content/photos.json) : insérées après la première section des pages concernées. */
+/* Photos d'action (src/data/photos.json) : insérées après la première section des pages concernées. */
 const avecPhotos = (k, r0) => !PHOTOS[k] ? r0 : q => { const h = r0(q), n = h.indexOf("</section>") + 10; return h.slice(0, n) + blocPhotos(k) + h.slice(n); };
 Object.keys(PAGES).forEach(k => { PAGES[k].r = avecPhotos(k, PAGES[k].r); });
 

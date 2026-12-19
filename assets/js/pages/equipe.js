@@ -1,4 +1,4 @@
-// Rubrique Équipe (/equipe/) : direction, board consultatif, équipe, consultants associés (content/equipe.json).
+// Rubrique Équipe (/equipe/) : direction, board consultatif, équipe, consultants associés (src/data/equipe.json).
 // Quatre blocs de couleur servent d'onglets ; dans chaque onglet, une barre horizontale de profils (ou de domaines)
 // choisit la fiche affichée dans le panneau de la même couleur. Sans JavaScript, toutes les fiches restent lisibles.
 import { DATA } from "../donnees.js";

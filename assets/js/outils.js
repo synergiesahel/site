@@ -15,7 +15,7 @@ export const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").r
 
 /**
  * Typographie française : espace insécable dans les nombres (« 2 405 ») et avant « : ; ? ! % » ;
- * espace insécable après « ». Les fichiers de content/ gardent des espaces ordinaires.
+ * espace insécable après « ». Les fichiers de src/data/ gardent des espaces ordinaires.
  */
 export const typo = t => String(t == null ? "" : t)
   .replace(/(\d) (?=\d{3}(?!\d))/g, "$1 ")

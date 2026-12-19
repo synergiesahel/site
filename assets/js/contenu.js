@@ -1,4 +1,4 @@
-// Fichier généré par outils/generer.mjs à partir de content/*.json : ne pas le modifier à la main.
+// Fichier généré par outils/generer.mjs à partir de src/data/*.json : ne pas le modifier à la main.
 export default {
  "organisation": {
   "funders": [

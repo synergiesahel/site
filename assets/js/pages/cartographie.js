@@ -1,10 +1,10 @@
 // Cartographie de l'appui à l'entrepreneuriat (/cartographie/), appelée CORDIS Entrepreneuriat dans le code.
-// Registre filtrable (content/cartographie.json), lecture par province, carte qui suit les filtres,
+// Registre filtrable (src/data/cartographie.json), lecture par province, carte qui suit les filtres,
 // exports PNG, SVG et CSV. Paramètres d'adresse : ?p=<province>, ?projet=<index>.
 import { CORDIS, CORDIS_MAJ, DOMS } from "../donnees.js";
 import { MAP } from "../carte-tchad.js";
-import { carteGen, lieCarte, peindreProjet, choixProjet, carte } from "../carte.js";
-import { bande, tete, pubZottle } from "../composants.js";
+import { carteGen, lieCarte, peindreProjet, choixProjet } from "../carte.js";
+import { bande, tete, pubZottle, enteteSection } from "../composants.js";
 import { $, esc, typo } from "../outils.js";
 import { replierFiltres } from "../animations.js";
 
@@ -77,14 +77,14 @@ ${carteGen("carte-cordis", n => cLocal(n).length, `<span><span class="ld ld-1"><
 ${pubZottle()}
 </div>
 </div></section>
-<section class="sec band band--tint pb-xl"><div class="head"><div><h2 class="h2">Principaux enseignements du registre</h2></div></div>
+<section class="sec band band--tint pb-xl">${enteteSection("Principaux enseignements du registre")}
 <div class="cx-ana">
 <div><h3 class="h3">Par domaine</h3>${cBarres(dom, CORDIS.length)}<p class="note">${typo("Un projet peut relever de plusieurs domaines.")}</p></div>
 <div><h3 class="h3">Par bailleur</h3>${cBarres(ba.slice(0, 8), ba[0][1])}<p class="note">${typo(`Les huit premiers sur ${ba.length}. Un projet cofinancé compte pour chacun de ses bailleurs.`)}</p></div>
 <div><h3 class="h3">Par province</h3>${cBarres(rang.filter(r => r[1]).slice(0, 8), rang[0][1])}<p class="note">${typo(`Provinces les plus souvent nommées. ${vides.length ? "Aucune source ne nomme : " + vides.join(", ") + "." : "Toutes les provinces sont nommées au moins une fois."}`)}</p></div>
 <div><h3 class="h3">Par statut</h3>${cBarres(st, CORDIS.length)}<p class="note">${typo(`${cNat} programmes ont une couverture nationale ou régionale. ${flou} projets annoncent des provinces sans les nommer : ils n'apparaissent pas sur la carte.`)}</p></div>
 </div></section>
-<section class="sec pb-xl"><div class="head"><div><h2 class="h2">Comment le registre est établi</h2></div></div>
+<section class="sec pb-xl">${enteteSection("Comment le registre est établi")}
 <div class="cx-met">
 <div><h3 class="h3">Périmètre</h3><p>${typo("Entrent dans le registre les projets et dispositifs actifs au Tchad depuis 2017 qui financent, forment ou accompagnent des entrepreneurs, des coopératives ou des entreprises, ainsi que les projets agricoles et d'élevage dont une composante porte sur les chaînes de valeur, les sous-projets de promoteurs ou le secteur privé.")}</p></div>
 <div><h3 class="h3">Sources</h3><p>${typo("Chaque fiche repose sur une page publique consultée : fiche projet ou communiqué du bailleur en premier lieu, presse tchadienne à défaut. Le lien figure sur la fiche. Les montants restent dans la devise de la source et ne sont pas additionnés, car plusieurs sont régionaux ou incluent des cofinancements.")}</p></div>

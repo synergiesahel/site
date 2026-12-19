@@ -1,12 +1,29 @@
 {
   "name": "synergiesahel-site",
   "private": true,
-  "description": "Site de Synergie Sahel (www.synergiesahel.org) : pages statiques générées, sans dépendance.",
+  "description": "Site de Synergie Sahel (www.synergiesahel.org) : pages statiques générées. Le site lui-même n'a aucune dépendance ; les outils de développement (ESLint, Prettier, linkinator) sont fixés par package-lock.json.",
   "type": "module",
-  "engines": { "node": ">=18" },
+  "engines": {
+    "node": ">=22"
+  },
   "scripts": {
     "generer": "node outils/generer.mjs",
     "verifier": "node outils/verifier.mjs",
-    "serveur": "node outils/serveur.mjs"
+    "serveur": "node outils/serveur.mjs",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:verifier": "prettier --check .",
+    "liens": "node outils/liens.mjs",
+    "controle": "npm run lint && npm run format:verifier && npm run generer && npm run verifier"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "eslint": "10.17.0",
+    "globals": "17.15.0",
+    "linkinator": "8.1.0",
+    "prettier": "3.10.3"
+  },
+  "overrides": {
+    "glob": "15.0.9"
   }
 }
