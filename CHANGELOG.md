@@ -2,6 +2,12 @@
 
 Une ligne par changement visible sur le site, la plus récente en haut.
 
+## 19 décembre 2026
+
+- Menu sur téléphone : les rubriques se replient derrière un bouton « Menu » ; l'en-tête ne prend plus qu'une ligne et « Nous contacter » redevient accessible sur les petits écrans.
+- Contact : adresse complète du siège (Chari Mongo, km 1, EET14), numéro de téléphone et mention des quatre salles de formation.
+- Accueil : l'intertitre « En savoir plus ? » devient « Pour aller plus loin ».
+
 ## 11 décembre 2026
 
 - Projets : jointures mécaniques comme sur Expertises. Des engrenages sont posés à cheval sur la frontière entre les blocs de domaines et la liste des références, puis entre les références et « Voir aussi » ; la jointure suit la couleur des derniers blocs sur ordinateur, tablette et téléphone.

@@ -983,3 +983,23 @@ main > .transition{margin-inline:0;width:100%}
 .band--rouille .note{color:var(--on-dark)}
 /* Cohérence : le crème du bloc 6 se distingue du fond blanc par un filet sable */
 .bloc--6{box-shadow:inset 0 0 0 1px #E9D6C7}
+
+/* Menu mobile (19 décembre 2026) : sous 761 px, le menu se replie derrière un bouton ; « Nous contacter » y reste accessible. */
+.nav-bouton{display:none}
+@media (max-width:760px){
+.header-inner{flex-wrap:nowrap}
+.nav-bouton{display:inline-flex;align-items:center;gap:10px;height:40px;padding:0 14px;border:1px solid var(--border-strong);border-radius:var(--r-sm);background:#fff;color:var(--text);font:600 14.5px var(--font);cursor:pointer}
+.nav-bouton-trait,.nav-bouton-trait::before,.nav-bouton-trait::after{display:block;width:16px;height:2px;background:currentColor;transition:transform .2s var(--ease),opacity .2s var(--ease)}
+.nav-bouton-trait{position:relative}
+.nav-bouton-trait::before,.nav-bouton-trait::after{content:"";position:absolute;left:0}
+.nav-bouton-trait::before{top:-5px}.nav-bouton-trait::after{top:5px}
+.nav-bouton[aria-expanded="true"] .nav-bouton-trait{background:transparent}
+.nav-bouton[aria-expanded="true"] .nav-bouton-trait::before{transform:translateY(5px) rotate(45deg)}
+.nav-bouton[aria-expanded="true"] .nav-bouton-trait::after{transform:translateY(-5px) rotate(-45deg)}
+.nav{display:none;position:absolute;left:0;right:0;top:100%;margin:0;padding:8px var(--gutter) 18px;background:#fff;border-bottom:1px solid var(--border);box-shadow:0 12px 24px rgba(30,25,22,.08);flex-direction:column;align-items:stretch;gap:0;width:auto;overflow:visible}
+.site-header{position:sticky}
+.header-inner{position:relative}
+.nav.est-ouvert{display:flex}
+.nav .nav-link{padding:13px 4px;border-bottom:1px solid var(--border);border-radius:0;font-size:16px}
+.nav .nav-cta,.nav .nav-cta:is(*){display:inline-flex;justify-content:center;margin:16px 0 0;height:46px}
+}
