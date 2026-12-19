@@ -4,6 +4,7 @@ Une ligne par changement visible sur le site, la plus récente en haut.
 
 ## 19 décembre 2026
 
+- Accueil : le chiffre « 36+ mandats » devient « Des dizaines de missions réalisées depuis 2018 pour des bailleurs institutionnels ».
 - Menu sur téléphone : les rubriques se replient derrière un bouton « Menu » ; l'en-tête ne prend plus qu'une ligne et « Nous contacter » redevient accessible sur les petits écrans.
 - Contact : adresse complète du siège (Chari Mongo, km 1, EET14), numéro de téléphone et mention des quatre salles de formation.
 - Accueil : l'intertitre « En savoir plus ? » devient « Pour aller plus loin ».
