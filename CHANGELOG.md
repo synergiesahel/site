@@ -2,6 +2,13 @@
 
 Une ligne par changement visible sur le site, la plus récente en haut.
 
+## 19 décembre 2026
+
+- Impact : deux nouveaux récits, « Sur les marchés de N'Djaména, les prix des produits frais sont mesurés au kilo, balance en main » (étude pour la Coopération suisse) et « 400 événements de conflit géolocalisés au village dans trois provinces du Sud » (C-VIT). Ils ouvrent la liste et fournissent, avec Tadrib & Khidmè et SWEDD+, les chiffres de l'accueil.
+- Impact : les photos d'un récit s'affichent sous les chiffres clés, et non plus après « Autres récits ». Photos ajoutées aux récits Marchés de N'Djaména et Tadrib & Khidmè, et trois diapositives au carrousel de la page Impact.
+- Accueil : une diapositive sur la pesée des prix dans les marchés de N'Djaména ouvre le carrousel.
+- Projets : deux photos de l'étude des marchés en tête de page ; résultats mis à jour pour l'étude DDC, le C-VIT (400 événements, 134 localités) et Tadrib & Khidmè, avec un lien vers les récits.
+
 ## 11 décembre 2026
 
 - Projets : jointures mécaniques comme sur Expertises. Des engrenages sont posés à cheval sur la frontière entre les blocs de domaines et la liste des références, puis entre les références et « Voir aussi » ; la jointure suit la couleur des derniers blocs sur ordinateur, tablette et téléphone.

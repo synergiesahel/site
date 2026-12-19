@@ -1,8 +1,8 @@
 // Rubrique Impact (/impact/ et /impact/<slug>/) : récits de mission chiffrés, lus dans src/data/impact.json
 // et modifiables depuis /admin/. Les espaces insécables du français sont ajoutés ici (typoTout).
-import { RECITS } from "../donnees.js";
+import { RECITS, PHOTOS } from "../donnees.js";
 import { bande, tete, diaporama, enteteSection, lienFleche, ligne } from "../composants.js";
-import { esc, typoTout } from "../outils.js";
+import { esc, typo, typoTout } from "../outils.js";
 
 /** Récits publiés, dans l'ordre du fichier. Mis à jour par chargerImpact() ; pages.js en tire une page par récit. */
 export let IMPACT = [];
@@ -55,6 +55,33 @@ function blocsRecits(list) {
 }
 /* Photos de terrain de la page Impact : chaque diapositive ouvre le récit correspondant, s'il est publié. */
 const DIAPOS_IMPACT = [
+  {
+    slug: "marches-ndjamena",
+    f: "marches-pesee-tomates",
+    w: 1000,
+    k: "Coopération suisse · N'Djaména",
+    t: "253 personnes interrogées et 56 achats pesés en quatre jours",
+    alt: "Un enquêteur accroupi devant des tas de tomates étalés sur une bâche, une balance électronique posée près des paniers",
+    c: "Pesée des tomates sur un marché de N'Djaména."
+  },
+  {
+    slug: "qualite-emploi-entreprises",
+    f: "tadrib-seance-entreprise",
+    w: 1000,
+    k: "Tadrib & Khidmè · N'Djaména",
+    t: "17 séances de formation tenues dans les entreprises",
+    alt: "Un formateur debout dans une salle de réunion, devant un écran qui affiche une diapositive du projet Tadrib & Khidmè",
+    c: "Séance en entreprise chez Challenger BTP."
+  },
+  {
+    slug: "marches-ndjamena",
+    f: "marches-oranges-arrivage",
+    w: 1000,
+    k: "Coopération suisse · N'Djaména",
+    t: "Les arrivages relevés à l'aube, chargement par chargement",
+    alt: "Un amas d'oranges déversé d'un camion sur une bâche, des acheteurs penchés sur les fruits",
+    c: "Arrivage d'oranges sur un marché de N'Djaména."
+  },
   {
     slug: "renfort-salamat",
     f: "groupe-pilier-agro-pastoral",
@@ -137,6 +164,13 @@ ${blocsRecits(IMPACT)}`
 ${bande("Faire mesurer les résultats d'un programme au Tchad", "Nous contacter", "/contact/")}`
   );
 }
+/* Photos du récit (src/data/photos.json, clé "impact/<slug>") : placées sous les chiffres clés, avant le corps du texte. */
+const photosArticle = slug => {
+  const l = (PHOTOS["impact/" + slug] || []).slice(0, 2);
+  return l.length
+    ? `<div class="shots shots--${l.length} im-shots">${l.map(x => `<figure class="shot"><img src="/assets/photos/${esc(x.f)}" alt="${esc(x.alt)}" width="${x.w}" height="${x.h}" loading="lazy" decoding="async"><figcaption>${esc(typo(x.l))} <span>${esc(x.c)}</span></figcaption></figure>`).join("")}</div>`
+    : "";
+};
 export function pageArticle(a) {
   const autres = IMPACT.filter(x => x !== a);
   const faits = [
@@ -155,6 +189,7 @@ export function pageArticle(a) {
 ${a.chapo ? `<p class="im-art-chapo">${esc(a.chapo)}</p>` : ""}
 ${faits.length ? `<dl class="im-facts">${faits.map(f => `<div><dt>${f[0]}</dt><dd>${esc(f[1])}</dd></div>`).join("")}</dl>` : ""}
 ${chiffresImpact(a.chiffres)}
+${photosArticle(a.slug)}
 <div class="im-body">${a.sections.map(s => `${s.h ? `<h2>${esc(s.h)}</h2>` : ""}${(s.p || []).map(t => `<p>${esc(t)}</p>`).join("")}${table(s.table)}`).join("")}</div>
 ${a.source ? `<p class="im-source">Source : ${esc(a.source)}</p>` : ""}
 </article>

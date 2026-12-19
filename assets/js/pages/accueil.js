@@ -106,6 +106,16 @@ export const lieAccueil = () => lieCarte("carte-home");
 /* Carrousel de l'accueil : une photo toutes les deux secondes, chacune ouvre une rubrique du site. */
 const DIAPOS = () => [
   {
+    f: "marches-pesee-tomates",
+    w: 1000,
+    k: "Études et enquêtes",
+    t: "Les prix des marchés de N'Djaména relevés au kilo",
+    l: "Le récit",
+    h: "/impact/marches-ndjamena/",
+    alt: "Un enquêteur accroupi devant des tas de tomates étalés sur une bâche, une balance électronique posée près des paniers",
+    c: "Pesée des tomates, étude des marchés de N'Djaména pour la Coopération suisse."
+  },
+  {
     f: "swedd-entretien-terrain",
     w: 1600,
     k: "Études et enquêtes",

@@ -7,7 +7,8 @@
     "zo": "N'Djaména et alentours",
     "prov": ["N'Djaména"],
     "d": "Étude diagnostique et prospective des marchés de produits maraîchers frais et agroalimentaires transformés localement : six à huit sites, prix ramenés au kilogramme par pesée, pertes mesurées sur les étals, trois scénarios comparés à trois à cinq ans.",
-    "re": "Mission en cours : trois experts pour 65 jours-experts, deux consultants d'appui, collecte sur Zottle"
+    "re": "Mission en cours : 253 personnes interrogées et 56 achats pesés du 2 au 5 décembre 2026, collecte sur Zottle, trois experts pour 65 jours-experts",
+    "u": ["Lire le récit", "/impact/marches-ndjamena/"]
   },
   {
     "t": "Chad Conflict and Violence Tracker (C-VIT) : veille des conflits et des VBG",
@@ -17,7 +18,7 @@
     "zo": "Logone Oriental, Mandoul, Moyen-Chari, puis 23 provinces à partir de 2027",
     "prov": ["Logone Oriental", "Mandoul", "Moyen-Chari"],
     "d": "Plateforme conçue et développée par Synergie Sahel. Les incidents recensés par le CRASH sont géolocalisés au village et qualifiés par leurs acteurs ; les relais de terrain saisissent les nouveaux cas, publiés après validation. Les violences basées sur le genre sont suivies au même rang que les autres conflits, avec la cartographie des services de prise en charge.",
-    "re": "378 événements recensés depuis novembre 2021, 135 localités géolocalisées, 3 provinces sous veille continue",
+    "re": "400 événements recensés depuis mai 2021, 134 localités géolocalisées, 3 provinces sous veille continue",
     "u": ["Ouvrir la plateforme", "https://www.cvit.synergiesahel.org/"]
   },
   {
@@ -61,8 +62,9 @@
     "zo": "N'Djaména, Moundou, Sarh",
     "prov": ["N'Djaména", "Logone Occidental", "Moyen-Chari"],
     "d": "Étude de référence et accompagnement de 20 entreprises sur 24 mois vers des pratiques de responsabilité sociale. Mandataire, avec BECK SARL en co-traitance.",
-    "re": "Rapport de démarrage et outils de collecte livrés",
-    "feat": true
+    "re": "160 employés interrogés, 18 diagnostics RSE, 17 séances en entreprise avec 107 participants",
+    "feat": true,
+    "u": ["Lire le récit", "/impact/qualite-emploi-entreprises/"]
   },
   {
     "t": "Participation des femmes aux mécanismes de prévention des conflits",

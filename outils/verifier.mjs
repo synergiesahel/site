@@ -51,8 +51,11 @@ function provinces(ou, o, groupes) {
 
 // Contenu
 const lienExterne = (ou, o) => {
-  if (o.u !== undefined && (!Array.isArray(o.u) || !texte(o.u[0]) || !/^https?:\/\//.test(o.u[1] || "")))
-    erreur(ou, "« u » : [libellé, adresse http(s)] attendu");
+  if (
+    o.u !== undefined &&
+    (!Array.isArray(o.u) || !texte(o.u[0]) || !/^(https?:\/\/|\/[a-z0-9-]+\/)/.test(o.u[1] || ""))
+  )
+    erreur(ou, "« u » : [libellé, adresse http(s) ou /rubrique/] attendu");
 };
 const provincesJson = json("src/data/provinces.json") || { groupes: {} };
 const groupes = provincesJson.groupes || {};

@@ -8,7 +8,7 @@ export function ligneProjet(p, lien, i) {
   return `<${tag} class="news-row${lien ? "" : " pr"}"${lien ? ' href="/projets/"' : ""}>
 <div class="news-date">${esc(p.an)}</div>
 <div><h3 class="news-title">${esc(p.t)}</h3>${lien ? "" : `<p class="news-desc">${esc(p.d)}</p>`}
-<p class="news-res">${esc(p.re)}</p>${!lien && p.u ? `<p class="news-ext">${lienFleche(esc(p.u[0]), p.u[1], { externe: true })}</p>` : ""}
+<p class="news-res">${esc(p.re)}</p>${!lien && p.u ? `<p class="news-ext">${lienFleche(esc(p.u[0]), p.u[1], { externe: !p.u[1].startsWith("/") })}</p>` : ""}
 <div class="news-meta"><b>${esc(p.th)}</b> · ${esc(p.cl)} · ${esc(p.zo)}</div>${i === undefined ? "" : `<button class="row-map" type="button" data-i="${i}">Voir sur la carte</button>`}</div>
 ${lien ? '<span class="news-arrow" aria-hidden="true">&#8594;</span>' : "<span></span>"}</${tag}>`;
 }

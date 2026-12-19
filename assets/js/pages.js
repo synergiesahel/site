@@ -147,12 +147,7 @@ export function majPagesImpact() {
   });
   IMPACT.forEach(a => {
     PAGES["impact/" + a.slug] = {
-      r: avecTransitions(
-        avecSuite(
-          "impact/" + a.slug,
-          avecPhotos("impact/" + a.slug, () => pageArticle(a))
-        )
-      ),
+      r: avecTransitions(avecSuite("impact/" + a.slug, () => pageArticle(a))),
       nav: "impact",
       nom: a.titre,
       parent: "impact",

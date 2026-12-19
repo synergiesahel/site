@@ -2075,6 +2075,9 @@ a.news-row:hover .news-arrow {
 .shot {
   margin: 0;
 }
+.im-shots {
+  margin: 40px 0 8px;
+}
 .shot img {
   display: block;
   width: 100%;
