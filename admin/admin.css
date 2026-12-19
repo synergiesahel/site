@@ -1,0 +1,58 @@
+/* Styles de la page /admin/, en fichier séparé pour que la politique de contenu (CSP) interdise tout style en ligne. */
+:root{--texte:#1E1916;--discret:#6A615B;--filet:#ECE6E1;--filet-fort:#D9CFC8;--accent:#7A3B17;--accent-survol:#5E2C10;--fond:#FFFFFF;--fond-2:#F8F4F1;--alerte:#A4161A;--ok:#2E6B3F;--police:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fond);color:var(--texte);font-family:var(--police);font-size:16px;line-height:1.5}
+a{color:var(--accent)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+header{border-bottom:1px solid var(--filet)}
+.entete{display:flex;align-items:center;gap:16px;flex-wrap:wrap;max-width:1240px;margin:0 auto;padding:14px 24px}
+header img{height:34px;width:auto;display:block}
+header .titre{font-weight:700;margin-right:auto}
+main{max-width:1240px;margin:0 auto;padding:28px 24px 80px}
+h1{font-size:28px;line-height:1.15;margin:0 0 12px}
+h2{font-size:18px;margin:0 0 12px}
+p{margin:0 0 12px}
+.discret{color:var(--discret);font-size:14.5px}
+label{display:grid;gap:6px;font-size:14px;font-weight:600}
+input[type=text],input[type=password],textarea{font:inherit;font-weight:400;font-size:15.5px;color:var(--texte);background:var(--fond);border:1px solid var(--filet-fort);border-radius:6px;padding:10px 12px;width:100%}
+textarea{resize:vertical;min-height:84px;line-height:1.55}
+input:focus,textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px rgba(122,59,23,.15)}
+label.case{display:flex;align-items:center;gap:10px;font-weight:500}
+label.case input{width:18px;height:18px;accent-color:var(--accent)}
+button{font:inherit;font-size:15px;font-weight:600;border-radius:6px;padding:9px 16px;border:1px solid var(--filet-fort);background:var(--fond);color:var(--texte);cursor:pointer}
+button:hover{border-color:var(--texte)}
+button.principal{background:var(--accent);border-color:var(--accent);color:#fff}
+button.principal:hover{background:var(--accent-survol);border-color:var(--accent-survol)}
+button.lien{border:none;background:none;color:var(--accent);padding:6px 4px;text-decoration:underline;text-underline-offset:3px}
+button.petit{font-size:13.5px;padding:5px 10px;font-weight:500}
+button.danger{color:var(--alerte);border-color:#E3B5B6}
+button:disabled{opacity:.5;cursor:not-allowed}
+.statut{font-size:14.5px;min-height:1.5em;margin:10px 0 0}
+.statut.erreur{color:var(--alerte)}
+.statut.ok{color:var(--ok)}
+#connexion{max-width:560px}
+#connexion form{display:grid;gap:14px;margin-top:20px}
+details{margin-top:24px;border-top:1px solid var(--filet);padding-top:14px}
+summary{cursor:pointer;font-weight:600}
+details ol{padding-left:20px;margin:12px 0 0;font-size:14.5px;line-height:1.6}
+.barre{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding-bottom:16px;border-bottom:1px solid var(--filet);margin-bottom:22px}
+.barre .statut{margin:0 auto 0 0}
+.grille{display:grid;grid-template-columns:300px minmax(0,1fr);gap:32px;align-items:start}
+#liste{display:grid;gap:2px;position:sticky;top:16px}
+.item{display:grid;gap:2px;padding:10px 12px;border-radius:6px;border:1px solid transparent}
+.item.actif{background:var(--fond-2);border-color:var(--filet)}
+.item button.ouvrir{border:none;background:none;padding:0;text-align:left;font-weight:600;font-size:15px;line-height:1.35}
+.item .etat{display:block;font-weight:400;font-size:13px;color:var(--discret);margin-top:2px}
+.item .ordre{display:flex;gap:12px}
+.item .ordre button{border:none;background:none;padding:2px 0;font-size:13px;font-weight:500;color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.item .ordre button:disabled{color:var(--discret);text-decoration:none}
+fieldset{border:none;border-top:1px solid var(--filet);margin:0 0 8px;padding:18px 0 10px;display:grid;gap:14px}
+legend{font-weight:700;font-size:16px;padding:0 8px 0 0}
+.deux{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.ligne{display:grid;gap:10px;padding:14px;border:1px solid var(--filet);border-radius:8px;background:var(--fond-2)}
+.ligne .actions{display:flex;gap:6px;flex-wrap:wrap}
+.trois{display:grid;grid-template-columns:140px 1fr;gap:10px}
+.aide{font-size:13.5px;font-weight:400;color:var(--discret)}
+.adresse{font-size:14px;color:var(--discret)}
+@media (max-width:860px){.grille{grid-template-columns:1fr}#liste{position:static}.deux,.trois{grid-template-columns:1fr}}
+.pile{display:grid;gap:10px}

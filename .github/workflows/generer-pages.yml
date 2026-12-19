@@ -8,11 +8,30 @@ on:
     paths: ["index.html", "assets/**", "outils/**", "content/**", "package.json"]
   pull_request:
   workflow_dispatch:
+# Par défaut, aucune exécution ne peut écrire dans le dépôt. Seul l'enregistrement des pages régénérées,
+# après une modification de main, reçoit le droit d'écriture.
 permissions:
-  contents: write
+  contents: read
 jobs:
-  generer:
+  verifier:
+    if: github.event_name == 'pull_request'
     runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Générer les pages
+        run: npm run generer
+      - name: Vérifier le contenu et les liens
+        run: npm run verifier
+  generer:
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -23,7 +42,6 @@ jobs:
       - name: Vérifier le contenu et les liens
         run: npm run verifier
       - name: Enregistrer les pages régénérées
-        if: github.event_name != 'pull_request'
         run: |
           if [ -n "$(git status --porcelain)" ]; then
             git config user.name "github-actions[bot]"
