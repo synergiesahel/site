@@ -4,7 +4,7 @@
 
 Le site est un ensemble de pages statiques servies par GitHub Pages. Il n'y a ni serveur d'application, ni base de données, ni framework.
 
-1. Le contenu est rangé dans `src/data/*.json`.
+1. Le contenu est rangé dans `src/data/*.json`. Le squelette commun des pages est dans `src/gabarit/page.html`, l'en-tête et le pied de page dans `src/composants/`.
 2. `outils/generer.mjs` recopie ce contenu dans `assets/js/contenu.js`, exécute les modules de `assets/js/` dans Node et écrit une page HTML complète par adresse (`/projets/index.html`, `/impact/femmes-et-paix/index.html`, etc.), avec le titre, la description, l'adresse canonique et les données structurées pour les moteurs de recherche.
 3. Dans le navigateur, `assets/js/main.js` reprend la main : la page affichée est déjà complète, le script ajoute la navigation sans rechargement, les filtres, les cartes interactives et les exports.
 
@@ -37,6 +37,20 @@ Navigateur : <adresse>/index.html ──► assets/js/main.js ──► chargerI
 
 Les modules s'importent entre eux par des chemins relatifs (`import { esc } from "./outils.js"`). Aucun module ne touche au navigateur au moment de son chargement : c'est ce qui permet à `outils/generer.mjs` de les exécuter dans Node. Les accès à `document`, `window`, `location` ou `history` se trouvent seulement dans les fonctions `lie*()`, dans `carte.js` (survol et clic), dans `animations.js` et dans `routeur.js`.
 
+## Gabarit et composants des pages
+
+`src/gabarit/page.html` contient ce qui est commun à toutes les pages : la balise `<head>` (police, icônes, feuille de style) et des repères que remplit `outils/generer.mjs` :
+
+| Repère | Contenu inséré |
+| --- | --- |
+| `<!-- seo:debut -->…<!-- seo:fin -->` | titre, description, adresse canonique, balises de partage, données structurées |
+| `<!-- composant:entete -->` | `src/composants/entete.html` : liens rapides, logo et menu principal |
+| `<main id="app"></main>` | HTML de la page, produit par les modules de `assets/js/` |
+| `<!-- composant:pied-de-page -->` | `src/composants/pied-de-page.html`, avec la liste des expertises et des bureaux tirée de `src/data/` |
+| `<!-- modules:debut -->…<!-- modules:fin -->` | table d'import des modules et script d'entrée |
+
+Les commentaires écrits `<!--# … -->` dans ces fichiers sont des notes pour les développeurs : le générateur les retire. Le lien du menu qui correspond à la page reçoit `aria-current="page"` d'après l'attribut `data-nav`.
+
 ## Premier affichage et navigation
 
 Le générateur écrit sur `<main id="app">` deux attributs : `data-route`, l'adresse de la page, et `data-h`, l'empreinte du HTML produit. Au chargement, le routeur calcule à nouveau le HTML de la page ; si l'empreinte est la même, il garde le HTML déjà affiché et se contente de brancher les comportements. Sinon (contenu modifié depuis la dernière génération, par exemple un récit publié depuis `/admin/`), il remplace le contenu.
@@ -53,7 +67,7 @@ Les navigateurs qui ne connaissent pas les modules JavaScript affichent les page
 
 1. Créer `assets/js/pages/<nom>.js` avec une fonction `page<Nom>()` qui renvoie le HTML (commencer par `tete(titre, chapô)` de `composants.js`), et si besoin une fonction `lie<Nom>()` pour les comportements.
 2. Dans `assets/js/pages.js`, importer ces fonctions et ajouter l'entrée : `"<adresse>": { r: page<Nom>, b: lie<Nom>, nav: "<nom>", nom: "<Nom>", t: "<titre>", d: "<description>" }`.
-3. Si la page doit figurer dans le menu, ajouter `<a class="nav-link" href="/<adresse>/" data-nav="<nom>">…</a>` dans `index.html`.
+3. Si la page doit figurer dans le menu, ajouter `<a class="nav-link" href="/<adresse>/" data-nav="<nom>">…</a>` dans `src/composants/entete.html`.
 4. Lancer `npm run generer`, `npm run verifier` et `npm run serveur`.
 
 Pour une ancienne adresse à conserver, ajouter la correspondance dans `REDIRECTIONS` en tête de `outils/generer.mjs`.
@@ -69,13 +83,15 @@ Pour une ancienne adresse à conserver, ajouter la correspondance dans `REDIRECT
 - Noms en français dans le code, comme dans le contenu.
 - Toute valeur insérée dans du HTML passe par `esc()`. Les textes en français passent par `typo()`, qui place les espaces insécables : le contenu garde des espaces ordinaires.
 - Les couleurs et les rayons viennent des variables de `:root` dans `assets/site.css`.
-- Les pages générées (`index.html` de chaque dossier, `404.html`, `sitemap.xml`, `robots.txt`) et `assets/js/contenu.js` ne se modifient jamais à la main.
+- Les pages générées (`index.html` de chaque dossier, y compris celui de la racine, `404.html`, `sitemap.xml`, `robots.txt`) et `assets/js/contenu.js` ne se modifient jamais à la main.
+- Un bloc HTML qui se répète d'une page à l'autre devient une fonction de `assets/js/composants.js` (`tuile`, `ligne`, `enteteSection`, `lienFleche`, `ligneProjet`, `bande`, `tete`…), plutôt qu'une copie du HTML dans chaque rubrique.
+- Le code suit ESLint (`eslint.config.js`) et Prettier (`.prettierrc.json`) : `npm run lint` et `npm run format` avant chaque demande de fusion.
+- Les outils d'`outils/` n'utilisent que Node, sauf `liens.mjs` (linkinator). Le site publié n'a aucune dépendance.
 - Accessibilité : un seul `h1` par page (classe `page-title-anchor`, qui reçoit le focus après une navigation), un texte alternatif pour chaque image, `aria-hidden="true"` sur les pictogrammes décoratifs, `aria-live` sur les compteurs qui changent avec les filtres.
-- Pas de dépendance : les scripts de `outils/` n'utilisent que Node.
 
 ## Vérification
 
-`npm run verifier` contrôle les fichiers de `src/data/` (champs obligatoires, statuts et domaines autorisés, provinces orthographiées comme dans `carte-tchad.js`, images présentes) et les pages générées (titre, description, adresse canonique, titres uniques, liens internes). Le workflow `.github/workflows/generer-pages.yml` lance la génération et la vérification sur chaque demande de fusion et sur `main`.
+`npm run verifier` contrôle les fichiers de `src/data/` (champs obligatoires, statuts et domaines autorisés, provinces orthographiées comme dans `carte-tchad.js`, images présentes) et les pages générées (titre, description, adresse canonique, titres uniques, liens internes). `npm run liens` parcourt le site servi en local avec linkinator et signale les liens cassés (`-- --externes` pour les liens vers d'autres sites). Le workflow `.github/workflows/generer-pages.yml` lance ESLint, Prettier, la génération et la vérification sur chaque demande de fusion et sur `main`.
 
 ## Points connus
 

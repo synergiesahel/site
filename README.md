@@ -1,42 +1,67 @@
 # Site de Synergie Sahel
 
-Code source de https://www.synergiesahel.org. Le site est statique et publié par GitHub Pages depuis la branche `main`. Chaque page est écrite en HTML à l'avance par un script Node, à partir du contenu rangé dans `src/data/` ; un module JavaScript ajoute ensuite dans le navigateur la navigation sans rechargement, les filtres et les cartes. Aucun framework, aucune dépendance à installer : Node 18 ou plus suffit.
+Code source de https://www.synergiesahel.org. Le site est statique et publié par GitHub Pages depuis la branche `main`. Chaque page est écrite en HTML à l'avance par `outils/generer.mjs`, à partir du gabarit de `src/gabarit/`, des composants de `src/composants/` et des contenus de `src/data/`. Dans le navigateur, un module JavaScript ajoute ensuite la navigation sans rechargement, les filtres et les cartes.
 
-## Démarrage rapide
+Le site lui-même n'utilise aucune bibliothèque. Les outils de contrôle (ESLint, Prettier, linkinator) sont des dépendances de développement, avec des versions fixées par `package-lock.json`.
+
+## Installation
+
+Prérequis : Git et Node.js 22 (version indiquée dans `.nvmrc` ; avec nvm, `nvm use` la sélectionne).
 
 ```
-npm run generer    # écrit les pages à partir de src/data/ et assets/js/
-npm run verifier   # contrôle le contenu, les titres, les descriptions et les liens internes
-npm run serveur    # sert le site sur http://localhost:8000/
+git clone https://github.com/synergiesahel/site.git
+cd site
+npm ci              # installe les outils de contrôle aux versions de package-lock.json
+npm run generer     # écrit les pages à partir de src/ et assets/js/
+npm run verifier    # contrôle les contenus, les titres, les descriptions et les liens internes
+npm run serveur     # sert le site sur http://localhost:8000/
 ```
 
-Le site doit être ouvert par le serveur local et non en double-cliquant sur un fichier : les adresses commencent par `/` et les modules JavaScript ne se chargent pas depuis `file://`.
+Le site s'ouvre par le serveur local et non en double-cliquant sur un fichier : les adresses commencent par `/` et les modules JavaScript ne se chargent pas depuis `file://`.
+
+## Commandes
+
+| Commande | Rôle |
+| --- | --- |
+| `npm run generer` | Écrit toutes les pages, `404.html`, `sitemap.xml` et `robots.txt`. Deux générations successives donnent les mêmes fichiers. |
+| `npm run verifier` | Contrôle les fichiers de `src/data/` (champs obligatoires, valeurs autorisées, provinces, images) et les pages générées. |
+| `npm run serveur` | Sert le site en local, comme GitHub Pages (port 8000, ou celui donné après `--`). |
+| `npm run lint` | ESLint sur `assets/js/` et `outils/`. |
+| `npm run format` | Remet en forme le code avec Prettier ; `npm run format:verifier` contrôle sans rien modifier. |
+| `npm run liens` | Parcourt le site local et signale les liens internes cassés ; `npm run liens -- --externes` vérifie aussi les liens vers les autres sites. |
+| `npm run controle` | ESLint, Prettier, génération et vérification à la suite : la commande à lancer avant d'ouvrir une demande de fusion. |
+
+Pour fixer la date écrite dans `sitemap.xml` (par exemple pour comparer deux générations), donner la variable `SOURCE_DATE_EPOCH` en secondes : `SOURCE_DATE_EPOCH=1797638400 npm run generer`.
 
 ## Organisation du dépôt
 
 ```
-src/data/              contenu modifiable, en JSON (voir docs/contenu.md)
+src/
+  data/               contenus, en JSON (voir docs/contenu.md)
+  gabarit/page.html   squelette commun à toutes les pages (balises <head>, repères de génération)
+  composants/         en-tête (entete.html) et pied de page (pied-de-page.html) de toutes les pages
 assets/
-  js/                 code du site, un module par rôle (voir docs/architecture.md)
+  js/                 code exécuté dans le navigateur et par le générateur (voir docs/architecture.md)
     main.js           point d'entrée dans le navigateur
     routeur.js        navigation sans rechargement
     pages.js          table des pages : adresse, titre, description, rendu
     pages/            un fichier par rubrique (accueil.js, projets.js, cartographie.js…)
-    composants.js     blocs HTML partagés (en-tête de page, bandeau, ligne de projet, logos)
+    composants.js     blocs HTML partagés : en-tête de page et de section, tuile, ligne de liste,
+                      ligne de référence, lien fléché, bandeau, logos, photos, carrousel
     habillage.js      transitions entre sections, en-têtes animés, bloc « Voir aussi »
     animations.js     carrousel, bande de logos, apparitions au défilement
     carte.js          cartes du Tchad ; carte-tchad.js contient les contours des provinces
-    donnees.js        accès au contenu ; contenu.js est généré, à ne pas modifier
+    donnees.js        accès aux contenus ; contenu.js est généré, à ne pas modifier
     outils.js         échappement HTML, typographie française, constantes
     icones.js         pictogrammes au trait
   site.css            feuille de style unique
   equipe/, photos/    portraits et photos d'action
   logo-*.svg, …       logos et image de partage
 admin/                page d'administration des récits Impact (voir docs/administration.md)
-outils/               generer.mjs, verifier.mjs, serveur.mjs
+outils/               generer.mjs, verifier.mjs, serveur.mjs, liens.mjs
 docs/                 documentation pour les développeurs
-index.html            page d'accueil générée, qui sert aussi de gabarit à toutes les pages
-<rubrique>/index.html pages générées : ne pas les modifier à la main
+index.html, <rubrique>/index.html, 404.html, sitemap.xml, robots.txt
+                      fichiers générés, publiés tels quels : ne pas les modifier à la main
 ```
 
 ## Où modifier quoi
@@ -48,20 +73,56 @@ index.html            page d'accueil générée, qui sert aussi de gabarit à to
 | Bureaux, bailleurs de référence (avec leur logo dans `assets/logos/`), méthode | `src/data/organisation.json` |
 | Plateformes (Chad Conflict and Violence Tracker, Zottle, HUB JEUNE) | `src/data/plateformes.json` |
 | Cartographie de l'appui à l'entrepreneuriat | `src/data/cartographie.json` |
-| Page « Notre histoire » | `src/data/histoire.json` |
+| Page « Notre histoire » | `src/data/histoire.json` |
 | Équipe et consultants associés | `src/data/equipe.json`, portraits dans `assets/equipe/` |
 | Récits Impact | `src/data/impact.json`, ou la page `/admin/` |
 | Photos d'action (deux au plus par page) | `src/data/photos.json`, fichiers dans `assets/photos/` |
 | Groupes de provinces (les 17 provinces du SWEDD+) | `src/data/provinces.json` |
 | Titre et description d'une rubrique pour les moteurs de recherche | `assets/js/pages.js` |
 | Textes fixes d'une rubrique (titres, paragraphes, formulaires) | `assets/js/pages/<rubrique>.js` |
-| En-tête, menu, pied de page | `index.html` (gabarit) |
+| Liens rapides, logo et menu principal | `src/composants/entete.html` |
+| Pied de page | `src/composants/pied-de-page.html` (la liste des expertises et des bureaux est remplie à la génération) |
+| Balises communes du `<head>` (police, icônes, feuille de style) | `src/gabarit/page.html` |
+| Blocs répétés (tuile, ligne de liste, en-tête de section, lien fléché) | `assets/js/composants.js` |
 | Carrousel de photos de l'accueil | liste `DIAPOS` de `assets/js/pages/accueil.js`, photos dans `assets/photos/` |
 | Transitions animées entre sections, en-têtes animés, bloc « Voir aussi » | `assets/js/habillage.js`, fichiers SVG dans `assets/motions/` |
 | Animations au défilement, carrousel, bande de logos, filtres repliés sur mobile | `assets/js/animations.js` |
 | Mise en forme | `assets/site.css` |
 
 Après chaque modification, lancer `npm run generer` puis `npm run verifier`, et regarder le résultat avec `npm run serveur`.
+
+## Ajouter un projet à la Cartographie
+
+La Cartographie (`/cartographie/`) lit le fichier `src/data/cartographie.json`. Chaque projet y est une fiche de la liste `projets`, dans l'ordre d'affichage. Le sens de chaque champ est donné dans `docs/contenu.md`, section cartographie.json.
+
+1. Créer une branche : `git switch -c cartographie-<sigle du projet>`.
+2. Ouvrir `src/data/cartographie.json` et ajouter la fiche à la place voulue dans `projets`. Exemple, la fiche du projet JED telle qu'elle figure dans le fichier :
+
+   ```json
+   {
+     "dm": ["Formation et emploi", "Jeunes et femmes"],
+     "s": "JED",
+     "t": "Projet Jeunesse vers l'emploi durable",
+     "b": ["AFD"],
+     "op": "ESSOR et Bet Al Nadjah",
+     "m": "8 000 000 EUR",
+     "an": "2022-2026",
+     "st": "Achevé",
+     "ty": "Incubation et accompagnement",
+     "prov": ["N'Djaména"],
+     "zo": "N'Djaména et principales villes secondaires",
+     "c": "17 000 jeunes à accompagner, 8 OSC appuyées",
+     "d": "Formation et insertion dans cinq villes, chèques services et prêts d'honneur de Bet Al Nadjah pour l'auto-emploi et la création d'entreprise.",
+     "src": [["Fiche projet de l'AFD", "https://www.afd.fr/fr/projets/projet-jeunesse-vers-emploi-durable"]],
+     "ct": ["Hervé Pizeube Gabdoulbe, directeur pays de l'ONG ESSOR", "https://tchadinfos.com/?p=368929"]
+   }
+   ```
+
+   Chaque fiche repose sur une source publique, citée dans `src`. Sont obligatoires : l'intitulé `t`, le statut `st`, le type d'appui `ty`, l'objet `d`, au moins un bailleur `b`, un domaine `dm` et une source `src`. Un autre champ dont la source ne donne pas l'information reste vide (`""` ou `[]`) ; le contact `ct` est omis quand aucun contact n'est publié. Les domaines `dm` sont pris dans la liste `domaines` du même fichier, le statut `st` parmi « En cours », « Achevé », « En préparation » et « Statut non publié », les provinces `prov` avec l'orthographe de la carte (liste dans `docs/contenu.md`).
+3. Mettre à jour la date `mise_a_jour` en tête du fichier.
+4. Lancer `npm run generer`, puis `npm run verifier` : une province mal orthographiée, un statut ou un domaine inconnu, un champ obligatoire manquant sont signalés avec le nom de la fiche.
+5. Lancer `npm run serveur` et vérifier la fiche sur http://localhost:8000/cartographie/ : liste, filtres, carte et export.
+6. Publier comme indiqué ci-dessous.
 
 ## Animations et habillage
 
@@ -78,7 +139,7 @@ Après chaque modification, lancer `npm run generer` puis `npm run verifier`, et
 - Accent du site : marron `#7A3B17`, survol `#5E2C10`, teinte de fond `#F8F4F1`.
 - Texte : `#1E1916` ; texte secondaire : `#6A615B` ; fond : blanc.
 - Fonds sombres (ouverture de l'accueil, résultats, bandeau final) : brun `#24150C` ; pied de page `#3A2416`. Trait d'accent des liens : `#C8622B`.
-- Police : Plus Jakarta Sans (titres en graisse 800, chiffres en graisse 300), chargée depuis Google Fonts dans `index.html`.
+- Police : Plus Jakarta Sans (titres en graisse 800, chiffres en graisse 300), chargée depuis Google Fonts dans `src/gabarit/page.html`.
 - Pictogrammes au trait d'une seule couleur : `assets/js/icones.js`.
 
 Logos sans mention de province dans `assets/` : `logo-horizontal.svg`, `logo-vertical.svg`, `symbole.svg`. Favicon : `favicon.svg`, `favicon.ico`, `apple-touch-icon.png`. Image de partage : `assets/partage.png`.
@@ -87,13 +148,16 @@ Logos sans mention de province dans `assets/` : `logo-horizontal.svg`, `logo-ver
 
 Le Chad Conflict and Violence Tracker, anciennement Synex, dispose de son propre site, https://www.cvit.synergiesahel.org (constante `SYNEX` de `assets/js/outils.js`). Le dossier `synex/` de ce dépôt ne contient plus qu'une redirection, pour les anciens liens.
 
-## Publier une modification
+## Publication
 
-1. Créer une branche à partir de `main` et y faire la modification (un sujet par branche).
-2. Lancer `npm run generer` et `npm run verifier`, puis enregistrer les fichiers modifiés et les pages régénérées.
-3. Ajouter une ligne dans `CHANGELOG.md`, sous la date du jour.
-4. Ouvrir une demande de fusion (pull request) vers `main`. Le workflow « Pages du site » génère et vérifie le site : une erreur de contenu ou un lien cassé s'affiche dans la demande.
-5. Fusionner. GitHub Pages publie `main` et le workflow régénère les pages si besoin.
+GitHub Pages publie le contenu de la branche `main`. Toute modification passe par une branche et une demande de fusion (pull request) relue avant publication.
+
+1. Créer une branche à partir de `main` (un sujet par branche) et y faire la modification.
+2. Lancer `npm run controle` (ESLint, Prettier, génération, vérification), puis `npm run liens`. Enregistrer les fichiers modifiés et les pages régénérées.
+3. Ajouter une ligne dans `CHANGELOG.md`, sous la date du jour, pour tout changement visible sur le site.
+4. Envoyer la branche et ouvrir une demande de fusion vers `main`. Le workflow « Pages du site » (`.github/workflows/generer-pages.yml`) refait les contrôles : une erreur de code, de contenu ou un lien interne cassé s'affiche dans la demande.
+5. Après relecture et accord, fusionner. GitHub Pages publie `main` en quelques minutes, et le workflow régénère les pages si besoin.
+6. Vérifier le site en ligne sur les pages modifiées.
 
 Pour annuler une publication, utiliser le bouton Revert de la demande de fusion concernée.
 
