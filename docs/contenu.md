@@ -1,6 +1,6 @@
-# Contenu du site : fichiers de `content/`
+# Contenu du site : fichiers de `src/data/`
 
-Tout le contenu modifiable du site se trouve dans `content/`, au format JSON. Après une modification, lancer `npm run generer` puis `npm run verifier` : la vérification signale un champ manquant, une valeur non prévue ou une province mal orthographiée, avec le fichier et la fiche concernés.
+Tout le contenu modifiable du site se trouve dans `src/data/`, au format JSON. Après une modification, lancer `npm run generer` puis `npm run verifier` : la vérification signale un champ manquant, une valeur non prévue ou une province mal orthographiée, avec le fichier et la fiche concernés.
 
 Règles communes :
 

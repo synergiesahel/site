@@ -1,11 +1,12 @@
-# Génère les pages statiques, vérifie le contenu et les liens, puis enregistre les pages produites.
+# Contrôle le code (ESLint, Prettier), génère les pages statiques, vérifie le contenu et les liens,
+# puis enregistre les pages produites.
 # Sur une demande de fusion (pull request), seules la génération et la vérification sont lancées :
 # une erreur de contenu ou un lien cassé apparaît dans la demande avant la fusion.
 name: Pages du site
 on:
   push:
     branches: [main]
-    paths: ["index.html", "assets/**", "outils/**", "content/**", "package.json"]
+    paths: ["src/**", "assets/**", "outils/**", "package.json", "package-lock.json"]
   pull_request:
   workflow_dispatch:
 # Par défaut, aucune exécution ne peut écrire dans le dépôt. Seul l'enregistrement des pages régénérées,
@@ -22,7 +23,12 @@ jobs:
           persist-credentials: false
       - uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version-file: .nvmrc
+          cache: npm
+      - name: Installer les outils de contrôle (versions fixées par package-lock.json)
+        run: npm ci
+      - name: Contrôler le code (ESLint, Prettier)
+        run: npm run lint && npm run format:verifier
       - name: Générer les pages
         run: npm run generer
       - name: Vérifier le contenu et les liens
@@ -36,7 +42,12 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version-file: .nvmrc
+          cache: npm
+      - name: Installer les outils de contrôle (versions fixées par package-lock.json)
+        run: npm ci
+      - name: Contrôler le code (ESLint, Prettier)
+        run: npm run lint && npm run format:verifier
       - name: Générer les pages
         run: npm run generer
       - name: Vérifier le contenu et les liens

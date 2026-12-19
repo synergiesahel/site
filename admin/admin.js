@@ -2,7 +2,7 @@
 /* Protection contre l'affichage de la page dans un cadre d'un autre site (détournement de clic) :
    GitHub Pages ne permet pas d'envoyer l'en-tête X-Frame-Options. */
 if (window.top !== window.self) { document.documentElement.hidden = true; window.top.location = window.self.location.href; }
-const DEPOT = "synergiesahel/site", BRANCHE = "main", FICHIER = "content/impact.json";
+const DEPOT = "synergiesahel/site", BRANCHE = "main", FICHIER = "src/data/impact.json";
 const API = "https://api.github.com/repos/" + DEPOT;
 const CLE = "ss-admin-jeton";
 /* Le jeton reste dans l'onglet (sessionStorage) et disparaît à sa fermeture. Les jetons conservés par une
