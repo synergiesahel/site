@@ -4,6 +4,9 @@ Une ligne par changement visible sur le site, la plus récente en haut.
 
 ## 19 décembre 2026
 
+- Menu sur téléphone : les rubriques se replient derrière un bouton « Menu » ; l'en-tête ne prend plus qu'une ligne et « Nous contacter » redevient accessible sur les petits écrans.
+- Contact : adresse complète du siège (Chari Mongo, km 1, EET14), numéro de téléphone et mention des quatre salles de formation.
+- Accueil : l'intertitre « En savoir plus ? » devient « Pour aller plus loin ».
 - Impact : deux nouveaux récits, « Sur les marchés de N'Djaména, les prix des produits frais sont mesurés au kilo, balance en main » (étude pour la Coopération suisse) et « 400 événements de conflit géolocalisés au village dans trois provinces du Sud » (C-VIT). Ils ouvrent la liste et fournissent, avec Tadrib & Khidmè et SWEDD+, les chiffres de l'accueil.
 - Impact : les photos d'un récit s'affichent sous les chiffres clés, et non plus après « Autres récits ». Photos ajoutées aux récits Marchés de N'Djaména et Tadrib & Khidmè, et trois diapositives au carrousel de la page Impact.
 - Accueil : une diapositive sur la pesée des prix dans les marchés de N'Djaména ouvre le carrousel.

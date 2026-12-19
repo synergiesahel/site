@@ -29,7 +29,7 @@ ${MOTION("01-aube", "hero-fond", 1)}
 </div></div></section>
 ${carrousel()}
 <section class="sec band band--tint pb-xl">
-${enteteSection("En savoir plus ?")}
+${enteteSection("Pour aller plus loin")}
 <div class="tiles">${[
     [
       "Vérifier nos références",
