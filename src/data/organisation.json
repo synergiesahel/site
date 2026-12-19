@@ -1,45 +1,13 @@
 {
   "funders": [
-    [
-      "FIDA",
-      "RENFORT",
-      "fida.png"
-    ],
-    [
-      "Banque mondiale",
-      "SWEDD II et SWEDD+",
-      "banque-mondiale.png"
-    ],
-    [
-      "Union européenne",
-      "Coginta",
-      "union-europeenne.png"
-    ],
-    [
-      "AFD · Expertise France",
-      "AT EDIFIS",
-      "afd.png"
-    ],
-    [
-      "Coopération suisse (DDC)",
-      "",
-      "cooperation-suisse.png"
-    ],
-    [
-      "PNUD",
-      "",
-      "pnud.png"
-    ],
-    [
-      "AICS",
-      "ACRA, Tanalah",
-      "aics.png"
-    ],
-    [
-      "Job Booster (Woord en Daad)",
-      "",
-      "woord-en-daad.png"
-    ]
+    ["FIDA", "RENFORT", "fida.png"],
+    ["Banque mondiale", "SWEDD II et SWEDD+", "banque-mondiale.png"],
+    ["Union européenne", "Coginta", "union-europeenne.png"],
+    ["AFD · Expertise France", "AT EDIFIS", "afd.png"],
+    ["Coopération suisse (DDC)", "", "cooperation-suisse.png"],
+    ["PNUD", "", "pnud.png"],
+    ["AICS", "ACRA, Tanalah", "aics.png"],
+    ["Job Booster (Woord en Daad)", "", "woord-en-daad.png"]
   ],
   "how": [
     {

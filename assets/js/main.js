@@ -5,4 +5,7 @@ import { majPagesImpact } from "./pages.js";
 import { demarrer } from "./routeur.js";
 
 /* Les récits Impact sont relus en ligne (modifications faites depuis /admin/), puis le routeur démarre. */
-chargerImpact().then(() => { majPagesImpact(); demarrer(); });
+chargerImpact().then(() => {
+  majPagesImpact();
+  demarrer();
+});

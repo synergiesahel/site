@@ -2,11 +2,11 @@
 
 ## Fonctionnement
 
-Les récits de la rubrique Impact (`/impact/` et `/impact/<adresse-du-récit>/`) viennent de `content/impact.json` (champs décrits dans `docs/contenu.md`). L'ordre du fichier est l'ordre d'affichage ; les quatre premiers récits fournissent les chiffres affichés en tête de la rubrique et sur l'accueil. Un récit marqué `"publie": false` reste dans le fichier sans apparaître sur le site.
+Les récits de la rubrique Impact (`/impact/` et `/impact/<adresse-du-récit>/`) viennent de `src/data/impact.json` (champs décrits dans `docs/contenu.md`). L'ordre du fichier est l'ordre d'affichage ; les quatre premiers récits fournissent les chiffres affichés en tête de la rubrique et sur l'accueil. Un récit marqué `"publie": false` reste dans le fichier sans apparaître sur le site.
 
-Le générateur écrit une page HTML par récit publié et supprime celles des récits retirés. Le navigateur relit aussi `content/impact.json` à chaque visite (`chargerImpact()` dans `assets/js/pages/impact.js`) : une modification apparaît dès que GitHub Pages a publié le fichier, avant même la régénération des pages. Si cette lecture échoue, les récits de la dernière génération restent affichés.
+Le générateur écrit une page HTML par récit publié et supprime celles des récits retirés. Le navigateur relit aussi `src/data/impact.json` à chaque visite (`chargerImpact()` dans `assets/js/pages/impact.js`) : une modification apparaît dès que GitHub Pages a publié le fichier, avant même la régénération des pages. Si cette lecture échoue, les récits de la dernière génération restent affichés.
 
-La page https://www.synergiesahel.org/admin/ (`admin/index.html`, indépendante du reste du code) permet aux administrateurs de créer, modifier, réordonner, masquer et supprimer les récits sans toucher au code. Chaque publication enregistre `content/impact.json` sur `main` par l'API GitHub, avec un message de commit ; le workflow régénère ensuite les pages. Toutes les versions restent dans l'historique du dépôt et peuvent être restaurées.
+La page https://www.synergiesahel.org/admin/ (`admin/index.html`, indépendante du reste du code) permet aux administrateurs de créer, modifier, réordonner, masquer et supprimer les récits sans toucher au code. Chaque publication enregistre `src/data/impact.json` sur `main` par l'API GitHub, avec un message de commit ; le workflow régénère ensuite les pages. Toutes les versions restent dans l'historique du dépôt et peuvent être restaurées.
 
 ## Accès d'un administrateur
 

@@ -5,15 +5,10 @@
     "an": "2026",
     "cl": "Coopération suisse (DDC)",
     "zo": "N'Djaména et alentours",
-    "prov": [
-      "N'Djaména"
-    ],
+    "prov": ["N'Djaména"],
     "d": "Étude diagnostique et prospective des marchés de produits maraîchers frais et agroalimentaires transformés localement : six à huit sites, prix ramenés au kilogramme par pesée, pertes mesurées sur les étals, trois scénarios comparés à trois à cinq ans.",
     "re": "Mission en cours : 253 personnes interrogées et 56 achats pesés du 2 au 5 décembre 2026, collecte sur Zottle, trois experts pour 65 jours-experts",
-    "u": [
-      "Lire le récit",
-      "/impact/marches-ndjamena/"
-    ]
+    "u": ["Lire le récit", "/impact/marches-ndjamena/"]
   },
   {
     "t": "Chad Conflict and Violence Tracker (C-VIT) : veille des conflits et des VBG",
@@ -21,17 +16,10 @@
     "an": "2026",
     "cl": "Produit de Synergie Sahel · données du CRASH",
     "zo": "Logone Oriental, Mandoul, Moyen-Chari, puis 23 provinces à partir de 2027",
-    "prov": [
-      "Logone Oriental",
-      "Mandoul",
-      "Moyen-Chari"
-    ],
+    "prov": ["Logone Oriental", "Mandoul", "Moyen-Chari"],
     "d": "Plateforme conçue et développée par Synergie Sahel. Les incidents recensés par le CRASH sont géolocalisés au village et qualifiés par leurs acteurs ; les relais de terrain saisissent les nouveaux cas, publiés après validation. Les violences basées sur le genre sont suivies au même rang que les autres conflits, avec la cartographie des services de prise en charge.",
     "re": "400 événements recensés depuis mai 2021, 134 localités géolocalisées, 3 provinces sous veille continue",
-    "u": [
-      "Ouvrir la plateforme",
-      "https://www.cvit.synergiesahel.org/"
-    ]
+    "u": ["Ouvrir la plateforme", "https://www.cvit.synergiesahel.org/"]
   },
   {
     "t": "Zottle : collecte, validation et tableaux de bord",
@@ -39,15 +27,10 @@
     "an": "2026",
     "cl": "Produit de Synergie Sahel",
     "zo": "N'Djaména, étude des marchés de produits locaux",
-    "prov": [
-      "N'Djaména"
-    ],
+    "prov": ["N'Djaména"],
     "d": "Plateforme conçue et développée par Synergie Sahel : formulaires utilisables sans réseau, contrôles de cohérence à la saisie, check-in géolocalisé des agents, tableaux de bord hebdomadaires pour les décideurs. Compatible ODK et KoboCollect, interopérable avec DHIS2. Elle reprend les fonctions de l'ancienne Console.",
     "re": "Outil de collecte de l'étude des marchés de N'Djaména pour la Coopération suisse",
-    "u": [
-      "Ouvrir zottle.org",
-      "https://zottle.org/"
-    ]
+    "u": ["Ouvrir zottle.org", "https://zottle.org/"]
   },
   {
     "t": "RENFORT : entrepreneuriat agropastoral des jeunes et des femmes",
@@ -55,11 +38,7 @@
     "an": "2025-2026",
     "cl": "FIDA · GEF · UE",
     "zo": "Salamat, Chari-Baguirmi, N'Djaména et 6 autres provinces",
-    "prov": [
-      "Salamat",
-      "Chari-Baguirmi",
-      "N'Djaména"
-    ],
+    "prov": ["Salamat", "Chari-Baguirmi", "N'Djaména"],
     "d": "Incubation et accélération de 480 agri-preneurs au Salamat, formation de 780 bénéficiaires autour de N'Djaména. Coaching in situ, formalisation et accès au financement.",
     "re": "240 entreprises formalisées, 480 agri-preneurs éligibles au financement",
     "feat": true
@@ -81,18 +60,11 @@
     "an": "2026-2028",
     "cl": "AICS · ACRA · Tanalah",
     "zo": "N'Djaména, Moundou, Sarh",
-    "prov": [
-      "N'Djaména",
-      "Logone Occidental",
-      "Moyen-Chari"
-    ],
+    "prov": ["N'Djaména", "Logone Occidental", "Moyen-Chari"],
     "d": "Étude de référence et accompagnement de 20 entreprises sur 24 mois vers des pratiques de responsabilité sociale. Mandataire, avec BECK SARL en co-traitance.",
     "re": "160 employés interrogés, 18 diagnostics RSE, 17 séances en entreprise avec 107 participants",
     "feat": true,
-    "u": [
-      "Lire le récit",
-      "/impact/qualite-emploi-entreprises/"
-    ]
+    "u": ["Lire le récit", "/impact/qualite-emploi-entreprises/"]
   },
   {
     "t": "Participation des femmes aux mécanismes de prévention des conflits",
@@ -136,11 +108,7 @@
     "an": "2025-2026",
     "cl": "Coginta · Union européenne",
     "zo": "Logone Oriental, Mandoul, Moyen-Chari",
-    "prov": [
-      "Logone Oriental",
-      "Mandoul",
-      "Moyen-Chari"
-    ],
+    "prov": ["Logone Oriental", "Mandoul", "Moyen-Chari"],
     "d": "Cartographie SIG et diagnostic organisationnel des organisations communautaires engagées dans la cohésion sociale.",
     "re": "99 organisations cartographiées, indice de maturité organisationnelle"
   },
@@ -200,9 +168,7 @@
     "an": "2024-2025",
     "cl": "Ambassade de France",
     "zo": "Moyen-Chari",
-    "prov": [
-      "Moyen-Chari"
-    ],
+    "prov": ["Moyen-Chari"],
     "d": "Formation technique, accompagnement psychosocial et création d'activités génératrices de revenus.",
     "re": "20 groupements accompagnés"
   },
@@ -212,10 +178,7 @@
     "an": "2021-2025",
     "cl": "Job Booster (Woord en Daad)",
     "zo": "Tandjilé, Logone Occidental",
-    "prov": [
-      "Tandjilé",
-      "Logone Occidental"
-    ],
+    "prov": ["Tandjilé", "Logone Occidental"],
     "d": "Coaching de proximité et appui technique aux producteurs.",
     "re": "Chiffre d'affaires en hausse de 15 %"
   },
