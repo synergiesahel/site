@@ -16,11 +16,11 @@ const ICO_DOM = {
   "Genre et cohésion sociale": "people"
 };
 function blocsDomaines(th, nb) {
-  return `<section class="blocs blocs--joint"><div class="blocs-grille blocs-grille--${th.length}">${th
+  return `<section class="blocs blocs--joint meca"><div class="blocs-grille blocs-grille--${th.length}">${th
     .map((t, i) => {
       const p = DATA.projets.find(x => x.th === t),
         n = nb(t);
-      return `<a class="bloc bloc--${i + 1}" href="/projets/#references" data-t="${esc(t)}">${ICO[ICO_DOM[t]] || ""}<h2 class="bloc-t">${esc(t)}</h2><p class="bloc-d">${n} mandat${n > 1 ? "s" : ""}, dont « ${esc(p.t)} ».</p><span class="bloc-l" aria-hidden="true">&#8594;</span></a>`;
+      return `<a class="bloc bloc--${i + 1}" style="--d:${i * 120}ms" href="/projets/#references" data-t="${esc(t)}">${ICO[ICO_DOM[t]] || ""}<h2 class="bloc-t">${esc(t)}</h2><p class="bloc-d">${n} mandat${n > 1 ? "s" : ""}, dont « ${esc(p.t)} ».</p><span class="bloc-l" aria-hidden="true">&#8594;</span></a>`;
     })
     .join("")}</div></section>`;
 }
@@ -35,7 +35,7 @@ const TEXTES = () => DATA.projets.map(p => plat([p.t, p.th, p.an, p.cl, p.zo, p.
 
 /* Une référence dans le sélecteur : année, intitulé, domaine et commanditaire. */
 const choix = (p, i) =>
-  `<li><button type="button" class="px" data-i="${i}" aria-pressed="false"><span class="px-an">${esc(p.an)}</span><span class="px-tx"><span class="px-t">${esc(p.t)}</span><span class="px-m"><b>${esc(p.th)}</b> · ${esc(p.cl)}</span></span></button></li>`;
+  `<li style="--n:${Math.min(i, 10)}"><button type="button" class="px" data-i="${i}" aria-pressed="false"><span class="px-an">${esc(p.an)}</span><span class="px-tx"><span class="px-t">${esc(p.t)}</span><span class="px-m"><b>${esc(p.th)}</b> · ${esc(p.cl)}</span></span></button></li>`;
 
 /* Fiche du projet choisi, affichée sous la carte. */
 function fiche(p) {
@@ -55,9 +55,9 @@ export function pageProjets() {
     tete(`${DATA.projets.length} références, 23 provinces`, "") +
     blocsDomaines(th.slice(1), nb) +
     `
-<section class="sec sec--large joint-blanc pt-xl pb-xxl" id="references"><div class="pexp">
-<div class="pexp-carte"><div class="map-card">${carte("carte-proj")}</div>
-<div class="pfi" id="pfiche" aria-live="polite"></div></div>
+<section class="sec sec--large joint-blanc pexp-sec meca" id="references"><div class="pexp">
+<div class="pexp-g"><div class="pexp-carte"><div class="map-card">${carte("carte-proj")}</div>
+<div class="pfi" id="pfiche" aria-live="polite"></div></div></div>
 <div class="pexp-choix">
 <div class="pchips"><input id="pq" class="pq" type="search" placeholder="Bailleur, province, mot-clé" aria-label="Rechercher une référence" autocomplete="off"><span class="pchips-d" id="pills" role="group" aria-label="Domaine">${th.map(t => `<button type="button" class="pchip${t === "Tous" ? " on" : ""}" data-t="${esc(t)}" aria-pressed="${t === "Tous"}">${esc(t === "Tous" ? "Tous" : t)}<span>${nb(t)}</span></button>`).join("")}</span></div>
 <div class="count" id="count" aria-live="polite">${DATA.projets.length} mandats</div>

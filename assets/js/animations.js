@@ -165,7 +165,11 @@ function engrener() {
     mecaDefil = null;
   }
   /* Mesure par position et non par IntersectionObserver : un bloc encore masqué par son volet (clip-path) n'y est pas vu. */
-  let reste = [...document.querySelectorAll(".meca .blocs-grille, .meca .bloc, .meca .mt-panneau, .meca .mt-rang")];
+  let reste = [
+    ...document.querySelectorAll(
+      ".meca .blocs-grille, .meca .bloc, .meca .mt-panneau, .meca .mt-rang, .meca .pexp-g, .meca .px-liste"
+    )
+  ];
   if (!reste.length) return;
   document.documentElement.classList.add("meca-pret");
   let attente = false;
