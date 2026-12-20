@@ -4093,6 +4093,10 @@ main > .transition {
 .bloc--4 {
   background: var(--orange);
 }
+.bloc.bloc--4 .bloc-d,
+.bloc.bloc--4 .bloc-tags {
+  opacity: 1;
+}
 .bloc--5 {
   background: var(--sable);
   color: var(--text);
@@ -5106,5 +5110,169 @@ main > .band + .band {
     justify-content: center;
     margin: 16px 0 0;
     height: 46px;
+  }
+}
+
+/* ===== Page en aplats joints (Expertises), à la manière du Chad Conflict and Violence Tracker =====
+   Sections pleine largeur qui se touchent, séparées par une crémaillère ; bandeau de deux aplats sous le titre ;
+   transitions mécaniques (volets, compteurs à rouleaux, crémaillère et pignon) pilotées par animations.js. */
+.vh {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.aplats-duo {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.aplat-duo {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6px 18px;
+  padding: clamp(22px, 2.6vw, 34px) max(var(--gutter), calc((100vw - var(--page-max)) / 2));
+  margin: 0;
+}
+.aplat-duo + .aplat-duo {
+  padding-left: clamp(24px, 3vw, 44px);
+}
+.aplat-duo--fonce {
+  background: var(--brun-2);
+  color: #fff;
+}
+.aplat-duo--clair {
+  background: var(--sable);
+  color: var(--text);
+  transition: background 0.2s var(--ease);
+}
+.aplat-duo--clair:hover {
+  background: var(--peche);
+}
+.aplat-duo-n {
+  margin: 0;
+  font-size: var(--t-24);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+.aplat-duo-d {
+  margin: 0;
+  font-size: var(--t-15);
+}
+#app:has(.page-aplats) .blocs--titre {
+  background: var(--creme);
+}
+#app:has(.page-aplats) .blocs--titre > .sec {
+  padding-block: clamp(28px, 3.4vw, 44px) clamp(20px, 2.4vw, 32px);
+}
+#app:has(.page-aplats) > .sec,
+#app:has(.page-aplats) > .band,
+#app:has(.page-aplats) > .cta-band {
+  margin-top: 0;
+}
+@media (max-width: 760px) {
+  .aplats-duo {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .aplat-duo + .aplat-duo {
+    padding-left: var(--gutter);
+  }
+}
+
+/* Crémaillère : rail noir à dents orange, qui avance de --cran au défilement ; le pignon tourne de --tour. */
+.cremaillere {
+  position: relative;
+  height: 14px;
+  background: var(--noir);
+  overflow: visible;
+  z-index: 1;
+}
+.cremaillere-dents {
+  position: absolute;
+  inset: 0 0 0 -20px;
+  background:
+    linear-gradient(var(--orange), var(--orange)) bottom / 100% 5px no-repeat,
+    repeating-linear-gradient(90deg, var(--orange) 0 5px, transparent 5px 10px) top / 100% 9px no-repeat;
+  transform: translateX(var(--cran, 0px));
+  will-change: transform;
+}
+.cremaillere--inverse .cremaillere-dents {
+  transform: translateX(calc(var(--cran, 0px) * -1));
+}
+.pignon {
+  position: absolute;
+  left: 50%;
+  top: -20px;
+  width: 40px;
+  height: 40px;
+  margin-left: -20px;
+  fill: var(--orange-clair);
+  transform: rotate(var(--tour, 0deg));
+  will-change: transform;
+}
+.pignon circle {
+  fill: var(--noir);
+}
+.cremaillere--inverse .pignon {
+  transform: rotate(calc(var(--tour, 0deg) * -1));
+}
+.cremaillere + .cta-band,
+.cremaillere + .band,
+.cremaillere + .sec,
+.cremaillere + .blocs,
+.cremaillere + .aplats-duo {
+  margin-top: 0;
+}
+
+/* Volets : le bloc se découvre de haut en bas, avec un arrêt sec ; les colonnes partent l'une après l'autre. */
+.blocs-meca .bloc.volet {
+  transform: none;
+  clip-path: inset(0 0 100% 0);
+  transition: clip-path 0.7s cubic-bezier(0.77, 0, 0.18, 1) calc(var(--col, 0) * 90ms);
+}
+.blocs-meca .bloc.volet.ouvert {
+  clip-path: inset(0);
+}
+.blocs-meca .bloc.volet > svg,
+.blocs-meca .bloc.volet .bloc-l {
+  transform: translateY(-14px);
+  transition: transform 0.45s cubic-bezier(0.34, 1.56, 0.64, 1) calc(var(--col, 0) * 90ms + 0.45s);
+}
+.blocs-meca .bloc.volet.ouvert > svg,
+.blocs-meca .bloc.volet.ouvert .bloc-l {
+  transform: none;
+}
+.blocs-meca .bloc.volet:hover .bloc-l {
+  transform: translateX(5px);
+}
+
+/* Compteurs à rouleaux : chaque chiffre défile de 0 à sa valeur, les rouleaux partent l'un après l'autre. */
+.rouleaux {
+  display: inline-flex;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+.rouleau {
+  display: inline-block;
+  height: 1em;
+  overflow: hidden;
+}
+.rouleau-piste {
+  display: flex;
+  flex-direction: column;
+  transition: transform 1.1s cubic-bezier(0.65, 0, 0.35, 1) calc(var(--col, 0) * 90ms + 0.5s + var(--rang, 0) * 120ms);
+}
+.rouleau-piste span {
+  height: 1em;
+  line-height: 1;
+}
+.ouvert .rouleau-piste {
+  transform: translateY(calc(var(--chiffre) * -1em));
+}
+@media (prefers-reduced-motion: reduce) {
+  .blocs-meca .bloc.volet {
+    clip-path: none;
   }
 }

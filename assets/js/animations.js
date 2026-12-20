@@ -126,6 +126,69 @@ export function animer() {
     }
   });
   defilerBlocs();
+  mecanique();
+}
+
+/* Transitions mécaniques de la page en aplats (Expertises) :
+   - volets : chaque bloc se découvre de haut en bas à son entrée dans l'écran, colonne après colonne ;
+   - compteurs : chaque chiffre d'un bloc roule de 0 à sa valeur, comme un compteur à rouleaux ;
+   - crémaillères : les bandes dentées entre les sections avancent avec le défilement et font tourner leur pignon.
+   Le texte n'est jamais rendu transparent ; rien ne bouge si le visiteur a demandé moins d'animations. */
+let crans = null;
+function mecanique() {
+  if (crans) {
+    removeEventListener("scroll", crans);
+    crans = null;
+  }
+  if (!document.querySelector(".page-aplats")) return;
+  const ouvrir = new IntersectionObserver(
+    l =>
+      l.forEach(x => {
+        if (x.isIntersecting) {
+          x.target.querySelectorAll(".volet").forEach(b => b.classList.add("ouvert"));
+          ouvrir.unobserve(x.target);
+        }
+      }),
+    { threshold: 0.1 }
+  );
+  /* Un bloc masqué par son volet ne compte pas comme visible : on observe sa grille, qui ouvre ses blocs en cascade. */
+  document.querySelectorAll(".blocs-meca .blocs-grille").forEach(g => {
+    [...g.querySelectorAll(".bloc")].forEach((b, i) => {
+      b.style.setProperty("--col", i);
+      b.classList.add("volet");
+      b.querySelectorAll(".bloc-n").forEach(compteur);
+    });
+    ouvrir.observe(g);
+  });
+  let attente = false;
+  const maj = () => {
+    attente = false;
+    const d = scrollY * 0.5;
+    document.documentElement.style.setProperty("--cran", (d % 10).toFixed(1) + "px");
+    document.documentElement.style.setProperty("--tour", ((d / 15.75) * 57.3).toFixed(1) + "deg");
+  };
+  crans = () => {
+    if (!attente) {
+      attente = true;
+      requestAnimationFrame(maj);
+    }
+  };
+  addEventListener("scroll", crans, { passive: true });
+  maj();
+}
+/* Remplace les chiffres d'un nombre par des rouleaux de 0 à 9 ; le texte d'origine reste lu par les lecteurs d'écran. */
+function compteur(n) {
+  if (n.querySelector(".rouleau")) return;
+  const t = n.textContent;
+  let k = 0;
+  const r = [...t]
+    .map(c =>
+      /\d/.test(c)
+        ? `<span class="rouleau" style="--chiffre:${c};--rang:${k++}"><span class="rouleau-piste">${"0123456789".replace(/\d/g, "<span>$&</span>")}</span></span>`
+        : `<span>${c === " " ? "&nbsp;" : c.replace(/&/g, "&amp;").replace(/</g, "&lt;")}</span>`
+    )
+    .join("");
+  n.innerHTML = `<span class="vh">${t.replace(/&/g, "&amp;").replace(/</g, "&lt;")}</span><span class="rouleaux" aria-hidden="true">${r}</span>`;
 }
 
 /* Blocs de couleur des Expertises : chaque bloc monte et prend sa couleur au rythme du défilement, colonne après colonne. */
@@ -136,7 +199,7 @@ function defilerBlocs() {
     removeEventListener("resize", blocsDefil);
     blocsDefil = null;
   }
-  const blocs = [...document.querySelectorAll(".bloc")];
+  const blocs = [...document.querySelectorAll(".bloc")].filter(b => !b.closest(".blocs-meca"));
   if (!blocs.length) return;
   let attente = false;
   const maj = () => {

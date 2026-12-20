@@ -79,7 +79,24 @@ function decouper(h) {
   if (h.slice(p).trim()) blocs.push(h.slice(p));
   return blocs;
 }
+/* Page en aplats joints (Expertises, marquée par la classe page-aplats) : les sections se touchent, séparées par une
+   crémaillère, bande dentée qui avance avec le défilement et entraîne un pignon (animations.js, mecanique). */
+const PIGNON =
+  '<svg class="pignon" viewBox="-20 -20 40 40" focusable="false"><path d="M0.0 -13.5 L2.8 -17.8 L5.6 -17.1 L6.1 -12.0 L7.9 -10.9 L12.7 -12.7 L14.6 -10.6 L12.0 -6.1 L12.8 -4.2 L17.8 -2.8 L18.0 0.0 L13.3 2.1 L12.8 4.2 L16.0 8.2 L14.6 10.6 L9.5 9.5 L7.9 10.9 L8.2 16.0 L5.6 17.1 L2.1 13.3 L0.0 13.5 L-2.8 17.8 L-5.6 17.1 L-6.1 12.0 L-7.9 10.9 L-12.7 12.7 L-14.6 10.6 L-12.0 6.1 L-12.8 4.2 L-17.8 2.8 L-18.0 0.0 L-13.3 -2.1 L-12.8 -4.2 L-16.0 -8.2 L-14.6 -10.6 L-9.5 -9.5 L-7.9 -10.9 L-8.2 -16.0 L-5.6 -17.1 L-2.1 -13.3Z"/><circle r="5"/></svg>';
+const CREMAILLERE = n =>
+  `<div class="cremaillere${n % 2 ? " cremaillere--inverse" : ""}" aria-hidden="true"><span class="cremaillere-dents"></span>${PIGNON}</div>`;
+function transitionsAplats(h) {
+  let out = "",
+    n = 0;
+  decouper(h).forEach((b, i) => {
+    if (/^\s*<div class="p[bt]-[a-z]+"><\/div>\s*$/.test(b)) return;
+    if (i && /^\s*<(section|article)\b/.test(b)) out += CREMAILLERE(n++);
+    out += b;
+  });
+  return out + CREMAILLERE(n);
+}
 function transitions(h) {
+  if (/class="[^"]*\bpage-aplats\b/.test(h)) return transitionsAplats(h);
   const blocs = decouper(h);
   let out = "",
     prec = null,
