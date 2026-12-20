@@ -166,7 +166,9 @@ function engrener() {
   }
   /* Mesure par position et non par IntersectionObserver : un bloc encore masqué par son volet (clip-path) n'y est pas vu. */
   let reste = [
-    ...document.querySelectorAll(".meca .blocs-grille, .meca .bloc, .meca .mt-panneau, .meca .mt-rang, #app > .joint")
+    ...document.querySelectorAll(
+      ".meca .blocs-grille, .meca .bloc, .meca .mt-panneau, .meca .mt-rang, .meca .pexp-g, .meca .px-liste, #app > .joint"
+    )
   ];
   if (!reste.length) return;
   document.documentElement.classList.add("meca-pret");

@@ -5268,6 +5268,113 @@ main > .band + .band {
   }
 }
 
+/* Projets : même mécanique que la page Expertises. Panneau sombre pleine hauteur pour la carte
+   (à la manière du C-VIT), volets sur les domaines, références qui entrent en piston. */
+.pexp-sec {
+  overflow-x: clip;
+}
+.pexp-sec .pexp {
+  align-items: stretch;
+}
+.pexp-g {
+  position: relative;
+  background: #1e1916;
+  box-shadow: -100vw 0 0 0 #1e1916;
+  padding: clamp(28px, 3vw, 48px) clamp(20px, 2.4vw, 36px) clamp(40px, 4vw, 64px) 0;
+  color: #fff;
+}
+.pexp-choix {
+  padding-block: clamp(28px, 3vw, 48px) clamp(48px, 6vw, 88px);
+}
+.pexp-g .map-card {
+  border: 0;
+}
+.pexp-g .pfi-vide {
+  background: rgba(255, 255, 255, 0.06);
+  border-left-color: rgba(255, 255, 255, 0.25);
+  color: rgba(255, 255, 255, 0.72);
+}
+.pexp-g .pfi-vide b,
+.pexp-g .pfi-t {
+  color: #fff;
+}
+.pexp-g .pfi--on {
+  border-left-color: #f0a26f;
+}
+.pexp-g .pfi-m,
+.pexp-g .pfi-z {
+  color: rgba(255, 255, 255, 0.62);
+}
+.pexp-g .pfi-m b {
+  color: #f0a26f;
+}
+.pexp-g .pfi-d,
+.pexp-g .pfi-r {
+  color: rgba(255, 255, 255, 0.9);
+}
+.pexp-g a,
+.pexp-g .pfi-x {
+  color: #f0a26f;
+}
+.pexp-g .pfi-x:hover {
+  color: #fff;
+}
+.pexp-g .pfi {
+  scrollbar-color: rgba(255, 255, 255, 0.25) transparent;
+}
+.meca-pret .meca .pexp-g:not(.engage) {
+  clip-path: inset(0 0 100% -100vw);
+}
+.meca-pret .meca .pexp-g:not(.engage) .map-card,
+.meca-pret .meca .pexp-g:not(.engage) .pfi {
+  opacity: 0;
+}
+.meca-pret .meca .pexp-g.engage {
+  animation: meca-panneau 0.8s cubic-bezier(0.76, 0, 0.24, 1) backwards;
+}
+.meca-pret .meca .pexp-g.engage .map-card {
+  animation: meca-cran 0.55s cubic-bezier(0.2, 0.9, 0.3, 1.3) 0.5s backwards;
+}
+.meca-pret .meca .pexp-g.engage .pfi {
+  animation: meca-cran 0.5s cubic-bezier(0.2, 0.9, 0.3, 1.3) 0.7s backwards;
+}
+@keyframes meca-panneau {
+  from {
+    clip-path: inset(0 0 100% -100vw);
+  }
+  to {
+    clip-path: inset(0 0 0 -100vw);
+  }
+}
+.meca-pret .meca .px-liste:not(.engage) li {
+  opacity: 0;
+}
+.meca-pret .meca .px-liste.engage li {
+  animation: meca-tige 0.5s cubic-bezier(0.2, 0.9, 0.3, 1.25) calc(0.25s + var(--n, 0) * 55ms) backwards;
+}
+@media (max-width: 899px) {
+  .pexp-g {
+    box-shadow: 0 0 0 100vmax #1e1916;
+    clip-path: inset(0 -100vmax);
+    padding: 28px 0 32px;
+  }
+  .meca-pret .meca .pexp-g:not(.engage) {
+    clip-path: inset(0 -100vmax 100% -100vmax);
+  }
+  @keyframes meca-panneau-m {
+    from {
+      clip-path: inset(0 -100vmax 100% -100vmax);
+    }
+    to {
+      clip-path: inset(0 -100vmax);
+    }
+  }
+  .meca-pret .meca .pexp-g.engage {
+    animation-name: meca-panneau-m;
+  }
+  .pexp-choix {
+    padding-block: 8px 48px;
+
 /* ===== Transitions mécaniques (habillage.js, animations.js) =====
    Une seule famille sur tout le site : des aplats qui montent, descendent ou glissent comme les pièces d'une
    mécanique (courbe d'accélération franche, léger rebond en fin de course), déclenchés une seule fois à l'entrée
