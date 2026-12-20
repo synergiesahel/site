@@ -1,7 +1,7 @@
 {
   "name": "synergiesahel-site",
   "private": true,
-  "description": "Site de Synergie Sahel (www.synergiesahel.org) : pages statiques générées. Le site lui-même n'a aucune dépendance ; les outils de développement (ESLint, Prettier, linkinator) sont fixés par package-lock.json.",
+  "description": "Site de Synergie Sahel (www.synergiesahel.org) : pages statiques générées. Le site lui-même n'a aucune dépendance ; les outils de développement (ESLint, Prettier, linkinator, html-validate, Playwright, axe-core) sont fixés par package-lock.json.",
   "type": "module",
   "engines": {
     "node": ">=22"
@@ -14,13 +14,21 @@
     "format": "prettier --write .",
     "format:verifier": "prettier --check .",
     "liens": "node outils/liens.mjs",
-    "controle": "npm run lint && npm run format:verifier && npm run generer && npm run verifier"
+    "controle": "npm run lint && npm run format:verifier && npm run generer && npm run verifier",
+    "qualite:html": "node outils/qualite/html.mjs",
+    "qualite:navigateur": "node outils/qualite/navigateur.mjs",
+    "qualite:lighthouse": "npx --yes @lhci/cli@0.18.0 autorun --config=outils/qualite/lighthouserc.json && node outils/qualite/lighthouse-resume.mjs"
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
+    "axe-core": "4.14.1",
     "eslint": "10.17.0",
     "globals": "17.15.0",
+    "html-validate": "11.29.0",
     "linkinator": "8.1.0",
+    "pixelmatch": "8.0.0",
+    "playwright": "1.66.1",
+    "pngjs": "7.0.0",
     "prettier": "3.10.3"
   },
   "overrides": {

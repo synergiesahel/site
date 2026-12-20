@@ -30,6 +30,7 @@ Le site s'ouvre par le serveur local et non en double-cliquant sur un fichier : 
 | `npm run format` | Remet en forme le code avec Prettier ; `npm run format:verifier` contrôle sans rien modifier. |
 | `npm run liens` | Parcourt le site local et signale les liens internes cassés ; `npm run liens -- --externes` vérifie aussi les liens vers les autres sites. |
 | `npm run controle` | ESLint, Prettier, génération et vérification à la suite : la commande à lancer avant d'ouvrir une demande de fusion. |
+| `npm run qualite:html`, `qualite:navigateur`, `qualite:lighthouse` | Contrôles qualité lancés aussi sur chaque demande de fusion : validation HTML, erreurs, débordement mobile, accessibilité et comparaison visuelle dans le navigateur, scores Lighthouse (voir `docs/controles-qualite.md`). |
 
 Pour fixer la date écrite dans `sitemap.xml` (par exemple pour comparer deux générations), donner la variable `SOURCE_DATE_EPOCH` en secondes : `SOURCE_DATE_EPOCH=1797638400 npm run generer`.
 
@@ -59,6 +60,7 @@ assets/
   logo-*.svg, …       logos et image de partage
 admin/                page d'administration des récits Impact (voir docs/administration.md)
 outils/               generer.mjs, verifier.mjs, serveur.mjs, liens.mjs
+  qualite/            contrôles qualité des demandes de fusion (HTML, navigateur, Lighthouse)
 docs/                 documentation pour les développeurs
 index.html, <rubrique>/index.html, 404.html, sitemap.xml, robots.txt
                       fichiers générés, publiés tels quels : ne pas les modifier à la main
@@ -155,7 +157,7 @@ GitHub Pages publie le contenu de la branche `main`. Toute modification passe pa
 1. Créer une branche à partir de `main` (un sujet par branche) et y faire la modification.
 2. Lancer `npm run controle` (ESLint, Prettier, génération, vérification), puis `npm run liens`. Enregistrer les fichiers modifiés et les pages régénérées.
 3. Ajouter une ligne dans `CHANGELOG.md`, sous la date du jour, pour tout changement visible sur le site.
-4. Envoyer la branche et ouvrir une demande de fusion vers `main`. Le workflow « Pages du site » (`.github/workflows/generer-pages.yml`) refait les contrôles : une erreur de code, de contenu ou un lien interne cassé s'affiche dans la demande.
+4. Envoyer la branche et ouvrir une demande de fusion vers `main`. Le workflow « Pages du site » (`.github/workflows/generer-pages.yml`) refait les contrôles : une erreur de code, de contenu ou un lien interne cassé s'affiche dans la demande. Le workflow « Contrôle qualité » (`.github/workflows/controle-qualite.yml`) compare ensuite la demande à `main` : HTML, liens, erreurs de console, débordement mobile, accessibilité et contraste, apparence et scores Lighthouse. Si la demande change l'apparence du site volontairement, poser l'étiquette « apparence-modifiee » (voir `docs/controles-qualite.md`).
 5. Après relecture et accord, fusionner. GitHub Pages publie `main` en quelques minutes, et le workflow régénère les pages si besoin.
 6. Vérifier le site en ligne sur les pages modifiées.
 

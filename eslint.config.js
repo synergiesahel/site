@@ -25,5 +25,10 @@ export default [
   {
     files: ["outils/**/*.mjs", "eslint.config.js"],
     languageOptions: { ecmaVersion: 2022, sourceType: "module", globals: { ...globals.node } }
+  },
+  {
+    // Contrôles dans le navigateur : une partie du code s'exécute dans la page (page.evaluate).
+    files: ["outils/qualite/navigateur.mjs"],
+    languageOptions: { globals: { ...globals.node, ...globals.browser } }
   }
 ];

@@ -1,12 +1,13 @@
 // Serveur local pour consulter le site comme sur GitHub Pages : un dossier sert son index.html,
 // une adresse inconnue reçoit 404.html avec le code 404.
-// Usage : npm run serveur   (ou node outils/serveur.mjs [port]) puis ouvrir http://localhost:8000/
+// Usage : npm run serveur   (ou node outils/serveur.mjs [port] [dossier]) puis ouvrir http://localhost:8000/
+// Le dossier servi est la racine du dépôt, ou celui donné en second argument (contrôles qualité : copie de main).
 import { createServer } from "node:http";
 import { readFile, stat } from "node:fs/promises";
-import { dirname, extname, join, normalize } from "node:path";
+import { dirname, extname, join, normalize, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
-const RACINE = join(dirname(fileURLToPath(import.meta.url)), "..");
+const RACINE = resolve(process.argv[3] || join(dirname(fileURLToPath(import.meta.url)), ".."));
 const PORT = Number(process.argv[2] || process.env.PORT || 8000);
 const TYPES = {
   ".html": "text/html; charset=utf-8",
