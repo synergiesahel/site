@@ -49,9 +49,8 @@ export async function servir(racine, port) {
 }
 
 /* Chromium de Playwright ; CHROMIUM_CHEMIN permet d'en utiliser un autre (poste sans téléchargement).
-   Seul le serveur local est joignable : les autres sites (polices Google) ne sont pas résolus, pour que les
-   deux copies comparées s'affichent avec les mêmes polices de secours et que le contrôle ne dépende d'aucun
-   service extérieur. */
+   Seul le serveur local est joignable : les autres sites ne sont pas résolus, pour que le contrôle ne dépende
+   d'aucun service extérieur (la police est hébergée avec le site). */
 export async function navigateur() {
   const { chromium } = await import("playwright");
   const chemin = process.env.CHROMIUM_CHEMIN;

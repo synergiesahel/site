@@ -4,7 +4,7 @@
 import { DATA } from "../donnees.js";
 import { ICO } from "../icones.js";
 import { bande, tete } from "../composants.js";
-import { esc, typo } from "../outils.js";
+import { esc, typo, sourceWebp } from "../outils.js";
 
 /** Initiales affichées quand un profil n'a pas de portrait. */
 const initiales = n =>
@@ -24,7 +24,7 @@ const slug = s =>
     .replace(/^-|-$/g, "");
 const avatar = (m, cl) =>
   m.img
-    ? `<img class="${cl}" src="/assets/equipe/${esc(m.img)}" alt="" width="120" height="120" loading="lazy" decoding="async">`
+    ? `<picture>${sourceWebp("equipe", m.img, 240, cl === "eq-mini" ? "40px" : "240px", [96, 240])}<img class="${cl}" src="/assets/equipe/${esc(m.img)}" alt="" width="120" height="120" loading="lazy" decoding="async"></picture>`
     : `<span class="${cl} ${cl}--i" aria-hidden="true">${m.n === "Équipe provinciale" ? ICO.pin : esc(initiales(m.n))}</span>`;
 
 /** Barre horizontale de sélection : un bouton par élément, avec sa jauge de progression. */

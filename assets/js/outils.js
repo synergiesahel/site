@@ -59,3 +59,11 @@ export function aller(url) {
   history.pushState(null, "", url);
   window.dispatchEvent(new PopStateEvent("popstate"));
 }
+
+/** Source WebP d'une image JPEG de assets/<dossier>/ : variantes de outils/images.mjs (dossier webp/, largeurs
+ * 480, 800 et 1600 px pour les photos, 96 et 240 px pour les portraits, plafonnées à la largeur d'origine w). */
+export function sourceWebp(dossier, f, w, sizes, largeurs = [480, 800, 1600]) {
+  const base = f.replace(/\.jpe?g$/i, "");
+  const ws = [...new Set(largeurs.map(x => Math.min(x, w)))];
+  return `<source type="image/webp" srcset="${ws.map(x => `/assets/${dossier}/webp/${base}-${x}.webp ${x}w`).join(", ")}" sizes="${sizes}">`;
+}

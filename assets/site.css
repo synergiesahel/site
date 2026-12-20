@@ -127,6 +127,10 @@ img,
 svg {
   max-width: 100%;
 }
+/* Les variantes WebP passent par <picture> : l'élément s'efface, l'image garde sa mise en page. */
+picture {
+  display: contents;
+}
 .ico {
   width: 24px;
   height: 24px;
@@ -1394,11 +1398,6 @@ a.news-row:hover .news-arrow {
   margin-bottom: 14px;
 }
 .fld select,
-.fld input,
-.fld select,
-.fld textarea {
-  border-radius: var(--r-champ) !important;
-}
 .fld input {
   font: inherit;
   font-size: var(--t-14);
@@ -1408,7 +1407,7 @@ a.news-row:hover .news-arrow {
   height: 42px;
   padding: 0 12px;
   border: 1px solid var(--border-strong);
-  border-radius: var(--r-sm);
+  border-radius: var(--r-champ);
   background: #fff;
   min-width: 0;
 }
@@ -1548,6 +1547,22 @@ a.news-row:hover .news-arrow {
 .cx-ss {
   color: var(--accent);
   border-bottom: 1px solid currentColor;
+}
+/* Liens des fiches du registre : cible d'au moins 24 px, 40 px sur mobile */
+.cx-ss,
+.cx-src {
+  display: inline-block;
+  padding-block: 4px 2px;
+}
+@media (max-width: 760px) {
+  .cx-ss,
+  .cx-src {
+    padding-block: 11px 8px;
+    border-bottom: 0;
+    text-decoration: underline;
+    text-decoration-color: var(--border-strong);
+    text-underline-offset: 4px;
+  }
 }
 .cx-long {
   font-size: var(--t-15);
@@ -1744,10 +1759,15 @@ a.news-row:hover .news-arrow {
   font-size: var(--t-15);
 }
 .form .checks input {
-  width: 18px;
-  height: 18px;
+  width: 24px;
+  height: 24px;
   padding: 0;
-  accent-color: var(--accent);
+  accent-color: var(--orange);
+}
+.form input,
+.form select,
+.form textarea {
+  border-radius: var(--r-champ);
 }
 
 /* Photos d'action, deux au plus par page */
@@ -4801,6 +4821,10 @@ main > .transition {
   .pf-fiche {
     align-content: center;
   }
+  /* L'onglet actif rejoint la scène : son aplat traverse la marge de la barre latérale. */
+  .pf-choix.actif {
+    margin-right: -22px;
+  }
   .pf-colle {
     position: sticky;
     top: 69px;
@@ -4856,6 +4880,29 @@ main > .transition {
   }
   .pf-choix.actif {
     background: var(--noir);
+  }
+}
+/* Petit écran : les trois onglets tiennent sur la largeur, en aplats de même taille, sans glisser (F16) */
+@media (max-width: 560px) {
+  .pf-barre {
+    display: grid;
+    grid-template-columns: repeat(var(--n), minmax(0, 1fr));
+    overflow: visible;
+    gap: 6px;
+    padding-inline: var(--gutter);
+  }
+  .pf-choix {
+    max-width: none;
+    grid-template-columns: 1fr;
+    justify-items: start;
+    gap: 6px;
+    padding: 14px 10px 12px;
+  }
+  .pf-choix-t span {
+    display: none;
+  }
+  .pf-choix-t b {
+    font-size: var(--t-13);
   }
   .pf-fiche {
     grid-template-columns: 1fr;

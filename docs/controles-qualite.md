@@ -5,7 +5,7 @@ Chaque demande de fusion (pull request) vers `main` déclenche deux flux GitHub 
 - « Pages du site » (`.github/workflows/generer-pages.yml`) : ESLint, Prettier, génération des pages et vérification des contenus (`npm run controle`) ;
 - « Contrôle qualité » (`.github/workflows/controle-qualite.yml`) : les trois travaux décrits ci-dessous.
 
-Les deux flux tournent sur les machines gratuites de GitHub Actions. Ils n'utilisent aucun service extérieur, aucun compte et aucun secret. Pendant les contrôles dans le navigateur, seul le serveur local est joignable : les polices Google ne sont pas chargées, de la même façon pour la demande et pour `main`.
+Les deux flux tournent sur les machines gratuites de GitHub Actions. Ils n'utilisent aucun service extérieur, aucun compte et aucun secret. Pendant les contrôles dans le navigateur, seul le serveur local est joignable. La police est hébergée avec le site depuis le 20 décembre 2026 ; une copie de `main` antérieure s'affiche avec la police de secours.
 
 ## Principe : comparer la demande à main
 

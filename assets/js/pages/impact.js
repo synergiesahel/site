@@ -2,7 +2,7 @@
 // et modifiables depuis /admin/. Les espaces insécables du français sont ajoutés ici (typoTout).
 import { RECITS, PHOTOS } from "../donnees.js";
 import { bande, tete, diaporama, enteteSection, lienFleche, ligne } from "../composants.js";
-import { esc, typo, typoTout } from "../outils.js";
+import { esc, typo, typoTout, sourceWebp } from "../outils.js";
 
 /** Récits publiés, dans l'ordre du fichier. Mis à jour par chargerImpact() ; pages.js en tire une page par récit. */
 export let IMPACT = [];
@@ -168,7 +168,7 @@ ${bande("Faire mesurer les résultats d'un programme au Tchad", "Nous contacter"
 const photosArticle = slug => {
   const l = (PHOTOS["impact/" + slug] || []).slice(0, 2);
   return l.length
-    ? `<div class="shots shots--${l.length} im-shots">${l.map(x => `<figure class="shot"><img src="/assets/photos/${esc(x.f)}" alt="${esc(x.alt)}" width="${x.w}" height="${x.h}" loading="lazy" decoding="async"><figcaption>${esc(typo(x.l))} <span>${esc(x.c)}</span></figcaption></figure>`).join("")}</div>`
+    ? `<div class="shots shots--${l.length} im-shots">${l.map(x => `<figure class="shot"><picture>${sourceWebp("photos", x.f, x.w, `${l.length > 1 ? "(max-width: 760px) calc(100vw - 40px), 600px" : "(max-width: 760px) calc(100vw - 40px), 1000px"}`)}<img src="/assets/photos/${esc(x.f)}" alt="${esc(x.alt)}" width="${x.w}" height="${x.h}" loading="lazy" decoding="async"></picture><figcaption>${esc(typo(x.l))} <span>${esc(x.c)}</span></figcaption></figure>`).join("")}</div>`
     : "";
 };
 export function pageArticle(a) {
