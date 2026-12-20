@@ -54,7 +54,7 @@ export function pubZottle() {
         (46 + k * 5 + Math.sin(x / 34 + k * 0.55) * (15 - k * 1.4) * Math.sin(x / 102 + 0.6)).toFixed(1);
     w += `<path d="${d}" opacity="${(0.2 + k * 0.11).toFixed(2)}"/>`;
   }
-  return `<a class="zottle" href="https://zottle.org/" target="_blank" rel="noopener" aria-label="Zottle, collecte de données de terrain : ouvrir zottle.org dans un nouvel onglet">
+  return `<a class="zottle" href="https://zottle.org/" target="_blank" rel="noopener">
 <svg class="zottle-art" viewBox="0 0 320 110" preserveAspectRatio="none" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1">${w}</g><circle cx="204" cy="46" r="3.2" fill="currentColor"/><circle cx="204" cy="46" r="9" fill="none" stroke="currentColor" opacity=".35"/></svg>
 <span class="zottle-by">Une plateforme de Synergie Sahel</span>
 <span class="zottle-name">zottle</span>
