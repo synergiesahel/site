@@ -48,18 +48,17 @@ export function lieCarte(id, clic, info) {
   box.querySelectorAll(".pv").forEach(p => {
     const n = p.dataset.p;
     p.addEventListener("mouseenter", () => {
-      const l = local(n),
-        tot = l.length + natN;
+      /* Seuls les mandats conduits dans la province comptent : les programmes nationaux (ateliers, stratégies) n'y ont pas eu de terrain. */
+      const l = local(n);
       tip.innerHTML = info
         ? info(n)
-        : `<b>${esc(n)}</b><span class="n">${tot} mandat${tot > 1 ? "s" : ""}</span>` +
+        : `<b>${esc(n)}</b><span class="n">${l.length ? `${l.length} mandat${l.length > 1 ? "s" : ""} de terrain` : "Pas de mandat de terrain"}</span>` +
           (l.length
             ? `<ul>${l
                 .slice(0, 4)
                 .map(x => `<li>${esc(x.t)}</li>`)
-                .join("")}</ul>`
-            : "") +
-          `<ul><li>${natN} programmes à couverture nationale</li></ul>`;
+                .join("")}${l.length > 4 ? `<li>et ${l.length - 4} autre${l.length > 5 ? "s" : ""}</li>` : ""}</ul>`
+            : "");
       tip.classList.add("on");
     });
     p.addEventListener("mousemove", e => {

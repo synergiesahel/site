@@ -126,7 +126,7 @@ export function lieProjets(q) {
         p = DATA.projets[i];
       const ok =
         (theme === "Tous" || p.th === theme) &&
-        (!prov || p.nat || (p.prov || []).includes(prov)) &&
+        (!prov || (!p.nat && (p.prov || []).includes(prov))) &&
         m.every(x => txt[i].includes(x));
       b.parentElement.hidden = !ok;
       n += ok;
