@@ -60,7 +60,7 @@ const DIAPOS_IMPACT = [
     f: "marches-pesee-tomates",
     w: 1000,
     k: "Coopération suisse · N'Djaména",
-    t: "253 personnes interrogées et 56 achats pesés en quatre jours",
+    t: "253 personnes interrogées et 56 lots pesés en quatre jours",
     alt: "Un enquêteur accroupi devant des tas de tomates étalés sur une bâche, une balance électronique posée près des paniers",
     c: "Pesée des tomates sur un marché de N'Djaména."
   },

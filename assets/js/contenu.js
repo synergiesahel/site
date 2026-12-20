@@ -197,7 +197,7 @@ export default {
     "N'Djaména"
    ],
    "d": "Étude diagnostique et prospective des marchés de produits maraîchers frais et agroalimentaires transformés localement : six à huit sites, prix ramenés au kilogramme par pesée, pertes mesurées sur les étals, trois scénarios comparés à trois à cinq ans.",
-   "re": "Mission en cours : 253 personnes interrogées et 56 achats pesés du 2 au 5 décembre 2026, collecte sur Zottle, trois experts pour 65 jours-experts",
+   "re": "Mission en cours : 253 personnes interrogées et 56 lots pesés du 2 au 5 décembre 2026, collecte sur Zottle, trois experts pour 65 jours-experts",
    "u": [
     "Lire le récit",
     "/impact/marches-ndjamena/"
@@ -2172,7 +2172,7 @@ export default {
    {
     "f": "marches-pesee-marche-couvert-1000.jpg",
     "alt": "Trois enquêteurs au badge orange se tiennent près d'un étal en béton d'un marché couvert, une balance posée devant eux",
-    "l": "Pesée des achats dans un marché couvert, pour établir le prix au kilogramme.",
+    "l": "Pesée des lots dans un marché couvert, pour établir le prix au kilogramme.",
     "c": "Photo Ludovic Failler",
     "w": 1000,
     "h": 750
@@ -2490,7 +2490,7 @@ export default {
     "slug": "marches-ndjamena",
     "publie": true,
     "titre": "Sur les marchés de N'Djaména, les prix des produits frais sont mesurés au kilo, balance en main",
-    "chapo": "Pour le Bureau de la coopération suisse au Tchad, nous menons une étude diagnostique et prospective des marchés de produits maraîchers frais et agroalimentaires transformés à N'Djaména. Du 2 au 5 décembre 2026, nos équipes ont interrogé 253 personnes et acheté puis pesé 56 lots de produits pour établir les prix réels.",
+    "chapo": "Pour le Bureau de la coopération suisse au Tchad, nous menons une étude diagnostique et prospective des marchés de produits maraîchers frais et agroalimentaires transformés à N'Djaména. Du 2 au 5 décembre 2026, nos équipes ont interrogé 253 personnes et pesé 56 lots de produits pour établir les prix réels.",
     "programme": "Étude des marchés de produits locaux",
     "partenaires": "Coopération suisse (DDC)",
     "zone": "N'Djaména et alentours",
@@ -2507,7 +2507,7 @@ export default {
      },
      {
       "n": "56",
-      "l": "achats pesés pour ramener au kilogramme le prix de sept produits suivis.",
+      "l": "lots pesés pour ramener au kilogramme le prix de sept produits suivis.",
       "d": "Tomate, oignon, banane, laitue, oseille, huile d'arachide artisanale et beurre de karité."
      },
      {
@@ -2526,7 +2526,7 @@ export default {
      {
       "h": "Comment nous mesurons",
       "p": [
-       "Les assistants de collecte, formés le 23 novembre 2026, saisissent les questionnaires sur Zottle, la plateforme de collecte de Synergie Sahel. Les prix ne sont pas déclarés : chaque lot est acheté puis pesé, et son prix ramené au kilogramme ou au litre. Les pertes sont relevées sur les étals, produit par produit.",
+       "Les assistants de collecte, formés le 23 novembre 2026, saisissent les questionnaires sur Zottle, la plateforme de collecte de Synergie Sahel. Chaque lot est pesé et son prix ramené au kilogramme ou au litre. Les pertes sont relevées sur les étals, produit par produit.",
        "Aux points d'arrivée des marchandises, les équipes relèvent à l'aube l'origine, l'emballage, l'état et le coût de transport des chargements. Les données remises au Bureau ne contiennent ni nom ni téléphone, et la position des personnes interrogées est arrondie à environ 100 m."
       ],
       "table": {
