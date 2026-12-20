@@ -12,6 +12,8 @@ import { tuile } from "./composants.js";
 const TONS = [
   [/blocs--chaine/, "chaine"],
   [/blocs--joint/, "blocsj"],
+  /* Autres grilles de blocs de couleur (Impact) : jointives avec une section sombre, comme sur Expertises. */
+  [/^blocs\b/, "chaine"],
   [/joint-blanc/, "blancj"],
   [/band--rouille/, "rouille"],
   [/hero--sombre|\bdiapo\b|band--sombre|cta-band|tete-motion--sombre/, "sombre"],

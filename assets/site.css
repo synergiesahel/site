@@ -5374,6 +5374,8 @@ main > .band + .band {
   }
   .pexp-choix {
     padding-block: 8px 48px;
+  }
+}
 
 /* ===== Transitions mécaniques (habillage.js, animations.js) =====
    Une seule famille sur tout le site : des aplats qui montent, descendent ou glissent comme les pièces d'une
