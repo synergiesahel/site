@@ -23,7 +23,7 @@ Les résultats s'affichent dans l'onglet « Checks » de la demande, puis dans l
 | Navigateur | Débordement horizontal : page plus large que l'écran | Un débordement absent de `main`, ou plus large |
 | Navigateur | Accessibilité WCAG 2.2 niveau AA avec axe-core, contraste des couleurs compris | Une règle non respectée sur plus d'éléments que sur `main` |
 | Navigateur | Comparaison visuelle pleine page avec `main` (pixelmatch) | Plus de 1 % de pixels différents sur une page, sauf étiquette « apparence-modifiee » |
-| Lighthouse | Lighthouse CI, profil mobile, 3 mesures par page sur `/`, `/projets/`, `/impact/`, `/cartographie/`, `/contact/` ; la mesure médiane compte | Performance sous 80, ou accessibilité, bonnes pratiques ou référencement sous 90 |
+| Lighthouse | Lighthouse CI, profil mobile, 3 mesures par page sur `/`, `/projets/`, `/impact/`, `/cartographie/`, `/contact/` ; la mesure médiane compte | Performance sous 75, ou accessibilité, bonnes pratiques ou référencement sous 90 |
 
 Les seuils se règlent à deux endroits : `outils/qualite/lighthouserc.json` pour Lighthouse, option `--seuil` de `outils/qualite/navigateur.mjs` pour la comparaison visuelle (1 % par défaut).
 
@@ -50,3 +50,5 @@ Sans `--reference`, chaque défaut trouvé compte comme nouveau. La variable `CH
 ## Rendre les contrôles obligatoires
 
 Les contrôles signalent les défauts dès l'ouverture de la demande. Pour que GitHub refuse la fusion tant qu'un contrôle échoue, une règle de protection de `main` doit les déclarer obligatoires (Settings, Branches ou Rules, « Require status checks to pass ») : « HTML et liens internes », « Navigateur (erreurs, débordement, accessibilité, visuel) », « Lighthouse (performance, accessibilité, bonnes pratiques, référencement) » et « verifier ».
+
+Le seuil de performance (75) laisse une marge : sur les machines de GitHub Actions, la note de l'accueil varie de quelques points d'une exécution à l'autre (83 lors de la mise en place, le 20 décembre 2026). Un seuil trop proche ferait échouer des demandes sans défaut.
