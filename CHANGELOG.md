@@ -2,6 +2,10 @@
 
 Une ligne par changement visible sur le site, la plus récente en haut.
 
+## 20 décembre 2026
+
+- Impact : une photo d'un groupe de femmes réunies dans un espace sûr communautaire du projet SWEDD+ (mars 2026) est ajoutée au récit « Les femmes gèrent les tensions au quotidien, mais restent écartées des décisions de paix ».
+
 ## 19 décembre 2026
 
 - Accueil : le chiffre « 36+ mandats » devient « Des dizaines de missions réalisées depuis 2018 pour des bailleurs institutionnels ».
