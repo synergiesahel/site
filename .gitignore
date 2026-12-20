@@ -1,3 +1,6 @@
 node_modules/
 .DS_Store
 *.log
+# Rapports des contrôles qualité (npm run qualite:*)
+rapport-qualite/
+.lighthouseci/

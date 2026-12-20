@@ -1,0 +1,114 @@
+# Contrôles qualité automatiques de chaque demande de fusion (pull request), en plus du contrôle du code
+# fait par « Pages du site » (ESLint, Prettier, génération, vérification du contenu).
+# Chaque contrôle compare la demande à main : un défaut nouveau bloque, un défaut déjà présent sur main est
+# listé sans bloquer. Aucun service extérieur, aucun compte, aucun secret : seulement GitHub Actions.
+# Détail des contrôles et des seuils : docs/controles-qualite.md.
+name: Contrôle qualité
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, labeled, unlabeled]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: controle-qualite-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+env:
+  # Version de main avec laquelle la demande est comparée
+  REFERENCE: ${{ github.event.pull_request.base.sha || 'main' }}
+jobs:
+  html-et-liens:
+    name: HTML et liens internes
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Copie de main pour la comparaison
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ env.REFERENCE }}
+          path: .reference-main
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - name: Installer les outils (versions fixées par package-lock.json)
+        run: npm ci
+      - name: Générer les pages de la demande
+        run: npm run generer
+      - name: Valider le HTML (html-validate)
+        run: node outils/qualite/html.mjs --reference .reference-main
+      - name: Vérifier les liens internes (linkinator)
+        if: ${{ !cancelled() }}
+        run: npm run liens
+
+  navigateur:
+    name: Navigateur (erreurs, débordement, accessibilité, visuel)
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Copie de main pour la comparaison
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ env.REFERENCE }}
+          path: .reference-main
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - name: Installer les outils (versions fixées par package-lock.json)
+        run: npm ci
+      - name: Installer Chromium (Playwright)
+        run: npx playwright install --with-deps chromium
+      - name: Générer les pages de la demande
+        run: npm run generer
+      - name: Contrôler les pages dans le navigateur
+        env:
+          # Étiquette « apparence-modifiee » : le changement visuel est voulu, l'écart avec main ne bloque pas.
+          APPARENCE_MODIFIEE: ${{ contains(github.event.pull_request.labels.*.name, 'apparence-modifiee') && 'oui' || 'non' }}
+        run: node outils/qualite/navigateur.mjs --reference .reference-main --sortie rapport-qualite/navigateur
+      - name: Joindre les captures et le rapport
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: rapport-qualite-navigateur
+          path: rapport-qualite/navigateur
+          retention-days: 14
+          if-no-files-found: ignore
+
+  lighthouse:
+    name: Lighthouse (performance, accessibilité, bonnes pratiques, référencement)
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - name: Installer les outils (versions fixées par package-lock.json)
+        run: npm ci
+      - name: Générer les pages de la demande
+        run: npm run generer
+      - name: Mesurer avec Lighthouse CI (rapports gardés dans l'exécution, rien n'est envoyé ailleurs)
+        run: npx --yes @lhci/cli@0.18.0 autorun --config=outils/qualite/lighthouserc.json
+      - name: Résumé des scores
+        if: ${{ !cancelled() }}
+        run: node outils/qualite/lighthouse-resume.mjs
+      - name: Joindre les rapports Lighthouse
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: rapport-qualite-lighthouse
+          path: rapport-qualite/lighthouse
+          retention-days: 14
+          if-no-files-found: ignore
