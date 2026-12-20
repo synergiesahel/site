@@ -3124,26 +3124,48 @@ a.news-row:hover .news-arrow {
 .pfi-x:hover {
   color: var(--accent);
 }
-.pexp-choix .fld {
-  margin-bottom: 12px;
-}
-.pchips {
+.pchips,
+.pchips-d {
   display: flex;
   flex-wrap: wrap;
   gap: 6px;
-  margin-bottom: 14px;
+  align-items: center;
+}
+.pchips {
+  margin-bottom: 12px;
+}
+.pchips-d {
+  display: contents;
+}
+.pq {
+  font: inherit;
+  font-size: 13.5px;
+  color: var(--text);
+  flex: 1 1 210px;
+  min-width: 0;
+  height: 32px;
+  padding: 0 12px;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--r-pill);
+  background: #fff;
+}
+.pq:hover,
+.pq:focus {
+  border-color: var(--accent);
+  outline: none;
 }
 .pchip {
   font: inherit;
-  font-size: 13px;
+  font-size: 12.5px;
   display: inline-flex;
-  align-items: baseline;
-  gap: 7px;
+  gap: 6px;
+  height: 32px;
+  align-items: center;
   border: 1px solid var(--border-strong);
   background: #fff;
   color: var(--text);
   border-radius: var(--r-pill);
-  padding: 6px 12px;
+  padding: 0 11px;
   cursor: pointer;
   transition:
     background 0.15s var(--ease),
@@ -3151,7 +3173,7 @@ a.news-row:hover .news-arrow {
     color 0.15s var(--ease);
 }
 .pchip span {
-  font-size: 11.5px;
+  font-size: 11px;
   color: var(--text-muted);
   font-variant-numeric: tabular-nums;
 }
@@ -3175,7 +3197,7 @@ a.news-row:hover .news-arrow {
   list-style: none;
   margin: 0 0 18px;
   padding: 0;
-  max-height: min(560px, calc(100vh - 330px));
+  max-height: min(600px, calc(100vh - 250px));
   min-height: 260px;
   overflow-y: auto;
   scrollbar-width: thin;
@@ -3210,6 +3232,7 @@ a.news-row:hover .news-arrow {
 }
 .px:focus-visible,
 .pchip:focus-visible,
+.pq:focus-visible,
 .pfi-x:focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: -2px;
@@ -3262,6 +3285,16 @@ a.news-row:hover .news-arrow {
   }
   .pfi {
     overflow: visible;
+  }
+  .pchips-d {
+    display: flex;
+    flex-wrap: nowrap;
+    width: 100%;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .pchip {
+    flex: none;
   }
   .px-liste {
     max-height: 62vh;

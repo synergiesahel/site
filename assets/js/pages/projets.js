@@ -60,8 +60,7 @@ export function pageProjets() {
 <div class="pexp-carte"><div class="map-card">${carte("carte-proj")}</div>
 <div class="pfi" id="pfiche" aria-live="polite"></div></div>
 <div class="pexp-choix">
-<label class="fld"><span>Rechercher une référence</span><input id="pq" type="search" placeholder="Bailleur, province, mot-clé" autocomplete="off"></label>
-<div class="pchips" id="pills" role="group" aria-label="Domaine">${th.map(t => `<button type="button" class="pchip${t === "Tous" ? " on" : ""}" data-t="${esc(t)}" aria-pressed="${t === "Tous"}">${esc(t === "Tous" ? "Tous" : t)}<span>${nb(t)}</span></button>`).join("")}</div>
+<div class="pchips"><input id="pq" class="pq" type="search" placeholder="Bailleur, province, mot-clé" aria-label="Rechercher une référence" autocomplete="off"><span class="pchips-d" id="pills" role="group" aria-label="Domaine">${th.map(t => `<button type="button" class="pchip${t === "Tous" ? " on" : ""}" data-t="${esc(t)}" aria-pressed="${t === "Tous"}">${esc(t === "Tous" ? "Tous" : t)}<span>${nb(t)}</span></button>`).join("")}</span></div>
 <div class="count" id="count" aria-live="polite">${DATA.projets.length} mandats</div>
 <ul class="px-liste" id="plist">${DATA.projets.map(choix).join("")}</ul>
 <p class="note" id="pvide" hidden>Aucun mandat ne correspond à ces critères.</p>
