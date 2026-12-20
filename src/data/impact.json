@@ -81,6 +81,59 @@
           }
         },
         {
+          "h": "Premiers constats",
+          "p": [
+            "Ces constats portent sur les données recueillies du 2 au 5 décembre 2026, remises au Bureau le 7 décembre. Ils seront complétés et vérifiés par la suite de la collecte.",
+            "Sur les trois jours précédant l'entretien, 80 % des vendeurs n'ont pas pu vendre toute leur marchandise au prix normal, et 30 % ont perdu au moins un cinquième de leur stock. Un vendeur type perd 8 % de sa marchandise en trois jours : 12,5 % pour les racines et tubercules comme le taro ou la patate douce, 3 % pour les légumes-feuilles comme l'oseille. La chaleur et le manque de clients sont cités chacun par 60 % des vendeurs. Un local où laisser les produits la nuit, à 100 m de l'étal, intéresse 83 % d'entre eux, et plus de la moitié de ces vendeurs paieraient au moins 300 FCFA par caisse et par nuit.",
+            "Parmi les vendeurs, 87 % paient un droit de place, le plus souvent 100 FCFA par jour, versé surtout au percepteur de la commune ou de la mairie centrale. Avec le nettoyage, le gardiennage et l'eau, la moitié d'entre eux paient au moins 150 FCFA par jour. Pourtant 83 % n'ont aucun document qui leur garantit leur place, 48 % disent ne rien recevoir en échange de ce qu'ils paient et 36 % ont été déplacés ou chassés d'un lieu de vente depuis deux ans. Hors des marchés, 72 % des vendeurs disent s'être installés faute de place à l'intérieur.",
+            "Les prix au kilogramme viennent des 56 achats pesés du 2 au 4 décembre 2026. La tomate se vend couramment 664 FCFA le kilo, l'oignon 775 FCFA et l'oseille 281 FCFA."
+          ],
+          "table": {
+            "head": [
+              "Produit",
+              "Prix courant",
+              "Fourchette habituelle"
+            ],
+            "rows": [
+              [
+                "Tomate",
+                "664 FCFA le kilo",
+                "De 484 à 984 FCFA"
+              ],
+              [
+                "Oignon",
+                "775 FCFA le kilo",
+                "De 616 à 1 011 FCFA"
+              ],
+              [
+                "Banane",
+                "714 FCFA le kilo",
+                "De 654 à 890 FCFA"
+              ],
+              [
+                "Laitue",
+                "626 FCFA le kilo",
+                "De 437 à 717 FCFA"
+              ],
+              [
+                "Oseille",
+                "281 FCFA le kilo",
+                "De 229 à 336 FCFA"
+              ],
+              [
+                "Huile d'arachide artisanale",
+                "1 267 FCFA le litre",
+                "De 1 100 à 1 667 FCFA"
+              ],
+              [
+                "Beurre de karité",
+                "Environ 1 840 FCFA le kilo",
+                "Deux achats seulement"
+              ]
+            ]
+          }
+        },
+        {
           "h": "Ce qui suit",
           "p": [
             "Les relevés en supérette, au dépôt de gros de Dombolo et chez les producteurs des alentours complètent la collecte de décembre. Les résultats nourriront le calcul des trois scénarios, dont un service de stockage payé à la caisse dans les marchés existants."
