@@ -83,6 +83,10 @@ export function bandeLogos() {
   return `<div class="logos" role="region" aria-label="Bailleurs et partenaires"><ul class="logos-piste">${DATA.funders.map(x => un(x)).join("")}${DATA.funders.map(x => un(x, 1)).join("")}</ul></div>`;
 }
 
+/* Photos des diapositives suivantes : adresses mises de côté (data-src, data-srcset) pour ne pas concurrencer le
+   chargement de la page ; lancerCarrousel() (animations.js) les rétablit une fois la page chargée. */
+const differer = h => h.replace(/ srcset="/g, ' data-srcset="').replace('<img src="', '<img src="data:," data-src="');
+
 /** Carrousel de photos plein écran (accueil, Impact) : une photo toutes les deux secondes, chacune ouvre une page.
  * d : [{ f (fichiers assets/photos/<f>-800.jpg et -1600.jpg), w, k, t, l, h, alt, c }]. Comportement : lancerCarrousel() (animations.js). */
 export function diaporama(d, label) {
@@ -95,7 +99,7 @@ export function diaporama(d, label) {
         x,
         i
       ) => `<article class="diapo-vue${i ? "" : " est-active"}" aria-roledescription="diapositive" aria-label="${i + 1} sur ${n}"${i ? ' aria-hidden="true" inert' : ""}>
-<picture>${sourceWebp("photos", x.f + "-1600.jpg", x.w, "100vw")}<img src="/assets/photos/${x.f}-1600.jpg" srcset="/assets/photos/${x.f}-800.jpg 800w, /assets/photos/${x.f}-1600.jpg ${x.w}w" sizes="100vw" alt="${esc(x.alt)}" width="1600" height="900"${i ? ' loading="lazy"' : ' fetchpriority="high"'} decoding="async"></picture>
+${(i ? differer : y => y)(`<picture>${sourceWebp("photos", x.f + "-1600.jpg", x.w, "100vw")}<img src="/assets/photos/${x.f}-1600.jpg" srcset="/assets/photos/${x.f}-800.jpg 800w, /assets/photos/${x.f}-1600.jpg ${x.w}w" sizes="100vw" alt="${esc(x.alt)}" width="1600" height="900"${i ? "" : ' fetchpriority="high"'} decoding="async"></picture>`)}
 <div class="diapo-carte"><p class="diapo-k">${x.k}</p><h2 class="diapo-t">${esc(typo(x.t))}</h2><a class="lien-souligne" href="${x.h}">${x.l} ${ARR}</a></div>
 <p class="diapo-legende">${esc(typo(x.c))}</p></article>`
     )

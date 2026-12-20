@@ -5161,16 +5161,11 @@ main > .band + .band {
   margin: 0;
   font-size: var(--t-15);
 }
-#app:has(.page-aplats) .blocs--titre {
+.blocs-meca.blocs--titre {
   background: var(--creme);
 }
-#app:has(.page-aplats) .blocs--titre > .sec {
+.blocs-meca.blocs--titre > .sec {
   padding-block: clamp(28px, 3.4vw, 44px) clamp(20px, 2.4vw, 32px);
-}
-#app:has(.page-aplats) > .sec,
-#app:has(.page-aplats) > .band,
-#app:has(.page-aplats) > .cta-band {
-  margin-top: 0;
 }
 @media (max-width: 760px) {
   .aplats-duo {
