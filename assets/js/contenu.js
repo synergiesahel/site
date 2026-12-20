@@ -242,11 +242,17 @@ export default {
    "th": "Entrepreneuriat",
    "an": "2025-2026",
    "cl": "FIDA · GEF · UE",
-   "zo": "Salamat, Chari-Baguirmi, N'Djaména et 6 autres provinces",
+   "zo": "9 provinces : Salamat, Chari-Baguirmi, N'Djaména, Lac, Hadjer-Lamis, Mayo-Kebbi Est, Moyen-Chari, Mandoul et Tandjilé",
    "prov": [
     "Salamat",
     "Chari-Baguirmi",
-    "N'Djaména"
+    "N'Djaména",
+    "Lac",
+    "Hadjer-Lamis",
+    "Mayo-Kebbi Est",
+    "Moyen-Chari",
+    "Mandoul",
+    "Tandjilé"
    ],
    "d": "Incubation et accélération de 480 agri-preneurs au Salamat, formation de 780 bénéficiaires autour de N'Djaména. Coaching in situ, formalisation et accès au financement.",
    "re": "240 entreprises formalisées, 480 agri-preneurs éligibles au financement",
