@@ -82,6 +82,24 @@ const versionne = f => "/" + relative(RACINE, join(RACINE, f)).split("\\").join(
 const tableImport = { imports: Object.fromEntries(modules.map(f => ["/" + f.split("\\").join("/"), versionne(f)])) };
 const blocModules = `<script type="importmap">${JSON.stringify(tableImport)}</script>\n<script type="module" src="${versionne("assets/js/main.js")}"></script>`;
 
+/* Sécurité : GitHub Pages n'envoie aucun en-tête de sécurité. La politique de contenu (CSP) et la politique de
+   référent sont donc posées en balises meta, avant tout script. La table d'import est un script en ligne : elle
+   est autorisée par son empreinte SHA-256, recalculée à chaque génération. Toute nouvelle ressource externe
+   (police, image, script) doit être ajoutée ici, sinon le navigateur la bloque. */
+const empreinteTable = createHash("sha256").update(JSON.stringify(tableImport)).digest("base64");
+const CSP = [
+  "default-src 'self'",
+  `script-src 'self' 'sha256-${empreinteTable}'`,
+  "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
+  "font-src 'self' https://fonts.gstatic.com",
+  "img-src 'self' data:",
+  "connect-src 'self'",
+  "object-src 'none'",
+  "base-uri 'self'",
+  "form-action 'self'"
+].join("; ");
+const blocSecurite = `<meta http-equiv="Content-Security-Policy" content="${CSP}">\n<meta name="referrer" content="strict-origin-when-cross-origin">`;
+
 const ORG = SITE + "/#organisation",
   SITEWEB = SITE + "/#site";
 const organisation = {
@@ -189,6 +207,10 @@ function construire(k, page) {
   const id = k === null ? "404" : k,
     html = page.r("");
   let h = gabarit
+    .replace(
+      /<!-- securite:debut -->[\s\S]*?<!-- securite:fin -->/,
+      () => `<!-- securite:debut -->\n${blocSecurite}\n<!-- securite:fin -->`
+    )
     .replace(
       /<!-- seo:debut -->[\s\S]*?<!-- seo:fin -->/,
       () => `<!-- seo:debut -->\n${blocSeo(k, page)}\n<!-- seo:fin -->`

@@ -18,6 +18,11 @@ export default [
     languageOptions: { ecmaVersion: 2022, sourceType: "module", globals: { ...globals.browser } }
   },
   {
+    // Page /admin/ : script classique (non module) chargé par le navigateur.
+    files: ["admin/**/*.js"],
+    languageOptions: { ecmaVersion: 2022, sourceType: "script", globals: { ...globals.browser } }
+  },
+  {
     files: ["outils/**/*.mjs", "eslint.config.js"],
     languageOptions: { ecmaVersion: 2022, sourceType: "module", globals: { ...globals.node } }
   }

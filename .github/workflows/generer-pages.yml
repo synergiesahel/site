@@ -9,11 +9,35 @@ on:
     paths: ["src/**", "assets/**", "outils/**", "package.json", "package-lock.json"]
   pull_request:
   workflow_dispatch:
+# Par défaut, aucune exécution ne peut écrire dans le dépôt. Seul l'enregistrement des pages régénérées,
+# après une modification de main, reçoit le droit d'écriture.
 permissions:
-  contents: write
+  contents: read
 jobs:
-  generer:
+  verifier:
+    if: github.event_name == 'pull_request'
     runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - name: Installer les outils de contrôle (versions fixées par package-lock.json)
+        run: npm ci
+      - name: Contrôler le code (ESLint, Prettier)
+        run: npm run lint && npm run format:verifier
+      - name: Générer les pages
+        run: npm run generer
+      - name: Vérifier le contenu et les liens
+        run: npm run verifier
+  generer:
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -29,7 +53,6 @@ jobs:
       - name: Vérifier le contenu et les liens
         run: npm run verifier
       - name: Enregistrer les pages régénérées
-        if: github.event_name != 'pull_request'
         run: |
           if [ -n "$(git status --porcelain)" ]; then
             git config user.name "github-actions[bot]"
