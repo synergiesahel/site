@@ -47,8 +47,10 @@ npm run qualite:lighthouse                              # demande Google Chrome 
 
 Sans `--reference`, chaque défaut trouvé compte comme nouveau. La variable `CHROMIUM_CHEMIN` permet d'utiliser un Chromium déjà installé à la place de celui de Playwright.
 
-## Rendre les contrôles obligatoires
+## Contrôles obligatoires
 
-Les contrôles signalent les défauts dès l'ouverture de la demande. Pour que GitHub refuse la fusion tant qu'un contrôle échoue, une règle de protection de `main` doit les déclarer obligatoires (Settings, Branches ou Rules, « Require status checks to pass ») : « HTML et liens internes », « Navigateur (erreurs, débordement, accessibilité, visuel) », « Lighthouse (performance, accessibilité, bonnes pratiques, référencement) » et « verifier ».
+Depuis le 20 décembre 2026, l'ensemble de règles « Contrôles obligatoires avant fusion dans main » (Settings, Rules) exige quatre contrôles réussis avant toute mise à jour de `main` : « verifier », « HTML et liens internes », « Navigateur (erreurs, débordement, accessibilité, visuel) » et « Lighthouse (performance, accessibilité, bonnes pratiques, référencement) ». Il interdit aussi de supprimer `main` ou d'en réécrire l'historique.
 
-Le seuil de performance (75) laisse une marge : sur les machines de GitHub Actions, la note de l'accueil varie de quelques points d'une exécution à l'autre (83 lors de la mise en place, le 20 décembre 2026). Un seuil trop proche ferait échouer des demandes sans défaut.
+Les administrateurs du dépôt sont exemptés : leurs publications depuis la page `/admin/` passent, et ils peuvent fusionner une demande en échec en cochant la case de contournement proposée par GitHub. Les autres contributeurs, et les sessions Claude, ne peuvent fusionner qu'une demande dont les quatre contrôles sont au vert.
+
+Le robot de GitHub Actions n'est pas exempté : il ne peut plus enregistrer sur `main` les pages régénérées après une fusion. Le travail « verifier » refuse donc toute demande dont les pages générées ne sont pas à jour : lancer `npm run generer` et enregistrer les fichiers produits avant d'envoyer la branche.

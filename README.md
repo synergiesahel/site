@@ -155,7 +155,7 @@ Le Chad Conflict and Violence Tracker, anciennement Synex, dispose de son propre
 GitHub Pages publie le contenu de la branche `main`. Toute modification passe par une branche et une demande de fusion (pull request) relue avant publication.
 
 1. Créer une branche à partir de `main` (un sujet par branche) et y faire la modification.
-2. Lancer `npm run controle` (ESLint, Prettier, génération, vérification), puis `npm run liens`. Enregistrer les fichiers modifiés et les pages régénérées.
+2. Lancer `npm run controle` (ESLint, Prettier, génération, vérification), puis `npm run liens`. Enregistrer les fichiers modifiés et les pages régénérées : une demande dont les pages ne sont pas à jour est refusée.
 3. Ajouter une ligne dans `CHANGELOG.md`, sous la date du jour, pour tout changement visible sur le site.
 4. Envoyer la branche et ouvrir une demande de fusion vers `main`. Le workflow « Pages du site » (`.github/workflows/generer-pages.yml`) refait les contrôles : une erreur de code, de contenu ou un lien interne cassé s'affiche dans la demande. Le workflow « Contrôle qualité » (`.github/workflows/controle-qualite.yml`) compare ensuite la demande à `main` : HTML, liens, erreurs de console, débordement mobile, accessibilité et contraste, apparence et scores Lighthouse. Si la demande change l'apparence du site volontairement, poser l'étiquette « apparence-modifiee » (voir `docs/controles-qualite.md`).
 5. Après relecture et accord, fusionner. GitHub Pages publie `main` en quelques minutes, et le workflow régénère les pages si besoin.
