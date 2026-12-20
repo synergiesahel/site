@@ -22,7 +22,7 @@ export function pageCandidature() {
     `
 <section class="sec pb-xxl"><div class="split">
 <div><div class="contacts">
-<div class="contact"><div><div class="contact-name">Qui peut candidater</div><div class="contact-desc">Toute personne qui réside dans l'une des 23 provinces et a une expérience de collecte, de supervision, de coaching ou d'analyse.</div></div></div>
+<div class="contact"><div><div class="contact-name">Qui peut candidater</div><div class="contact-desc">Toute personne qui réside au Tchad, quelle que soit sa province, et a une expérience de collecte, de supervision, de coaching ou d'analyse.</div></div></div>
 <div class="contact"><div><div class="contact-name">Pièce à joindre</div><div class="contact-desc">Votre CV, à ajouter en pièce jointe au courriel avant l'envoi.</div></div></div>
 <div class="contact"><div><div class="contact-name">Suite donnée</div><div class="contact-desc">Votre profil est enregistré dans la base des consultants et des enquêteurs. Vous êtes contacté à l'ouverture d'un mandat dans votre province ou votre domaine.</div></div></div>
 </div></div>

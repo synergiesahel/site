@@ -15,12 +15,11 @@ const ICO_DOM = {
   Numérique: "screen",
   "Genre et cohésion sociale": "people"
 };
-function blocsDomaines(th, nb) {
+function blocsDomaines(th) {
   return `<section class="blocs blocs--joint meca"><div class="blocs-grille blocs-grille--${th.length}">${th
     .map((t, i) => {
-      const p = DATA.projets.find(x => x.th === t),
-        n = nb(t);
-      return `<a class="bloc bloc--${i + 1}" style="--d:${i * 120}ms" href="/projets/#references" data-t="${esc(t)}">${ICO[ICO_DOM[t]] || ""}<h2 class="bloc-t">${esc(t)}</h2><p class="bloc-d">${n} mandat${n > 1 ? "s" : ""}, dont « ${esc(p.t)} ».</p><span class="bloc-l" aria-hidden="true">&#8594;</span></a>`;
+      const p = DATA.projets.find(x => x.th === t);
+      return `<a class="bloc bloc--${i + 1}" style="--d:${i * 120}ms" href="/projets/#references" data-t="${esc(t)}">${ICO[ICO_DOM[t]] || ""}<h2 class="bloc-t">${esc(t)}</h2><p class="bloc-d">Parmi nos références : « ${esc(p.t)} ».</p><span class="bloc-l" aria-hidden="true">&#8594;</span></a>`;
     })
     .join("")}</div></section>`;
 }
@@ -52,8 +51,8 @@ export function pageProjets() {
   const th = ["Tous", ...new Set(DATA.projets.map(p => p.th))];
   const nb = t => (t === "Tous" ? DATA.projets.length : DATA.projets.filter(p => p.th === t).length);
   return (
-    tete(`${DATA.projets.length} références, 23 provinces`, "") +
-    blocsDomaines(th.slice(1), nb) +
+    tete("Nos références au Tchad", "") +
+    blocsDomaines(th.slice(1)) +
     `
 <section class="sec sec--large joint-blanc pexp-sec meca" id="references"><div class="pexp">
 <div class="pexp-g"><div class="pexp-carte"><div class="map-card">${carte("carte-proj")}</div>

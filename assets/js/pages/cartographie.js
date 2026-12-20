@@ -71,7 +71,7 @@ export function pageCordis() {
   return (
     tete(
       "Cartographie de l'appui à l'entrepreneuriat.",
-      `Qui finance quoi, où et jusqu'à quand : ${CORDIS.length} projets et dispositifs qui appuient l'entrepreneuriat et le secteur privé au Tchad, dont les projets agricoles et d'élevage à composante entreprise, avec leur bailleur, leur montant publié, leur zone et le lien vers la source.`,
+      `Qui finance quoi, où et jusqu'à quand : les projets et dispositifs qui appuient l'entrepreneuriat et le secteur privé au Tchad, dont les projets agricoles et d'élevage à composante entreprise, avec leur bailleur, leur montant publié, leur zone et le lien vers la source.`,
       16
     ) +
     `

@@ -35,21 +35,21 @@ export const PAGES = {
     nav: "",
     nom: "Accueil",
     t: "Synergie Sahel · Organisation de conseil et d'études au Tchad",
-    d: "Organisation de conseil à N'Djaména : enquêtes de terrain, suivi-évaluation, incubation d'entreprises et plateformes de données dans les 23 provinces du Tchad."
+    d: "Organisation de conseil à N'Djaména : enquêtes de terrain, suivi-évaluation, incubation d'entreprises et plateformes de données dans tout le Tchad."
   },
   expertises: {
     r: pageExpertises,
     nav: "expertises",
     nom: "Expertises",
     t: "Expertises · Études, suivi-évaluation et incubation au Tchad",
-    d: "Six métiers exercés dans les 23 provinces du Tchad : études et enquêtes, incubation, assistance technique, suivi-évaluation, e-learning, genre et VBG."
+    d: "Nos métiers, exercés dans tout le Tchad : études et enquêtes, incubation, assistance technique, suivi-évaluation, e-learning, genre et VBG."
   },
   projets: {
     r: pageProjets,
     b: lieProjets,
     nav: "projets",
     nom: "Projets",
-    t: `${DATA.projets.length} références au Tchad · Synergie Sahel`,
+    t: "Références au Tchad · Synergie Sahel",
     d: "Mandats conduits au Tchad pour le FIDA, la Banque mondiale, l'Union européenne, le PNUD et la DDC : entrepreneuriat, enquêtes, assistance technique, genre."
   },
   impact: {
@@ -79,8 +79,8 @@ export const PAGES = {
     r: pageHistoire,
     nav: "histoire",
     nom: "Notre histoire",
-    t: "Notre histoire · Notre parcours, de 2019 à 2026",
-    d: "De 2019 à 2026, les mandats de Synergie Sahel racontés par leurs lieux : N'Djaména, Tandjilé, Am-Timan, Salamat, Sila."
+    t: "Notre histoire · Notre parcours depuis 2019",
+    d: "Depuis 2019, les mandats de Synergie Sahel racontés par leurs lieux : N'Djaména, Tandjilé, Am-Timan, Salamat, Sila."
   },
   equipe: {
     r: pageEquipe,
@@ -88,7 +88,7 @@ export const PAGES = {
     nav: "equipe",
     nom: "Équipe",
     t: "Équipe · Économistes, data scientists et enquêteurs au Tchad",
-    d: "Une équipe à N'Djaména et trois bureaux provinciaux (Sarh, Abéché, Am-Timan), avec un vivier d'enquêteurs, de coachs et de superviseurs dans les 23 provinces."
+    d: "Une équipe à N'Djaména et des bureaux provinciaux, avec un vivier d'enquêteurs, de coachs et de superviseurs dans tout le Tchad."
   },
   candidature: {
     r: pageCandidature,
@@ -97,7 +97,7 @@ export const PAGES = {
     nom: "Candidature",
     parent: "equipe",
     t: "Rejoindre le vivier · Enquêteurs, coachs et consultants au Tchad",
-    d: "Formulaire de candidature au vivier de Synergie Sahel : enquêteurs, superviseurs, coachs, analystes et consultants dans les 23 provinces du Tchad."
+    d: "Formulaire de candidature au vivier de Synergie Sahel : enquêteurs, superviseurs, coachs, analystes et consultants dans tout le Tchad."
   },
   contact: {
     r: pageContact,
