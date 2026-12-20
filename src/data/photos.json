@@ -55,9 +55,9 @@
   ],
   "impact/renfort-salamat": [
     {
-      "f": "demonstration-couveuse-1000.jpg",
-      "alt": "Des coachs en gilet Synergie Sahel montrent une couveuse et des abreuvoirs à des bénéficiaires, en plein air",
-      "l": "Coaching sur l'exploitation : démonstration d'une couveuse avec les aviculteurs.",
+      "f": "renfort-rhizome-1000.jpg",
+      "alt": "Une main tient un rhizome fraîchement déterré, encore couvert de terre, au-dessus d'une parcelle",
+      "l": "Récolte de rhizomes sur une exploitation accompagnée par le projet RENFORT, décembre 2026.",
       "c": "Photo Synergie Sahel",
       "w": 1000,
       "h": 750
@@ -67,6 +67,26 @@
       "alt": "Un éleveur debout dans son enclos, entouré de chèvres et de moutons",
       "l": "Visite d'un élevage de petits ruminants accompagné par le centre d'incubation.",
       "c": "Photo Synergie Sahel",
+      "w": 1000,
+      "h": 750
+    }
+  ],
+  "impact/femmes-et-paix": [
+    {
+      "f": "femmes-espace-sur-swedd.jpg",
+      "alt": "Une dizaine de femmes assises en cercle sur des nattes ; l'une d'elles tient des feuilles et un stylo",
+      "l": "Des femmes réunies en cercle dans un espace sûr communautaire du projet SWEDD+, mars 2026.",
+      "c": "Photo SWEDD+ Tchad",
+      "w": 865,
+      "h": 649
+    }
+  ],
+  "impact/veille-conflits-c-vit": [
+    {
+      "f": "cvit-tableau-de-bord-1000.jpg",
+      "alt": "Tableau de bord du C-VIT : titre « Les conflits au Tchad, événement par événement », filtres par année, province, type d'événement et thématique, puis six indicateurs dont 400 événements et 385 décès",
+      "l": "Tableau de bord du C-VIT au 19 décembre 2026 : les 400 événements de la série historique du CRASH, filtrables par année, province, type d'événement et thématique.",
+      "c": "Synergie Sahel",
       "w": 1000,
       "h": 750
     }
@@ -130,7 +150,7 @@
       "f": "marches-enqueteur-tablette-1000.jpg",
       "alt": "Un enquêteur accroupi saisit un questionnaire sur sa tablette auprès d'une vendeuse qui dispose ses légumes sur une bâche",
       "l": "Entretien avec une vendeuse installée au bord de la route, réponses saisies sur tablette.",
-      "c": "Photo Synergie Sahel",
+      "c": "Photo Ludovic Failler",
       "w": 1000,
       "h": 750
     },
@@ -138,7 +158,7 @@
       "f": "marches-pertes-oranges-1000.jpg",
       "alt": "Un enquêteur accroupi parmi des oranges abîmées répandues au sol interroge une jeune vendeuse",
       "l": "Relevé des pertes : les fruits invendus sont comptés sur place.",
-      "c": "Photo Synergie Sahel",
+      "c": "Photo Ludovic Failler",
       "w": 1000,
       "h": 750
     }
@@ -166,7 +186,7 @@
       "f": "marches-arrivage-bananes-1000.jpg",
       "alt": "Des manutentionnaires déchargent un camion rempli de régimes de bananes ; un enquêteur au badge orange observe l'arrivage",
       "l": "Étude des marchés de N'Djaména : relevé des arrivages de bananes à l'aube.",
-      "c": "Photo Synergie Sahel",
+      "c": "Photo Ludovic Failler",
       "w": 1000,
       "h": 750
     },
@@ -174,7 +194,7 @@
       "f": "marches-pesee-marche-couvert-1000.jpg",
       "alt": "Trois enquêteurs au badge orange se tiennent près d'un étal en béton d'un marché couvert, une balance posée devant eux",
       "l": "Pesée des achats dans un marché couvert, pour établir le prix au kilogramme.",
-      "c": "Photo Synergie Sahel",
+      "c": "Photo Ludovic Failler",
       "w": 1000,
       "h": 750
     }

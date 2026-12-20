@@ -14,7 +14,9 @@ export function pageContact() {
 <section class="sec pb-xxl"><div class="split">
 <div><div class="contacts">
 <div class="contact"><div><div class="contact-name">Courriel</div><div class="contact-desc"><a href="mailto:salamat@synergiesahel.org">salamat@synergiesahel.org</a></div></div></div>
-<div class="contact"><div><div class="contact-name">Siège</div><div class="contact-desc">N'Djaména, Tchad</div></div></div>
+<div class="contact"><div><div class="contact-name">Siège</div><div class="contact-desc">Chari Mongo, km 1, EET14, N'Djaména, Tchad</div></div></div>
+<div class="contact"><div><div class="contact-name">Téléphone</div><div class="contact-desc"><a href="tel:+23562081100">+235 62 08 11 00</a></div></div></div>
+<div class="contact"><div><div class="contact-name">Salles de formation</div><div class="contact-desc">Quatre salles au siège pour les formations et les ateliers</div></div></div>
 <div class="contact"><div><div class="contact-name">Statut</div><div class="contact-desc">Organisation tchadienne · RCCM TC-MOU-2024/A-0282 · NIF 9052382V</div></div></div>
 </div>
 <div class="offices">${DATA.offices.map(o => `<div><b>${esc(o.c)}</b><span>${esc(o.p)}</span></div>`).join("")}</div></div>

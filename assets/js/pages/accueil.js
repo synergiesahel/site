@@ -29,7 +29,7 @@ ${MOTION("01-aube", "hero-fond", 1)}
 </div></div></section>
 ${carrousel()}
 <section class="sec band band--tint pb-xl">
-${enteteSection("En savoir plus ?")}
+${enteteSection("Pour aller plus loin")}
 <div class="tiles">${[
     [
       "Vérifier nos références",
@@ -53,7 +53,7 @@ ${enteteSection("En savoir plus ?")}
 <p class="map-headline">Présents dans les 23 provinces, depuis quatre bureaux</p>
 <div class="stats">
 <div class="stat"><span class="stat-num">23</span><span class="stat-label">provinces couvertes par nos mandats</span></div>
-<div class="stat"><span class="stat-num">36+</span><span class="stat-label">mandats réalisés depuis 2018 pour des bailleurs institutionnels</span></div>
+<div class="stat"><span class="stat-num">Des dizaines</span><span class="stat-label">de missions réalisées depuis 2018 pour des bailleurs institutionnels</span></div>
 <div class="stat"><span class="stat-num">15 000+</span><span class="stat-label">bénéficiaires directs</span></div>
 <div class="stat"><span class="stat-num">4</span><span class="stat-label">bureaux : N'Djaména, Sarh, Abéché, Am-Timan</span></div>
 </div>
