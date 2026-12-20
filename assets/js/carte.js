@@ -8,6 +8,21 @@ import { esc, typo, aller } from "./outils.js";
 export const local = n => DATA.projets.filter(p => !p.nat && (p.prov || []).includes(n));
 export const natN = DATA.projets.filter(p => p.nat).length;
 
+/** Carte décorative (sans interaction) : contours des 23 provinces et bureaux, pour les panneaux sombres. */
+export function carteMuette() {
+  const g = Object.values(MAP.paths)
+    .map((d, k) => `<path class="mt-pv" style="--k:${k}" d="${d}"/>`)
+    .join("");
+  const o = DATA.offices
+    .filter(of => MAP.cent[of.prov])
+    .map(of => {
+      const c = MAP.cent[of.prov];
+      return `<circle class="mt-bureau" cx="${c[0]}" cy="${c[1]}" r="9"/><text class="mt-lbl" x="${c[0] + 16}" y="${c[1] + 7}">${esc(of.c)}</text>`;
+    })
+    .join("");
+  return `<svg class="mt-svg" viewBox="-10 -10 ${MAP.w + 20} ${MAP.h + 20}" aria-hidden="true" focusable="false"><g>${g}</g><g>${o}</g></svg>`;
+}
+
 /** Carte des mandats : provinces où Synergie Sahel a conduit un projet, et ses bureaux. */
 export function carte(id) {
   let o = "";

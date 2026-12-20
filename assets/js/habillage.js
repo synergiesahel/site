@@ -7,6 +7,7 @@ import { MOTION, tuile } from "./composants.js";
 /* Transitions entre sections : un bloc animé à chaque changement de fond, choisi d'après les deux fonds qu'il relie ;
    entre deux sections de même fond, une transition mécanique (engrenages sur une crémaillère, t9-engrenages). */
 const TONS = [
+  [/blocs--chaine/, "chaine"],
   [/blocs--joint/, "blocsj"],
   [/joint-blanc/, "blancj"],
   [/band--rouille/, "rouille"],
@@ -26,11 +27,15 @@ const JOINT_IMG = (f, cls) =>
   `<img class="${cls}" src="/assets/motions/${f}.svg" alt="" width="1600" height="120" loading="lazy" decoding="async">`;
 const JOINTS = {
   "blocsj>blancj": `<div class="motion transition transition--meca transition--joint" aria-hidden="true">${JOINT_IMG("t9-joint-blocs-blanc", "jt-bureau")}${JOINT_IMG("t9-joint-blocs-blanc-tablette", "jt-tablette")}${JOINT_IMG("t9-joint-sable-blanc", "jt-mobile")}</div>`,
-  "blancj>sable": BANDE_T("t9-joint-blanc-sable", "transition--meca transition--joint")
+  "blancj>sable": BANDE_T("t9-joint-blanc-sable", "transition--meca transition--joint"),
+  /* Blocs de couleur enchaînés (Expertises) : jointifs entre eux et avec le bandeau rouille qui suit. */
+  "chaine>chaine": "",
+  "chaine>rouille": ""
 };
+const SANS_J = t => (t === "blocsj" || t === "blancj" || t === "chaine" ? "blanc" : t);
 function liaison(a, b, n) {
-  if (JOINTS[a + ">" + b]) return JOINTS[a + ">" + b];
-  return liaisonBase(a === "blocsj" || a === "blancj" ? "blanc" : a, b === "blocsj" || b === "blancj" ? "blanc" : b, n);
+  if (a + ">" + b in JOINTS) return JOINTS[a + ">" + b];
+  return liaisonBase(SANS_J(a), SANS_J(b), n);
 }
 function liaisonBase(a, b, n) {
   const clair = n % 2 ? "t6-arcs" : "t1-dunes";
