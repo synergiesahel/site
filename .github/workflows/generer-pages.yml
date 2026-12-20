@@ -31,6 +31,15 @@ jobs:
         run: npm run lint && npm run format:verifier
       - name: Générer les pages
         run: npm run generer
+      - name: Vérifier que les pages régénérées sont enregistrées dans la demande
+        # main est protégée par des contrôles obligatoires : le robot ne peut plus y enregistrer les pages
+        # régénérées après la fusion. Chaque demande doit donc contenir ses pages à jour (npm run generer).
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            echo "Pages générées non enregistrées dans la demande. Lancer npm run generer, puis enregistrer :"
+            git status --porcelain
+            exit 1
+          fi
       - name: Vérifier le contenu et les liens
         run: npm run verifier
   generer:
