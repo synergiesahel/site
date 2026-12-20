@@ -2034,9 +2034,9 @@ export default {
   ],
   "impact/renfort-salamat": [
    {
-    "f": "demonstration-couveuse-1000.jpg",
-    "alt": "Des coachs en gilet Synergie Sahel montrent une couveuse et des abreuvoirs à des bénéficiaires, en plein air",
-    "l": "Coaching sur l'exploitation : démonstration d'une couveuse avec les aviculteurs.",
+    "f": "renfort-rhizome-1000.jpg",
+    "alt": "Une main tient un rhizome fraîchement déterré, encore couvert de terre, au-dessus d'une parcelle",
+    "l": "Récolte de rhizomes sur une exploitation accompagnée par le projet RENFORT, décembre 2026.",
     "c": "Photo Synergie Sahel",
     "w": 1000,
     "h": 750
