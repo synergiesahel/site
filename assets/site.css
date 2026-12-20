@@ -3043,7 +3043,7 @@ a.news-row:hover .news-arrow {
   animation: none;
 }
 .pexp-carte .map-fig.nat {
-  max-width: min(300px, 30vh);
+  max-width: min(340px, 36vh);
 }
 .pexp-carte .map-legend {
   justify-content: center;
@@ -3266,6 +3266,29 @@ a.news-row:hover .news-arrow {
 .pexp-choix .zottle {
   margin-top: 22px;
 }
+@media (min-width: 900px) {
+  .pexp-carte:has(.pfi--on) .map-fig.nat {
+    max-width: min(300px, 28vh);
+  }
+  .pexp-carte:has(.pfi--on) .map-legend {
+    display: none;
+  }
+}
+.pexp .olbl {
+  font-size: 26px;
+  stroke-width: 8px;
+}
+.pexp .office {
+  r: 11px;
+}
+.px-liste.vide {
+  min-height: 0;
+  margin-bottom: 0;
+  border: 0;
+}
+.pfi:empty {
+  display: none;
+}
 .nat.focus .pv.sel:not(.in) {
   fill: #f5f2ef;
 }
@@ -3285,6 +3308,9 @@ a.news-row:hover .news-arrow {
   }
   .pfi {
     overflow: visible;
+  }
+  .pfi-vide {
+    display: none;
   }
   .pchips-d {
     display: flex;

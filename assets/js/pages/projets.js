@@ -39,13 +39,12 @@ const choix = (p, i) =>
 
 /* Fiche du projet choisi, affichée sous la carte. */
 function fiche(p) {
-  const n = (p.prov || []).length;
-  const portee = p.nat ? "Couverture nationale" : n ? `${n} province${n > 1 ? "s" : ""}` : "Zone non cartographiée";
+  const zone = p.nat ? `Couverture nationale · ${p.zo}` : p.zo;
   return `<p class="pfi-m"><span>${esc(p.an)}</span><b>${esc(p.th)}</b><span>${esc(p.cl)}</span></p>
 <h3 class="pfi-t">${esc(p.t)}</h3>
 <p class="pfi-d">${esc(p.d)}</p>
 <p class="pfi-r">${esc(p.re)}</p>
-<p class="pfi-z">${esc(portee)} · ${esc(p.zo)}</p>
+<p class="pfi-z">${esc(zone)}</p>
 <p class="pfi-l">${p.u ? lienFleche(esc(p.u[0]), p.u[1], { externe: !p.u[1].startsWith("/") }) : ""}<button type="button" class="pfi-x" id="pfi-x">Revenir à l'ensemble</button></p>`;
 }
 
@@ -78,6 +77,7 @@ export function lieProjets(q) {
     prov = par.get("p") || "",
     mots = "",
     sel = null;
+  const plist = $("#plist");
   const boutons = () => [...document.querySelectorAll("#plist .px")];
   const visibles = () =>
     boutons()
@@ -98,8 +98,9 @@ export function lieProjets(q) {
     });
     const provs = new Set(l.flatMap(p => (p.nat ? [] : p.prov || []))).size;
     $("#pfiche").classList.remove("pfi--on");
-    $("#pfiche").innerHTML =
-      `<p class="pfi-vide"><b>${l.length} mandat${l.length > 1 ? "s" : ""}</b> retenu${l.length > 1 ? "s" : ""}, dans ${provs} province${provs > 1 ? "s" : ""}${nat ? `, dont ${nat} à couverture nationale` : ""}.</p>`;
+    $("#pfiche").innerHTML = l.length
+      ? `<p class="pfi-vide"><b>${l.length} mandat${l.length > 1 ? "s" : ""}</b> retenu${l.length > 1 ? "s" : ""}, dans ${provs} province${provs > 1 ? "s" : ""}${nat ? `, dont ${nat} à couverture nationale` : ""}.</p>`
+      : "";
   };
   /* Aperçu d'un projet sur la carte (survol) ou affichage complet (choix). */
   const apercu = i => (i === null ? vueEnsemble() : peindreProjet("carte-proj", DATA.projets[i]));
@@ -132,13 +133,13 @@ export function lieProjets(q) {
       n += ok;
     });
     $("#pvide").hidden = n > 0;
+    plist.classList.toggle("vide", n === 0);
     $("#count").innerHTML =
       `${n} mandat${n > 1 ? "s" : ""}` +
       (prov ? ` · ${esc(prov)}<a href="/projets/" data-clr="p">Retirer la province</a>` : "");
     if (sel !== null && !visibles().includes(sel)) sel = null;
     choisir(sel);
   };
-  const plist = $("#plist");
   plist.addEventListener("click", e => {
     const b = e.target.closest(".px");
     if (!b) return;
