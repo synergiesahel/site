@@ -47,11 +47,11 @@ function listeImpact(list) {
 }
 /* Couleur des blocs : brun sombre vers brun clair pour les chiffres, crème en damier pour les récits (modèle C-VIT). */
 function blocsUnes(list) {
-  return `<section class="blocs" aria-label="Chiffres clés des récits"><div class="blocs-grille blocs-grille--4">${list.map((a, i) => `<a class="bloc bloc--chiffre bloc--${i + 1}" href="/impact/${a.slug}/"><span class="bloc-n">${esc(a.une.n)}</span><p class="bloc-d">${esc(a.une.l)}</p><p class="bloc-tags">${esc(a.programme)}</p><span class="bloc-l" aria-hidden="true">&#8594;</span></a>`).join("")}</div></section>`;
+  return `<section class="blocs meca" aria-label="Chiffres clés des récits"><div class="blocs-grille blocs-grille--4">${list.map((a, i) => `<a class="bloc bloc--chiffre bloc--${i + 1}" style="--d:${i * 130}ms" href="/impact/${a.slug}/"><span class="bloc-n" data-compteur="${esc(a.une.n)}">${esc(a.une.n)}</span><p class="bloc-d">${esc(a.une.l)}</p><p class="bloc-tags">${esc(a.programme)}</p><span class="bloc-l" aria-hidden="true">&#8594;</span></a>`).join("")}</div></section>`;
 }
 function blocsRecits(list) {
   const teinte = i => ((Math.floor(i / 2) + i) % 2 ? 5 : 6);
-  return `<section class="blocs"><div class="blocs-grille blocs-grille--2">${list.map((a, i) => `<a class="bloc bloc--recit bloc--${teinte(i)}" href="/impact/${a.slug}/"><h3 class="bloc-t">${esc(a.titre)}</h3><p class="bloc-d">${esc(a.chapo)}</p><p class="bloc-tags">${[a.programme, a.zone, lecture(a) + " min de lecture"].filter(Boolean).map(esc).join(" · ")}</p><span class="bloc-l" aria-hidden="true">&#8594;</span></a>`).join("")}</div></section>`;
+  return `<section class="blocs meca"><div class="blocs-grille blocs-grille--2">${list.map((a, i) => `<a class="bloc bloc--recit bloc--${teinte(i)}" style="--d:${(i % 2) * 150}ms" href="/impact/${a.slug}/"><h3 class="bloc-t">${esc(a.titre)}</h3><p class="bloc-d">${esc(a.chapo)}</p><p class="bloc-tags">${[a.programme, a.zone, lecture(a) + " min de lecture"].filter(Boolean).map(esc).join(" · ")}</p><span class="bloc-l" aria-hidden="true">&#8594;</span></a>`).join("")}</div></section>`;
 }
 /* Photos de terrain de la page Impact : chaque diapositive ouvre le récit correspondant, s'il est publié. */
 const DIAPOS_IMPACT = [
