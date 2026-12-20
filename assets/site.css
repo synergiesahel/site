@@ -3043,7 +3043,7 @@ a.news-row:hover .news-arrow {
   animation: none;
 }
 .pexp-carte .map-fig.nat {
-  max-width: min(300px, 30vh);
+  max-width: min(340px, 36vh);
 }
 .pexp-carte .map-legend {
   justify-content: center;
@@ -3124,26 +3124,48 @@ a.news-row:hover .news-arrow {
 .pfi-x:hover {
   color: var(--accent);
 }
-.pexp-choix .fld {
-  margin-bottom: 12px;
-}
-.pchips {
+.pchips,
+.pchips-d {
   display: flex;
   flex-wrap: wrap;
   gap: 6px;
-  margin-bottom: 14px;
+  align-items: center;
+}
+.pchips {
+  margin-bottom: 12px;
+}
+.pchips-d {
+  display: contents;
+}
+.pq {
+  font: inherit;
+  font-size: 13.5px;
+  color: var(--text);
+  flex: 1 1 210px;
+  min-width: 0;
+  height: 32px;
+  padding: 0 12px;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--r-pill);
+  background: #fff;
+}
+.pq:hover,
+.pq:focus {
+  border-color: var(--accent);
+  outline: none;
 }
 .pchip {
   font: inherit;
-  font-size: 13px;
+  font-size: 12.5px;
   display: inline-flex;
-  align-items: baseline;
-  gap: 7px;
+  gap: 6px;
+  height: 32px;
+  align-items: center;
   border: 1px solid var(--border-strong);
   background: #fff;
   color: var(--text);
   border-radius: var(--r-pill);
-  padding: 6px 12px;
+  padding: 0 11px;
   cursor: pointer;
   transition:
     background 0.15s var(--ease),
@@ -3151,7 +3173,7 @@ a.news-row:hover .news-arrow {
     color 0.15s var(--ease);
 }
 .pchip span {
-  font-size: 11.5px;
+  font-size: 11px;
   color: var(--text-muted);
   font-variant-numeric: tabular-nums;
 }
@@ -3175,7 +3197,7 @@ a.news-row:hover .news-arrow {
   list-style: none;
   margin: 0 0 18px;
   padding: 0;
-  max-height: min(560px, calc(100vh - 330px));
+  max-height: min(600px, calc(100vh - 250px));
   min-height: 260px;
   overflow-y: auto;
   scrollbar-width: thin;
@@ -3210,6 +3232,7 @@ a.news-row:hover .news-arrow {
 }
 .px:focus-visible,
 .pchip:focus-visible,
+.pq:focus-visible,
 .pfi-x:focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: -2px;
@@ -3243,6 +3266,29 @@ a.news-row:hover .news-arrow {
 .pexp-choix .zottle {
   margin-top: 22px;
 }
+@media (min-width: 900px) {
+  .pexp-carte:has(.pfi--on) .map-fig.nat {
+    max-width: min(300px, 28vh);
+  }
+  .pexp-carte:has(.pfi--on) .map-legend {
+    display: none;
+  }
+}
+.pexp .olbl {
+  font-size: 26px;
+  stroke-width: 8px;
+}
+.pexp .office {
+  r: 11px;
+}
+.px-liste.vide {
+  min-height: 0;
+  margin-bottom: 0;
+  border: 0;
+}
+.pfi:empty {
+  display: none;
+}
 .nat.focus .pv.sel:not(.in) {
   fill: #f5f2ef;
 }
@@ -3262,6 +3308,19 @@ a.news-row:hover .news-arrow {
   }
   .pfi {
     overflow: visible;
+  }
+  .pfi-vide {
+    display: none;
+  }
+  .pchips-d {
+    display: flex;
+    flex-wrap: nowrap;
+    width: 100%;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .pchip {
+    flex: none;
   }
   .px-liste {
     max-height: 62vh;
