@@ -4,7 +4,7 @@
       "slug": "marches-ndjamena",
       "publie": true,
       "titre": "Sur les marchés de N'Djaména, les prix des produits frais sont mesurés au kilo, balance en main",
-      "chapo": "Pour le Bureau de la coopération suisse au Tchad, nous menons une étude diagnostique et prospective des marchés de produits maraîchers frais et agroalimentaires transformés à N'Djaména. Du 2 au 5 décembre 2026, nos équipes ont interrogé 253 personnes et acheté puis pesé 56 lots de produits pour établir les prix réels.",
+      "chapo": "Pour le Bureau de la coopération suisse au Tchad, nous menons une étude diagnostique et prospective des marchés de produits maraîchers frais et agroalimentaires transformés à N'Djaména. Du 2 au 5 décembre 2026, nos équipes ont interrogé 253 personnes et pesé 56 lots de produits pour établir les prix réels.",
       "programme": "Étude des marchés de produits locaux",
       "partenaires": "Coopération suisse (DDC)",
       "zone": "N'Djaména et alentours",
@@ -21,7 +21,7 @@
         },
         {
           "n": "56",
-          "l": "achats pesés pour ramener au kilogramme le prix de sept produits suivis.",
+          "l": "lots pesés pour ramener au kilogramme le prix de sept produits suivis.",
           "d": "Tomate, oignon, banane, laitue, oseille, huile d'arachide artisanale et beurre de karité."
         },
         {
@@ -40,7 +40,7 @@
         {
           "h": "Comment nous mesurons",
           "p": [
-            "Les assistants de collecte, formés le 23 novembre 2026, saisissent les questionnaires sur Zottle, la plateforme de collecte de Synergie Sahel. Les prix ne sont pas déclarés : chaque lot est acheté puis pesé, et son prix ramené au kilogramme ou au litre. Les pertes sont relevées sur les étals, produit par produit.",
+            "Les assistants de collecte, formés le 23 novembre 2026, saisissent les questionnaires sur Zottle, la plateforme de collecte de Synergie Sahel. Chaque lot est pesé et son prix ramené au kilogramme ou au litre. Les pertes sont relevées sur les étals, produit par produit.",
             "Aux points d'arrivée des marchandises, les équipes relèvent à l'aube l'origine, l'emballage, l'état et le coût de transport des chargements. Les données remises au Bureau ne contiennent ni nom ni téléphone, et la position des personnes interrogées est arrondie à environ 100 m."
           ],
           "table": {
