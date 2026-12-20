@@ -49,7 +49,7 @@ assets/
     pages/            un fichier par rubrique (accueil.js, projets.js, cartographie.js…)
     composants.js     blocs HTML partagés : en-tête de page et de section, tuile, ligne de liste,
                       ligne de référence, lien fléché, bandeau, logos, photos, carrousel
-    habillage.js      transitions entre sections, en-têtes animés, bloc « Voir aussi »
+    habillage.js      jointures entre sections, en-têtes à colonnes de couleur, bloc « Voir aussi »
     animations.js     carrousel, bande de logos, apparitions au défilement
     carte.js          cartes du Tchad ; carte-tchad.js contient les contours des provinces
     donnees.js        accès aux contenus ; contenu.js est généré, à ne pas modifier
@@ -87,7 +87,7 @@ index.html, <rubrique>/index.html, 404.html, sitemap.xml, robots.txt
 | Balises communes du `<head>` (police, icônes, feuille de style) | `src/gabarit/page.html` |
 | Blocs répétés (tuile, ligne de liste, en-tête de section, lien fléché) | `assets/js/composants.js` |
 | Carrousel de photos de l'accueil | liste `DIAPOS` de `assets/js/pages/accueil.js`, photos dans `assets/photos/` |
-| Transitions animées entre sections, en-têtes animés, bloc « Voir aussi » | `assets/js/habillage.js`, fichiers SVG dans `assets/motions/` |
+| Jointures entre sections, en-têtes à colonnes de couleur, bloc « Voir aussi » | `assets/js/habillage.js`, styles « Transitions mécaniques » à la fin de `assets/site.css` |
 | Animations au défilement, carrousel, bande de logos, filtres repliés sur mobile | `assets/js/animations.js` |
 | Mise en forme | `assets/site.css` |
 
@@ -128,9 +128,13 @@ La Cartographie (`/cartographie/`) lit le fichier `src/data/cartographie.json`. 
 
 ## Animations et habillage
 
-- Animations de fond : fichiers SVG de `assets/motions/`, sans texte, figés si le visiteur a demandé moins d'animations. Fonction `MOTION` dans `assets/js/composants.js`.
-- En-têtes animés des pages intérieures : table `MOTIONS_PAGES` de `assets/js/habillage.js` (fichier et variante « sombre » ou « clair »).
-- Transitions entre sections : insérées automatiquement par `transitions()` dans `assets/js/habillage.js`, une bande animée à chaque changement de fond (blanc, crème, sombre, brun du pied de page), un séparateur Fil ou Points entre deux sections de même fond.
+- Principe : une seule famille de transitions, dite mécanique. Des aplats de couleur montent, descendent ou glissent une seule fois, à l'entrée dans l'écran, avec une courbe d'accélération franche (`--meca` dans `assets/site.css`). Les animations ne touchent que `transform` et `clip-path` ; aucune ne tourne en boucle. La règle `prefers-reduced-motion` du début de `assets/site.css` les coupe toutes, et `animer()` (`assets/js/animations.js`) ne cache rien dans ce cas.
+- Ouverture de l'accueil : seule illustration animée restante, `assets/motions/01-aube.svg` (fonction `MOTION` de `assets/js/composants.js`).
+- En-têtes des pages intérieures : table `MOTIONS_PAGES` de `assets/js/habillage.js` (« sombre » ou « clair ») ; six colonnes de couleur descendent du haut au chargement, selon un des trois motifs de hauteur choisis d'après le nom de la page.
+- Jointures entre sections : insérées par `transitions()` dans `assets/js/habillage.js`. Entre deux fonds différents, huit dents de la couleur suivante montent l'une après l'autre ; entre deux sections blanches ou crème, un pignon et sa roue tournent d'un tiers de tour sur une crémaillère ; deux sections sombres restent jointives. Les jointures s'animent quand elles entrent dans l'écran (`engrener()` dans `assets/js/animations.js`).
+- Apparition au défilement : les blocs d'une section située sous l'écran se découvrent de haut en bas, l'un après l'autre, puis les éléments des tuiles, listes et chiffres glissent en piston.
+- Survols : un aplat orange glisse sous les tuiles, une barre orange descend le long des lignes de liste, les flèches avancent par crans.
+- Changement de page : cinq volets de couleur remontent l'un après l'autre sur la nouvelle page (`jouerVolets()` dans `assets/js/animations.js`), sans retarder l'affichage ni bloquer les clics.
 - Bloc « Voir aussi » : tables `VERS` et `SUITES` de `assets/js/habillage.js`, trois pages proposées avant le bandeau final.
 - Carrousel de l'accueil : liste `DIAPOS` de `assets/js/pages/accueil.js` (photo, rubrique, lien, légende), photos en deux tailles (`-800.jpg`, `-1600.jpg`) dans `assets/photos/`. Défilement toutes les deux secondes, arrêt au survol, au focus clavier, hors écran et avec le bouton pause ; pas de défilement automatique si le visiteur a demandé moins d'animations.
 - Blocs de couleur de la page Expertises : ils montent et prennent leur teinte au fil du défilement (`defilerBlocs` dans `assets/js/animations.js`).

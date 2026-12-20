@@ -3,7 +3,7 @@
 // (même empreinte data-h) : seuls les comportements sont branchés. Navigateur seulement.
 import { PAGES, P404 } from "./pages.js";
 import { $, SITE, empreinte } from "./outils.js";
-import { lancerCarrousel, lancerLogos, animer } from "./animations.js";
+import { lancerCarrousel, lancerLogos, animer, jouerVolets } from "./animations.js";
 
 /** Clé de PAGES correspondant à une adresse (« projets », « expertises/suivi-evaluation »), ou null. */
 const cle = (chemin = location.pathname) => {
@@ -39,6 +39,7 @@ function route() {
   lancerCarrousel();
   lancerLogos();
   if (!premier) {
+    jouerVolets();
     window.scrollTo(0, 0);
     const t = $(".page-title-anchor");
     if (t) t.focus({ preventScroll: true });

@@ -160,13 +160,13 @@ majPagesImpact();
 
 /* En-têtes animés des pages intérieures, puis transitions entre sections sur toutes les pages. */
 Object.keys(PAGES).forEach(k => {
-  if (MOTIONS_PAGES[k]) PAGES[k].r = avecMotion(MOTIONS_PAGES[k], PAGES[k].r);
+  if (MOTIONS_PAGES[k]) PAGES[k].r = avecMotion(MOTIONS_PAGES[k], PAGES[k].r, k);
   PAGES[k].r = avecTransitions(PAGES[k].r);
 });
 
 /** Page affichée pour une adresse inconnue. */
 export const P404 = {
-  r: avecTransitions(avecMotion(MOTIONS_PAGES["404"], page404)),
+  r: avecTransitions(avecMotion(MOTIONS_PAGES["404"], page404, "404")),
   nav: null,
   nom: "Page introuvable",
   t: "Page introuvable · Synergie Sahel",

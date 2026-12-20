@@ -140,7 +140,7 @@ export function animer() {
   engrener();
 }
 
-/* Blocs mécaniques (.meca) : à l'entrée dans l'écran, les volets de couleur descendent l'un après l'autre,
+/* Blocs mécaniques (.meca) et jointures entre sections (.joint) : à l'entrée dans l'écran, les volets de couleur descendent l'un après l'autre,
    les rangées glissent comme des pistons et les chiffres défilent cran par cran. */
 let mecaDefil = null;
 function compter(el, delai) {
@@ -165,7 +165,9 @@ function engrener() {
     mecaDefil = null;
   }
   /* Mesure par position et non par IntersectionObserver : un bloc encore masqué par son volet (clip-path) n'y est pas vu. */
-  let reste = [...document.querySelectorAll(".meca .blocs-grille, .meca .bloc, .meca .mt-panneau, .meca .mt-rang")];
+  let reste = [
+    ...document.querySelectorAll(".meca .blocs-grille, .meca .bloc, .meca .mt-panneau, .meca .mt-rang, #app > .joint")
+  ];
   if (!reste.length) return;
   document.documentElement.classList.add("meca-pret");
   let attente = false;
@@ -227,4 +229,24 @@ function defilerBlocs() {
   addEventListener("scroll", blocsDefil, { passive: true });
   addEventListener("resize", blocsDefil);
   maj();
+}
+
+/* Changement de page sans rechargement : cinq volets de couleur couvrent l'écran puis remontent l'un après l'autre
+   sur la nouvelle page. La page est affichée et utilisable tout de suite : les volets ne captent aucun clic. */
+let volets = null;
+export function jouerVolets() {
+  if (window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  if (!volets) {
+    volets = document.createElement("div");
+    volets.className = "volets";
+    volets.setAttribute("aria-hidden", "true");
+    volets.innerHTML = "<i></i>".repeat(5);
+    document.body.appendChild(volets);
+    volets.addEventListener("animationend", e => {
+      if (e.target === volets.lastElementChild) volets.classList.remove("volets--joue");
+    });
+  }
+  volets.classList.remove("volets--joue");
+  void volets.offsetWidth;
+  volets.classList.add("volets--joue");
 }
