@@ -1,6 +1,5 @@
 // Habillage commun des pages : transitions animées entre sections, en-têtes animés des pages intérieures,
 // bloc « Voir aussi » en fin de page. pages.js applique ces fonctions à chaque entrée de PAGES.
-import { DATA, CORDIS } from "./donnees.js";
 import { esc, typo } from "./outils.js";
 import { MOTION, tuile } from "./composants.js";
 
@@ -118,17 +117,14 @@ export const avecTransitions = r => {
 
 /* Voir aussi : trois pages proposées en fin de chaque page, pour qu'une lecture ne s'arrête pas sur une impasse. */
 const VERS = {
-  expertises: ["Expertises", "Six métiers, de l'enquête de terrain à l'incubation d'entreprises."],
-  projets: ["Projets", `${DATA.projets.length} mandats conduits au Tchad, province par province.`],
-  cartographie: [
-    "Cartographie",
-    `${CORDIS.length} projets d'appui à l'entrepreneuriat, filtrables et téléchargeables.`
-  ],
+  expertises: ["Expertises", "Nos métiers, de l'enquête de terrain à l'incubation d'entreprises."],
+  projets: ["Projets", "Nos mandats au Tchad, province par province."],
+  cartographie: ["Cartographie", "Les projets d'appui à l'entrepreneuriat, filtrables et téléchargeables."],
   impact: ["Impact", "Les chiffres relevés à la fin de nos missions, avec leur méthode."],
   plateformes: ["Plateformes", "Zottle, HUB JEUNE et le Chad Conflict and Violence Tracker."],
-  histoire: ["Notre histoire", "Nos mandats de 2019 à 2026, lieu par lieu."],
+  histoire: ["Notre histoire", "Nos mandats depuis 2019, lieu par lieu."],
   equipe: ["Équipe", "Direction, board consultatif, équipe et consultants associés."],
-  candidature: ["Rejoindre le vivier", "Enquêteurs, superviseurs, coachs et consultants dans les 23 provinces."]
+  candidature: ["Rejoindre le vivier", "Enquêteurs, superviseurs, coachs et consultants dans tout le Tchad."]
 };
 const SUITES = {
   expertises: ["projets", "impact", "cartographie"],

@@ -39,7 +39,7 @@ export function pageExpertise(e) {
 ${
   l.length
     ? `<section class="sec pb-xl">
-${enteteSection(`${l.length} mandat${l.length > 1 ? "s" : ""} de référence`, lienFleche("Toutes les références", "/projets/"))}
+${enteteSection("Mandats de référence", lienFleche("Toutes les références", "/projets/"))}
 <div class="rows">${l.map(p => ligneProjet(p, false)).join("")}</div>
 ${zones.length ? `<p class="note">Provinces concernées : ${zones.map(esc).join(", ")}.</p>` : ""}
 </section>`

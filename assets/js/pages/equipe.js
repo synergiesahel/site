@@ -96,7 +96,7 @@ export function pageEquipe() {
   return (
     tete(
       "Nous allons chercher l'information là où elle se trouve.",
-      `Une direction, un board consultatif et une équipe permanente à N'Djaména et dans trois bureaux provinciaux, avec ${nA} consultants associés mobilisés selon les mandats.`,
+      `Une direction, un board consultatif et une équipe permanente à N'Djaména et dans nos bureaux provinciaux, avec des consultants associés mobilisés selon les mandats.`,
       18
     ) +
     `<section class="eq"><div class="blocs eq-onglets meca" aria-label="Rubriques de l'équipe"><div class="blocs-grille blocs-grille--4" role="tablist">${groupes.map((g, i) => `<button class="bloc bloc--chiffre bloc--${i + 1} eq-onglet${i ? "" : " actif"}" style="--d:${i * 130}ms" type="button" role="tab" id="${g.id}-o" aria-controls="${g.id}" aria-selected="${i ? "false" : "true"}" tabindex="${i ? -1 : 0}"><span class="bloc-t">${esc(g.t)}</span><span class="eq-onglet-barre" aria-hidden="true"></span></button>`).join("")}</div></div>` +

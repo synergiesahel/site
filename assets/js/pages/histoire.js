@@ -1,6 +1,6 @@
 // Page « Notre histoire » (/histoire/) : les mandats racontés par leurs lieux (src/data/histoire.json).
 // Chaque chiffre vient d'une référence de la page Projets.
-import { DATA, HISTOIRE } from "../donnees.js";
+import { HISTOIRE } from "../donnees.js";
 import { miniCarte } from "../carte.js";
 import { bande, tete, lienFleche } from "../composants.js";
 import { esc, typo } from "../outils.js";
@@ -8,8 +8,8 @@ import { esc, typo } from "../outils.js";
 export function pageHistoire() {
   return (
     tete(
-      "Notre parcours, de 2019 à 2026.",
-      "De 2019 à 2026, nos mandats vus depuis les endroits où ils se sont joués : une table de ministère, des jardins maraîchers, un bureau de province, des marchés.",
+      "Notre parcours depuis 2019.",
+      "Depuis 2019, nos mandats vus depuis les endroits où ils se sont joués : une table de ministère, des jardins maraîchers, un bureau de province, des marchés.",
       16
     ) +
     `
@@ -21,8 +21,8 @@ export function pageHistoire() {
 <div class="hi-fig">${miniCarte(h)}</div></li>`
     ).join("")}</ol></section>
 <section class="sec pb-xl"><div class="hi-fin"><h2 class="h2">Nos engagements</h2>
-<p>${typo(`La donnée est collectée sur place, contrôlée, puis remise à ceux qui décident. Les ${DATA.projets.length} références de la page Projets suivent cette règle, de la note de politique nationale au relevé de prix sur un étal.`)}</p>
-<p>${lienFleche(`Lire les ${DATA.projets.length} références`, "/projets/")} ${lienFleche("Lire les récits d'impact", "/impact/")}</p></div></section>
+<p>${typo(`La donnée est collectée sur place, contrôlée, puis remise à ceux qui décident. Les références de la page Projets suivent cette règle, de la note de politique nationale au relevé de prix sur un étal.`)}</p>
+<p>${lienFleche("Lire nos références", "/projets/")} ${lienFleche("Lire les récits d'impact", "/impact/")}</p></div></section>
 ${bande("Un mandat à confier au Tchad", "Nous contacter", "/contact/")}`
   );
 }
