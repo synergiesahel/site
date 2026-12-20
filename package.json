@@ -9,6 +9,7 @@
   "scripts": {
     "generer": "node outils/generer.mjs",
     "verifier": "node outils/verifier.mjs",
+    "images": "node outils/images.mjs",
     "serveur": "node outils/serveur.mjs",
     "lint": "eslint .",
     "format": "prettier --write .",

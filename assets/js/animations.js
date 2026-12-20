@@ -30,11 +30,22 @@ export function lancerCarrousel() {
     num = r.querySelector(".diapo-num b"),
     btn = r.querySelector('[data-diapo="pause"]');
   const lent = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+  /* Photos des diapositives suivantes : chargées après la page (voir differer dans composants.js). */
+  const charger = () =>
+    r.querySelectorAll("[data-srcset], [data-src]").forEach(e => {
+      if (e.dataset.srcset) e.srcset = e.dataset.srcset;
+      if (e.dataset.src) e.src = e.dataset.src;
+      delete e.dataset.srcset;
+      delete e.dataset.src;
+    });
+  if (document.readyState === "complete") charger();
+  else addEventListener("load", charger, { once: true });
   let i = 0,
     arret = lent,
     survol = false,
     visible = true;
   const montrer = j => {
+    if (j) charger();
     i = (j + vues.length) % vues.length;
     vues.forEach((v, k) => {
       const a = k === i;

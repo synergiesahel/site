@@ -38,7 +38,7 @@ export function carte(id) {
   return `<div class="map-fig nat" id="${id}">
 <svg viewBox="-10 -10 ${MAP.w + 20} ${MAP.h + 20}" role="img" aria-label="Carte des 23 provinces du Tchad avec les zones d'intervention et les bureaux de Synergie Sahel"><g>${g}</g><g>${o}</g></svg>
 <div class="tip" id="${id}-tip" role="status"></div></div>
-<div class="map-legend"><span><span class="ld" style="background:rgba(122,59,23,.12);border:1px solid var(--accent)"></span>Mandats provinciaux</span><span><span class="ld" style="background:#F2EEEA;border:1px solid var(--border-strong)"></span>Programmes nationaux</span><span><span class="ld" style="background:var(--accent)"></span>Bureaux</span></div>`;
+<div class="map-legend"><span><span class="ld ld--mandat"></span>Mandats provinciaux</span><span><span class="ld ld--national"></span>Programmes nationaux</span><span><span class="ld ld--bureau"></span>Bureaux</span></div>`;
 }
 /** Info-bulle au survol et clic sur les provinces d'une carte affichée (par défaut : liste des projets de la province). */
 export function lieCarte(id, clic, info) {

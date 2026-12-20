@@ -1,6 +1,6 @@
 // Blocs HTML réutilisés par plusieurs pages.
 import { PHOTOS, DATA } from "./donnees.js";
-import { esc, typo, ARR } from "./outils.js";
+import { esc, typo, ARR, sourceWebp } from "./outils.js";
 
 /** Ligne d'une référence de Synergie Sahel. lien : version courte cliquable (accueil) ; i : index, pour le bouton « Voir sur la carte ». */
 export function ligneProjet(p, lien, i) {
@@ -54,7 +54,7 @@ export function pubZottle() {
         (46 + k * 5 + Math.sin(x / 34 + k * 0.55) * (15 - k * 1.4) * Math.sin(x / 102 + 0.6)).toFixed(1);
     w += `<path d="${d}" opacity="${(0.2 + k * 0.11).toFixed(2)}"/>`;
   }
-  return `<a class="zottle" href="https://zottle.org/" target="_blank" rel="noopener" aria-label="Zottle, collecte de données de terrain : ouvrir zottle.org dans un nouvel onglet">
+  return `<a class="zottle" href="https://zottle.org/" target="_blank" rel="noopener">
 <svg class="zottle-art" viewBox="0 0 320 110" preserveAspectRatio="none" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1">${w}</g><circle cx="204" cy="46" r="3.2" fill="currentColor"/><circle cx="204" cy="46" r="9" fill="none" stroke="currentColor" opacity=".35"/></svg>
 <span class="zottle-by">Une plateforme de Synergie Sahel</span>
 <span class="zottle-name">zottle</span>
@@ -67,7 +67,7 @@ export function pubZottle() {
 export const blocPhotos = k => {
   const l = (PHOTOS[k] || []).slice(0, 2);
   return l.length
-    ? `<section class="sec pb-lg"><div class="shots shots--${l.length}">${l.map(x => `<figure class="shot"><img src="/assets/photos/${esc(x.f)}" alt="${esc(x.alt)}" width="${x.w}" height="${x.h}" loading="lazy" decoding="async"><figcaption>${esc(typo(x.l))} <span>${esc(x.c)}</span></figcaption></figure>`).join("")}</div></section>`
+    ? `<section class="sec pb-lg"><div class="shots shots--${l.length}">${l.map(x => `<figure class="shot"><picture>${sourceWebp("photos", x.f, x.w, `${l.length > 1 ? "(max-width: 760px) calc(100vw - 40px), 600px" : "(max-width: 760px) calc(100vw - 40px), 1000px"}`)}<img src="/assets/photos/${esc(x.f)}" alt="${esc(x.alt)}" width="${x.w}" height="${x.h}" loading="lazy" decoding="async"></picture><figcaption>${esc(typo(x.l))} <span>${esc(x.c)}</span></figcaption></figure>`).join("")}</div></section>`
     : "";
 };
 
@@ -83,6 +83,10 @@ export function bandeLogos() {
   return `<div class="logos" role="region" aria-label="Bailleurs et partenaires"><ul class="logos-piste">${DATA.funders.map(x => un(x)).join("")}${DATA.funders.map(x => un(x, 1)).join("")}</ul></div>`;
 }
 
+/* Photos des diapositives suivantes : adresses mises de côté (data-src, data-srcset) pour ne pas concurrencer le
+   chargement de la page ; lancerCarrousel() (animations.js) les rétablit une fois la page chargée. */
+const differer = h => h.replace(/ srcset="/g, ' data-srcset="').replace('<img src="', '<img src="data:," data-src="');
+
 /** Carrousel de photos plein écran (accueil, Impact) : une photo toutes les deux secondes, chacune ouvre une page.
  * d : [{ f (fichiers assets/photos/<f>-800.jpg et -1600.jpg), w, k, t, l, h, alt, c }]. Comportement : lancerCarrousel() (animations.js). */
 export function diaporama(d, label) {
@@ -95,7 +99,7 @@ export function diaporama(d, label) {
         x,
         i
       ) => `<article class="diapo-vue${i ? "" : " est-active"}" aria-roledescription="diapositive" aria-label="${i + 1} sur ${n}"${i ? ' aria-hidden="true" inert' : ""}>
-<img src="/assets/photos/${x.f}-1600.jpg" srcset="/assets/photos/${x.f}-800.jpg 800w, /assets/photos/${x.f}-1600.jpg ${x.w}w" sizes="100vw" alt="${esc(x.alt)}" width="1600" height="900"${i ? ' loading="lazy"' : ' fetchpriority="high"'} decoding="async">
+${(i ? differer : y => y)(`<picture>${sourceWebp("photos", x.f + "-1600.jpg", x.w, "100vw")}<img src="/assets/photos/${x.f}-1600.jpg" srcset="/assets/photos/${x.f}-800.jpg 800w, /assets/photos/${x.f}-1600.jpg ${x.w}w" sizes="100vw" alt="${esc(x.alt)}" width="1600" height="900"${i ? "" : ' fetchpriority="high"'} decoding="async"></picture>`)}
 <div class="diapo-carte"><p class="diapo-k">${x.k}</p><h2 class="diapo-t">${esc(typo(x.t))}</h2><a class="lien-souligne" href="${x.h}">${x.l} ${ARR}</a></div>
 <p class="diapo-legende">${esc(typo(x.c))}</p></article>`
     )

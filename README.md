@@ -138,10 +138,10 @@ La Cartographie (`/cartographie/`) lit le fichier `src/data/cartographie.json`. 
 ## Charte graphique
 
 - Logo : or `#B18403` (couleur du fichier officiel), utilisé tel quel dans l'en-tête, le favicon et l'image de partage.
-- Accent du site : marron `#7A3B17`, survol `#5E2C10`, teinte de fond `#F8F4F1`.
-- Texte : `#1E1916` ; texte secondaire : `#6A615B` ; fond : blanc.
-- Fonds sombres (ouverture de l'accueil, résultats, bandeau final) : brun `#24150C` ; pied de page `#3A2416`. Trait d'accent des liens : `#C8622B`.
-- Police : Plus Jakarta Sans (titres en graisse 800, chiffres en graisse 300), chargée depuis Google Fonts dans `src/gabarit/page.html`.
+- Aplats de couleur (variables de `assets/site.css`) : noir brun `#1E1916`, bruns `#3B2215`, `#5E2C10`, `#7A3B17`, orange `#B5541F`, sable `#E9D6C7`, crème `#F6EEE8`, pêche `#F3C9A8`, orange clair `#F0A26F`. L'orange `#B5541F` est le seul orange qui porte un texte blanc courant (contraste 4,94) : chiffres clés, tuiles, boutons d'appel, provinces à mandat.
+- Accent du texte : marron `#7A3B17`, survol `#5E2C10` ; texte `#1E1916`, texte secondaire `#6A615B`, fond blanc ; pied de page `#5E2C10`.
+- Angles nets partout ; seuls les champs de formulaire sont arrondis (4 px).
+- Police : Plus Jakarta Sans (titres en graisse 800, texte en 400 et 600, chiffres en 300), hébergée dans `assets/polices/` (licence SIL OFL 1.1). Tailles de texte : variables `--t-…` de `assets/site.css`.
 - Pictogrammes au trait d'une seule couleur : `assets/js/icones.js`.
 
 Logos sans mention de province dans `assets/` : `logo-horizontal.svg`, `logo-vertical.svg`, `symbole.svg`. Favicon : `favicon.svg`, `favicon.ico`, `apple-touch-icon.png`. Image de partage : `assets/partage.png`.

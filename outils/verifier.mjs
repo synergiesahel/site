@@ -25,6 +25,9 @@ function json(f) {
 }
 const { MAP } = await import(pathToFileURL(join(RACINE, "assets/js/carte-tchad.js")).href);
 const { ICO } = await import(pathToFileURL(join(RACINE, "assets/js/icones.js")).href);
+const { LARGEURS_PHOTO, LARGEURS_PORTRAIT, variantes } = await import(
+  pathToFileURL(join(RACINE, "outils/images-communs.mjs")).href
+);
 const PROVINCES = new Set(Object.keys(MAP.paths));
 const texte = v => typeof v === "string" && v.trim() !== "";
 const slug = v => typeof v === "string" && /^[a-z0-9]+(-[a-z0-9]+)*$/.test(v);
@@ -181,8 +184,20 @@ for (const [k, l] of Object.entries(photos)) {
     if (!existsSync(join(RACINE, "assets/photos", x.f)))
       erreur(`photos.json, « ${k} »`, `fichier introuvable : assets/photos/${x.f}`);
     if (!texte(x.alt)) erreur(`photos.json, « ${k} »`, "texte alternatif (alt) manquant");
+    for (const [, v] of variantes(x.f, x.w || 1600, LARGEURS_PHOTO))
+      if (!existsSync(join(RACINE, "assets/photos", v)))
+        erreur(`photos.json, « ${k} »`, `variante introuvable : assets/photos/${v} (lancer npm run images)`);
   });
 }
+/* Variantes WebP des photos de carrousel (fichiers -1600) et des portraits : voir outils/images.mjs. */
+for (const f of readdirSync(join(RACINE, "assets/photos")).filter(f => /-1600\.jpe?g$/i.test(f)))
+  for (const [, v] of variantes(f, 800, LARGEURS_PHOTO))
+    if (!existsSync(join(RACINE, "assets/photos", v)))
+      erreur(`assets/photos/${f}`, `variante introuvable : assets/photos/${v} (lancer npm run images)`);
+for (const f of readdirSync(join(RACINE, "assets/equipe")).filter(f => /\.jpe?g$/i.test(f)))
+  for (const [, v] of variantes(f, 240, LARGEURS_PORTRAIT))
+    if (!existsSync(join(RACINE, "assets/equipe", v)))
+      erreur(`assets/equipe/${f}`, `variante introuvable : assets/equipe/${v} (lancer npm run images)`);
 
 const existe = chemin => {
   const p = join(RACINE, decodeURIComponent(chemin));

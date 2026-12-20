@@ -30,7 +30,6 @@ export function pagePlateformes() {
 <div class="pf-chiffres"><p class="pf-ctx">${esc(p.ctx)}</p>${p.kpi.map((k, j) => `<div class="pf-kpi pf-kpi--${j + 1}"><span class="pf-kpi-n">${esc(k[0])}</span><span class="pf-kpi-l">${esc(k[1])}</span></div>`).join("")}</div>
 </article>`
     ).join("")}</div></div></section>` +
-    '<div class="pb-xl"></div>' +
     bande("Déployer une collecte de données dans les provinces", "Nous contacter", "/contact/")
   );
 }

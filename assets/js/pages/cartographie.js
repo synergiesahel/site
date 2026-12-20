@@ -77,7 +77,7 @@ export function pageCordis() {
     `
 <section class="blocs"><div class="blocs-grille">
 <div class="bloc bloc--chiffre bloc--1"><span class="bloc-n">${CORDIS.length}</span><p class="bloc-d">projets et dispositifs recensés</p></div>
-<div class="bloc bloc--chiffre bloc--3"><span class="bloc-n">${cBailleurs.length}</span><p class="bloc-d">bailleurs et institutions de financement</p></div>
+<div class="bloc bloc--chiffre bloc--4"><span class="bloc-n">${cBailleurs.length}</span><p class="bloc-d">bailleurs et institutions de financement</p></div>
 <div class="bloc bloc--chiffre bloc--5"><span class="bloc-n">${cProvs.size}/23</span><p class="bloc-d">provinces nommées par au moins une source</p></div>
 </div></section>
 <div class="pt-xl"></div>
@@ -94,7 +94,7 @@ export function pageCordis() {
 <button type="button" class="row-map" id="cx-raz">Effacer les filtres</button>
 </details></aside>
 <div class="liste">
-<div class="count" id="cx-count" aria-live="polite">${CORDIS.length} projets</div>
+<h2 class="count" id="cx-count" aria-live="polite">${CORDIS.length} projets</h2>
 <div id="cx-prov"></div>
 <div class="rows" id="cx-list">${CORDIS.map(ficheCordis).join("")}</div>
 </div>

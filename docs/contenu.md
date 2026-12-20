@@ -127,6 +127,8 @@ Photos d'action, deux au plus par page. La clé est l'adresse de la page sans ba
 | `c` | Crédit |
 | `w`, `h` | Largeur et hauteur du fichier en pixels |
 
+Après l'ajout d'une photo (page, récit ou carrousel) ou d'un portrait, `npm run images` crée ses variantes WebP dans `assets/photos/webp/` ou `assets/equipe/webp/` (480, 800 et 1 600 px de large pour les photos, 96 et 240 px pour les portraits, sans dépasser la largeur d'origine). Les pages les proposent aux navigateurs, qui chargent la plus petite qui suffit ; `npm run verifier` refuse une photo sans ses variantes.
+
 ## provinces.json
 
 `groupes` : listes de provinces nommées, utilisables dans tous les champs `prov`. Exemple : `"SWEDD+"`, les 17 provinces d'intervention du SWEDD+.
