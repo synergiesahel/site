@@ -33,7 +33,7 @@ export function ligne({ h, titre, desc, variante, ico, meta }) {
 
 /** Bandeau d'appel à l'action en bas de page : titre t, libellé l, adresse h. */
 export function bande(t, l, h) {
-  return `<section class="cta-band">${MOTION("i7-diagonales", "cta-fond")}<div class="cta-band-inner"><p class="cta-band-title">${t}</p><a class="cta-band-link" href="${h}">${l} <span aria-hidden="true">&#8594;</span></a></div></section>`;
+  return `<section class="cta-band"><div class="cta-band-inner"><p class="cta-band-title">${t}</p><a class="cta-band-link" href="${h}">${l} <span aria-hidden="true">&#8594;</span></a></div></section>`;
 }
 /** En-tête de page : titre t (h1), chapô l, largeur maximale du titre mw en caractères. */
 export function tete(t, l, mw) {

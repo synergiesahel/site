@@ -1,13 +1,18 @@
 // Habillage commun des pages : transitions animées entre sections, en-têtes animés des pages intérieures,
 // bloc « Voir aussi » en fin de page. pages.js applique ces fonctions à chaque entrée de PAGES.
 import { esc, typo } from "./outils.js";
-import { MOTION, tuile } from "./composants.js";
+import { tuile } from "./composants.js";
 
-/* Transitions entre sections : un bloc animé à chaque changement de fond, choisi d'après les deux fonds qu'il relie ;
-   entre deux sections de même fond, une transition mécanique (engrenages sur une crémaillère, t9-engrenages). */
+/* Transitions entre sections : une jointure mécanique à chaque changement de fond, dessinée en CSS (site.css,
+   « Jointures mécaniques »). Entre deux fonds différents, des dents de crémaillère de la couleur suivante montent
+   l'une après l'autre ; entre deux sections de même fond, un pignon tourne sur une crémaillère. Rien n'est animé
+   avant que la jointure n'entre dans l'écran (engrener() dans animations.js), rien du tout si le visiteur demande
+   moins d'animations. */
 const TONS = [
   [/blocs--chaine/, "chaine"],
   [/blocs--joint/, "blocsj"],
+  /* Autres grilles de blocs de couleur (Impact) : jointives avec une section sombre, comme sur Expertises. */
+  [/^blocs\b/, "chaine"],
   [/joint-blanc/, "blancj"],
   [/band--rouille/, "rouille"],
   [/hero--sombre|\bdiapo\b|band--sombre|cta-band|tete-motion--sombre/, "sombre"],
@@ -18,45 +23,44 @@ const tonDe = cls => {
   for (const [re, t] of TONS) if (re.test(cls)) return t;
   return "blanc";
 };
-const BANDE_T = (f, cls) =>
-  `<div class="motion transition${cls ? " " + cls : ""}" aria-hidden="true"><img src="/assets/motions/${f}.svg" alt="" width="1600" height="160" loading="lazy" decoding="async"></div>`;
-/* Jointures propres à la page Projets : bas des blocs de domaines vers les références (une image par mise en page
-   de la grille), puis références vers « Voir aussi ». Les tons suffixés « j » valent « blanc » partout ailleurs. */
-const JOINT_IMG = (f, cls) =>
-  `<img class="${cls}" src="/assets/motions/${f}.svg" alt="" width="1600" height="120" loading="lazy" decoding="async">`;
+const DENTS = 8;
+const dents = n => "<i></i>".repeat(n);
+/** Pignon de z dents, rayon extérieur r, centré sur (0, 0) : contour en un seul chemin. */
+function pignon(z, r) {
+  const ri = r * 0.78,
+    pas = (2 * Math.PI) / z,
+    pts = [];
+  for (let k = 0; k < z; k++) {
+    const a = k * pas;
+    [
+      [ri, a],
+      [r, a + pas * 0.18],
+      [r, a + pas * 0.5],
+      [ri, a + pas * 0.68]
+    ].forEach(([rr, aa]) => pts.push(`${(rr * Math.cos(aa)).toFixed(1)} ${(rr * Math.sin(aa)).toFixed(1)}`));
+  }
+  return `M${pts.join("L")}Z M${(r * 0.28).toFixed(1)} 0a${(r * 0.28).toFixed(1)} ${(r * 0.28).toFixed(1)} 0 1 0 ${(-r * 0.56).toFixed(1)} 0a${(r * 0.28).toFixed(1)} ${(r * 0.28).toFixed(1)} 0 1 0 ${(r * 0.56).toFixed(1)} 0Z`;
+}
+const ROUES = `<svg class="joint-roues" viewBox="-40 -40 125 80" focusable="false"><path class="joint-roue joint-roue--1" fill-rule="evenodd" d="${pignon(12, 30)}"/><path class="joint-roue joint-roue--2" fill-rule="evenodd" transform="translate(45 -14)" d="${pignon(8, 20)}"/></svg>`;
+const MEME_FOND = { blanc: 1, creme: 1 };
+const joint = (a, b) =>
+  a === b
+    ? MEME_FOND[a]
+      ? `<div class="joint joint--meca joint--de-${a}" aria-hidden="true"><span class="joint-cremaillere"></span>${ROUES}</div>`
+      : ""
+    : `<div class="joint joint--de-${a} joint--vers-${b}" aria-hidden="true"><span class="joint-dents">${dents(DENTS)}</span></div>`;
+/* Page Projets : sous les blocs de domaines, les dents pendent de la couleur des blocs de la dernière rangée. */
 const JOINTS = {
-  "blocsj>blancj": `<div class="motion transition transition--meca transition--joint" aria-hidden="true">${JOINT_IMG("t9-joint-blocs-blanc", "jt-bureau")}${JOINT_IMG("t9-joint-blocs-blanc-tablette", "jt-tablette")}${JOINT_IMG("t9-joint-sable-blanc", "jt-mobile")}</div>`,
-  "blancj>sable": BANDE_T("t9-joint-blanc-sable", "transition--meca transition--joint"),
+  "blocsj>blancj": `<div class="joint joint--pendant joint--de-blanc" aria-hidden="true"><span class="joint-dents">${dents(12)}</span></div>`,
   /* Blocs de couleur enchaînés (Expertises) : jointifs entre eux et avec le bandeau rouille qui suit. */
+  "sombre>chaine": "",
   "chaine>chaine": "",
   "chaine>rouille": ""
 };
 const SANS_J = t => (t === "blocsj" || t === "blancj" || t === "chaine" ? "blanc" : t);
-function liaison(a, b, n) {
+function liaison(a, b) {
   if (a + ">" + b in JOINTS) return JOINTS[a + ">" + b];
-  return liaisonBase(SANS_J(a), SANS_J(b), n);
-}
-function liaisonBase(a, b, n) {
-  const clair = n % 2 ? "t6-arcs" : "t1-dunes";
-  const R = {
-    "blanc>creme": BANDE_T(clair),
-    "creme>blanc": BANDE_T(clair, "transition--inverse"),
-    "creme>sombre": BANDE_T("t2-vague"),
-    "sombre>creme": BANDE_T(n === 0 ? "t7-lever" : "t2-vague", n === 0 ? "" : "transition--inverse"),
-    "blanc>sombre": BANDE_T(clair, "transition--demi") + BANDE_T("t2-vague", "transition--demi"),
-    "sombre>blanc":
-      BANDE_T("t2-vague", "transition--inverse transition--demi") +
-      BANDE_T(clair, "transition--inverse transition--demi"),
-    "sombre>brun": "",
-    "creme>brun": BANDE_T("t2-vague"),
-    "blanc>brun": BANDE_T(clair, "transition--demi") + BANDE_T("t2-vague", "transition--demi"),
-    "blanc>rouille": BANDE_T("t9-joint-blanc-rouille", "transition--meca transition--joint"),
-    "rouille>sable": BANDE_T("t9-joint-rouille-sable", "transition--meca transition--joint"),
-    "sable>sombre": BANDE_T("t9-joint-sable-sombre", "transition--meca transition--joint"),
-    "blanc>blanc": BANDE_T("t9-engrenages", "transition--meca"),
-    "creme>creme": BANDE_T("t9-engrenages", "transition--meca")
-  };
-  return R[a + ">" + b] || "";
+  return joint(SANS_J(a), SANS_J(b));
 }
 function decouper(h) {
   const blocs = [],
@@ -86,8 +90,7 @@ function decouper(h) {
 function transitions(h) {
   const blocs = decouper(h);
   let out = "",
-    prec = null,
-    n = 0;
+    prec = null;
   blocs.forEach(b => {
     const m = /^\s*<(section|article|div)\b[^>]*class="([^"]*)"/.exec(b),
       vide = /^\s*<div class="p[bt]-[a-z]+"><\/div>\s*$/.test(b);
@@ -96,17 +99,11 @@ function transitions(h) {
       return;
     }
     const t = tonDe(m[2]);
-    if (prec) {
-      const l = liaison(prec, t, n);
-      if (l) {
-        out += l;
-        n++;
-      }
-    }
+    if (prec) out += liaison(prec, t);
     out += b;
     prec = t;
   });
-  return out + (prec ? liaison(prec, "brun", n) : "");
+  return out + (prec ? liaison(prec, "brun") : "");
 }
 export const avecTransitions = r => {
   if (r.__t) return r;
@@ -152,31 +149,35 @@ export const avecSuite = (k, r) => q => {
   return n < 0 ? h + b : h.slice(0, n) + b + h.slice(n);
 };
 
-/* En-têtes animés des pages intérieures : [fichier, "sombre" ou "clair"] */
+/* En-têtes des pages intérieures : aplat sombre ou clair, et à droite six colonnes de couleur qui montent l'une
+   après l'autre au chargement, comme les pistons d'une mécanique (CSS seul, figé si le visiteur demande moins
+   d'animations). La valeur donne le ton de l'en-tête ; le motif des colonnes change d'une rubrique à l'autre. */
 export const MOTIONS_PAGES = {
-  expertises: ["i2-convergence", "sombre"],
-  projets: ["06-piste", "clair"],
-  cartographie: ["i8-reseau", "sombre"],
-  plateformes: ["i8-reseau", "sombre"],
-  impact: ["i6-ligne", "clair"],
-  histoire: ["03-braises", "sombre"],
-  equipe: ["i3-orbites", "clair"],
-  candidature: ["13-constellation", "sombre"],
-  contact: ["14-nuit", "sombre"],
-  "expertises/etudes-et-enquetes": ["i1-grille", "clair"],
-  "expertises/entrepreneuriat-et-incubation": ["08-pousses", "clair"],
-  "expertises/assistance-technique": ["i2-convergence", "sombre"],
-  "expertises/suivi-evaluation": ["i1-grille", "clair"],
-  "expertises/numerique-et-formation": ["12-mosaique", "sombre"],
-  "expertises/genre-et-cohesion-sociale": ["i5-arcs", "clair"],
-  404: ["07-arbre", "clair"]
+  expertises: "sombre",
+  projets: "clair",
+  cartographie: "sombre",
+  plateformes: "sombre",
+  impact: "clair",
+  histoire: "sombre",
+  equipe: "clair",
+  candidature: "sombre",
+  contact: "sombre",
+  "expertises/etudes-et-enquetes": "clair",
+  "expertises/entrepreneuriat-et-incubation": "clair",
+  "expertises/assistance-technique": "sombre",
+  "expertises/suivi-evaluation": "clair",
+  "expertises/numerique-et-formation": "sombre",
+  "expertises/genre-et-cohesion-sociale": "clair",
+  404: "clair"
 };
 const TETE = '<section class="sec pt-page pb-md">';
-export const avecMotion = (m, r) => q => {
+/** Motif des colonnes (1 à 3) tiré du nom de la page, pour que deux rubriques voisines ne se ressemblent pas. */
+const motifDe = k => 1 + ([...String(k)].reduce((s, c) => s + c.charCodeAt(0), 0) % 3);
+export const avecMotion = (ton, r, k) => q => {
   const h = r(q);
-  if (!m || h.indexOf(TETE) < 0) return h;
+  if (!ton || h.indexOf(TETE) < 0) return h;
   return h.replace(
     TETE,
-    `<section class="sec pt-page pb-md tete-motion tete-motion--${m[1]}">${MOTION(m[0], "tete-fond", 1)}`
+    `<section class="sec pt-page pb-md tete-motion tete-motion--${ton}"><div class="tete-fond" aria-hidden="true"><span class="tete-blocs tete-blocs--${motifDe(k)}">${dents(6)}</span></div>`
   );
 };

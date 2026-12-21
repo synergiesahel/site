@@ -3453,54 +3453,6 @@ a.news-row:hover .news-arrow {
 .hero--sombre .hero-lede {
   text-shadow: 0 1px 24px rgba(20, 14, 11, 0.55);
 }
-/* Transitions entre sections */
-.transition {
-  height: clamp(56px, 8vw, 120px);
-  margin-inline: calc(50% - 50vw);
-  width: 100vw;
-}
-.sec.band + .transition {
-  margin-top: calc(-1 * var(--band-pad));
-}
-.partage + .transition + .band {
-  padding-top: clamp(36px, 5vw, 64px);
-}
-.transition + .band {
-  margin-top: 0;
-}
-main > .transition {
-  margin-inline: 0;
-  width: 100%;
-}
-/* Bande sombre des résultats */
-.band-fond {
-  position: absolute;
-  top: 0;
-  bottom: 0;
-  left: 50%;
-  width: 100vw;
-  transform: translateX(-50%);
-  z-index: -1;
-  opacity: 0.55;
-}
-.band--sombre:has(.band-fond)::before {
-  display: none;
-}
-/* Bandeau final */
-.cta-band::before {
-  display: none;
-}
-.cta-fond {
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-}
-.cta-fond::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(90deg, rgba(30, 25, 22, 0.94) 0%, rgba(30, 25, 22, 0.86) 50%, rgba(30, 25, 22, 0.6) 100%);
-}
 /* En-têtes animés des pages intérieures */
 .tete-motion {
   position: relative;
@@ -3586,48 +3538,6 @@ main > .transition {
   }
 }
 
-/* ===== Transitions systématiques entre sections (insérées par transitions() dans assets/site.js) =====
-   Blanc > crème : Dunes ou Arcs. Crème > sombre : Vague. Sombre > crème : Lever (première fois) ou Vague inversée.
-   Sombre > brun du pied de page : Diagonales. Même fond : Fil (blanc) ou Points (crème). */
-.band {
-  margin-bottom: 0;
-}
-.sec.band + .transition {
-  margin-top: 0;
-}
-#app > .transition,
-main > .transition {
-  display: block;
-  position: relative;
-  width: 100%;
-  margin: 0;
-  height: clamp(56px, 7vw, 104px);
-  overflow: hidden;
-}
-#app > .transition--demi {
-  height: clamp(40px, 5vw, 72px);
-}
-#app > .transition--meca {
-  height: clamp(44px, 5vw, 80px);
-}
-.transition--inverse img {
-  transform: scaleY(-1);
-}
-#app > .transition + .sec:not(.band):not(.tete-motion):not(.cta-band):not(.hero) {
-  padding-top: clamp(40px, 5vw, 72px);
-}
-#app > .transition + .band {
-  padding-top: clamp(44px, 5.5vw, 80px);
-}
-#app > .transition + .cta-band {
-  margin-top: 0;
-}
-.tete-motion {
-  margin-bottom: 0;
-}
-.site-footer {
-  margin-top: 0;
-}
 /* L'apparition au défilement anime le contenu, jamais le fond : les raccords restent continus. */
 .rv:is(.band--tint, .band--sombre, .cta-band, .tete-motion) {
   opacity: 1;
@@ -4695,15 +4605,17 @@ main > .transition {
   height: 100%;
   padding: clamp(32px, 3.6vw, 56px) max(var(--gutter), calc((100vw - var(--page-max)) / 2)) clamp(32px, 3.6vw, 56px)
     clamp(28px, 3.4vw, 56px);
-  animation: pf-entree 0.5s var(--ease);
+}
+.pf-fiche.pf-entre {
+  animation: pf-entree 0.55s cubic-bezier(0.76, 0, 0.24, 1);
 }
 @keyframes pf-entree {
   from {
-    opacity: 0;
-    transform: translateY(24px);
+    clip-path: inset(0 0 0 100%);
+    transform: translateX(32px);
   }
   to {
-    opacity: 1;
+    clip-path: inset(0 0 0 0);
     transform: none;
   }
 }
@@ -4983,30 +4895,6 @@ main > .band + .band {
 .band--sable + .cta-band,
 .band--rouille + .cta-band {
   margin-top: 0;
-}
-/* Jointures mécaniques entre deux blocs de couleur : engrenages à cheval sur la frontière */
-#app > .transition--joint {
-  height: clamp(56px, 6vw, 88px);
-}
-.transition .jt-tablette,
-.transition .jt-mobile {
-  display: none;
-}
-@media (max-width: 900px) {
-  .transition .jt-bureau {
-    display: none;
-  }
-  .transition .jt-tablette {
-    display: block;
-  }
-}
-@media (max-width: 560px) {
-  .transition .jt-tablette {
-    display: none;
-  }
-  .transition .jt-mobile {
-    display: block;
-  }
 }
 .band--rouille .note {
   color: var(--on-dark);
@@ -5490,4 +5378,625 @@ main > .band + .band {
 }
 .pexp-g .tip {
   color: var(--text);
+}
+
+/* ===== Transitions mécaniques (habillage.js, animations.js) =====
+   Une seule famille sur tout le site : des aplats qui montent, descendent ou glissent comme les pièces d'une
+   mécanique (courbe d'accélération franche, léger rebond en fin de course), déclenchés une seule fois à l'entrée
+   dans l'écran. Les animations ne déplacent que transform et clip-path ; la règle prefers-reduced-motion du début
+   de la feuille les coupe toutes et laisse chaque élément dans sa position finale. */
+:root {
+  --meca: cubic-bezier(0.76, 0, 0.24, 1);
+  --meca-rebond: cubic-bezier(0.2, 0.9, 0.3, 1.25);
+}
+.band {
+  margin-bottom: 0;
+}
+.tete-motion {
+  margin-bottom: 0;
+}
+.site-footer {
+  margin-top: 0;
+}
+.cta-band::before,
+.band--sombre::before {
+  display: none;
+}
+
+/* Jointures entre sections : la couleur de départ (--ja) et la couleur d'arrivée (--jb) */
+.joint--de-blanc {
+  --ja: #fff;
+  --jl: var(--border-strong);
+}
+.joint--de-creme {
+  --ja: var(--tint);
+  --jl: var(--border-strong);
+}
+.joint--de-sable {
+  --ja: var(--sable);
+  --jl: var(--brun-4);
+}
+.joint--de-sombre {
+  --ja: var(--dark);
+  --jl: rgba(255, 255, 255, 0.28);
+}
+.joint--de-rouille {
+  --ja: var(--brun-3);
+  --jl: rgba(255, 255, 255, 0.32);
+}
+.joint--vers-blanc {
+  --jb: #fff;
+}
+.joint--vers-creme {
+  --jb: var(--tint);
+}
+.joint--vers-sable {
+  --jb: var(--sable);
+}
+.joint--vers-sombre {
+  --jb: var(--dark);
+}
+.joint--vers-rouille {
+  --jb: var(--brun-3);
+}
+.joint--vers-brun {
+  --jb: var(--brun-2);
+}
+#app > .joint {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: clamp(36px, 4.6vw, 68px);
+  margin: 0;
+  overflow: hidden;
+  background: var(--ja);
+  box-shadow: 0 0 0 100vmax var(--ja);
+  clip-path: inset(0 -100vmax);
+}
+#app > .joint + .sec:not(.band):not(.tete-motion):not(.cta-band):not(.hero):not(.blocs) {
+  padding-top: clamp(40px, 5vw, 72px);
+}
+#app > .joint + .band {
+  padding-top: clamp(40px, 5vw, 72px);
+}
+#app > .joint + .cta-band,
+#app > .joint + .blocs {
+  margin-top: 0;
+}
+/* Dents de crémaillère : huit colonnes de la couleur suivante, de hauteurs inégales, qui montent l'une après
+   l'autre ; une base pleine assure la continuité avec la section suivante. */
+.joint-dents {
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  width: 100vw;
+  height: 100%;
+  transform: translateX(-50%);
+  display: grid;
+  grid-template-columns: repeat(8, minmax(0, 1fr));
+  align-items: end;
+}
+.joint-dents::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 22%;
+  background: var(--jb);
+}
+.joint-dents i {
+  display: block;
+  height: var(--h, 60%);
+  background: var(--jb);
+  transform-origin: bottom;
+}
+.joint-dents i:nth-child(1) {
+  --h: 38%;
+}
+.joint-dents i:nth-child(2) {
+  --h: 72%;
+}
+.joint-dents i:nth-child(3) {
+  --h: 52%;
+}
+.joint-dents i:nth-child(4) {
+  --h: 100%;
+}
+.joint-dents i:nth-child(5) {
+  --h: 44%;
+}
+.joint-dents i:nth-child(6) {
+  --h: 86%;
+}
+.joint-dents i:nth-child(7) {
+  --h: 62%;
+}
+.joint-dents i:nth-child(8) {
+  --h: 100%;
+}
+.meca-pret #app > .joint:not(.engage) .joint-dents i {
+  transform: scaleY(0);
+}
+.meca-pret #app > .joint.engage .joint-dents i {
+  animation: joint-dent 0.62s var(--meca) calc(var(--n, 0) * 70ms) backwards;
+}
+.joint-dents i:nth-child(2) {
+  --n: 1;
+}
+.joint-dents i:nth-child(3) {
+  --n: 2;
+}
+.joint-dents i:nth-child(4) {
+  --n: 3;
+}
+.joint-dents i:nth-child(5) {
+  --n: 4;
+}
+.joint-dents i:nth-child(6) {
+  --n: 5;
+}
+.joint-dents i:nth-child(7) {
+  --n: 6;
+}
+.joint-dents i:nth-child(8) {
+  --n: 7;
+}
+.joint-dents i:nth-child(n + 9) {
+  --n: calc(var(--k, 8));
+}
+@keyframes joint-dent {
+  0% {
+    transform: scaleY(0);
+  }
+  80% {
+    transform: scaleY(1.08);
+  }
+  100% {
+    transform: scaleY(1);
+  }
+}
+/* Projets : sous la dernière rangée de blocs (orange à gauche, sable à droite), les dents pendent et se retirent. */
+.joint--pendant .joint-dents {
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  align-items: start;
+  top: 0;
+}
+.joint--pendant .joint-dents::after {
+  display: none;
+}
+.joint--pendant .joint-dents i {
+  transform-origin: top;
+  background: var(--sable);
+}
+.joint--pendant .joint-dents i:nth-child(-n + 6) {
+  background: var(--orange);
+}
+.joint--pendant .joint-dents i:nth-child(9) {
+  --h: 30%;
+  --k: 8;
+}
+.joint--pendant .joint-dents i:nth-child(10) {
+  --h: 78%;
+  --k: 9;
+}
+.joint--pendant .joint-dents i:nth-child(11) {
+  --h: 46%;
+  --k: 10;
+}
+.joint--pendant .joint-dents i:nth-child(12) {
+  --h: 90%;
+  --k: 11;
+}
+@media (max-width: 900px) {
+  .joint--pendant .joint-dents i,
+  .joint--pendant .joint-dents i:nth-child(-n + 6) {
+    background: var(--sable);
+  }
+  .joint--pendant .joint-dents i:nth-child(n + 7) {
+    visibility: hidden;
+  }
+}
+@media (max-width: 560px) {
+  .joint--pendant .joint-dents i:nth-child(n + 7) {
+    visibility: visible;
+  }
+}
+/* Même fond de part et d'autre : un pignon et sa roue menée tournent d'un tiers de tour en entraînant une crémaillère. */
+#app > .joint--meca {
+  --rw: clamp(84px, 8vw, 120px);
+  display: grid;
+  place-items: center;
+}
+.joint-cremaillere {
+  position: absolute;
+  left: 50%;
+  /* Le bas du pignon (rayon 30 dans un dessin de 125 x 80) pose sur les dents de la crémaillère. */
+  top: calc(50% + var(--rw) * 0.24 - 4px);
+  width: calc(100vw + 40px);
+  height: 7px;
+  margin-left: calc(-50vw - 20px);
+  border-bottom: 2px solid var(--jl);
+  background: repeating-linear-gradient(90deg, var(--jl) 0 5px, transparent 5px 14px);
+  background-size: 14px 5px;
+  background-repeat: repeat-x;
+}
+.joint-roues {
+  position: relative;
+  width: var(--rw);
+  height: auto;
+  overflow: visible;
+}
+.joint-roue {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+.joint-roue--1 {
+  fill: var(--orange);
+}
+.joint-roue--2 {
+  fill: var(--brun-3);
+}
+.joint--de-sombre .joint-roue--2,
+.joint--de-rouille .joint-roue--2 {
+  fill: var(--peche);
+}
+.meca-pret #app > .joint--meca.engage .joint-roue--1 {
+  animation: roue-1 1.4s var(--meca) both;
+}
+.meca-pret #app > .joint--meca.engage .joint-roue--2 {
+  animation: roue-2 1.4s var(--meca) both;
+}
+.meca-pret #app > .joint--meca.engage .joint-cremaillere {
+  animation: cremaillere 1.4s var(--meca) both;
+}
+@keyframes roue-1 {
+  from {
+    transform: rotate(-120deg);
+  }
+  to {
+    transform: rotate(0deg);
+  }
+}
+@keyframes roue-2 {
+  from {
+    transform: translate(45px, -14px) rotate(180deg);
+  }
+  to {
+    transform: translate(45px, -14px) rotate(0deg);
+  }
+}
+@keyframes cremaillere {
+  from {
+    transform: translateX(-42px);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+/* En-têtes des pages intérieures : aplat plein, et six colonnes de couleur qui descendent du haut au chargement,
+   au-dessus de la ligne du titre */
+.tete-fond::after {
+  display: none;
+}
+.tete-blocs {
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: min(40vw, 600px);
+  height: 46%;
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  align-items: start;
+}
+.tete-blocs i {
+  display: block;
+  height: var(--h);
+  transform-origin: top;
+  animation: joint-dent 0.7s var(--meca) calc(0.15s + var(--n, 0) * 90ms) backwards;
+}
+.tete-blocs i:nth-child(2) {
+  --n: 1;
+}
+.tete-blocs i:nth-child(3) {
+  --n: 2;
+}
+.tete-blocs i:nth-child(4) {
+  --n: 3;
+}
+.tete-blocs i:nth-child(5) {
+  --n: 4;
+}
+.tete-blocs i:nth-child(6) {
+  --n: 5;
+}
+/* Trois motifs de hauteurs, choisis d'après le nom de la page */
+.tete-blocs--1 i:nth-child(1) {
+  --h: 34%;
+}
+.tete-blocs--1 i:nth-child(2) {
+  --h: 58%;
+}
+.tete-blocs--1 i:nth-child(3) {
+  --h: 44%;
+}
+.tete-blocs--1 i:nth-child(4) {
+  --h: 82%;
+}
+.tete-blocs--1 i:nth-child(5) {
+  --h: 66%;
+}
+.tete-blocs--1 i:nth-child(6) {
+  --h: 100%;
+}
+.tete-blocs--2 i:nth-child(1) {
+  --h: 72%;
+}
+.tete-blocs--2 i:nth-child(2) {
+  --h: 40%;
+}
+.tete-blocs--2 i:nth-child(3) {
+  --h: 92%;
+}
+.tete-blocs--2 i:nth-child(4) {
+  --h: 54%;
+}
+.tete-blocs--2 i:nth-child(5) {
+  --h: 100%;
+}
+.tete-blocs--2 i:nth-child(6) {
+  --h: 30%;
+}
+.tete-blocs--3 i:nth-child(1) {
+  --h: 100%;
+}
+.tete-blocs--3 i:nth-child(2) {
+  --h: 76%;
+}
+.tete-blocs--3 i:nth-child(3) {
+  --h: 58%;
+}
+.tete-blocs--3 i:nth-child(4) {
+  --h: 88%;
+}
+.tete-blocs--3 i:nth-child(5) {
+  --h: 42%;
+}
+.tete-blocs--3 i:nth-child(6) {
+  --h: 64%;
+}
+.tete-motion--sombre .tete-blocs i:nth-child(1) {
+  background: var(--brun-1);
+}
+.tete-motion--sombre .tete-blocs i:nth-child(2) {
+  background: var(--brun-2);
+}
+.tete-motion--sombre .tete-blocs i:nth-child(3) {
+  background: var(--brun-3);
+}
+.tete-motion--sombre .tete-blocs i:nth-child(4) {
+  background: var(--orange);
+}
+.tete-motion--sombre .tete-blocs i:nth-child(5) {
+  background: var(--brun-4);
+}
+.tete-motion--sombre .tete-blocs i:nth-child(6) {
+  background: var(--orange-clair);
+}
+.tete-motion--clair .tete-blocs i:nth-child(1) {
+  background: var(--sable);
+}
+.tete-motion--clair .tete-blocs i:nth-child(2) {
+  background: var(--peche);
+}
+.tete-motion--clair .tete-blocs i:nth-child(3) {
+  background: var(--orange-clair);
+}
+.tete-motion--clair .tete-blocs i:nth-child(4) {
+  background: var(--orange);
+}
+.tete-motion--clair .tete-blocs i:nth-child(5) {
+  background: var(--brun-3);
+}
+.tete-motion--clair .tete-blocs i:nth-child(6) {
+  background: var(--sable);
+}
+@media (max-width: 900px) {
+  /* Sur tablette et téléphone, les colonnes pendent sur toute la largeur, au-dessus du titre. */
+  .tete-blocs {
+    width: 100%;
+    height: clamp(44px, 12vw, 84px);
+  }
+}
+
+/* Apparition au défilement : la section ne bouge jamais (son fond reste jointif avec les jointures) ; ses blocs
+   se découvrent de haut en bas comme un volet, l'un après l'autre, puis les éléments des grilles glissent en piston. */
+.rv,
+.rv.vu,
+.rv:is(.band--tint, .band--sombre, .cta-band, .tete-motion, .band--rouille, .band--sable) {
+  opacity: 1;
+  transform: none;
+}
+.rv:not(.vu) > :not(.motion),
+.rv:not(.vu):is(.band--tint, .band--sombre, .cta-band, .band--rouille, .band--sable) > :not(.motion) {
+  opacity: 1;
+  transform: translateY(28px);
+  clip-path: inset(0 0 100% 0);
+  transition: none;
+}
+.rv.vu > :not(.motion),
+.rv.vu:is(.band--tint, .band--sombre, .cta-band, .band--rouille, .band--sable) > :not(.motion) {
+  opacity: 1;
+  transform: none;
+  transition: none;
+  animation: rv-volet 0.72s var(--meca) calc(var(--rv, 0) * 110ms) backwards;
+}
+.rv > :nth-child(2) {
+  --rv: 1;
+}
+.rv > :nth-child(3) {
+  --rv: 2;
+}
+.rv > :nth-child(n + 4) {
+  --rv: 3;
+}
+@keyframes rv-volet {
+  0% {
+    transform: translateY(28px);
+    clip-path: inset(0 0 100% 0);
+  }
+  85% {
+    transform: translateY(-2px);
+    clip-path: inset(0 0 0 0);
+  }
+  100% {
+    transform: none;
+    clip-path: inset(0 0 0 0);
+  }
+}
+.rv.vu :is(.tiles, .reach, .rows, .stats) > * {
+  animation: rv-piston 0.6s var(--meca) calc(0.25s + var(--pi, 0) * 80ms) backwards;
+}
+.rv.vu :is(.tiles, .reach, .rows, .stats) > :nth-child(2) {
+  --pi: 1;
+}
+.rv.vu :is(.tiles, .reach, .rows, .stats) > :nth-child(3) {
+  --pi: 2;
+}
+.rv.vu :is(.tiles, .reach, .rows, .stats) > :nth-child(4) {
+  --pi: 3;
+}
+.rv.vu :is(.tiles, .reach, .rows, .stats) > :nth-child(5) {
+  --pi: 4;
+}
+.rv.vu :is(.tiles, .reach, .rows, .stats) > :nth-child(n + 6) {
+  --pi: 5;
+}
+@keyframes rv-piston {
+  from {
+    clip-path: inset(0 100% 0 0);
+    transform: translateX(-24px);
+  }
+  to {
+    clip-path: inset(0 0 0 0);
+    transform: none;
+  }
+}
+
+/* Survols : un aplat glisse sous le contenu, la flèche avance par crans */
+.tile {
+  overflow: hidden;
+  isolation: isolate;
+}
+.tile::before {
+  width: 100%;
+  height: auto;
+  bottom: 0;
+  z-index: -1;
+  border-radius: 0;
+  background: var(--orange);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.45s var(--meca);
+}
+.tile:nth-child(4n + 4)::before,
+.tiles--3 .tile:nth-child(3)::before {
+  background: var(--brun-2);
+}
+.tile:hover {
+  transform: none;
+}
+.tile:hover::before,
+.tile:focus-visible::before {
+  transform: scaleX(1);
+}
+.tile-l,
+.row .row-arrow,
+.btn .arrow,
+.link-arrow .arrow,
+.lien-souligne .arrow,
+.bloc-l {
+  transition: transform 0.36s steps(3, end);
+}
+.tile:hover .tile-l,
+.tile:focus-visible .tile-l {
+  transform: translateX(9px);
+}
+a.row {
+  position: relative;
+}
+a.row::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 4px;
+  background: var(--orange);
+  transform: scaleY(0);
+  transform-origin: top;
+  transition: transform 0.4s var(--meca);
+}
+a.row:hover::before,
+a.row:focus-visible::before {
+  transform: scaleY(1);
+}
+a.row:hover .row-arrow,
+a.row:focus-visible .row-arrow {
+  transform: translateX(9px);
+}
+.btn:hover .arrow,
+.link-arrow:hover .arrow,
+.lien-souligne:hover .arrow {
+  transform: translateX(6px);
+}
+
+/* Changement de page : cinq volets de couleur remontent l'un après l'autre (jouerVolets dans animations.js) */
+.volets {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  pointer-events: none;
+  visibility: hidden;
+}
+.volets i {
+  display: block;
+  transform: scaleY(0);
+  transform-origin: top;
+}
+.volets i:nth-child(1) {
+  background: var(--dark);
+}
+.volets i:nth-child(2) {
+  background: var(--brun-1);
+  --n: 1;
+}
+.volets i:nth-child(3) {
+  background: var(--brun-2);
+  --n: 2;
+}
+.volets i:nth-child(4) {
+  background: var(--brun-3);
+  --n: 3;
+}
+.volets i:nth-child(5) {
+  background: var(--orange);
+  --n: 4;
+}
+.volets--joue {
+  visibility: visible;
+}
+.volets--joue i {
+  animation: volet-leve 0.5s var(--meca) calc(var(--n, 0) * 55ms) both;
+}
+@keyframes volet-leve {
+  from {
+    transform: scaleY(1);
+  }
+  to {
+    transform: scaleY(0);
+  }
 }

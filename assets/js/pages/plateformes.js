@@ -53,7 +53,15 @@ export function liePlateformes() {
       b.classList.toggle("passe", j < i);
       b.setAttribute("aria-selected", on);
       b.tabIndex = on ? 0 : -1;
-      document.getElementById(b.getAttribute("aria-controls")).hidden = !on;
+      const f = document.getElementById(b.getAttribute("aria-controls"));
+      f.hidden = !on;
+      /* Fiche affichée par un changement de plateforme : volet mécanique (pf-entre dans site.css). Pas au
+         chargement de la page, pour que le texte s'affiche tout de suite. */
+      f.classList.remove("pf-entre");
+      if (on) {
+        void f.offsetWidth;
+        f.classList.add("pf-entre");
+      }
     });
     if (focus) btn[i].focus({ preventScroll: true });
     if (!grand.matches) {

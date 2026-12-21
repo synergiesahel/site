@@ -59,7 +59,6 @@ ${enteteSection("Nos expertises", lienFleche("Le détail des expertises", "/expe
 <div class="rows">${DATA.expertises.map((e, i) => ligne({ h: `/expertises/${e.s}/`, variante: "compact", ico: ICO[["chart", "sprout", "doc", "target", "screen", "people"][i]], titre: esc(e.k), desc: esc(e.t) })).join("")}</div>
 </section>
 <section class="sec band band--sombre pb-xl">
-${MOTION("i8-reseau", "band-fond")}
 <h2 class="h2 h2--sec">Résultats depuis 2018</h2>
 <div class="reach">
 <div><div class="reach-num reach-num--accent">1 500+</div><div class="reach-title">jeunes entrepreneurs accompagnés</div></div>
