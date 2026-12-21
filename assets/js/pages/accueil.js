@@ -1,5 +1,5 @@
 // Page d'accueil (/).
-import { DATA, PLATS, CORDIS } from "../donnees.js";
+import { DATA, PLATS } from "../donnees.js";
 import { ICO } from "../icones.js";
 import { carte, lieCarte } from "../carte.js";
 import {
@@ -24,25 +24,21 @@ ${MOTION("01-aube", "hero-fond", 1)}
 <div class="hero-inner">
 <h1 class="hero-title page-title-anchor" tabindex="-1">Des données de terrain aux décisions</h1>
 <div class="hero-pied">
-<p class="hero-lede">Synergie Sahel conçoit, déploie et évalue des programmes de développement dans les 23 provinces du Tchad : études et enquêtes, incubation, assistance technique et plateformes de données.</p>
+<p class="hero-lede">Synergie Sahel conçoit, déploie et évalue des programmes de développement dans tout le Tchad : études et enquêtes, incubation, assistance technique et plateformes de données.</p>
 <a class="hero-lien" href="/contact/">Confier un mandat ${ARR}</a>
 </div></div></section>
 ${carrousel()}
 <section class="sec band band--tint pb-xl">
 ${enteteSection("Pour aller plus loin")}
 <div class="tiles">${[
-    [
-      "Vérifier nos références",
-      `${DATA.projets.length} mandats, avec leurs bailleurs, leurs provinces et leurs résultats.`,
-      "/projets/"
-    ],
+    ["Vérifier nos références", "Nos mandats, avec leurs bailleurs, leurs provinces et leurs résultats.", "/projets/"],
     [
       "Explorer la cartographie",
-      `${CORDIS.length} projets d'appui à l'entrepreneuriat au Tchad, filtrables par domaine et par province.`,
+      "Les projets d'appui à l'entrepreneuriat au Tchad, filtrables par domaine et par province.",
       "/cartographie/"
     ],
     ["Lire les résultats mesurés", "Résultats mesurés à la clôture de nos missions.", "/impact/"],
-    ["Rejoindre le vivier", "Enquêteurs, superviseurs, coachs et consultants dans les 23 provinces.", "/candidature/"]
+    ["Rejoindre le vivier", "Enquêteurs, superviseurs, coachs et consultants dans tout le Tchad.", "/candidature/"]
   ]
     .map(([t, d, h]) => tuile(t, esc(d), h))
     .join("")}</div>
@@ -50,12 +46,11 @@ ${enteteSection("Pour aller plus loin")}
 <section class="sec pb-xl map-section"><div class="map-card"><div class="map-grid">
 <div>${carte("carte-home")}</div>
 <div>
-<p class="map-headline">Présents dans les 23 provinces, depuis quatre bureaux</p>
+<p class="map-headline">Présents dans tout le Tchad, depuis nos bureaux provinciaux</p>
 <div class="stats">
-<div class="stat"><span class="stat-num">23</span><span class="stat-label">provinces couvertes par nos mandats</span></div>
-<div class="stat"><span class="stat-num">15 000+</span><span class="stat-label">bénéficiaires directs</span></div>
-<div class="stat"><span class="stat-num">4</span><span class="stat-label">bureaux : N'Djaména, Sarh, Abéché, Am-Timan</span></div>
-<p class="stat stat--texte"><span class="stat-label">Des dizaines de missions réalisées depuis 2018 pour des bailleurs institutionnels.</span></p>
+<div class="stat"><span class="stat-num">Tout le Tchad</span><span class="stat-label">couvert par nos mandats et notre vivier de terrain</span></div>
+<div class="stat"><span class="stat-num">Sur place</span><span class="stat-label">bureaux à ${DATA.offices.map(o => esc(o.c)).join(", ")}</span></div>
+<p class="stat stat--texte"><span class="stat-label">Des missions conduites depuis 2019 pour des bailleurs institutionnels.</span></p>
 </div>
 <p class="note">${lienFleche("Les mandats par province", "/projets/")}</p>
 </div></div></div></section>
@@ -79,7 +74,7 @@ ${enteteSection("Mandats en cours ou récents", lienFleche("Toutes les référen
 </section>
 <section class="sec band band--tint pb-xl">
 ${enteteSection("Nos plateformes", lienFleche("Les plateformes", "/plateformes/"))}
-${ligne({ h: SYNEX, variante: "lead", ico: ICO.target, titre: "Chad Conflict and Violence Tracker, la veille des conflits", desc: "Logone Oriental, Mandoul et Moyen-Chari sous veille continue : 378 événements recensés par le CRASH depuis novembre 2021, géolocalisés au village, avec la cartographie des services de prise en charge des VBG." })}
+${ligne({ h: SYNEX, variante: "lead", ico: ICO.target, titre: "Chad Conflict and Violence Tracker, la veille des conflits", desc: "Logone Oriental, Mandoul et Moyen-Chari sous veille continue : événements recensés par le CRASH depuis 2021, géolocalisés au village, avec la cartographie des services de prise en charge des VBG." })}
 <div class="rows">${PLATS.slice(1)
     .map(p =>
       ligne({
@@ -158,7 +153,7 @@ const DIAPOS = () => [
     f: "swedd-couture",
     w: 1600,
     k: "Références",
-    t: `${DATA.projets.length} références dans les 23 provinces`,
+    t: "Nos références dans tout le Tchad",
     l: "Les références",
     h: "/projets/",
     alt: "Une jeune couturière assise derrière sa machine à coudre",
@@ -178,7 +173,7 @@ const DIAPOS = () => [
     f: "insertion-batiment",
     w: 1080,
     k: "Cartographie",
-    t: `${CORDIS.length} projets d'appui à l'entrepreneuriat recensés au Tchad`,
+    t: "Les projets d'appui à l'entrepreneuriat recensés au Tchad",
     l: "La cartographie",
     h: "/cartographie/",
     alt: "Une trentaine de jeunes femmes en gilet orange posent devant un bâtiment en construction",
