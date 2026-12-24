@@ -110,6 +110,11 @@ function table(t) {
     )
     .join("")}</tbody></table>`;
 }
+/** Lien d'une section vers un autre site, dans un nouvel onglet : [libellé, adresse, nom lu par un lecteur d'écran]. */
+const lien = u =>
+  Array.isArray(u) && /^https:\/\//.test(u[1] || "")
+    ? `<p>${lienFleche(esc(u[0]), esc(u[1]), { externe: true, nom: u[2] })}</p>`
+    : "";
 export function pageArticle(a) {
   const faits = [
       ["Programme", a.programme],
@@ -141,7 +146,7 @@ ${une.n ? `<div class="ra-une"><p class="ra-n">${esc(une.n)}</p><p class="ra-l">
     )
     .join("")}</ul>
 ${photos.length ? `<div class="ra-photos ra-photos--${photos.length}">${photos.map(p => figure(p.f, "hg-photo", photos.length > 1 ? "(max-width: 759px) calc(100vw - 40px), 580px" : "(max-width: 1023px) calc(100vw - 40px), 780px")).join("")}</div>` : ""}
-<div class="ra-corps">${a.sections.map(s => `<section>${s.h ? `<h2>${esc(s.h)}</h2>` : ""}<div>${(s.p || []).map(t => `<p>${esc(t)}</p>`).join("")}${table(s.table)}</div></section>`).join("")}
+<div class="ra-corps">${a.sections.map(s => `<section>${s.h ? `<h2>${esc(s.h)}</h2>` : ""}<div>${(s.p || []).map(t => `<p>${esc(t)}</p>`).join("")}${table(s.table)}${lien(s.lien)}</div></section>`).join("")}
 ${a.source ? `<section class="ra-source"><h2>Source</h2><div><p>${esc(a.source)}</p></div></section>` : ""}</div>
 </div>
 </article>
