@@ -66,5 +66,73 @@
   "contact": {
     "fichier": "contact.jpg",
     "alt": "Contacter Synergie Sahel : N'Djaména, siège de l'organisation, mise en évidence sur la carte du Tchad"
+  },
+  "en": {
+    "fichier": "en.jpg",
+    "alt": "From field data to decisions: Chad drawn in dots among its neighbouring countries"
+  },
+  "en/expertise": {
+    "fichier": "en-expertise.jpg",
+    "alt": "Our areas of expertise: a SWEDD Chad participant answers an interview, her hard hat on her lap"
+  },
+  "en/expertise/studies-and-surveys": {
+    "fichier": "en-expertise-studies-and-surveys.jpg",
+    "alt": "Field studies and surveys in Chad: a crouching enumerator fills in a questionnaire on a tablet with a vegetable seller"
+  },
+  "en/expertise/entrepreneurship-and-incubation": {
+    "fichier": "en-expertise-entrepreneurship-and-incubation.jpg",
+    "alt": "Incubation and support for entrepreneurs in Chad: an adviser takes notes beside a market gardener bent over the beds"
+  },
+  "en/expertise/technical-assistance": {
+    "fichier": "en-expertise-technical-assistance.jpg",
+    "alt": "Technical assistance for public policy in Chad: a panellist speaks into a microphone, a notebook open on her lap"
+  },
+  "en/expertise/monitoring-and-evaluation": {
+    "fichier": "en-expertise-monitoring-and-evaluation.jpg",
+    "alt": "Monitoring and evaluation of projects in Chad: columns of dots and a measurement line"
+  },
+  "en/expertise/digital-solutions-and-training": {
+    "fichier": "en-expertise-digital-solutions-and-training.jpg",
+    "alt": "E-learning and training content in Chad: a central dot linked to dozens of others"
+  },
+  "en/expertise/gender-and-social-cohesion": {
+    "fichier": "en-expertise-gender-and-social-cohesion.jpg",
+    "alt": "Gender, GBV and social cohesion in Chad: a livestock keeper in an orange vest in front of her sheep"
+  },
+  "en/projects": {
+    "fichier": "en-projects.jpg",
+    "alt": "Our references in Chad: a truck loaded with banana bunches is unloaded at a market in N'Djaména"
+  },
+  "en/impact/ndjamena-markets": {
+    "fichier": "en-impact-ndjamena-markets.jpg",
+    "alt": "In the markets of N'Djaména, prices are measured by the kilo: an enumerator crouching by piles of tomatoes"
+  },
+  "en/impact/c-vit-conflict-monitoring": {
+    "fichier": "en-impact-c-vit-conflict-monitoring.jpg",
+    "alt": "400 conflict events geolocated: southern Chad in dots, with Logone Oriental, Mandoul and Moyen-Chari highlighted"
+  },
+  "en/impact/renfort-salamat": {
+    "fichier": "en-impact-renfort-salamat.jpg",
+    "alt": "In Salamat, coaching takes place on the farm: coaches in vests around an incubator, outdoors"
+  },
+  "en/platforms": {
+    "fichier": "en-platforms.jpg",
+    "alt": "Our digital platforms: scattered dots turn into a data table"
+  },
+  "en/project-map": {
+    "fichier": "en-project-map.jpg",
+    "alt": "Mapping support for entrepreneurship: the map of Chad in dots, larger in the provinces with the most projects"
+  },
+  "en/team": {
+    "fichier": "en-team.jpg",
+    "alt": "We go and find information where it is: three enumerators around a stall in a covered market"
+  },
+  "en/join-our-roster": {
+    "fichier": "en-join-our-roster.jpg",
+    "alt": "Join our roster: a trainer and participants seated under a tree during outdoor training"
+  },
+  "en/contact": {
+    "fichier": "en-contact.jpg",
+    "alt": "Contact Synergie Sahel: N'Djaména, the head office, highlighted on the map of Chad"
   }
 }
