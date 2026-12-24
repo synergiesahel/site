@@ -3,7 +3,8 @@
 // (même empreinte data-h) : seuls les comportements sont branchés. Navigateur seulement.
 import { PAGES, P404 } from "./pages.js";
 import { $, SITE, empreinte } from "./outils.js";
-import { lancerCarrousel, lancerLogos, animer, jouerVolets } from "./animations.js";
+import { lancerCarrousel, animer } from "./animations.js";
+import { quitterAccueil } from "./mouvement.js";
 
 /** Clé de PAGES correspondant à une adresse (« projets », « expertises/suivi-evaluation »), ou null. */
 const cle = (chemin = location.pathname) => {
@@ -15,13 +16,14 @@ const cle = (chemin = location.pathname) => {
 let premier = true;
 
 /** Affiche la page de l'adresse courante, met à jour le titre, la description, l'adresse canonique et le menu. */
-function route() {
+function afficher() {
   const k = cle(),
     page = k === null ? P404 : PAGES[k],
     q = location.search.slice(1),
     app = $("#app");
   const html = page.r(q),
     id = k === null ? "404" : k;
+  quitterAccueil();
   /* Au premier affichage, le HTML déjà présent est conservé s'il correspond à la version du script. */
   if (!(premier && app.dataset.route === id && app.dataset.h === empreinte(html))) app.innerHTML = html;
   app.dataset.route = id;
@@ -37,15 +39,19 @@ function route() {
   if (lc && k !== null) lc.setAttribute("href", SITE + "/" + (k ? k + "/" : ""));
   if (page.b) page.b(q);
   lancerCarrousel();
-  lancerLogos();
   if (!premier) {
-    jouerVolets();
     window.scrollTo(0, 0);
     const t = $(".page-title-anchor");
     if (t) t.focus({ preventScroll: true });
   }
   premier = false;
   animer();
+}
+/** Changement de page : l'ancienne s'efface, la nouvelle monte légèrement (API View Transitions, styles « Changement
+ * de page » de site.css). Sans cette API, ou si le visiteur demande moins d'animations, la page change aussitôt. */
+function route() {
+  if (premier || !document.startViewTransition || matchMedia("(prefers-reduced-motion: reduce)").matches) afficher();
+  else document.startViewTransition(afficher);
 }
 /** Convertit les anciennes adresses en #/, intercepte les clics sur les liens internes, affiche la page. */
 export function demarrer() {

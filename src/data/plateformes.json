@@ -39,20 +39,20 @@
   },
   {
     "ic": "book",
-    "k": "HUB JEUNE · apprentissage à grande échelle",
-    "t": "23 modules, 17 provinces, 40 000 apprenantes.",
-    "d": "Plateforme de renforcement thématique financée par SWEDD+ et la Banque mondiale. Ses contenus multimédias portent sur l'alphabétisation, les violences basées sur le genre, la formation professionnelle et la gestion des AVEC, relayés par 50 relais communautaires.",
+    "k": "HUB JEUNE · apprentissage sur téléphone",
+    "t": "Dix modules à suivre sur un téléphone simple, même hors connexion.",
+    "d": "Plateforme réalisée pour le projet SWEDD+, financé par la Banque mondiale, par le Consortium Hub Jeune dont Synergie Sahel est membre. Ses modules portent sur l'alphabétisation, la prévention des violences basées sur le genre, la formation professionnelle, l'éducation financière et les compétences numériques.",
     "pts": [
       "Pédagogie active et apprentissage par les pairs",
-      "Contenus accessibles à faible débit et en langues locales",
+      "Leçons à télécharger, puis à suivre hors connexion",
       "Suivi de la progression des apprenantes par province",
-      "Série animée Karima en complément, 1,1 million de vues"
+      "Série animée Karima en complément, 25 épisodes"
     ],
-    "ctx": "Plateforme SWEDD+",
+    "ctx": "Pilote du Salamat, octobre 2026",
     "kpi": [
-      ["23", "modules"],
-      ["17", "provinces"],
-      ["50", "relais communautaires"]
+      ["10", "modules en ligne"],
+      ["48", "femmes formées"],
+      ["17", "attestations obtenues"]
     ],
     "l": ["Demander une présentation", "/contact/", 0]
   }

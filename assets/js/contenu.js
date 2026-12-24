@@ -283,8 +283,8 @@ export default {
     "Tandjilé",
     "Wadi Fira"
    ],
-   "d": "Conception de la plateforme, puis production de 23 modules pédagogiques multimédias : alphabétisation, VBG, formation professionnelle, gestion des AVEC. Réseau de 50 relais communautaires.",
-   "re": "40 000 apprenantes actives, 23 modules, 17 provinces",
+   "d": "Conception de la plateforme et de ses 10 modules au sein du Consortium Hub Jeune : alphabétisation, prévention des VBG, formation professionnelle, éducation financière et compétences numériques.",
+   "re": "10 modules en ligne, 48 femmes formées lors du pilote au Salamat (octobre 2026)",
    "feat": true
   },
   {
@@ -359,8 +359,8 @@ export default {
     "Tandjilé",
     "Wadi Fira"
    ],
-   "d": "Quatre saisons d'une série animée de sensibilisation au bien-être féminin, diffusée à la télévision et en ligne. Elle est suivie au-delà des frontières du Tchad, dans le Sahel.",
-   "re": "Plus de 1,1 million de vues certifiées",
+   "d": "Deux saisons d'une série animée sur les droits des filles, l'école et le mariage précoce, diffusée à la télévision et en ligne.",
+   "re": "25 épisodes produits en deux saisons",
    "u": [
     "Lire l'article du bureau régional du SWEDD",
     "https://www.sweddafrica.org/en/karima-new-animated-series-sparks-dialogue-girls-rights-chad"
@@ -575,28 +575,28 @@ export default {
   },
   {
    "ic": "book",
-   "k": "HUB JEUNE · apprentissage à grande échelle",
-   "t": "23 modules, 17 provinces, 40 000 apprenantes.",
-   "d": "Plateforme de renforcement thématique financée par SWEDD+ et la Banque mondiale. Ses contenus multimédias portent sur l'alphabétisation, les violences basées sur le genre, la formation professionnelle et la gestion des AVEC, relayés par 50 relais communautaires.",
+   "k": "HUB JEUNE · apprentissage sur téléphone",
+   "t": "Dix modules à suivre sur un téléphone simple, même hors connexion.",
+   "d": "Plateforme réalisée pour le projet SWEDD+, financé par la Banque mondiale, par le Consortium Hub Jeune dont Synergie Sahel est membre. Ses modules portent sur l'alphabétisation, la prévention des violences basées sur le genre, la formation professionnelle, l'éducation financière et les compétences numériques.",
    "pts": [
     "Pédagogie active et apprentissage par les pairs",
-    "Contenus accessibles à faible débit et en langues locales",
+    "Leçons à télécharger, puis à suivre hors connexion",
     "Suivi de la progression des apprenantes par province",
-    "Série animée Karima en complément, 1,1 million de vues"
+    "Série animée Karima en complément, 25 épisodes"
    ],
-   "ctx": "Plateforme SWEDD+",
+   "ctx": "Pilote du Salamat, octobre 2026",
    "kpi": [
     [
-     "23",
-     "modules"
+     "10",
+     "modules en ligne"
+    ],
+    [
+     "48",
+     "femmes formées"
     ],
     [
      "17",
-     "provinces"
-    ],
-    [
-     "50",
-     "relais communautaires"
+     "attestations obtenues"
     ]
    ],
    "l": [
@@ -1939,8 +1939,8 @@ export default {
    "tx": "L'enquête sur la participation des femmes aux mécanismes de prévention des conflits interroge 2 701 femmes pour le SWEDD+, dont les projets couvrent 17 provinces. Le rapport de 60 pages est remis avec une cartographie des acteurs. Dans trois provinces du Sud, 99 organisations communautaires sont recensées et notées selon un indice de maturité."
   },
   {
-   "an": "2025",
-   "lieu": "Sur les écrans, dans 17 provinces",
+   "an": "2026",
+   "lieu": "Sur les écrans et les téléphones",
    "prov": [
     "Barh El Gazel",
     "Batha",
@@ -1961,10 +1961,10 @@ export default {
     "Wadi Fira"
    ],
    "ch": [
-    "1,1 million",
-    "de vues certifiées pour Karima"
+    "25",
+    "épisodes de Karima en deux saisons"
    ],
-   "tx": "La série animée Karima dépasse 1,1 million de vues certifiées et se regarde au-delà des frontières du Tchad, dans le Sahel. HUB JEUNE porte 23 modules dans 17 provinces et compte 40 000 apprenantes actives.",
+   "tx": "La saison 2 de la série animée Karima s'achève en juillet 2026 et porte la série à 25 épisodes. La plateforme HUB JEUNE, réalisée par le Consortium Hub Jeune dont nous sommes membre, ouvre en août avec dix modules. En octobre, son pilote au Salamat forme 48 femmes.",
    "u": [
     "Lire l'article du bureau régional du SWEDD",
     "https://www.sweddafrica.org/en/karima-new-animated-series-sparks-dialogue-girls-rights-chad"
@@ -2208,7 +2208,7 @@ export default {
      {
       "fonction": "Directrice des programmes numériques",
       "nom": "Nadia Traoré",
-      "parcours": "Nadia Traoré dirige les programmes numériques de Synergie Sahel. Elle a conduit les quatre saisons de la série animée Karima (plus de 1,1 million de vues) et la plateforme d'apprentissage Hub Jeune (plus de 40 000 utilisateurs), de la production jusqu'à l'évaluation des résultats. Elle a coordonné les plateformes Zottle (pour la collecte et la visualisation des données) et C-VIT (Chad Conflict and Violence Tracker).\n\nAvant de rejoindre Synergie Sahel, elle a été responsable de la communication de projets agricoles en Afrique de l'Est et de l'Ouest.\n\nNadia Traoré est titulaire d'une licence en communication numérique de l'Institut supérieur de la communication et du multimédia et d'un DEUG en lettres modernes de l'Université Norbert Zongo."
+      "parcours": "Nadia Traoré dirige les programmes numériques de Synergie Sahel. Elle a conduit les deux saisons de la série animée Karima (25 épisodes) et la plateforme d'apprentissage Hub Jeune (10 modules), de la production jusqu'à l'évaluation des résultats. Elle a coordonné les plateformes Zottle (pour la collecte et la visualisation des données) et C-VIT (Chad Conflict and Violence Tracker).\n\nAvant de rejoindre Synergie Sahel, elle a été responsable de la communication de projets agricoles en Afrique de l'Est et de l'Ouest.\n\nNadia Traoré est titulaire d'une licence en communication numérique de l'Institut supérieur de la communication et du multimédia et d'un DEUG en lettres modernes de l'Université Norbert Zongo."
      }
     ]
    },

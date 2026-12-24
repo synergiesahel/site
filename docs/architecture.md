@@ -27,7 +27,10 @@ Navigateur : <adresse>/index.html ──► assets/js/main.js ──► chargerI
 | `routeur.js` | Associe l'adresse à une entrée de `PAGES`, affiche la page, met à jour le titre, la description, l'adresse canonique et le menu, intercepte les clics sur les liens internes, convertit les anciennes adresses en `#/`. |
 | `pages.js` | Table des pages : pour chaque adresse, fonction de rendu, comportements, titre et description. Ajoute une page par expertise et par récit Impact, et les photos d'action. |
 | `pages/*.js` | Une rubrique par fichier. `pageX()` renvoie le HTML de la page ; `lieX()` branche ses comportements une fois la page affichée. |
-| `composants.js` | Blocs HTML partagés : en-tête de page (`tete`), bandeau d'appel (`bande`), ligne de référence (`ligneProjet`), encart Zottle, photos d'action, carrousel de photos plein écran (`diaporama`, accueil et Impact). |
+| `composants.js` | Blocs HTML partagés : en-tête de page (`tete`), bandeau d'appel (`bande`), ligne de référence (`ligneProjet`), encart Zottle, photos d'action, carrousel de photos plein écran (`diaporama`, Impact). |
+| `scene.js` | Ouverture animée de l'accueil : points dessinés sur un canevas, pilotés par le défilement. |
+| `mouvement.js` | Animations des autres sections de l'accueil : titres, photos, expertises, récits, compteurs. |
+| `carte-voisins.js` | Frontières du Tchad avec ses voisins, noms des pays et position des villes, pour `scene.js`. |
 | `carte.js` | Cartes SVG du Tchad : carte des mandats, carte générique de la cartographie, mise en évidence d'un projet, mini-cartes de la page Histoire. |
 | `carte-tchad.js` | Contours des 23 provinces et position des étiquettes. Données géographiques, à ne modifier que pour corriger un tracé. |
 | `donnees.js` | Accès au contenu (`DATA`, `PLATS`, `CORDIS`, `HISTOIRE`, `PHOTOS`, `RECITS`), sous la forme qu'attendent les pages. |
@@ -35,7 +38,7 @@ Navigateur : <adresse>/index.html ──► assets/js/main.js ──► chargerI
 | `outils.js` | Échappement HTML (`esc`), typographie française (`typo`), raccourci de description (`resume`), empreinte, navigation (`aller`), constantes (`SITE`, `SYNEX`, `ARR`). |
 | `icones.js` | Pictogrammes au trait, une entrée par pictogramme. |
 
-Les modules s'importent entre eux par des chemins relatifs (`import { esc } from "./outils.js"`). Aucun module ne touche au navigateur au moment de son chargement : c'est ce qui permet à `outils/generer.mjs` de les exécuter dans Node. Les accès à `document`, `window`, `location` ou `history` se trouvent seulement dans les fonctions `lie*()`, dans `carte.js` (survol et clic), dans `animations.js` et dans `routeur.js`.
+Les modules s'importent entre eux par des chemins relatifs (`import { esc } from "./outils.js"`). Aucun module ne touche au navigateur au moment de son chargement : c'est ce qui permet à `outils/generer.mjs` de les exécuter dans Node. Les accès à `document`, `window`, `location` ou `history` se trouvent seulement dans les fonctions `lie*()`, dans `carte.js` (survol et clic), dans `animations.js`, `scene.js`, `mouvement.js` et dans `routeur.js`.
 
 ## Gabarit et composants des pages
 
@@ -97,4 +100,4 @@ Pour une ancienne adresse à conserver, ajouter la correspondance dans `REDIRECT
 
 - Les champs du contenu hérités de la première version ont des noms courts (`t`, `th`, `cl`, `zo`…). Leur signification est donnée dans `docs/contenu.md` ; les renommer demande de modifier en même temps le contenu et les pages qui les lisent.
 - Les textes fixes des rubriques (titres, paragraphes d'introduction, formulaires) sont écrits dans `assets/js/pages/*.js`, pas dans `src/data/`.
-- Sur l'accueil, la ligne de Synex et les chiffres de couverture sont écrits dans `assets/js/pages/accueil.js`.
+- Sur l'accueil, la présentation du C-VIT (anciennement Synex) et les trois résultats sont écrits dans `assets/js/pages/accueil.js`.

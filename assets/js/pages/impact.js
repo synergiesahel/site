@@ -1,7 +1,7 @@
 // Rubrique Impact (/impact/ et /impact/<slug>/) : récits de mission chiffrés, lus dans src/data/impact.json
 // et modifiables depuis /admin/. Les espaces insécables du français sont ajoutés ici (typoTout).
 import { RECITS, PHOTOS } from "../donnees.js";
-import { bande, tete, diaporama, enteteSection, lienFleche, ligne } from "../composants.js";
+import { bande, tete, diaporama, ligne } from "../composants.js";
 import { esc, typo, typoTout, sourceWebp } from "../outils.js";
 
 /** Récits publiés, dans l'ordre du fichier. Mis à jour par chargerImpact() ; pages.js en tire une page par récit. */
@@ -134,17 +134,6 @@ const diaposImpact = () =>
     l: "Lire le récit",
     h: "/impact/" + x.slug + "/"
   }));
-const unes = () =>
-  IMPACT.filter(a => a.une.n)
-    .slice(0, 4)
-    .map(a => ({ n: a.une.n, l: a.une.l, href: "/impact/" + a.slug + "/" }));
-export const blocImpactAccueil = () =>
-  IMPACT.length
-    ? `<section class="sec pb-xl">
-${enteteSection("Résultats de nos dernières missions", lienFleche("Tous les récits", "/impact/"))}
-${chiffresImpact(unes(), "im-figs--4")}
-</section>`
-    : "";
 export function pageImpact() {
   return (
     tete(

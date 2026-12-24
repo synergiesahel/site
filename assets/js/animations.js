@@ -1,26 +1,7 @@
 // Comportements animés, branchés par routeur.js après chaque affichage de page. Navigateur seulement.
 import { $ } from "./outils.js";
 
-/* Noms des bailleurs sous leurs logos, toutes les dix secondes */
-let logosMinuteur = null,
-  logosFin = null;
-export function lancerLogos() {
-  clearInterval(logosMinuteur);
-  clearTimeout(logosFin);
-  const b = $(".logos");
-  if (!b) return;
-  if (window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches) {
-    b.classList.add("noms-visibles");
-    return;
-  }
-  logosMinuteur = setInterval(() => {
-    if (document.hidden) return;
-    b.classList.add("noms-visibles");
-    logosFin = setTimeout(() => b.classList.remove("noms-visibles"), 2000);
-  }, 10000);
-}
-
-/* Carrousel de l'accueil : une photo toutes les deux secondes, chacune ouvre une rubrique du site. */
+/* Carrousel de la page Impact : une photo toutes les deux secondes, chacune ouvre un récit. */
 let diapoMinuteur = null;
 export function lancerCarrousel() {
   clearInterval(diapoMinuteur);
@@ -130,7 +111,7 @@ export function animer() {
       }),
     { rootMargin: "0px 0px -8% 0px" }
   );
-  document.querySelectorAll("#app > section:not(.meca)").forEach(sec => {
+  document.querySelectorAll("#app > section:not(.meca, .ac)").forEach(sec => {
     if (sec.getBoundingClientRect().top > innerHeight * 0.92) {
       sec.classList.add("rv");
       veille.observe(sec);
@@ -231,24 +212,4 @@ function defilerBlocs() {
   addEventListener("scroll", blocsDefil, { passive: true });
   addEventListener("resize", blocsDefil);
   maj();
-}
-
-/* Changement de page sans rechargement : cinq volets de couleur couvrent l'écran puis remontent l'un après l'autre
-   sur la nouvelle page. La page est affichée et utilisable tout de suite : les volets ne captent aucun clic. */
-let volets = null;
-export function jouerVolets() {
-  if (window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-  if (!volets) {
-    volets = document.createElement("div");
-    volets.className = "volets";
-    volets.setAttribute("aria-hidden", "true");
-    volets.innerHTML = "<i></i>".repeat(5);
-    document.body.appendChild(volets);
-    volets.addEventListener("animationend", e => {
-      if (e.target === volets.lastElementChild) volets.classList.remove("volets--joue");
-    });
-  }
-  volets.classList.remove("volets--joue");
-  void volets.offsetWidth;
-  volets.classList.add("volets--joue");
 }
