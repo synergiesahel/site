@@ -67,6 +67,18 @@
     "fichier": "contact.jpg",
     "alt": "Contacter Synergie Sahel : N'Djaména, siège de l'organisation, mise en évidence sur la carte du Tchad"
   },
+  "impact": {
+    "fichier": "impact.jpg",
+    "alt": "Résultats de nos missions : une jeune couturière derrière sa machine à coudre"
+  },
+  "impact/femmes-et-paix": {
+    "fichier": "impact-femmes-et-paix.jpg",
+    "alt": "Les femmes gèrent les tensions au quotidien : des femmes assises en cercle sur des nattes, l'une tient des feuilles"
+  },
+  "impact/qualite-emploi-entreprises": {
+    "fichier": "impact-qualite-emploi-entreprises.jpg",
+    "alt": "Dix-huit entreprises mesurent la qualité de leurs emplois : un formateur debout dans une salle de réunion"
+  },
   "en": {
     "fichier": "en.jpg",
     "alt": "From field data to decisions: Chad drawn in dots among its neighbouring countries"
