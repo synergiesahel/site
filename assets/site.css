@@ -6057,6 +6057,10 @@ a.row:focus-visible .row-arrow {
   align-self: stretch;
   margin: 0;
 }
+/* « Aujourd'hui » se pose au-dessus des années, sans les couvrir. */
+.xa .a-jour .md-ans::after {
+  margin-top: -32px;
+}
 .xa-g {
   display: grid;
   grid-template-columns: minmax(0, 16%) minmax(0, 1fr);
@@ -6126,6 +6130,10 @@ a.row:focus-visible .row-arrow {
 }
 .xa-barre.est-avant span {
   right: 100%;
+}
+/* Bailleur écrit dans la barre : elle passe devant le repère du jour. */
+.xa-barre.est-dans {
+  z-index: 1;
 }
 .xa-barre.est-dans span {
   left: 0;
@@ -6484,6 +6492,10 @@ a.row:focus-visible .row-arrow {
 }
 /* Le nom de l'expertise est déjà écrit dans le panneau : à côté, il ne reste que pour les lecteurs d'écran. */
 @media (scripting: enabled) and (min-width: 900px) {
+  /* Le dessin fixe ne sert qu'aux petits écrans et sans JavaScript : ici, le panneau le montre en grand. */
+  .xs-fig {
+    display: none;
+  }
   .xs-k {
     position: absolute;
     width: 1px;
