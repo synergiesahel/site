@@ -186,6 +186,10 @@ if (impact) {
     if (vus.has(a.slug)) erreur(ou, "« slug » en double");
     vus.add(a.slug);
     if (a.publie !== false) requis(ou, a, ["titre", "chapo", "source"]);
+    (a.sections || []).forEach(s => {
+      if (s.lien && !(texte(s.lien[0]) && /^https:\/\/\S+$/.test(s.lien[1] || "")))
+        erreur(ou, "« lien » d'une section : [libellé, adresse en https, nom lu] attendu");
+    });
     if (a.points) {
       const { n, u, g } = a.points,
         total = Array.isArray(g) ? g.reduce((s, x) => s + x[0], 0) : 0;

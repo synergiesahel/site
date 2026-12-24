@@ -161,5 +161,5 @@ Récits de la rubrique Impact, modifiables depuis `/admin/` (voir `docs/administ
 | `une` | Chiffre à la une : `n` valeur, `l` libellé, `p` période du chiffre si elle diffère de celle du récit ; les six premiers récits fournissent les chiffres de l'accueil |
 | `points` | Facultatif : figure en points du chiffre à la une. `n` la même valeur que `une.n`, `u` ce que vaut un point, `g` groupes `[nombre, libellé, valeur affichée]` (la troisième case seulement si la valeur n'est pas le nombre) ; sans ce champ, le récit s'affiche sans figure |
 | `chiffres` | Chiffres clés : `n` valeur, `l` libellé, `d` précision |
-| `sections` | Corps du récit : `h` titre, `p` liste de paragraphes, `table` facultatif (`head` titres de colonnes, `rows` lignes) |
+| `sections` | Corps du récit : `h` titre, `p` liste de paragraphes, `table` facultatif (`head` titres de colonnes, `rows` lignes), `lien` facultatif vers un autre site `[libellé, adresse, nom lu par un lecteur d'écran]`, ouvert dans un nouvel onglet |
 | `source` | Document d'où viennent les chiffres |
