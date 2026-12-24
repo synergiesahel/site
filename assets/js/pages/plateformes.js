@@ -12,7 +12,7 @@ import { IMPACT } from "./impact.js";
 const DEPART = [9, 6, 8, 5];
 const tete = () => `<section class="ac hh"><div class="ac-in">
 <h1 class="oz-titre hh-titre page-title-anchor" tabindex="-1">${mots("Collecter et\u00a0apprendre, même sans\u00a0réseau")}</h1>
-<p class="oz-lede">Des plateformes conçues à N'Djaména pour la veille des conflits, la collecte de données et l'apprentissage sur téléphone.</p>
+<p class="oz-lede">Des plateformes conçues au Tchad, pour les réalités du Sahel : veille des conflits, collecte de données et apprentissage sur téléphone.</p>
 <figure class="rx"><div class="rx-noms"><span>Dans le téléphone</span><div class="rx-cde"><button type="button" class="rx-bouton">Couper le réseau</button><p class="rx-etat">Réseau rétabli : les fiches rejoignent la base.</p></div><span>Dans la base</span></div>
 <div class="rx-champ" aria-hidden="true">${DEPART.map((n, r) => `<div class="rx-l" style="--n:${n};--m:0" data-n="${n}"><span class="rx-tel"><span class="rx-fiches">${`<i></i>`.repeat(12)}</span></span><span class="rx-fil" style="--r:${r}"></span><span class="rx-base"></span></div>`).join("")}</div>
 <figcaption>${esc(typo("Schéma de principe : une fiche saisie hors connexion reste dans le téléphone, puis part au retour du réseau. En orange, le dernier envoi."))}</figcaption></figure>

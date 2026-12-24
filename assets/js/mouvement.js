@@ -9,6 +9,7 @@ import { lancerRecits } from "./recits.js";
 import { lancerSavoirs } from "./savoirs.js";
 import { lancerReseau } from "./reseau.js";
 import { lancerAnnuaire } from "./annuaire.js";
+import { lancerRegistre } from "./registre.js";
 
 let nettoyer = [];
 
@@ -385,6 +386,13 @@ export function lieEquipe() {
   document.documentElement.classList.add("mvt");
   guetter("[data-mots]", "0px 0px -6% 0px");
   guetter(".hg-photo, .pe-photo", "0px 0px -8% 0px");
+}
+export function lieCordis(q) {
+  nettoyer.push(lancerRegistre(q));
+  if (calme() || !("IntersectionObserver" in window)) return;
+  document.documentElement.classList.add("mvt");
+  guetter("[data-mots]", "0px 0px -6% 0px");
+  guetter(".hg-photo, .rg-cols .rg-lignes", "0px 0px -10% 0px");
 }
 export function lieRecit() {
   if (calme() || !("IntersectionObserver" in window)) return;
