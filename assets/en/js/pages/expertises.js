@@ -1,55 +1,221 @@
 // Rubrique Expertises (/expertises/) et page détaillée de chaque expertise (/expertises/<slug>/).
 // Chaque expertise a son dessin en points (formes.js) : fixe dans la page générée, animé par savoirs.js sur grand écran.
+// L'ouverture (relais.js), le chiffre en points, l'échelle des années et le défilé reprennent les blocs de l'accueil.
 import { DATA, PHOTOS } from "../donnees.js";
 import { dessin } from "../formes.js";
+import { engagement } from "../engagements.js"; import { enAnglais } from "../langue.js";
 import { lienFleche } from "../composants.js";
-import { esc, typo, ARR } from "../outils.js";
-import { mots } from "./accueil.js";
+import { esc, typo, ARR, sourceWebp } from "../outils.js";
+import { mots, trame } from "./accueil.js";
+import { IMPACT } from "./impact.js";
 import { titre, figure, finDePage } from "./blocs.js";
 
-/* Titre de chaque expertise et photo de la page Expertises, dans l'ordre de src/data/expertises.json. */
-const RECITS = {
-  "etudes-et-enquetes": ["Measuring before deciding", "marches-pesee-marche-couvert-1000.jpg"],
-  "entrepreneuriat-et-incubation": ["From training to a registered business", "accompagnement-incubation-1000.jpg"],
-  "assistance-technique": ["National policy documents written with ministries", ""],
-  "suivi-evaluation": ["From field records to the steering committee", ""],
-  "numerique-et-formation": ["Learning by screen and phone", "hub-jeune-telephone-1000.jpg"],
-  "genre-et-cohesion-sociale": ["Women's participation, measured and supported", "femmes-espace-sur-swedd.jpg"]
+/* Photos : fiches de src/data/photos.json, et celles de l'accueil avec la même légende. */
+const FICHES = {
+  ...Object.fromEntries(
+    Object.values(PHOTOS)
+      .flat()
+      .map(p => [p.f, p])
+  ),
+  "marches-pesee-tomates-1600.jpg": {
+    w: 1000,
+    h: 563,
+    alt: "An enumerator crouching in front of piles of tomatoes laid out on a tarpaulin, an electronic scale placed near the baskets",
+    l: "Weighing tomatoes, N'Djaména markets study for SDC."
+  },
+  "marches-oranges-arrivage-1600.jpg": {
+    w: 1000,
+    h: 563,
+    alt: "A heap of oranges unloaded from a lorry onto a tarpaulin, buyers leaning over the fruit",
+    l: "Oranges arriving at a market in N'Djaména."
+  },
+  "formation-aviculture-terrain-1600.jpg": {
+    w: 1600,
+    h: 1200,
+    alt: "Beneficiaries sitting on mats under a tree attend a poultry farming course, an incubator and drinkers in front of them",
+    l: "Poultry farming training in the field, supervised by Synergie Sahel."
+  },
+  "semaine-swedd-panel-1600.jpg": {
+    w: 1600,
+    h: 900,
+    alt: "A panellist speaks into the microphone in front of the flags of the SWEDD project countries",
+    l: "Panel at the information week on the results of the SWEDD project."
+  },
+  "swedd-entretien-terrain-1600.jpg": {
+    w: 1600,
+    h: 900,
+    alt: "A SWEDD Chad beneficiary in work clothes answers questions in an interview, her helmet resting on her knees",
+    l: "Interview with a SWEDD Chad beneficiary."
+  },
+  "insertion-batiment-1600.jpg": {
+    w: 1080,
+    h: 607,
+    alt: "About thirty young women in orange vests pose in front of a building under construction",
+    l: "Young women from a job placement programme on a building site."
+  }
 };
+const image = (f, sizes, { tot, pos } = {}) => {
+  const p = FICHES[f];
+  return `<picture>${sourceWebp("photos", f, p.w, sizes)}<img src="/assets/photos/${f}" alt="${esc(p.alt)}" width="${p.w}" height="${p.h}"${tot ? "" : ' loading="lazy"'} decoding="async"${pos ? ` style="object-position:${pos}"` : ""}></picture>`;
+};
+const legende = f => esc(typo([FICHES[f].l, FICHES[f].c].filter(Boolean).join(" ")));
+
+/* Une entrée par expertise de src/data/expertises.json.
+   t : titre ; o : photo de l'ouverture ; f : photo de l'étape, pos : cadrage ; c : composition (site.css, .xs-e--) ;
+   r : récit d'impact dont viennent le chiffre et le mandat ; v : ce que montrent les points vifs, {n} valant le premier
+   groupe du récit. Sans chiffre sourcé, pas de champ r. */
+const ETAPES = {
+  "etudes-et-enquetes": {
+    t: "Measuring before deciding",
+    o: "marches-pesee-tomates-1600.jpg",
+    f: "marches-arrivage-bananes-1000.jpg",
+    c: "haut",
+    r: "marches-ndjamena",
+    v: "In orange, {n} fresh produce traders."
+  },
+  "entrepreneuriat-et-incubation": {
+    t: "From training to a registered business",
+    o: "formation-aviculture-terrain-1600.jpg",
+    f: "suivi-maraicher.jpg",
+    c: "cote",
+    r: "renfort-salamat",
+    v: "In orange, {n} entrepreneurs from the first cohort, assessed in January 2026."
+  },
+  "assistance-technique": {
+    t: "National policy documents written with ministries",
+    o: "rencontre-partenaires-autorites-1000.jpg",
+    f: "semaine-swedd-panel-1600.jpg",
+    c: "haut est-creme"
+  },
+  "suivi-evaluation": {
+    t: "From field records to the steering committee",
+    o: "marches-pertes-oranges-1000.jpg",
+    f: "swedd-entretien-terrain-1600.jpg",
+    pos: "70% 50%",
+    c: "bas est-brun"
+  },
+  "numerique-et-formation": {
+    t: "Learning by screen and phone",
+    o: "travail-en-groupe-femmes-1000.jpg",
+    f: "hub-jeune-telephone-1000.jpg",
+    c: "large",
+    r: "hub-jeune-salamat",
+    v: "In orange, the {n} who earned a certificate of completion."
+  },
+  "genre-et-cohesion-sociale": {
+    t: "Women's participation, measured and supported",
+    o: "femme-eleveuse-ovins-1000.jpg",
+    f: "insertion-batiment-1600.jpg",
+    c: "bas est-creme",
+    r: "femmes-et-paix",
+    v: "In orange, the {n} who take an active part."
+  }
+};
+const etapeDe = e => ETAPES[e.s] || { t: e.h1, c: "bas" };
 /** Références de l'expertise, avec leur rang dans projets.json : [{ p, i }]. Les plateformes sont à part. */
 const refsDe = (e, produit) =>
     DATA.projets.map((p, i) => ({ p, i })).filter(({ p }) => p.th === e.th && !!p.produit === produit),
   mandatsDe = e => refsDe(e, false);
 
 /* ===== Page Expertises ===== */
-const tete = () => `<section class="ac hh"><div class="ac-in">
+/* Ouverture : une photo et un dessin par expertise ; relais.js les fait avancer ensemble. */
+const tete = () => `<section class="ac hh xo"><div class="ac-in"><div class="xo-txt">
 <h1 class="oz-titre hh-titre page-title-anchor" tabindex="-1">${mots("From the\u00a0field to\u00a0the\u00a0decision")}</h1>
-<p class="oz-lede">We bring together large-scale field operations, economic analysis and data engineering.</p>
+<p class="oz-lede">We bring together large-scale field operations, economic analysis and data engineering.</p></div>
+<div class="xo-photos">${DATA.expertises
+  .map(e => etapeDe(e).o)
+  .filter(f => FICHES[f])
+  .map(
+    (f, i) =>
+      `<figure class="oz-photo${i ? "" : " est-la"}"><div class="oz-cache">${image(f, "(max-width: 899px) 100vw, 34vw", { tot: !i })}</div><figcaption>${legende(f)}</figcaption></figure>`
+  )
+  .join(
+    ""
+  )}<button type="button" class="sc-pause oz-pause" aria-label="Pause the animation"><span aria-hidden="true"></span></button></div>
 <ul class="xp">${DATA.expertises.map((e, i) => `<li style="--i:${i}"><a href="/expertises/${e.s}/">${dessin(e.s, "xp-d")}<span class="xp-k">${esc(typo(e.k))}</span><span class="xp-t">${esc(typo(e.t))}&nbsp;${ARR}</span></a></li>`).join("")}</ul>
 </div></section>`;
 
+/** Adresse du récit d'impact d'une référence, ou "". */
+const recitDe = p => p.recit || (p.u && /^\/en\/impact\//.test(p.u[1]) ? p.u[1] : "");
+
+/* Chiffre à la une d'un récit d'impact : un point par personne, le premier groupe en orange, et le mandat d'où il vient. */
+function resultat(s, { r, v }) {
+  const a = IMPACT.find(x => x.slug === r),
+    rang = DATA.projets.findIndex(p => recitDe(p) === `/${enAnglais("impact/" + r)}/`);
+  if (!a || !a.points || rang < 0) return "";
+  const p = DATA.projets[rang],
+    n = a.points.g.reduce((t, x) => t + x[0], 0),
+    vif = a.points.g[0][0],
+    c = n > 1000 ? 84 : n > 400 ? 48 : n > 100 ? 36 : 16;
+  return `<div class="xs-res"><p class="xs-n"${/^\d[\d,]*$/.test(a.une.n) ? ` data-compte="${esc(a.une.n)}"` : ""}>${esc(a.une.n)}</p><p class="xs-l">${esc(a.une.l)}</p>
+<div class="xs-tr">${trame("xt-" + s, n, c, "xs-tout")}${trame("xv-" + s, vif, c, "xs-vif")}</div>
+<p class="xs-cle">${esc(a.points.u)}. ${esc(v.replace("{n}", vif.toLocaleString("en-GB")))}</p>
+<p class="xs-src">${esc(typo(p.cl))} · ${esc(p.an)} ${lienFleche("The assignment", `/en/projects/?projet=${rang}`, { nom: `The assignment: ${p.t}` })}</p></div>`;
+}
 const etapes = () => `<section class="ac hi xs">
 <ol class="hi-etapes">${DATA.expertises
   .map(e => {
-    const [t, photo] = RECITS[e.s] || [e.h1, ""],
-      l = mandatsDe(e).slice(0, 3);
-    return `<li class="hi-etape" data-slug="${e.s}">
+    const x = etapeDe(e);
+    return `<li class="hi-etape xs-e xs-e--${x.c}" data-slug="${e.s}">
+${FICHES[x.f] ? `<figure class="xs-photo">${image(x.f, x.c === "cote" ? "(max-width: 899px) 100vw, 28vw" : "(max-width: 899px) 100vw, 56vw", { pos: x.pos })}<figcaption>${legende(x.f)}</figcaption></figure>` : ""}
 <div class="xs-fig">${dessin(e.s, "xs-d")}</div>
-<div class="hi-txt">${titre(t)}
-<p class="xs-k">${esc(typo(e.k))}</p>
-<p class="ac-p">${esc(typo(e.d))}</p>
-${l.length ? `<ul class="xs-refs">${l.map(({ p, i }) => `<li><a href="/en/projects/?projet=${i}"><span class="xs-rt">${esc(typo(p.t))}</span><span class="xs-rp">${esc(typo(p.cl))} · ${esc(p.an)}</span></a></li>`).join("")}</ul>` : ""}
-<p>${lienFleche("View expertise", `/expertises/${e.s}/`, { nom: `View expertise: ${e.k}` })}</p>
-${photo ? figure(photo, "hi-photo", "(max-width: 899px) calc(100vw - 40px), 46vw") : ""}</div></li>`;
+<div class="xs-h">${titre(x.t)}<p class="xs-k">${esc(typo(e.k))}</p></div>
+<div class="xs-p"><p class="ac-p">${esc(typo(e.d))}</p>
+<p>${lienFleche("View expertise", `/expertises/${e.s}/`, { nom: `View expertise: ${e.k}` })}</p></div>
+${x.r ? resultat(e.s, x) : ""}</li>`;
   })
   .join("")}</ol>
 <div class="hi-panneau" aria-hidden="true"><div class="hi-scene xs-scene"><canvas></canvas>
 <p class="xs-nom"></p><p class="xs-outils"></p></div></div>
 </section>`;
 
+/* Mandats de toutes les expertises sur une seule échelle des années, avec leur bailleur. */
+function mandats() {
+  const groupes = DATA.expertises.map(e => ({ e, l: mandatsDe(e) })).filter(g => g.l.length),
+    ans = p => p.an.split("-").map(Number),
+    tous = groupes.flatMap(g => g.l.map(({ p }) => ans(p))),
+    a0 = Math.min(...tous.map(a => a[0])),
+    a1 = Math.max(...tous.map(a => a[a.length - 1])),
+    n = a1 - a0 + 1;
+  const ligne = ({ p, i }) => {
+    const a = ans(p),
+      d = a[0] - a0,
+      f = a[a.length - 1] - a0 + 1,
+      /* Le bailleur s'écrit dans la barre si elle est longue, sinon du côté où il reste le plus de place. */
+      cote = f - d > 3 ? "dans" : d > n - f ? "avant" : "apres";
+    return `<li><a class="xa-ligne${recitDe(p) ? " a-recit" : ""}" href="/en/projects/?projet=${i}"><span class="xa-t">${esc(typo(p.t))}</span><span class="xa-m">${esc(typo(p.cl))} · ${esc(p.an)}</span><span class="md-axe" aria-hidden="true"><span class="xa-barre est-${cote}" style="grid-column:${d + 1}/${f + 1}"><i></i><span>${esc(typo(p.cl))}</span></span></span></a></li>`;
+  };
+  return `<section class="ac xa"><div class="ac-in">
+<div class="ac-tete">${titre(`Our assignments since ${a0}, by area of expertise`)}${lienFleche("Our references", "/en/projects/")}</div>
+<div class="md" style="--n:${n}" data-debut="${a0}"><p class="xa-cle"><i></i>In orange, the assignments with a story you can read.</p><div class="md-ans" aria-hidden="true">${Array.from({ length: n }, (_, i) => `<span style="grid-column:${i + 1}">${a0 + i}</span>`).join("")}</div>
+${groupes.map(({ e, l }) => `<div class="xa-g"><h3 class="xa-k"><a href="/expertises/${e.s}/">${esc(typo(e.k))}</a></h3><ul>${l.map(ligne).join("")}</ul></div>`).join("")}</div></div></section>`;
+}
+
+/* Défilé : une photo de terrain par récit d'impact, avec l'expertise à laquelle il se rattache. */
+const DIAPOS = [
+  ["marches-ndjamena", "etudes-et-enquetes", "marches-oranges-arrivage-1600.jpg"],
+  ["renfort-salamat", "entrepreneuriat-et-incubation", "elevage-petits-ruminants-1000.jpg"],
+  ["qualite-emploi-entreprises", "entrepreneuriat-et-incubation", "tadrib-visite-darna-food-1000.jpg"],
+  ["serie-karima", "numerique-et-formation", "karima-heroine-1000.jpg"],
+  ["femmes-et-paix", "genre-et-cohesion-sociale", "femmes-espace-sur-swedd.jpg"]
+];
+function defile() {
+  const l = DIAPOS.map(([r, s, f]) => ({
+    a: IMPACT.find(x => x.slug === r),
+    e: DATA.expertises.find(x => x.s === s),
+    f
+  })).filter(d => d.a && d.e);
+  if (!l.length) return "";
+  return `<section class="ac defile xr" aria-roledescription="carousel" aria-label="Stories by area of expertise">
+<div class="df-photos">${l.map(({ f }, i) => `<figure class="df-photo${i ? "" : " est-la"}"${i ? ' aria-hidden="true"' : ""}>${image(f, "(max-width: 899px) 100vw, 64vw")}<figcaption>${legende(f)}</figcaption></figure>`).join("")}</div>
+<div class="df-textes">${l.map(({ a, e }, i) => `<article class="df-texte${i ? "" : " est-la"}" aria-roledescription="slide" aria-label="${i + 1} of ${l.length}"${i ? ' aria-hidden="true" inert' : ""}><h2 class="ac-t">${mots(esc(a.titre))}</h2><p class="xr-e">${esc(typo(e.k))} · ${esc(a.programme)}</p><a class="ac-lien" href="/impact/${a.slug}/">The story ${ARR}</a></article>`).join("")}</div>
+<div class="df-ctrl"><button type="button" class="df-pause" aria-label="Pause the slideshow"><span aria-hidden="true"></span></button>${l.map(({ a }, i) => `<button type="button" class="df-cran" data-i="${i}" aria-label="Story ${i + 1}: ${esc(a.programme)}"${i ? "" : ' aria-current="true"'}><i></i></button>`).join("")}</div>
+</section>`;
+}
+
 const methode = () => `<section class="ac xm"><div class="ac-in">
 <div class="ac-tete">${titre("Fieldwork first, data within\u00a0a\u00a0week")}</div>
-<dl class="xm-g">${DATA.how.map(h => `<div><dt><span class="xm-n">${esc(h.b)}</span><span class="xm-t">${esc(typo(h.t))}</span></dt><dd>${esc(typo(h.d))}</dd></div>`).join("")}</dl>
+<dl class="xm-g">${DATA.how.map(h => `<div class="xm-e"><dt>${engagement(h.b)}<span class="xm-n">${esc(h.b)}</span><span class="xm-t">${esc(typo(h.t))}</span></dt><dd>${esc(typo(h.d))}</dd></div>`).join("")}</dl>
 </div></section>`;
 
 const protection = () => `<section class="ac hg"><div class="ac-in hg-grille">
@@ -68,6 +234,8 @@ export function pageExpertises() {
   return [
     tete(),
     etapes(),
+    mandats(),
+    defile(),
     methode(),
     protection(),
     finDePage("Tell us about a survey or support need", SUITES)

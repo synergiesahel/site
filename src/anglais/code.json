@@ -623,6 +623,134 @@
     [
       "Le récit : ${",
       "The story: ${"
+    ],
+    [
+      "Un enquêteur accroupi devant des tas de tomates étalés sur une bâche, une balance électronique posée près des paniers",
+      "An enumerator crouching in front of piles of tomatoes laid out on a tarpaulin, an electronic scale placed near the baskets"
+    ],
+    [
+      "Pesée des tomates, étude des marchés de N'Djaména pour la Coopération suisse.",
+      "Weighing tomatoes, N'Djaména markets study for SDC."
+    ],
+    [
+      "Un amas d'oranges déversé d'un camion sur une bâche, des acheteurs penchés sur les fruits",
+      "A heap of oranges unloaded from a lorry onto a tarpaulin, buyers leaning over the fruit"
+    ],
+    [
+      "Arrivage d'oranges sur un marché de N'Djaména.",
+      "Oranges arriving at a market in N'Djaména."
+    ],
+    [
+      "Des bénéficiaires assis sur des nattes sous un arbre suivent une formation en aviculture, couveuse et abreuvoirs devant eux",
+      "Beneficiaries sitting on mats under a tree attend a poultry farming course, an incubator and drinkers in front of them"
+    ],
+    [
+      "Formation en aviculture sur le terrain, encadrée par Synergie Sahel.",
+      "Poultry farming training in the field, supervised by Synergie Sahel."
+    ],
+    [
+      "Une panéliste prend la parole au micro devant les drapeaux des pays du projet SWEDD",
+      "A panellist speaks into the microphone in front of the flags of the SWEDD project countries"
+    ],
+    [
+      "Panel de la Semaine d'informations sur les résultats du projet SWEDD.",
+      "Panel at the information week on the results of the SWEDD project."
+    ],
+    [
+      "Une bénéficiaire du SWEDD Tchad en tenue de chantier répond à un entretien, son casque posé sur les genoux",
+      "A SWEDD Chad beneficiary in work clothes answers questions in an interview, her helmet resting on her knees"
+    ],
+    [
+      "Entretien avec une bénéficiaire du SWEDD Tchad.",
+      "Interview with a SWEDD Chad beneficiary."
+    ],
+    [
+      "Une trentaine de jeunes femmes en gilet orange posent devant un bâtiment en construction",
+      "About thirty young women in orange vests pose in front of a building under construction"
+    ],
+    [
+      "Jeunes femmes d'un programme d'insertion professionnelle sur un chantier.",
+      "Young women from a job placement programme on a building site."
+    ],
+    [
+      "En orange, {n} vendeurs de produits frais.",
+      "In orange, {n} fresh produce traders."
+    ],
+    [
+      "En orange, les {n} qui ont obtenu une attestation de réussite.",
+      "In orange, the {n} who earned a certificate of completion."
+    ],
+    [
+      "En orange, les {n} qui y participent activement.",
+      "In orange, the {n} who take an active part."
+    ],
+    [
+      "Mettre en pause l'animation",
+      "Pause the animation"
+    ],
+    [
+      "Mettre en pause le défilement",
+      "Pause the slideshow"
+    ],
+    [
+      "/^\\d[\\d\\s]*$/",
+      "/^\\d[\\d,]*$/"
+    ],
+    [
+      "toLocaleString(\"fr-FR\")",
+      "toLocaleString(\"en-GB\")"
+    ],
+    [
+      "\"Le mandat\"",
+      "\"The assignment\""
+    ],
+    [
+      "Le mandat : ${",
+      "The assignment: ${"
+    ],
+    [
+      "Nos mandats depuis ${a0}, expertise par expertise",
+      "Our assignments since ${a0}, by area of expertise"
+    ],
+    [
+      "En orange, les mandats dont vous pouvez lire le récit.",
+      "In orange, the assignments with a story you can read."
+    ],
+    [
+      "aria-roledescription=\"carrousel\" aria-label=\"Récits de mission par expertise\"",
+      "aria-roledescription=\"carousel\" aria-label=\"Stories by area of expertise\""
+    ],
+    [
+      "aria-roledescription=\"diapositive\"",
+      "aria-roledescription=\"slide\""
+    ],
+    [
+      "${i + 1} sur ${l.length}",
+      "${i + 1} of ${l.length}"
+    ],
+    [
+      ">Le récit ${ARR}",
+      ">The story ${ARR}"
+    ],
+    [
+      "aria-label=\"Récit ${i + 1} : ${",
+      "aria-label=\"Story ${i + 1}: ${"
+    ],
+    [
+      "En orange, {n} entrepreneurs de la première cohorte, diagnostiqués en janvier 2026.",
+      "In orange, {n} entrepreneurs from the first cohort, assessed in January 2026."
+    ],
+    [
+      "import { engagement } from \"../engagements.js\";",
+      "import { engagement } from \"../engagements.js\"; import { enAnglais } from \"../langue.js\";"
+    ],
+    [
+      "/^\\/impact\\//.test",
+      "/^\\/en\\/impact\\//.test"
+    ],
+    [
+      "recitDe(p) === `/impact/${r}/`",
+      "recitDe(p) === `/${enAnglais(\"impact/\" + r)}/`"
     ]
   ],
   "assets/js/pages/projets.js": [
@@ -2331,6 +2459,22 @@
     [
       "\"page_contact\"",
       "\"contact_page\""
+    ]
+  ],
+  "assets/js/engagements.js": [
+    [
+      "\"J+7\": semaine",
+      "\"D+7\": semaine"
+    ]
+  ],
+  "assets/js/relais.js": [
+    [
+      "Relancer l'animation",
+      "Resume the animation"
+    ],
+    [
+      "Mettre en pause l'animation",
+      "Pause the animation"
     ]
   ]
 }

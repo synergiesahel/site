@@ -7,6 +7,7 @@ import { lancerParcours } from "./parcours.js";
 import { lancerReferences } from "./references.js";
 import { lancerRecits } from "./recits.js";
 import { lancerSavoirs } from "./savoirs.js";
+import { lancerRelais } from "./relais.js";
 import { lancerReseau } from "./reseau.js";
 import { lancerAnnuaire } from "./annuaire.js";
 import { lancerRegistre } from "./registre.js";
@@ -367,11 +368,19 @@ export function lieImpact() {
   guetter(".hi-photo, .hi-fig .tr", "0px 0px -10% 0px");
 }
 export function lieExpertises() {
-  nettoyer.push(lancerSavoirs());
+  nettoyer.push(lancerRelais(), lancerSavoirs());
+  lancerDefile();
+  marquerJour();
   if (calme() || !("IntersectionObserver" in window)) return;
   document.documentElement.classList.add("mvt");
   guetter("[data-mots]", "0px 0px -6% 0px");
-  guetter(".hi-photo, .hg-photo", "0px 0px -10% 0px");
+  guetter(".xs-photo picture, .hg-photo", "0px 0px -10% 0px");
+  guetter(".xs-res", "0px 0px -18% 0px", e => {
+    const n = e.querySelector("[data-compte]");
+    if (n) compter(n);
+  });
+  guetter(".xa-g", "0px 0px -10% 0px");
+  guetter(".xm-e", "0px 0px -22% 0px");
 }
 export function liePlateformes() {
   nettoyer.push(lancerReseau());
