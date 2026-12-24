@@ -69,7 +69,7 @@ export const PAGES = {
     nav: "impact",
     nom: "Impact",
     t: "Impact · Résultats mesurés de nos missions au Tchad",
-    d: "Résultats mesurés de nos missions au Tchad, récit par récit : le chiffre obtenu sur le terrain, la méthode suivie, ce qu'il change et le document source."
+    d: "Résultats mesurés de nos missions au Tchad, récit par récit : le chiffre obtenu sur le terrain, la méthode suivie, les effets observés et le document source."
   },
   plateformes: {
     r: pagePlateformes,

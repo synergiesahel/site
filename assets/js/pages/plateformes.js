@@ -56,16 +56,20 @@ const participantes = (n, vif) => {
 
 const preuve = () => `<section class="ac hg"><div class="ac-in hg-grille">
 <div>${titre("Zottle, testée sur nos mandats avant d'être proposée")}
-<p class="ac-p">${esc(typo("La plateforme a été développée par notre équipe Données et IA, puis testée sur nos propres mandats avant d'être proposée à nos partenaires. Pour la Coopération suisse, elle sert à la collecte de l'étude des marchés de produits locaux de N'Djaména."))}</p>
+<p class="ac-p">${esc(typo("Notre équipe Données et IA a développé la plateforme, que nous proposons à nos partenaires. Pour la Coopération suisse, elle sert à collecter les données de l'étude des marchés de produits locaux de N'Djaména."))}</p>
 <p class="hg-liens">${lienFleche("Lire le récit de l'étude", "/impact/marches-ndjamena/")}</p></div>
 ${figure("marches-enqueteur-tablette-1000.jpg", "hg-photo", "(max-width: 899px) calc(100vw - 40px), 640px")}
 </div></section>`;
 
 const TAILLES = "(max-width: 899px) calc(100vw - 40px), 50vw";
 const SUITES = [
-  ["Cartographie", "Les projets d'appui à l'entrepreneuriat, filtrables et téléchargeables.", "/cartographie/"],
+  [
+    "Cartographie",
+    "Le registre des projets d'appui à l'entrepreneuriat, filtrable et téléchargeable.",
+    "/cartographie/"
+  ],
   ["Projets", "Nos mandats au Tchad, province par province.", "/projets/"],
-  ["Impact", "Les chiffres relevés à la fin de nos missions, avec leur méthode.", "/impact/"]
+  ["Impact", "Les chiffres relevés en mission, avec leur méthode.", "/impact/"]
 ];
 export function pagePlateformes() {
   const [cvit, zottle, hub] = PLATS;

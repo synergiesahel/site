@@ -4,7 +4,10 @@ Une ligne par changement visible sur le site, la plus récente en haut.
 
 ## 24 décembre 2026
 
-- Partage : les images d'aperçu de Projets et d'Impact portent le nouveau titre de leur page.
+- Textes : second contrôle des pages françaises, avec les pages Expertises, Plateformes et Équipe publiées depuis ; une trentaine de corrections de construction et de vocabulaire.
+- Équipe : dans la recherche, les sigles et les noms propres gardent leur majuscule (RENFORT, Coginta).
+- Rejoindre le vivier et Contact : la province, le profil et le type de besoin sont à choisir ; le courriel ne part plus avec le premier choix de la liste.
+- Cartographie : deux provinces au même nombre de projets ont le même rang.
 - Équipe : nouvelle page, dans le langage de l'accueil. À l'ouverture, un point par personne ; une recherche allume celles qui portent une compétence et mène à leur présentation. Ensuite, chaque personne est présentée sans onglet ni défilement automatique.
 - Équipe et Team : composition du board consultatif mise à jour.
 - Technique : onglets, barres de profils et styles de l'ancienne page Équipe retirés ; un lien vers une ancre ne recharge plus la page.
@@ -23,6 +26,7 @@ Une ligne par changement visible sur le site, la plus récente en haut.
 - Impact : les récits ont une nouvelle mise en page, avec le chiffre, sa figure et la fiche de la mission en tête ; les intertitres nomment leur sujet.
 - Technique : carrousel et styles de l'ancienne page Impact retirés.
 - RENFORT : les mêmes bailleurs sur toutes les pages, FIDA, FEM et Union européenne, comme sur la Cartographie.
+- Partage : les images d'aperçu de Projets et d'Impact portent le nouveau titre de leur page.
 - Partage : les pages Impact, Femmes et paix et Qualité de l'emploi ont leur propre image d'aperçu.
 - Menu : un onglet « Accueil » ouvre la liste, sur ordinateur et sur téléphone, en plus du logo.
 - Notre histoire : nouvelle page, dans le langage de l'accueil. En haut, une ligne par mandat et un point par année ; ensuite, une carte du Tchad en points suit la lecture et allume les provinces de chaque étape. Les titres disent l'idée à retenir et chaque chiffre porte ses partenaires et ses années.
