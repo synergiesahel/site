@@ -129,7 +129,7 @@ function lire() {
     publie: f.querySelector("[name=publie]").checked,
     titre: v(f, "titre"), chapo: v(f, "chapo"),
     programme: v(f, "programme"), partenaires: v(f, "partenaires"), zone: v(f, "zone"), periode: v(f, "periode"),
-    une: { n: v(f, "une_n"), l: v(f, "une_l") },
+    une: { ...ancien.une, n: v(f, "une_n"), l: v(f, "une_l") },
     chiffres: [...f.querySelectorAll(".chiffre")].map(el => ({ n: v(el, "n"), l: v(el, "l"), d: v(el, "d") })).filter(c => c.n || c.l),
     sections: [...f.querySelectorAll(".section")].map(el => {
       const s = { h: v(el, "h"), p: v(el, "p").split(/\n\s*\n/).map(t => t.replace(/\s*\n\s*/g, " ").trim()).filter(Boolean) };

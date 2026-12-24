@@ -208,6 +208,7 @@ export default {
    "th": "Numérique",
    "an": "2026",
    "cl": "Produit de Synergie Sahel · données du CRASH",
+   "produit": true,
    "zo": "Logone Oriental, Mandoul, Moyen-Chari, puis 23 provinces à partir de 2027",
    "prov": [
     "Logone Oriental",
@@ -226,6 +227,7 @@ export default {
    "th": "Numérique",
    "an": "2026",
    "cl": "Produit de Synergie Sahel",
+   "produit": true,
    "zo": "N'Djaména, étude des marchés de produits locaux",
    "prov": [
     "N'Djaména"
@@ -315,28 +317,21 @@ export default {
    "th": "Genre et cohésion sociale",
    "an": "2025-2026",
    "cl": "SWEDD+ · Banque mondiale",
-   "zo": "17 provinces d'intervention du SWEDD+",
+   "zo": "Dix provinces",
    "prov": [
-    "Barh El Gazel",
     "Batha",
     "Borkou",
     "Chari-Baguirmi",
-    "Ennedi-Est",
-    "Ennedi-Ouest",
     "Guéra",
     "Hadjer-Lamis",
-    "Kanem",
     "Lac",
     "Mandoul",
     "Mayo-Kebbi Est",
-    "Mayo-Kebbi Ouest",
-    "Ouaddaï",
     "Salamat",
-    "Tandjilé",
-    "Wadi Fira"
+    "Tandjilé"
    ],
-   "d": "Étude nationale sur les mécanismes locaux de prévention des conflits et la place des femmes. Échantillonnage stratifié, 2 405 répondantes consentantes.",
-   "re": "Rapport de 60 pages et cartographie des acteurs"
+   "d": "Enquête de référence dans dix provinces sur les mécanismes locaux et nationaux de prévention des conflits et la place des femmes. Échantillonnage stratifié, 2 405 répondantes consentantes.",
+   "re": "Rapport final d'août 2026 et cartographie des acteurs"
   },
   {
    "t": "Série animée Karima",
@@ -1868,32 +1863,47 @@ export default {
  },
  "histoire": [
   {
-   "an": "2019",
-   "lieu": "N'Djaména, autour d'une table",
+   "an": "2019-2021",
+   "t": "Faire dialoguer l'État et les entreprises",
+   "lieu": "N'Djaména, mandats de portée nationale",
    "nat": true,
+   "refs": [
+    "Assistance technique au dialogue public-privé",
+    "Prodoc Initiative 50 000 emplois"
+   ],
    "ch": [
     "2",
-    "ministères commanditaires"
+    "ministères commanditaires de l'Initiative 50 000 emplois"
    ],
-   "tx": "Le premier mandat porte sur la façon dont l'État et les entreprises se parlent. En 2019 et 2020, une assistance technique financée par l'Union européenne appuie le dialogue public-privé. Les ministères du Plan et de la Jeunesse commandent ensuite le document de projet de l'Initiative 50 000 emplois, avec son cadre logique et son budget."
+   "tx": "Le premier mandat porte sur la façon dont l'État et les entreprises se parlent. En 2019 et 2020, une assistance technique financée par l'Union européenne appuie le dialogue public-privé. En 2020 et 2021, les ministères du Plan et de la Jeunesse commandent le document de projet de l'Initiative 50 000 emplois, avec son cadre logique et son budget."
   },
   {
-   "an": "2021",
-   "lieu": "Tandjilé et Logone Occidental, dans les jardins",
+   "an": "2021-2025",
+   "t": "Dans les jardins et les élevages, un chiffre d'affaires en hausse",
+   "lieu": "Tandjilé et Logone Occidental",
    "prov": [
     "Tandjilé",
     "Logone Occidental"
+   ],
+   "refs": [
+    "Accompagnement de 450 producteurs, maraîchage et aviculture"
    ],
    "ch": [
     "+15 %",
     "de chiffre d'affaires pour 450 producteurs"
    ],
-   "tx": "Pendant quatre ans, 450 producteurs de maraîchage et d'aviculture sont suivis pour Job Booster (Woord en Daad). À la fin du mandat, leur chiffre d'affaires a progressé de 15 %. Sur la même période, 225 jeunes sont formés et insérés."
+   "tx": "Pendant quatre ans, 450 producteurs de maraîchage et d'aviculture sont suivis pour Job Booster (Woord en Daad). À la fin du mandat, leur chiffre d'affaires a progressé de 15 %. Sur la même période, 225 jeunes sont formés ou accompagnés vers l'emploi."
   },
   {
-   "an": "2024",
-   "lieu": "Des textes qui engagent",
+   "an": "2024-2025",
+   "t": "Les jeunes et les femmes entrent dans les textes nationaux",
+   "lieu": "Les 23 provinces, réunies en atelier national",
    "nat": true,
+   "reunies": true,
+   "refs": [
+    "Politique nationale d'entrepreneuriat des jeunes",
+    "Opérationnalisation de la SNEF et du CNEF"
+   ],
    "ch": [
     "23",
     "provinces réunies en atelier national"
@@ -1901,22 +1911,9 @@ export default {
    "tx": "La Politique nationale d'entrepreneuriat des jeunes est validée avec son plan d'action et sa note de plaidoyer. L'année suivante, l'atelier national sur l'entrepreneuriat féminin réunit les 23 provinces. Il en sort une note conceptuelle validée et une feuille de route pour 2026-2030."
   },
   {
-   "an": "2025",
-   "lieu": "Am-Timan, au bureau du Salamat",
-   "prov": [
-    "Salamat",
-    "Chari-Baguirmi",
-    "N'Djaména"
-   ],
-   "ch": [
-    "240",
-    "entreprises agropastorales formalisées"
-   ],
-   "tx": "Avec RENFORT, le conseil descend sur les parcelles. Les coachs suivent les jeunes et les femmes qui montent une entreprise agropastorale dans le Salamat, le Chari-Baguirmi, N'Djaména et six autres provinces. Le mandat compte 240 entreprises formalisées et 480 agri-preneurs éligibles au financement."
-  },
-  {
-   "an": "2025",
-   "lieu": "Dans les provinces du SWEDD+, des voix de femmes",
+   "an": "2024-2026",
+   "t": "Les droits des filles passent par l'écran et le téléphone",
+   "lieu": "Les 17 provinces du SWEDD+",
    "prov": [
     "Barh El Gazel",
     "Batha",
@@ -1936,33 +1933,9 @@ export default {
     "Tandjilé",
     "Wadi Fira"
    ],
-   "ch": [
-    "2 701",
-    "femmes interrogées"
-   ],
-   "tx": "L'enquête sur la participation des femmes aux mécanismes de prévention des conflits interroge 2 701 femmes pour le SWEDD+, dont les projets couvrent 17 provinces. Le rapport de 60 pages est remis avec une cartographie des acteurs. Dans trois provinces du Sud, 99 organisations communautaires sont recensées et notées selon un indice de maturité."
-  },
-  {
-   "an": "2026",
-   "lieu": "Sur les écrans et les téléphones",
-   "prov": [
-    "Barh El Gazel",
-    "Batha",
-    "Borkou",
-    "Chari-Baguirmi",
-    "Ennedi-Est",
-    "Ennedi-Ouest",
-    "Guéra",
-    "Hadjer-Lamis",
-    "Kanem",
-    "Lac",
-    "Mandoul",
-    "Mayo-Kebbi Est",
-    "Mayo-Kebbi Ouest",
-    "Ouaddaï",
-    "Salamat",
-    "Tandjilé",
-    "Wadi Fira"
+   "refs": [
+    "Série animée Karima",
+    "HUB JEUNE : plateforme de renforcement thématique"
    ],
    "ch": [
     "25",
@@ -1972,19 +1945,94 @@ export default {
    "u": [
     "Lire l'article du bureau régional du SWEDD",
     "https://www.sweddafrica.org/en/karima-new-animated-series-sparks-dialogue-girls-rights-chad"
-   ]
+   ],
+   "photo": "hub-jeune-telephone-1000.jpg"
+  },
+  {
+   "an": "2025-2026",
+   "t": "Au Salamat, des projets agropastoraux deviennent des entreprises",
+   "lieu": "Neuf provinces, avec un bureau à Am-Timan",
+   "prov": [
+    "Salamat",
+    "Chari-Baguirmi",
+    "N'Djaména",
+    "Lac",
+    "Hadjer-Lamis",
+    "Mayo-Kebbi Est",
+    "Moyen-Chari",
+    "Mandoul",
+    "Tandjilé"
+   ],
+   "refs": [
+    "RENFORT : entrepreneuriat agropastoral des jeunes et des femmes"
+   ],
+   "ch": [
+    "240",
+    "entreprises agropastorales formalisées"
+   ],
+   "tx": "Avec RENFORT, le conseil descend sur les parcelles. Les coachs suivent les jeunes et les femmes qui montent une entreprise agropastorale dans le Salamat, le Chari-Baguirmi, N'Djaména et six autres provinces. Le mandat compte 240 entreprises formalisées et 480 agri-preneurs éligibles au financement.",
+   "photo": "renfort-rhizome-1000.jpg"
+  },
+  {
+   "an": "2025-2026",
+   "t": "Les femmes restent écartées des décisions de paix",
+   "lieu": "Les dix provinces de l'enquête",
+   "prov": [
+    "Batha",
+    "Borkou",
+    "Chari-Baguirmi",
+    "Guéra",
+    "Hadjer-Lamis",
+    "Lac",
+    "Mandoul",
+    "Mayo-Kebbi Est",
+    "Salamat",
+    "Tandjilé"
+   ],
+   "refs": [
+    "Participation des femmes aux mécanismes de prévention des conflits"
+   ],
+   "ch": [
+    "2 405",
+    "femmes interrogées dans dix provinces"
+   ],
+   "tx": "L'enquête de référence du SWEDD+ mesure la participation des femmes à la prévention et au règlement des conflits. Elles gèrent les tensions au quotidien, mais seules 18,0 % des femmes interrogées y participent activement. Le rapport est remis avec une cartographie des acteurs.",
+   "photo": "femmes-espace-sur-swedd.jpg"
+  },
+  {
+   "an": "2025-2026",
+   "t": "Au Sud, les organisations de la cohésion sociale localisées et évaluées",
+   "lieu": "Logone Oriental, Mandoul et Moyen-Chari",
+   "prov": [
+    "Logone Oriental",
+    "Mandoul",
+    "Moyen-Chari"
+   ],
+   "refs": [
+    "Cartographie de 99 OCB et OSC, projet LAPIA"
+   ],
+   "ch": [
+    "99",
+    "organisations communautaires cartographiées"
+   ],
+   "tx": "Dans trois provinces du Sud, 99 organisations communautaires engagées dans la cohésion sociale sont recensées, situées sur une carte et notées selon un indice de maturité."
   },
   {
    "an": "2026",
-   "lieu": "Les marchés de N'Djaména",
+   "t": "Les prix des marchés de N'Djaména ramenés au kilogramme",
+   "lieu": "N'Djaména et alentours",
    "prov": [
     "N'Djaména"
+   ],
+   "refs": [
+    "Étude des marchés de produits locaux à N'Djaména"
    ],
    "ch": [
     "65",
     "jours-experts pour l'étude des marchés"
    ],
-   "tx": "À N'Djaména, l'étude des marchés de produits locaux commence pour la Coopération suisse. Les prix y sont ramenés au kilogramme par pesée et les pertes mesurées sur les étals, avec une collecte sur Zottle."
+   "tx": "À N'Djaména, l'étude des marchés de produits locaux commence pour la Coopération suisse. Les prix y sont ramenés au kilogramme par pesée et les pertes mesurées sur les étals, avec une collecte sur Zottle.",
+   "photo": "marches-enqueteur-tablette-1000.jpg"
   }
  ],
  "photos": {
@@ -2218,7 +2266,7 @@ export default {
      {
       "fonction": "Directrice générale",
       "nom": "Kadidja Kadi Kriga",
-      "parcours": "Juriste spécialisée en gestion des risques et des crises, Kadidja Kadi Kriga dirige Synergie Sahel depuis octobre 2024 et représente l'organisation auprès de ses partenaires. Titulaire d'un master en gestion globale des risques et des crises de l'Université Senghor d'Alexandrie, elle a été instructrice à l'École de maintien de la paix Alioune Blondin Beye de Bamako, après des débuts dans les télécommunications et l'immobilier. Elle coordonne les enquêtes de terrain de l'organisation et les projets que Synergie Sahel met en œuvre avec la Banque mondiale (SWEDD+, SWEDD II, PRSA), l'Union européenne (Cognita), l'AFD (AT EDIFIS) et le FIDA (RENFORT).",
+      "parcours": "Juriste spécialisée en gestion des risques et des crises, Kadidja Kadi Kriga dirige Synergie Sahel depuis octobre 2024 et représente l'organisation auprès de ses partenaires. Titulaire d'un master en gestion globale des risques et des crises de l'Université Senghor d'Alexandrie, elle a été instructrice à l'École de maintien de la paix Alioune Blondin Beye de Bamako, après des débuts dans les télécommunications et l'immobilier. Elle coordonne les enquêtes de terrain de l'organisation et les projets que Synergie Sahel met en œuvre avec la Banque mondiale (SWEDD+, SWEDD II, PRSA), l'Union européenne (Coginta), l'AFD (AT EDIFIS) et le FIDA (RENFORT).",
       "linkedin": "https://www.linkedin.com/in/kadidja-kadi-kriga-46375b16b/",
       "photo": "kadidja-kadi-kriga.jpg"
      },
@@ -2954,7 +3002,8 @@ export default {
     "periode": "Janvier à octobre 2026",
     "une": {
      "n": "536 394",
-     "l": "personnes touchées en cinq mois par les messages du SWEDD+ sur Facebook, sans publicité payante"
+     "l": "personnes touchées en cinq mois par les messages du SWEDD+ sur Facebook, sans publicité payante",
+     "p": "Janvier à mai 2026"
     },
     "chiffres": [
      {

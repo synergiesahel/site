@@ -104,15 +104,19 @@ Cartographie de l'appui à l'entrepreneuriat et au secteur privé (`/cartographi
 
 ## histoire.json
 
-Étapes de la page « Notre histoire ». Chaque chiffre vient d'une référence de `projets.json`.
+Étapes de la page « Notre histoire ». Chaque chiffre vient d'une référence de `projets.json`. Le tableau en haut de la page est dessiné à partir de `projets.json`, sans les fiches marquées `"produit": true`.
 
 | Champ | Contenu |
 | --- | --- |
-| `an` | Année |
-| `lieu` | Titre de l'étape |
-| `prov` ou `nat` | Provinces colorées sur la mini-carte, ou `true` pour une portée nationale |
+| `an` | Années des mandats de l'étape : `2024-2026` |
+| `t` | Titre de l'étape : l'idée à retenir |
+| `lieu` | Lieux, écrits au-dessus de la carte |
+| `prov` ou `nat` | Provinces allumées sur la carte, ou `true` pour une portée nationale |
+| `reunies` | Facultatif : `true` pour marquer chaque province d'un disque |
+| `refs` | Titres exacts des mandats dans `projets.json` ; partenaires et années y sont lus |
 | `ch` | Chiffre mis en avant : `[chiffre, libellé]` |
 | `tx` | Récit de l'étape |
+| `photo` | Facultatif : fichier décrit dans `photos.json` |
 | `u` | Facultatif : lien vers une source externe, `[libellé, adresse]` |
 
 ## photos.json
@@ -150,7 +154,7 @@ Récits de la rubrique Impact, modifiables depuis `/admin/` (voir `docs/administ
 | `publie` | `false` pour garder le récit en brouillon |
 | `titre`, `chapo` | Titre et chapô |
 | `programme`, `partenaires`, `zone`, `periode` | Fiche du récit |
-| `une` | Chiffre à la une : `n` valeur, `l` libellé ; les quatre premiers récits fournissent les chiffres de l'accueil |
+| `une` | Chiffre à la une : `n` valeur, `l` libellé, `p` période du chiffre si elle diffère de celle du récit ; les quatre premiers récits fournissent les chiffres de l'accueil |
 | `chiffres` | Chiffres clés : `n` valeur, `l` libellé, `d` précision |
 | `sections` | Corps du récit : `h` titre, `p` liste de paragraphes, `table` facultatif (`head` titres de colonnes, `rows` lignes) |
 | `source` | Document d'où viennent les chiffres |

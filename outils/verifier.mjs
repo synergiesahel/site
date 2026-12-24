@@ -141,7 +141,19 @@ if (carto) {
 const histoire = json("src/data/histoire.json") || [];
 histoire.forEach((h, i) => {
   const ou = `histoire.json[${i}] ${h.an || ""}`;
-  requis(ou, h, ["an", "lieu", "tx"]);
+  requis(ou, h, ["an", "t", "lieu", "tx"]);
+  if (!Array.isArray(h.refs) || !h.refs.length) erreur(ou, "« refs » : titres de mandats de projets.json attendus");
+  else
+    h.refs.forEach(r => {
+      if (!projets.some(p => p.t === r)) erreur(ou, `« refs » : « ${r} » absent de projets.json`);
+    });
+  if (
+    h.photo &&
+    !Object.values(json("src/data/photos.json") || {})
+      .flat()
+      .some(p => p.f === h.photo)
+  )
+    erreur(ou, `photo « ${h.photo} » absente de photos.json`);
   if (!Array.isArray(h.ch) || h.ch.length !== 2) erreur(ou, "« ch » : [chiffre, libellé] attendu");
   provinces(ou, h, groupes);
   lienExterne(ou, h);

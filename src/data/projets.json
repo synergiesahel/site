@@ -15,6 +15,7 @@
     "th": "Numérique",
     "an": "2026",
     "cl": "Produit de Synergie Sahel · données du CRASH",
+    "produit": true,
     "zo": "Logone Oriental, Mandoul, Moyen-Chari, puis 23 provinces à partir de 2027",
     "prov": ["Logone Oriental", "Mandoul", "Moyen-Chari"],
     "d": "Plateforme conçue et développée par Synergie Sahel. Les incidents recensés par le CRASH sont géolocalisés au village et qualifiés par leurs acteurs ; les relais de terrain saisissent les nouveaux cas, publiés après validation. Les violences basées sur le genre sont suivies au même rang que les autres conflits, avec la cartographie des services de prise en charge.",
@@ -26,6 +27,7 @@
     "th": "Numérique",
     "an": "2026",
     "cl": "Produit de Synergie Sahel",
+    "produit": true,
     "zo": "N'Djaména, étude des marchés de produits locaux",
     "prov": ["N'Djaména"],
     "d": "Plateforme conçue et développée par Synergie Sahel : formulaires utilisables sans réseau, contrôles de cohérence à la saisie, check-in géolocalisé des agents, tableaux de bord hebdomadaires pour les décideurs. Compatible ODK et KoboCollect, interopérable avec DHIS2. Elle reprend les fonctions de l'ancienne Console.",
@@ -82,10 +84,21 @@
     "th": "Genre et cohésion sociale",
     "an": "2025-2026",
     "cl": "SWEDD+ · Banque mondiale",
-    "zo": "17 provinces d'intervention du SWEDD+",
-    "prov": "SWEDD+",
-    "d": "Étude nationale sur les mécanismes locaux de prévention des conflits et la place des femmes. Échantillonnage stratifié, 2 405 répondantes consentantes.",
-    "re": "Rapport de 60 pages et cartographie des acteurs"
+    "zo": "Dix provinces",
+    "prov": [
+      "Batha",
+      "Borkou",
+      "Chari-Baguirmi",
+      "Guéra",
+      "Hadjer-Lamis",
+      "Lac",
+      "Mandoul",
+      "Mayo-Kebbi Est",
+      "Salamat",
+      "Tandjilé"
+    ],
+    "d": "Enquête de référence dans dix provinces sur les mécanismes locaux et nationaux de prévention des conflits et la place des femmes. Échantillonnage stratifié, 2 405 répondantes consentantes.",
+    "re": "Rapport final d'août 2026 et cartographie des acteurs"
   },
   {
     "t": "Série animée Karima",

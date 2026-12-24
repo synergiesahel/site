@@ -70,9 +70,20 @@ const fichiersJs = d =>
     e.isDirectory() ? fichiersJs(join(d, e.name)) : e.name.endsWith(".js") ? [join(d, e.name)] : []
   );
 
+/** Pages anglaises citées dans un plan du site : { loc, lastmod, k }, k étant l'adresse sans barres obliques. */
+const pagesAnglaises = plan =>
+  [...plan.matchAll(/<loc>([^<]+)<\/loc>\s*<lastmod>([^<]+)<\/lastmod>/g)]
+    .map(([, loc, lastmod]) => ({ loc, lastmod, k: new URL(loc).pathname.replace(/^\/|\/$/g, "") }))
+    .filter(e => e.k === "en" || e.k.startsWith("en/"));
+
 /** Écrit la version anglaise dans racine/en/ et racine/assets/en/js/ ; renvoie ses entrées pour sitemap.xml. */
 export async function genererAnglais(racine) {
   if (process.env.SITE_LANGUE === "en") return [];
+  /* Gel provisoire, le temps d'une traduction : les pages anglaises publiées ne changent pas (src/anglais/gel.md). */
+  if (existsSync(join(racine, "src/anglais/gel.md"))) {
+    console.log("Version anglaise figée : pages /en/ laissées telles quelles (src/anglais/gel.md).");
+    return pagesAnglaises(lire(join(racine, "sitemap.xml")));
+  }
   langue = await import(pathToFileURL(join(racine, "assets/js/langue.js")).href);
   const contenus = JSON.parse(lire(join(racine, "src/anglais/contenus.json")));
   const code = JSON.parse(lire(join(racine, "src/anglais/code.json")));
@@ -131,9 +142,7 @@ export async function genererAnglais(racine) {
     if (r.status !== 0) throw new Error("Version anglaise : la génération a échoué\n" + r.stderr);
 
     /* 5. Pages écrites dans la copie, d'après son plan du site ; les liens du menu et du pied de page suivent */
-    const entrees = [...lire(join(copie, "sitemap.xml")).matchAll(/<loc>([^<]+)<\/loc>\s*<lastmod>([^<]+)<\/lastmod>/g)]
-      .map(([, loc, lastmod]) => ({ loc, lastmod, k: new URL(loc).pathname.replace(/^\/|\/$/g, "") }))
-      .filter(e => e.k === "en" || e.k.startsWith("en/"));
+    const entrees = pagesAnglaises(lire(join(copie, "sitemap.xml")));
     rmSync(join(racine, "en"), { recursive: true, force: true });
     rmSync(join(racine, "assets/en"), { recursive: true, force: true });
     for (const { k } of entrees) {
