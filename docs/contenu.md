@@ -23,11 +23,13 @@ Références de Synergie Sahel : page Projets, cartes, pages des expertises, ac
 | `cl` | Client et bailleur (« SWEDD+ · Banque mondiale ») |
 | `zo` | Zone, en texte libre |
 | `prov` | Provinces à colorer sur la carte (liste ou groupe) ; liste vide si la source ne les nomme pas |
-| `nat` | `true` pour un mandat de portée nationale (compté dans toutes les provinces, sans coloration) |
+| `nat` | `true` pour un mandat de portée nationale (la page Projets allume alors tout le pays en demi-teinte) |
 | `d` | Description du mandat |
 | `re` | Résultat livré |
 | `feat` | `true` pour figurer parmi les quatre références de l'accueil (les quatre premières fiches marquées) |
+| `produit` | `true` pour une plateforme de Synergie Sahel : rangée et comptée à part des mandats |
 | `u` | Facultatif : lien vers une source externe, `[libellé, adresse]`, affiché sous le résultat sur la page Projets |
+| `recit` | Facultatif : adresse du récit d'impact de ce mandat, `/impact/.../`, quand `u` sert déjà ou manque ; lien « Lire le récit » sur la page Projets |
 
 ## expertises.json
 

@@ -10,10 +10,8 @@ import { tuile } from "./composants.js";
    moins d'animations. */
 const TONS = [
   [/blocs--chaine/, "chaine"],
-  [/blocs--joint/, "blocsj"],
   /* Autres grilles de blocs de couleur (Impact) : jointives avec une section sombre, comme sur Expertises. */
   [/^blocs\b/, "chaine"],
-  [/joint-blanc/, "blancj"],
   [/band--rouille/, "rouille"],
   [/hero--sombre|\bdiapo\b|band--sombre|cta-band|tete-motion--sombre/, "sombre"],
   [/band--sable/, "sable"],
@@ -49,15 +47,13 @@ const joint = (a, b) =>
       ? `<div class="joint joint--meca joint--de-${a}" aria-hidden="true"><span class="joint-cremaillere"></span>${ROUES}</div>`
       : ""
     : `<div class="joint joint--de-${a} joint--vers-${b}" aria-hidden="true"><span class="joint-dents">${dents(DENTS)}</span></div>`;
-/* Page Projets : sous les blocs de domaines, les dents pendent de la couleur des blocs de la dernière rangée. */
 const JOINTS = {
-  "blocsj>blancj": `<div class="joint joint--pendant joint--de-blanc" aria-hidden="true"><span class="joint-dents">${dents(12)}</span></div>`,
   /* Blocs de couleur enchaînés (Expertises) : jointifs entre eux et avec le bandeau rouille qui suit. */
   "sombre>chaine": "",
   "chaine>chaine": "",
   "chaine>rouille": ""
 };
-const SANS_J = t => (t === "blocsj" || t === "blancj" || t === "chaine" ? "blanc" : t);
+const SANS_J = t => (t === "chaine" ? "blanc" : t);
 function liaison(a, b) {
   if (a + ">" + b in JOINTS) return JOINTS[a + ">" + b];
   return joint(SANS_J(a), SANS_J(b));
@@ -125,7 +121,6 @@ const VERS = {
 };
 const SUITES = {
   expertises: ["projets", "impact", "cartographie"],
-  projets: ["impact", "cartographie", "histoire"],
   cartographie: ["projets", "plateformes", "impact"],
   impact: ["projets", "expertises", "histoire"],
   plateformes: ["cartographie", "projets", "impact"],
@@ -153,7 +148,6 @@ export const avecSuite = (k, r) => q => {
    d'animations). La valeur donne le ton de l'en-tête ; le motif des colonnes change d'une rubrique à l'autre. */
 export const MOTIONS_PAGES = {
   expertises: "sombre",
-  projets: "clair",
   cartographie: "sombre",
   plateformes: "sombre",
   impact: "clair",

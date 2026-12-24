@@ -8,6 +8,10 @@ Une ligne par changement visible sur le site, la plus récente en haut.
 - Notre histoire : nouvelle page, dans le langage de l'accueil. En haut, une ligne par mandat et un point par année ; ensuite, une carte du Tchad en points suit la lecture et allume les provinces de chaque étape. Les titres disent l'idée à retenir et chaque chiffre porte ses partenaires et ses années.
 - Notre histoire : l'enquête auprès des femmes reprend les chiffres du rapport final, 2 405 femmes dans dix provinces ; les « 2 ministères commanditaires » sont rattachés à l'Initiative 50 000 emplois (2020-2021) ; la carte de RENFORT montre ses neuf provinces ; la cartographie de 99 organisations a sa propre étape.
 - Version anglaise : pages laissées telles quelles le temps de traduire la nouvelle page Notre histoire (`src/anglais/gel.md`).
+- Projets : nouvelle page, dans le langage de l'accueil. En haut, un point par mandat, rangé par partenaire et par domaine ; ensuite, chaque référence montre son partenaire et son résultat sans clic, à côté d'une carte de points qui suit la lecture.
+- Projets : 19 mandats et 2 plateformes, comptés à part, au lieu de 21 mandats.
+- Projets : les fiches RENFORT, C-VIT, Karima et participation des femmes mènent à leur récit d'impact.
+- Cartes en points : un point manquait entre deux provinces du Nord ; il est rétabli.
 - Plateformes : le C-VIT affiche 400 événements depuis mai 2021 et 134 localités, comme l'accueil, Projets et Impact.
 - Chiffres animés : plus de valeur négative au premier instant du décompte.
 - Équipe : le nom de Coginta est corrigé dans une biographie.

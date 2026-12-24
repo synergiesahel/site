@@ -30,16 +30,18 @@ Navigateur : <adresse>/index.html ──► assets/js/main.js ──► chargerI
 | `composants.js` | Blocs HTML partagés : en-tête de page (`tete`), bandeau d'appel (`bande`), ligne de référence (`ligneProjet`), encart Zottle, photos d'action, carrousel de photos plein écran (`diaporama`, Impact). |
 | `scene.js` | Ouverture animée de l'accueil : points dessinés sur un canevas, pilotés par le défilement. |
 | `mouvement.js` | Animations des autres sections de l'accueil : titres, photos, expertises, récits, compteurs. |
-| `parcours.js` | Carte de points de la page « Notre histoire », qui suit la lecture. |
-| `carte-voisins.js` | Frontières du Tchad avec ses voisins, noms des pays et position des villes, pour `scene.js` et `parcours.js`. |
-| `carte.js` | Cartes SVG du Tchad : carte des mandats, carte générique de la cartographie, mise en évidence d'un projet. |
+| `carte-points.js` | Carte du Tchad en points, sur canevas, commune à « Notre histoire » et à « Projets ». |
+| `parcours.js` | « Notre histoire » : la carte de points suit la lecture. |
+| `references.js` | « Projets » : filtres des références, et carte de points de la référence ou du domaine lu. |
+| `carte-voisins.js` | Frontières du Tchad avec ses voisins, noms des pays et position des villes, pour `scene.js` et `carte-points.js`. |
+| `carte.js` | Cartes SVG du Tchad : carte décorative des expertises, carte générique de la cartographie, mise en évidence d'un projet. |
 | `carte-tchad.js` | Contours des 23 provinces et position des étiquettes. Données géographiques, à ne modifier que pour corriger un tracé. |
 | `donnees.js` | Accès au contenu (`DATA`, `PLATS`, `CORDIS`, `HISTOIRE`, `PHOTOS`, `RECITS`), sous la forme qu'attendent les pages. |
 | `contenu.js` | Généré par `outils/generer.mjs` à partir de `src/data/`. Ne pas le modifier. |
 | `outils.js` | Échappement HTML (`esc`), typographie française (`typo`), raccourci de description (`resume`), empreinte, navigation (`aller`), constantes (`SITE`, `SYNEX`, `ARR`). |
 | `icones.js` | Pictogrammes au trait, une entrée par pictogramme. |
 
-Les modules s'importent entre eux par des chemins relatifs (`import { esc } from "./outils.js"`). Aucun module ne touche au navigateur au moment de son chargement : c'est ce qui permet à `outils/generer.mjs` de les exécuter dans Node. Les accès à `document`, `window`, `location` ou `history` se trouvent seulement dans les fonctions `lie*()`, dans `carte.js` (survol et clic), dans `animations.js`, `scene.js`, `parcours.js`, `mouvement.js` et dans `routeur.js`.
+Les modules s'importent entre eux par des chemins relatifs (`import { esc } from "./outils.js"`). Aucun module ne touche au navigateur au moment de son chargement : c'est ce qui permet à `outils/generer.mjs` de les exécuter dans Node. Les accès à `document`, `window`, `location` ou `history` se trouvent seulement dans les fonctions `lie*()`, dans `carte.js` (survol et clic), dans `animations.js`, `scene.js`, `carte-points.js`, `parcours.js`, `references.js`, `mouvement.js` et dans `routeur.js`.
 
 ## Gabarit et composants des pages
 

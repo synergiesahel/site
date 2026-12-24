@@ -2,22 +2,12 @@
 // Chaque étape renvoie par « refs » aux mandats de src/data/projets.json : partenaires et années y sont lus.
 // La carte de points qui suit la lecture est dessinée par parcours.js ; sur écran étroit et sans JavaScript, chaque
 // étape porte sa propre carte.
-import { DATA, HISTOIRE, PHOTOS } from "../donnees.js";
+import { DATA, HISTOIRE } from "../donnees.js";
 import { MAP } from "../carte-tchad.js";
 import { lienFleche } from "../composants.js";
-import { esc, typo, ARR, sourceWebp } from "../outils.js";
+import { esc, typo } from "../outils.js";
 import { mots } from "./accueil.js";
-
-const titre = (t, cls = "") => `<h2 class="ac-t${cls}" data-mots>${mots(esc(typo(t)))}</h2>`;
-const FICHES = Object.fromEntries(
-  Object.values(PHOTOS)
-    .flat()
-    .map(p => [p.f, p])
-);
-const figure = (f, cls, sizes) => {
-  const p = FICHES[f];
-  return `<figure class="${cls}"><picture>${sourceWebp("photos", f, p.w, sizes)}<img src="/assets/photos/${f}" alt="${esc(p.alt)}" width="${p.w}" height="${p.h}" loading="lazy" decoding="async"></picture><figcaption>${esc(typo(p.l))} ${esc(p.c)}</figcaption></figure>`;
-};
+import { titre, figure, finDePage } from "./blocs.js";
 
 /* ===== Échelle des années, commune au tableau d'ouverture et à la carte ===== */
 const annees = p => {
@@ -100,11 +90,7 @@ const SUITES = [
   ["Impact", "Les chiffres relevés à la fin de nos missions, avec leur méthode.", "/impact/"],
   ["Équipe", "Direction, board consultatif, équipe et consultants associés.", "/equipe/"]
 ];
-const fin = () => `<section class="ac fin"><div class="ac-in">
-<div class="fi-appel">${titre("Un mandat à confier au Tchad", " ac-t--xl")}<a class="ac-bouton" href="/contact/">Nous contacter ${ARR}</a></div>
-<h3 class="fi-sous">Voir aussi</h3>
-<div class="fi-suites fi-suites--3">${SUITES.map(([t, d, h]) => `<a href="${h}"><span class="fi-t">${t} ${ARR}</span><span class="fi-d">${esc(typo(d))}</span></a>`).join("")}</div>
-</div></section>`;
+const fin = () => finDePage("Un mandat à confier au Tchad", SUITES);
 
 export function pageHistoire() {
   return [tete, parcours, engagements, fin].map(f => f()).join("\n");

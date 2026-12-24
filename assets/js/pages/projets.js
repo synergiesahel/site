@@ -1,203 +1,119 @@
-// Rubrique Projets (/projets/) : carte figée et sélecteur de références (recherche, domaine, province).
-// Paramètres d'adresse : ?p=<province> présélectionne une province, ?projet=<index> un projet.
+// Rubrique Projets (/projets/) : tableau des partenaires, puis les références par domaine à côté d'une carte de points.
+// Tout le contenu est dans la page (<details>) ; references.js y ajoute les filtres et la carte.
+// Paramètres d'adresse : ?p=<province> retient une province, ?projet=<index> ouvre une référence.
 import { DATA } from "../donnees.js";
-import { ICO } from "../icones.js";
-import { carte, lieCarte, peindreProjet } from "../carte.js";
-import { tete, pubZottle, bande, lienFleche } from "../composants.js";
-import { $, esc } from "../outils.js";
+import { MAP } from "../carte-tchad.js";
+import { lienFleche } from "../composants.js";
+import { esc, typo } from "../outils.js";
+import { mots } from "./accueil.js";
+import { titre, figure, finDePage } from "./blocs.js";
 
-/* Blocs de couleur des domaines, en ouverture de page : chacun filtre la liste des références. */
-const ICO_DOM = {
-  "Études et enquêtes": "chart",
-  Entrepreneuriat: "sprout",
-  "Assistance technique": "doc",
-  "Suivi-évaluation": "target",
-  Numérique: "screen",
-  "Genre et cohésion sociale": "people"
+/* Domaines dans l'ordre de lecture : [domaine, titre du groupe]. */
+const DOMAINES = [
+  ["Études et enquêtes", "Mesurer avant de décider"],
+  ["Entrepreneuriat", "De la formation à l'entreprise formalisée"],
+  ["Assistance technique", "Des politiques nationales écrites et validées"],
+  ["Genre et cohésion sociale", "La place des femmes, mesurée et soutenue"],
+  ["Numérique", "Apprendre par l'écran et le téléphone"]
+];
+const REFS = DATA.projets.map((p, i) => ({ p, i }));
+/* Les plateformes sont des produits de l'organisation, pas des mandats confiés par un partenaire. */
+const MANDATS = REFS.filter(({ p }) => !p.produit);
+const PRODUITS = REFS.filter(({ p }) => p.produit);
+
+/* ===== Ouverture : un point par mandat, partenaires en lignes, domaines en colonnes ===== */
+const bornes = l => {
+  const a = l.flatMap(({ p }) => p.an.split("-").map(Number));
+  return [Math.min(...a), Math.max(...a)];
 };
-function blocsDomaines(th) {
-  return `<section class="blocs blocs--joint meca"><div class="blocs-grille blocs-grille--${th.length}">${th
-    .map((t, i) => {
-      const p = DATA.projets.find(x => x.th === t);
-      return `<a class="bloc bloc--${i + 1}" style="--d:${i * 120}ms" href="/projets/#references" data-t="${esc(t)}">${ICO[ICO_DOM[t]] || ""}<h2 class="bloc-t">${esc(t)}</h2><p class="bloc-d">Parmi nos références : « ${esc(p.t)} ».</p><span class="bloc-l" aria-hidden="true">&#8594;</span></a>`;
-    })
-    .join("")}</div></section>`;
-}
+/** Partenaires et leurs mandats ; SWEDD II et SWEDD+ se suivent et ne font qu'une ligne. */
+const PARTENAIRES = Object.values(
+  MANDATS.reduce((o, r) => {
+    const k = r.p.cl.startsWith("SWEDD") ? "SWEDD" : r.p.cl;
+    (o[k] ||= []).push(r);
+    return o;
+  }, {})
+)
+  .map(l => ({ l, nom: l.map(({ p }) => p.cl).sort((a, b) => b.length - a.length)[0], a: bornes(l) }))
+  .sort((x, y) => y.l.length - x.l.length || y.a[1] - x.a[1] || y.a[0] - x.a[0]);
 
-/* Recherche sans tenir compte des accents ni des majuscules. */
-const plat = s =>
-  String(s)
-    .normalize("NFD")
-    .replace(/[\u0300-\u036f]/g, "")
-    .toLowerCase();
-const TEXTES = () => DATA.projets.map(p => plat([p.t, p.th, p.an, p.cl, p.zo, p.d, p.re].join(" ")));
+const tableau = () => `<figure class="mx" style="--n:${DOMAINES.length}">
+<figcaption><b>Nos mandats, par partenaire et par domaine</b><span>Un point par mandat ; chaque point ouvre sa référence. Source : références de Synergie Sahel</span></figcaption>
+<div class="mx-tete" aria-hidden="true">${DOMAINES.map(([d]) => `<span>${esc(d)}</span>`).join("")}</div>
+<ul class="mx-lignes">${PARTENAIRES.map(
+  ({ l, nom, a: [d, f] }, y) =>
+    `<li style="--y:${y}"><span class="mx-nom">${esc(typo(nom))}</span>${DOMAINES.map(([t], x) => {
+      const ici = l.filter(({ p }) => p.th === t);
+      return ici.length
+        ? `<span class="mx-c" style="--x:${x}">${ici.map(({ p, i }) => `<a href="/projets/?projet=${i}" data-ref="${i}" title="${esc(typo(p.t))}"><span class="hors-vue">${esc(typo(p.t))}, ${esc(p.an)}</span></a>`).join("")}</span>`
+        : "";
+    }).join("")}<span class="mx-an">${d === f ? d : `${d}-${f}`}</span></li>`
+).join("")}</ul>
+</figure>`;
 
-/* Une référence dans le sélecteur : année, intitulé, domaine et commanditaire. */
-const choix = (p, i) =>
-  `<li style="--n:${Math.min(i, 10)}"><button type="button" class="px" data-i="${i}" aria-pressed="false"><span class="px-an">${esc(p.an)}</span><span class="px-tx"><span class="px-t">${esc(p.t)}</span><span class="px-m"><b>${esc(p.th)}</b> · ${esc(p.cl)}</span></span></button></li>`;
+const tete = () => `<section class="ac hh"><div class="ac-in">
+<h1 class="oz-titre hh-titre page-title-anchor" tabindex="-1">${mots("À\u00a0chaque mandat, un\u00a0partenaire et\u00a0un\u00a0résultat")}</h1>
+<p class="oz-lede">Études, entrepreneuriat, assistance technique, genre et numérique : nos références au Tchad depuis ${bornes(MANDATS)[0]}, avec leur lieu et leurs années.</p>
+${tableau()}
+</div></section>`;
 
-/* Fiche du projet choisi, affichée sous la carte. */
-function fiche(p) {
-  const zone = p.nat ? `Couverture nationale · ${p.zo}` : p.zo;
-  return `<p class="pfi-m"><span>${esc(p.an)}</span><b>${esc(p.th)}</b><span>${esc(p.cl)}</span></p>
-<h3 class="pfi-t">${esc(p.t)}</h3>
-<p class="pfi-d">${esc(p.d)}</p>
-<p class="pfi-r">${esc(p.re)}</p>
-<p class="pfi-z">${esc(zone)}</p>
-<p class="pfi-l">${p.u ? lienFleche(esc(p.u[0]), p.u[1], { externe: !p.u[1].startsWith("/") }) : ""}<button type="button" class="pfi-x" id="pfi-x">Revenir à l'ensemble</button></p>`;
-}
+/* ===== Les références, par domaine ===== */
+const lieu = p => (p.zo === "Nationale" ? "Couverture nationale" : p.zo);
+/** Le récit d'impact d'abord, puis la source ou la plateforme. */
+const liens = p =>
+  [p.recit && ["Lire le récit", p.recit], p.u]
+    .filter(Boolean)
+    .map(([t, u]) => `<p>${lienFleche(esc(t), u, { externe: !u.startsWith("/") })}</p>`)
+    .join("");
+const reference = ({ p, i }) => `<li><details class="rf" id="ref-${i}" data-i="${i}" name="reference">
+<summary><span class="rf-an">${esc(p.an)}</span><span class="rf-tx"><span class="rf-t">${esc(typo(p.t))}</span><span class="rf-p">${esc(typo(p.cl))}</span><span class="rf-r">${esc(typo(p.re))}</span></span><span class="rf-s" aria-hidden="true"></span></summary>
+<div class="rf-d"><p>${esc(typo(p.d))}</p><p class="rf-l">${esc(typo(lieu(p)))}</p>${liens(p)}</div></details></li>`;
+const groupe = (domaine, t, sous, l) => `<section class="rf-g" data-th="${esc(domaine)}">
+<h3 class="rf-gt">${esc(typo(t))}</h3><p class="rf-gd">${esc(typo(sous))}</p>
+<ul class="rf-liste">${l.map(reference).join("")}</ul></section>`;
+
+const compte = `${MANDATS.length} mandats et ${PRODUITS.length} plateformes`;
+const references = () => `<section class="ac rfs" id="references">
+<div class="rfs-g">${titre("Trouver un mandat comparable au vôtre")}
+<div class="rf-filtres" role="search" aria-label="Références">
+<label class="rf-champ"><span>Rechercher</span><input id="rf-q" type="search" placeholder="Bailleur, thème, mot-clé" autocomplete="off"></label>
+<label class="rf-champ"><span>Province</span><select id="rf-p"><option value="">Toutes les provinces</option>${Object.keys(
+  MAP.paths
+)
+  .sort((a, b) => a.localeCompare(b, "fr"))
+  .map(n => `<option>${esc(n)}</option>`)
+  .join("")}</select></label>
+<div class="rf-puces" id="rf-th" role="group" aria-label="Domaine">${["", ...DOMAINES.map(([d]) => d)].map(d => `<button type="button" data-t="${esc(d)}" aria-pressed="${!d}">${esc(d || "Tous les domaines")}</button>`).join("")}</div>
+</div>
+<p class="rf-compte" id="rf-compte" aria-live="polite">${compte}</p>
+${DOMAINES.map(([d, t]) =>
+  groupe(
+    d,
+    t,
+    d,
+    MANDATS.filter(({ p }) => p.th === d)
+  )
+).join("\n")}
+${groupe("Numérique", "Nos plateformes, conçues pour le terrain", "Produits de Synergie Sahel", PRODUITS)}
+<p class="rf-vide" id="rf-vide" hidden>Aucune référence ne correspond à ces critères. <button type="button" id="rf-zero">Tout afficher</button></p></div>
+<div class="hi-panneau" aria-hidden="true"><div class="hi-scene rfs-scene"><canvas></canvas>
+<p class="hi-p-an"></p><p class="hi-p-lieu"></p>
+<p class="rfs-cle"><span><i style="--v:0.45"></i>1 mandat</span><span><i style="--v:0.72"></i>2 ou 3</span><span><i style="--v:1"></i>4 et plus</span><span><i class="est-bureau"></i>Bureau</span></p></div></div>
+</section>`;
+
+/* ===== Fin de page ===== */
+const preuve = () => `<section class="ac hg"><div class="ac-in hg-grille">
+<div>${titre("La preuve se relève sur place")}
+<p class="ac-p">${esc(typo("Nos équipes pèsent, comptent et interrogent là où le mandat s'exécute. Les récits d'impact donnent la méthode et les chiffres de plusieurs de ces missions."))}</p>
+<p class="hg-liens">${lienFleche("Lire les récits d'impact", "/impact/")} ${lienFleche("Voir les projets d'appui à l'entrepreneuriat, tous bailleurs confondus", "/cartographie/")}</p></div>
+${figure("marches-pesee-marche-couvert-1000.jpg", "hg-photo", "(max-width: 899px) calc(100vw - 40px), 640px")}
+</div></section>`;
+const SUITES = [
+  ["Impact", "Les chiffres relevés à la fin de nos missions, avec leur méthode.", "/impact/"],
+  ["Notre histoire", "Nos mandats depuis 2019, lieu par lieu.", "/histoire/"],
+  ["Équipe", "Direction, board consultatif, équipe et consultants associés.", "/equipe/"]
+];
 
 export function pageProjets() {
-  const th = ["Tous", ...new Set(DATA.projets.map(p => p.th))];
-  const nb = t => (t === "Tous" ? DATA.projets.length : DATA.projets.filter(p => p.th === t).length);
-  return (
-    tete("Nos références au Tchad", "") +
-    blocsDomaines(th.slice(1)) +
-    `
-<section class="sec sec--large joint-blanc pexp-sec meca" id="references"><div class="pexp">
-<div class="pexp-g"><div class="pexp-carte"><div class="map-card">${carte("carte-proj")}</div>
-<div class="pfi" id="pfiche" aria-live="polite"></div></div></div>
-<div class="pexp-choix">
-<div class="pchips"><input id="pq" class="pq" type="search" placeholder="Bailleur, province, mot-clé" aria-label="Rechercher une référence" autocomplete="off"><span class="pchips-d" id="pills" role="group" aria-label="Domaine">${th.map(t => `<button type="button" class="pchip${t === "Tous" ? " on" : ""}" data-t="${esc(t)}" aria-pressed="${t === "Tous"}">${esc(t === "Tous" ? "Tous" : t)}<span>${nb(t)}</span></button>`).join("")}</span></div>
-<div class="count" id="count" aria-live="polite">${DATA.projets.length} mandats</div>
-<ul class="px-liste" id="plist">${DATA.projets.map(choix).join("")}</ul>
-<p class="note" id="pvide" hidden>Aucun mandat ne correspond à ces critères.</p>
-<p class="note">${lienFleche("Cartographie : les projets d'appui à l'entrepreneuriat au Tchad, tous bailleurs confondus", "/cartographie/")}</p>
-${pubZottle()}</div>
-</div></section>` +
-    `
-${bande("Confier un mandat comparable au Tchad", "Nous contacter", "/contact/")}`
-  );
-}
-export function lieProjets(q) {
-  const par = new URLSearchParams(q || "");
-  const txt = TEXTES();
-  let theme = "Tous",
-    prov = par.get("p") || "",
-    mots = "",
-    sel = null;
-  const plist = $("#plist");
-  const boutons = () => [...document.querySelectorAll("#plist .px")];
-  const visibles = () =>
-    boutons()
-      .filter(b => !b.parentElement.hidden)
-      .map(b => +b.dataset.i);
-
-  /* Sans projet choisi, la carte nuance chaque province selon le nombre de mandats retenus par les filtres. */
-  const vueEnsemble = () => {
-    const l = visibles().map(i => DATA.projets[i]);
-    const nat = l.filter(p => p.nat).length;
-    peindreProjet("carte-proj", null);
-    document.querySelectorAll("#carte-proj .pv").forEach(x => {
-      const c = l.filter(p => !p.nat && (p.prov || []).includes(x.dataset.p)).length;
-      x.classList.toggle("on", c > 0);
-      x.classList.toggle("on2", c >= 2 && c < 4);
-      x.classList.toggle("on3", c >= 4);
-      x.classList.toggle("sel", x.dataset.p === prov);
-    });
-    const provs = new Set(l.flatMap(p => (p.nat ? [] : p.prov || []))).size;
-    $("#pfiche").classList.remove("pfi--on");
-    $("#pfiche").innerHTML = l.length
-      ? `<p class="pfi-vide"><b>${l.length} mandat${l.length > 1 ? "s" : ""}</b> retenu${l.length > 1 ? "s" : ""}, dans ${provs} province${provs > 1 ? "s" : ""}${nat ? `, dont ${nat} à couverture nationale` : ""}.</p>`
-      : "";
-  };
-  /* Aperçu d'un projet sur la carte (survol) ou affichage complet (choix). */
-  const apercu = i => (i === null ? vueEnsemble() : peindreProjet("carte-proj", DATA.projets[i]));
-  const choisir = i => {
-    sel = i;
-    boutons().forEach(b => b.setAttribute("aria-pressed", String(+b.dataset.i === i)));
-    if (i === null) {
-      vueEnsemble();
-      history.replaceState(null, "", "/projets/" + (prov ? "?p=" + encodeURIComponent(prov) : ""));
-      return;
-    }
-    peindreProjet("carte-proj", DATA.projets[i]);
-    const f = $("#pfiche");
-    f.innerHTML = fiche(DATA.projets[i]);
-    f.classList.add("pfi--on");
-    f.scrollTop = 0;
-    history.replaceState(null, "", "/projets/?projet=" + i);
-  };
-  const draw = () => {
-    const m = plat(mots).split(/\s+/).filter(Boolean);
-    let n = 0;
-    boutons().forEach(b => {
-      const i = +b.dataset.i,
-        p = DATA.projets[i];
-      const ok =
-        (theme === "Tous" || p.th === theme) &&
-        (!prov || (!p.nat && (p.prov || []).includes(prov))) &&
-        m.every(x => txt[i].includes(x));
-      b.parentElement.hidden = !ok;
-      n += ok;
-    });
-    $("#pvide").hidden = n > 0;
-    plist.classList.toggle("vide", n === 0);
-    $("#count").innerHTML =
-      `${n} mandat${n > 1 ? "s" : ""}` +
-      (prov ? ` · ${esc(prov)}<a href="/projets/" data-clr="p">Retirer la province</a>` : "");
-    if (sel !== null && !visibles().includes(sel)) sel = null;
-    choisir(sel);
-  };
-  plist.addEventListener("click", e => {
-    const b = e.target.closest(".px");
-    if (!b) return;
-    const i = +b.dataset.i;
-    choisir(sel === i ? null : i);
-    /* Sur petit écran, la carte est au-dessus de la liste : on y remonte. */
-    if (sel !== null && matchMedia("(max-width: 899px)").matches)
-      document.querySelector(".pexp-carte").scrollIntoView({ behavior: "smooth", block: "start" });
-  });
-  plist.addEventListener("mouseover", e => {
-    const b = e.target.closest(".px");
-    if (b && matchMedia("(hover: hover)").matches) apercu(+b.dataset.i);
-  });
-  plist.addEventListener("mouseleave", () => {
-    if (matchMedia("(hover: hover)").matches)
-      sel === null ? vueEnsemble() : peindreProjet("carte-proj", DATA.projets[sel]);
-  });
-  $("#pfiche").addEventListener("click", e => {
-    if (e.target.closest("#pfi-x")) choisir(null);
-  });
-  $("#pq").addEventListener("input", e => {
-    mots = e.target.value;
-    draw();
-  });
-  $("#pills").addEventListener("click", e => {
-    const b = e.target.closest("button");
-    if (!b) return;
-    document.querySelectorAll("#pills .pchip").forEach(x => {
-      x.classList.toggle("on", x === b);
-      x.setAttribute("aria-pressed", String(x === b));
-    });
-    theme = b.dataset.t;
-    draw();
-  });
-  document.querySelectorAll(".bloc[data-t]").forEach(b =>
-    b.addEventListener("click", e => {
-      e.preventDefault();
-      const pill = [...document.querySelectorAll("#pills .pchip")].find(x => x.dataset.t === b.dataset.t);
-      if (pill) pill.click();
-      document.getElementById("references").scrollIntoView({ behavior: "smooth", block: "start" });
-    })
-  );
-  $("#count").addEventListener("click", e => {
-    const a = e.target.closest("[data-clr]");
-    if (!a) return;
-    e.preventDefault();
-    prov = "";
-    draw();
-  });
-  lieCarte("carte-proj", n => {
-    prov = prov === n ? "" : n;
-    sel = null;
-    draw();
-  });
-  const i0 = par.get("projet");
-  if (i0 !== null && DATA.projets[+i0]) sel = +i0;
-  draw();
-  if (sel !== null) {
-    const b = plist.querySelector(`.px[data-i="${sel}"]`);
-    if (b) plist.scrollTop = b.offsetTop - plist.offsetTop - 8;
-  }
+  return [tete(), references(), preuve(), finDePage("Confier un mandat comparable au Tchad", SUITES)].join("\n");
 }

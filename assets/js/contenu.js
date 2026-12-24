@@ -216,6 +216,7 @@ export default {
     "Moyen-Chari"
    ],
    "d": "Plateforme conçue et développée par Synergie Sahel. Les incidents recensés par le CRASH sont géolocalisés au village et qualifiés par leurs acteurs ; les relais de terrain saisissent les nouveaux cas, publiés après validation. Les violences basées sur le genre sont suivies au même rang que les autres conflits, avec la cartographie des services de prise en charge.",
+   "recit": "/impact/veille-conflits-c-vit/",
    "re": "400 événements recensés depuis mai 2021, 134 localités géolocalisées, 3 provinces sous veille continue",
    "u": [
     "Ouvrir la plateforme",
@@ -257,6 +258,7 @@ export default {
     "Tandjilé"
    ],
    "d": "Incubation et accélération de 480 agri-preneurs au Salamat, formation de 780 bénéficiaires autour de N'Djaména. Coaching in situ, formalisation et accès au financement.",
+   "recit": "/impact/renfort-salamat/",
    "re": "240 entreprises formalisées, 480 agri-preneurs éligibles au financement",
    "feat": true
   },
@@ -331,6 +333,7 @@ export default {
     "Tandjilé"
    ],
    "d": "Enquête de référence dans dix provinces sur les mécanismes locaux et nationaux de prévention des conflits et la place des femmes. Échantillonnage stratifié, 2 405 répondantes consentantes.",
+   "recit": "/impact/femmes-et-paix/",
    "re": "Rapport final d'août 2026 et cartographie des acteurs"
   },
   {
@@ -359,6 +362,7 @@ export default {
     "Wadi Fira"
    ],
    "d": "Deux saisons d'une série animée sur les droits des filles, l'école et le mariage précoce, diffusée à la télévision et en ligne.",
+   "recit": "/impact/serie-karima/",
    "re": "25 épisodes produits en deux saisons",
    "u": [
     "Lire l'article du bureau régional du SWEDD",
