@@ -35,6 +35,7 @@ Une ligne par changement visible sur le site, la plus récente en haut.
 - Impact : les récits ont une nouvelle mise en page, avec le chiffre, sa figure et la fiche de la mission en tête ; les intertitres nomment leur sujet.
 - Technique : carrousel et styles de l'ancienne page Impact retirés.
 - RENFORT : les mêmes bailleurs sur toutes les pages, FIDA, FEM et Union européenne, comme sur la Cartographie.
+- Récit SWEDD+ sur Facebook, accueil et Impact : 1 196 637 vues du 1er janvier au 23 mai 2026, au lieu de 536 394 personnes. Ce total additionnait les spectateurs de chaque mois et pouvait compter une personne plusieurs fois. Le récit a aussi son image d'aperçu.
 - Partage : les images d'aperçu de Projets, d'Impact, d'Expertises, de Plateformes et de Cartographie portent le nouveau titre de leur page.
 - Partage : les pages Impact, Femmes et paix et Qualité de l'emploi ont leur propre image d'aperçu.
 - Menu : un onglet « Accueil » ouvre la liste, sur ordinateur et sur téléphone, en plus du logo.
