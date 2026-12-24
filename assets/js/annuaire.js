@@ -54,10 +54,13 @@ export function chercher(texte) {
 export function pourquoi(p, texte) {
   const q = demande(texte);
   if (porte(q, `${p.n} ${p.r}`)) return p.r;
-  const passage = (p.x.split(/[.,:;()]\s*|\n+/).find(t => porte(q, t)) || "").trim();
-  if (!passage) return p.r;
-  const nom = p.n.split(" ").includes(passage.split(" ")[0]);
-  return `${p.r} : ${nom ? passage : passage[0].toLowerCase() + passage.slice(1)}`;
+  const trouve = [...p.x.matchAll(/[^.,:;()\n]+/g)].find(m => porte(q, m[0]));
+  if (!trouve) return p.r;
+  /* La majuscule de début de phrase tombe ; celle d'un nom propre ou d'un sigle reste (RENFORT, Coginta). */
+  const passage = trouve[0].trim(),
+    debut = /(^|\.)\s*$/.test(p.x.slice(0, trouve.index)),
+    nom = p.n.split(" ").includes(passage.split(" ")[0]) || /^[A-Z]{2}/.test(passage);
+  return `${p.r} : ${debut && !nom ? passage[0].toLowerCase() + passage.slice(1) : passage}`;
 }
 
 const MONTREES = 5;

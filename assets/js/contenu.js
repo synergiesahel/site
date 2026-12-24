@@ -159,7 +159,7 @@ export default {
    "th": "Numérique",
    "h1": "E-learning et contenus de formation au Tchad",
    "st": "E-learning et contenus de formation au Tchad · Synergie Sahel",
-   "sd": "Plateformes d'e-learning, modules multimédias et séries de sensibilisation conçus pour les zones à faible connectivité du Tchad, dont HUB JEUNE et la série Karima.",
+   "sd": "Plateformes d'e-learning, modules multimédias et séries de sensibilisation, dont HUB JEUNE et la série Karima, conçus pour les zones à faible connectivité du Tchad.",
    "t": "Apprendre à grande échelle",
    "d": "Plateformes d'e-learning, contenus pédagogiques multimédias et séries de sensibilisation. Des dispositifs conçus pour les zones à faible connectivité.",
    "tags": [
@@ -175,7 +175,7 @@ export default {
    "th": "Genre et cohésion sociale",
    "h1": "Genre, VBG et cohésion sociale au Tchad",
    "st": "Genre, VBG et cohésion sociale au Tchad · Synergie Sahel",
-   "sd": "Analyses genre, prévention des conflits, protection et sauvegarde EAS/HS au Tchad, avec une veille des conflits et des services de prise en charge des VBG.",
+   "sd": "Analyses genre, prévention des conflits, protection et sauvegarde EAS/HS au Tchad. Veille des conflits et cartographie des services de prise en charge des VBG.",
    "t": "Le genre dans chaque indicateur",
    "d": "Analyses genre, prévention des conflits, protection et sauvegarde EAS/HS. Une lecture sensible au genre intégrée à chaque diagnostic et à chaque programme.",
    "tags": [
@@ -306,7 +306,7 @@ export default {
     "Logone Occidental",
     "Moyen-Chari"
    ],
-   "d": "Étude de référence et accompagnement de 20 entreprises sur 24 mois vers des pratiques de responsabilité sociale. Synergie Sahel est mandataire, avec BECK SARL en cotraitance.",
+   "d": "Étude de référence et accompagnement, pendant 24 mois, de 20 entreprises vers des pratiques de responsabilité sociale. Synergie Sahel est mandataire, avec BECK SARL en cotraitance.",
    "re": "160 employés interrogés, 18 diagnostics RSE, 17 séances en entreprise avec 107 participants",
    "feat": true,
    "u": [
@@ -2172,7 +2172,7 @@ export default {
    {
     "f": "ceremonie-cloture-groupe-1000.jpg",
     "alt": "Photo de groupe d'une centaine de bénéficiaires et d'encadrants, dont beaucoup en gilet orange ou jaune",
-    "l": "Cérémonie de clôture d'une cohorte de bénéficiaires.",
+    "l": "Cérémonie de clôture du parcours d'une cohorte de bénéficiaires.",
     "c": "Photo Synergie Sahel",
     "w": 1000,
     "h": 450
@@ -2244,7 +2244,7 @@ export default {
    {
     "f": "karima-heroine-1000.jpg",
     "alt": "Planche du personnage de Karima : son portrait, puis deux vues en pied, en jupe bleue et chemise rouge, voile bleu et sac d'école",
-    "l": "Karima, héroïne de la série animée, telle que dessinée pour la saison 2.",
+    "l": "Karima, héroïne de la série animée, telle qu'elle est dessinée dans la saison 2.",
     "c": "SWEDD+ Tchad",
     "w": 1000,
     "h": 750
@@ -2363,7 +2363,7 @@ export default {
     "profils": [
      {
       "nom": "Seid Ahmat Djarma",
-      "specialite": "Ingénieur du développement rural et économiste agricole, vingt ans dans les filières agricoles",
+      "specialite": "Ingénieur du développement rural et économiste agricole, vingt ans d'expérience dans les filières agricoles",
       "mission": "Étude DDC 2026"
      },
      {
@@ -2870,7 +2870,7 @@ export default {
      {
       "n": "0,8 sur 10",
       "l": "note moyenne de la protection sociale dans les entreprises du projet.",
-      "d": "C'est la dimension la plus basse de l'enquête et un chantier commun à toutes les entreprises accompagnées."
+      "d": "C'est la dimension la moins bien notée de l'enquête et un chantier commun à toutes les entreprises accompagnées."
      },
      {
       "n": "107",
@@ -2906,7 +2906,7 @@ export default {
       ]
      }
     ],
-    "source": "Tableau de suivi de la mission d'accompagnement, situation au 3 décembre 2026 ; synthèse de la couverture de l'enquête qualité de l'emploi ; diagnostics RSE établis selon la norme ISO 26000, octobre et novembre 2026."
+    "source": "Tableau de suivi de la mission d'accompagnement, situation au 3 décembre 2026 ; synthèse de la couverture de l'enquête sur la qualité de l'emploi ; diagnostics RSE établis selon la norme ISO 26000, octobre et novembre 2026."
    },
    {
     "slug": "femmes-et-paix",
@@ -2963,7 +2963,7 @@ export default {
      {
       "h": "Des crises récentes, d'abord dans les familles",
       "p": [
-       "Le questionnaire a été administré à 2 405 femmes de 18 à 49 ans, avec une marge d'erreur de 2 points au seuil de confiance de 95 %. Des entretiens avec les institutions, des groupes de discussion et une revue documentaire complètent les réponses.",
+       "Le questionnaire a été administré à 2 405 femmes de 18 à 49 ans, avec une marge d'erreur de 2 points au niveau de confiance de 95 %. Des entretiens avec les institutions, des groupes de discussion et une revue documentaire complètent les réponses.",
        "Les violences domestiques et familiales dominent les signalements (63,0 %), devant les conflits intercommunautaires (55,0 %), pastoraux (51,1 %) et fonciers (40,5 %). Dans 62,8 % des cas, la dernière crise rapportée date de moins de deux ans."
       ]
      },
@@ -3075,7 +3075,7 @@ export default {
       ]
      },
      {
-      "h": "Des modules communs et un appui par filière",
+      "h": "Un module commun et un appui par filière",
       "p": [
        "Le coaching se tient sur l'exploitation, ce qui permet aux femmes qui ne peuvent pas s'absenter du foyer d'en bénéficier.",
        "Un module suivi par tous porte sur la formalisation, avec le montage du dossier et l'accompagnement au guichet ; sur la gestion, avec un cahier de caisse en images conçu pour les personnes peu lettrées ; et sur le numérique, avec la configuration de WhatsApp Business.",
@@ -3130,7 +3130,7 @@ export default {
      {
       "n": "38,2 %",
       "l": "d'audience féminine sur Instagram.",
-      "d": "Lancé comme canal secondaire, Instagram vise la jeunesse connectée et une audience plus mixte que celle de Facebook."
+      "d": "Lancé comme canal secondaire, le compte Instagram vise la jeunesse connectée et une audience plus mixte que celle de Facebook."
      }
     ],
     "sections": [
@@ -3161,7 +3161,7 @@ export default {
     "slug": "serie-karima",
     "publie": true,
     "titre": "Dans la série Karima, une adolescente tchadienne défend son droit de choisir",
-    "chapo": "Karima a 12 ans dans la première saison et 16 dans la seconde. Avec le projet SWEDD+, nous avons produit les 25 épisodes animés qui racontent sa vie au village d'Illalsalam, pour ouvrir le dialogue sur l'école et le mariage précoce entre les adolescents et leurs familles.",
+    "chapo": "Karima a 12 ans dans la première saison et 16 dans la seconde. Avec le projet SWEDD+, nous avons produit les 25 épisodes animés qui racontent sa vie au village d'Illalsalam, pour ouvrir, entre les adolescents et leurs familles, le dialogue sur l'école et le mariage précoce.",
     "programme": "SWEDD+",
     "partenaires": "Banque mondiale, Gouvernement du Tchad, Green Concept",
     "zone": "Tchad",
@@ -3337,11 +3337,11 @@ export default {
       }
      },
      {
-      "h": "L'alphabétisation attire plus que le gain économique",
+      "h": "L'alphabétisation attire plus que la perspective d'un revenu",
       "p": [
-       "Nous pensions que la perspective d'un revenu serait la première motivation. Sur les 23 inscriptions prises pendant la formation, 18 sont allées à l'alphabétisation et cinq aux filières professionnelles. Les formateurs relient ce choix au niveau d'instruction des participantes.",
+       "Nous pensions que la perspective d'un revenu serait la première motivation. Sur les 23 inscriptions prises pendant la formation, 18 sont allées à l'alphabétisation et 5 aux filières professionnelles. Les formateurs relient ce choix au niveau d'instruction des participantes.",
        "Le pilote mesure l'usage de la plateforme. Il ne permet pas encore de dire ce que les participantes ont retenu, ni si leur revenu a changé.",
-       "Le rapport recommande d'étendre le déploiement aux autres provinces du projet à trois conditions : équiper les participantes, financer la connexion pendant les séances et donner aux animateurs locaux le temps d'assurer le suivi. La décision revient au projet SWEDD+."
+       "Le rapport recommande d'étendre le déploiement aux autres provinces du projet, à trois conditions : équiper les participantes, financer la connexion pendant les séances et donner aux animateurs locaux le temps d'assurer le suivi. La décision revient au projet SWEDD+."
       ]
      }
     ],

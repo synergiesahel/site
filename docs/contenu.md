@@ -158,7 +158,7 @@ Récits de la rubrique Impact, modifiables depuis `/admin/` (voir `docs/administ
 | `publie` | `false` pour garder le récit en brouillon |
 | `titre`, `chapo` | Titre et chapô |
 | `programme`, `partenaires`, `zone`, `periode` | Fiche du récit |
-| `une` | Chiffre à la une : `n` valeur, `l` libellé, `p` période du chiffre si elle diffère de celle du récit ; les quatre premiers récits fournissent les chiffres de l'accueil |
+| `une` | Chiffre à la une : `n` valeur, `l` libellé, `p` période du chiffre si elle diffère de celle du récit ; les six premiers récits fournissent les chiffres de l'accueil |
 | `points` | Facultatif : figure en points du chiffre à la une. `n` la même valeur que `une.n`, `u` ce que vaut un point, `g` groupes `[nombre, libellé, valeur affichée]` (la troisième case seulement si la valeur n'est pas le nombre) ; sans ce champ, le récit s'affiche sans figure |
 | `chiffres` | Chiffres clés : `n` valeur, `l` libellé, `d` précision |
 | `sections` | Corps du récit : `h` titre, `p` liste de paragraphes, `table` facultatif (`head` titres de colonnes, `rows` lignes) |

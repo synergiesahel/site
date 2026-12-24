@@ -101,8 +101,8 @@ export const avecTransitions = r => {
 const VERS = {
   expertises: ["Expertises", "Nos métiers, de l'enquête de terrain à l'incubation d'entreprises."],
   projets: ["Projets", "Nos mandats au Tchad, province par province."],
-  cartographie: ["Cartographie", "Les projets d'appui à l'entrepreneuriat, filtrables et téléchargeables."],
-  impact: ["Impact", "Les chiffres relevés à la fin de nos missions, avec leur méthode."],
+  cartographie: ["Cartographie", "Le registre des projets d'appui à l'entrepreneuriat, filtrable et téléchargeable."],
+  impact: ["Impact", "Les chiffres relevés en mission, avec leur méthode."],
   plateformes: ["Plateformes", "Zottle, HUB JEUNE et le Chad Conflict and Violence Tracker."],
   histoire: ["Notre histoire", "Nos mandats depuis 2019, lieu par lieu."],
   equipe: ["Équipe", "Direction, board consultatif, équipe et consultants associés."],

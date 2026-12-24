@@ -87,7 +87,7 @@ ${figure("ceremonie-cloture-groupe-1000.jpg", "hg-photo", "(max-width: 899px) ca
 </div></section>`;
 const SUITES = [
   ["Projets", "Nos mandats au Tchad, province par province.", "/projets/"],
-  ["Impact", "Les chiffres relevés à la fin de nos missions, avec leur méthode.", "/impact/"],
+  ["Impact", "Les chiffres relevés en mission, avec leur méthode.", "/impact/"],
   ["Équipe", "Direction, board consultatif, équipe et consultants associés.", "/equipe/"]
 ];
 const fin = () => finDePage("Un mandat à nous confier au Tchad ?", SUITES);

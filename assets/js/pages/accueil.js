@@ -123,7 +123,7 @@ const ouverture = () => `<section class="ac ouv">
 <div class="oz-hero"><div class="oz-hero-in">
 <h1 class="oz-titre page-title-anchor" tabindex="-1">${mots("Au\u00a0Sahel, décider sur\u00a0des\u00a0faits")}</h1>
 <p class="oz-lede">Depuis N'Djaména, Synergie Sahel porte les données de terrain jusqu'aux décisions : études et enquêtes, incubation, assistance technique et plateformes de données, dans tout le Tchad.</p>
-<a class="ac-bouton" href="/contact/">Nous contacter ${ARR}</a>
+<a class="ac-bouton" href="/contact/">Confier un mandat ${ARR}</a>
 </div>
 <div class="oz-photos">${RELEVES.map((r, i) => `<figure class="oz-photo${i ? "" : " est-la"}" data-ville="${esc(r.v)}"><div class="oz-cache">${photo(r.f, r.w, r.h, r.alt, "(max-width: 899px) 33vw, 20vw", { tot: !i, pos: r.pos })}</div><figcaption><b>${esc(r.v === "Am-Timan" ? "Salamat" : r.v)}</b> ${esc(typo(r.c))}</figcaption></figure>`).join("")}</div>
 <p class="oz-cle"><span class="oz-cle-s">Le Sahel, de l'Atlantique à la mer Rouge</span><span class="oz-cle-t">Le Tchad, où nous intervenons</span><small>Zones écologiques : Ecoregions 2017, RESOLVE, CC BY 4.0</small></p>${boutonPause(" oz-pause")}</div>
@@ -293,7 +293,7 @@ const SUITES = [
     "Les projets d'appui à l'entrepreneuriat au Tchad, filtrables par domaine et par province.",
     "/cartographie/"
   ],
-  ["Nos récits", "Les chiffres relevés à la fin de nos missions, avec leur méthode.", "/impact/"],
+  ["Nos récits", "Les chiffres relevés en mission, avec leur méthode.", "/impact/"],
   ["Nous rejoindre", "Enquêteurs, superviseurs, coachs et consultants dans tout le Tchad.", "/candidature/"]
 ];
 const fin = () => `<section class="ac fin"><div class="ac-in">
@@ -305,7 +305,7 @@ const fin = () => `<section class="ac fin"><div class="ac-in">
 /* ===== Scènes dessinées (assets/motions/) ===== */
 /** Le marché : la page contient l'image fixe ; mouvement.js pose la version animée à l'entrée dans l'écran. */
 const marche = () =>
-  `<div class="ac sc sc--marche"><picture><source media="(max-width: 640px)" srcset="/assets/motions/marche-mobile-fixe.svg" width="800" height="1400"><img src="/assets/motions/marche-fixe.svg" alt="${esc("Sur un marché, sous un hangar de seko, un enquêteur accroupi note les réponses d'une vendeuse sur sa tablette ; les réponses deviennent un graphique, puis les participants d'une réunion s'en servent pour cocher leurs décisions.")}" width="1600" height="580" loading="lazy" decoding="async"></picture>${boutonPause()}</div>`;
+  `<div class="ac sc sc--marche"><picture><source media="(max-width: 640px)" srcset="/assets/motions/marche-mobile-fixe.svg" width="800" height="1400"><img src="/assets/motions/marche-fixe.svg" alt="${esc("Sur un marché, sous un hangar de seko, un enquêteur accroupi note sur sa tablette les réponses d'une vendeuse ; les réponses deviennent un graphique, puis les participants d'une réunion s'en servent pour cocher leurs décisions.")}" width="1600" height="580" loading="lazy" decoding="async"></picture>${boutonPause()}</div>`;
 /** La piste : le ciel, les collines, les villages et les points relevés sont des plans séparés que la feuille de style
     fait glisser à des vitesses différentes. Seule la moto est une image animée. */
 const piste = () =>

@@ -112,7 +112,7 @@ const preuve = () => `<section class="ac hg"><div class="ac-in hg-grille">
 ${figure("marches-pesee-marche-couvert-1000.jpg", "hg-photo", "(max-width: 899px) calc(100vw - 40px), 640px")}
 </div></section>`;
 const SUITES = [
-  ["Impact", "Les chiffres relevés à la fin de nos missions, avec leur méthode.", "/impact/"],
+  ["Impact", "Les chiffres relevés en mission, avec leur méthode.", "/impact/"],
   ["Notre histoire", "Nos mandats depuis 2019, lieu par lieu.", "/histoire/"],
   ["Équipe", "Direction, board consultatif, équipe et consultants associés.", "/equipe/"]
 ];
