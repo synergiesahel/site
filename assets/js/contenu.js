@@ -2190,12 +2190,12 @@ export default {
   ],
   "impact/serie-karima": [
    {
-    "f": "karima-personnage-1000.jpg",
-    "alt": "Planche du personnage de Karima : son portrait, puis trois vues en pied, en jupe bleue et chemise rouge, voile bleu et sac d'école",
+    "f": "karima-heroine-1000.jpg",
+    "alt": "Planche du personnage de Karima : son portrait, puis deux vues en pied, en jupe bleue et chemise rouge, voile bleu et sac d'école",
     "l": "Karima, héroïne de la série animée, telle que dessinée pour la saison 2.",
     "c": "SWEDD+ Tchad",
     "w": 1000,
-    "h": 563
+    "h": 750
    }
   ],
   "impact/hub-jeune-salamat": [
@@ -3024,7 +3024,7 @@ export default {
      {
       "n": "9",
       "l": "épisodes de la saison 2 publiés sur la chaîne YouTube du projet.",
-      "d": "Mises en ligne entre le 12 août et le 26 octobre 2026."
+      "d": "Mis en ligne entre le 12 août et le 26 octobre 2026."
      }
     ],
     "sections": [
