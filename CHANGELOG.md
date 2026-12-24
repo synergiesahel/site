@@ -4,6 +4,7 @@ Une ligne par changement visible sur le site, la plus récente en haut.
 
 ## 24 décembre 2026
 
+- Impact, récit RENFORT : la première cohorte compte 60 entrepreneurs, dont 58 ont répondu au diagnostic.
 - Impact, récit HUB JEUNE : nouveau titre, « Au Salamat, 23 femmes ont su utiliser seules HUB JEUNE ».
 - Impact, récit Karima : la diffusion à la télévision est mentionnée, comme sur Projets.
 - Accueil, Expertises, Équipe, Notre histoire, Plateformes et descriptions pour les moteurs de recherche : Synergie Sahel est présentée par le Tchad et le Sahel ; N'Djaména reste citée pour les faits (siège, études, photos).

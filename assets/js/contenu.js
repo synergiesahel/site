@@ -3025,7 +3025,7 @@ export default {
     "slug": "renfort-salamat",
     "publie": true,
     "titre": "Au Salamat, le coaching des agri-preneurs se fait sur leur exploitation",
-    "chapo": "Le projet RENFORT, financé par le FIDA, le FEM et l'Union européenne, vise à accroître les revenus en milieu rural en accompagnant des jeunes et des femmes qui produisent et transforment. Depuis Am-Timan, notre centre d'incubation accompagne 480 agri-preneurs du Salamat. Une première cohorte de 58 entrepreneurs a d'abord été diagnostiquée, puis a bénéficié d'un coaching au plus près de ses activités.",
+    "chapo": "Le projet RENFORT, financé par le FIDA, le FEM et l'Union européenne, vise à accroître les revenus en milieu rural en accompagnant des jeunes et des femmes qui produisent et transforment. Depuis Am-Timan, notre centre d'incubation accompagne 480 agri-preneurs du Salamat. Une première cohorte de 60 entrepreneurs, dont 58 ont répondu au diagnostic, a ensuite bénéficié d'un coaching au plus près de ses activités.",
     "programme": "RENFORT",
     "partenaires": "FIDA, FEM, Union européenne",
     "zone": "Province du Salamat",
@@ -3214,7 +3214,7 @@ export default {
       "h": "La série vue par SWEDD Africa",
       "p": [
        "En mai 2025, SWEDD Africa, le site régional de l'initiative SWEDD+, a consacré un article à la série. Il présente Karima, qui s'interroge sur la tradition tout en respectant sa culture, sa tante Adjiné, enceinte et épuisée, et sa camarade Geneviève, dont le père annonce le mariage arrangé.",
-       "L'article cite une question que Karima pose à sa mère : « Dans notre communauté, la tradition est une source de fierté... mais est-elle toujours juste ? »"
+       "L'article cite une question que Karima pose à sa mère : « Dans notre communauté, la tradition est une source de fierté… mais est-elle toujours juste ? »"
       ],
       "lien": [
        "Lire l'article",
