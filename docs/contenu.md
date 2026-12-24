@@ -59,13 +59,13 @@ Le pictogramme de chaque expertise dépend de sa position dans le fichier (voir 
 
 ## plateformes.json
 
-Rubrique Plateformes et section Plateformes de l'accueil.
+Rubrique Plateformes et section Plateformes de l'accueil. L'ordre compte : C-VIT, Zottle, HUB JEUNE. Le titre de chaque chapitre de la page est dans `assets/js/pages/plateformes.js`. Pour HUB JEUNE, les deux derniers chiffres (participantes, attestations) donnent aussi la figure en points ; celle du C-VIT vient du tableau par province de son récit d'impact.
 
 | Champ | Contenu |
 | --- | --- |
-| `ic` | Nom du pictogramme dans `assets/js/icones.js` |
+| `ic` | Nom du pictogramme dans `assets/js/icones.js` (contrôlé, non affiché) |
 | `k` | « Nom · sous-titre » ; la partie avant « · » sert de nom sur l'accueil |
-| `t` | Accroche |
+| `t` | Accroche, sur l'accueil |
 | `d` | Description |
 | `pts` | Liste de points forts |
 | `ctx` | Contexte des chiffres (« Enquête vaccinale, Salamat et Sila ») |

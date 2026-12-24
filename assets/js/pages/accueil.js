@@ -266,6 +266,9 @@ ${l
 
 /* ===== Plateformes : trois scènes ===== */
 const nomPlat = p => esc(p.k.split(" · ")[0]);
+/** Formulaire Zottle dessiné : les réponses se remplissent, puis partent au retour du réseau. */
+export const formulaire = () =>
+  `<svg class="pl-forme" viewBox="0 0 200 260" aria-hidden="true" focusable="false"><rect class="fo-cadre" x="8" y="6" width="184" height="248"/><g class="fo-reseau"><path d="M150 32v-6M158 32v-10M166 32v-14M174 32v-18"/></g><path class="fo-titre" d="M28 30h70"/>${[0, 1, 2, 3].map(i => `<g style="--i:${i}" transform="translate(0 ${60 + i * 42})"><path class="fo-ligne" d="M28 4h${[80, 104, 66, 92][i]}"/><path class="fo-rep" d="M28 18h${[56, 74, 96, 48][i]}"/><rect class="fo-case" x="156" y="0" width="18" height="18"/><path class="fo-coche" d="M160 9l4 4 7-8"/></g>`).join("")}<rect class="fo-envoi" x="28" y="228" width="146" height="12"/></svg>`;
 const plateformes = () => {
   const [, zottle, hub] = PLATS,
     cap = FICHES["cvit-tableau-de-bord-1000.jpg"];
@@ -273,7 +276,7 @@ const plateformes = () => {
 <div class="pl-grille">
 <a class="pl pl--cvit" href="${SYNEX}"><span class="pl-txt"><span class="pl-t">Chad Conflict and Violence Tracker, la veille des conflits</span><span class="pl-d">Logone Oriental, Mandoul et Moyen-Chari sous veille continue : événements recensés par le CRASH depuis 2021, géolocalisés au village, avec la cartographie des services de prise en charge des VBG.</span><span class="ac-lien">Ouvrir la plateforme ${ARR}</span></span><span class="pl-ecran">${photo(cap.f, cap.w, cap.h, "", "(max-width: 899px) 90vw, 50vw")}</span></a>
 <a class="pl pl--zottle" href="${zottle.l[1]}"><span class="pl-txt"><span class="pl-t">${nomPlat(zottle)}</span><span class="pl-d">${esc(typo(zottle.t))}</span><span class="ac-lien">${esc(zottle.l[0])} ${ARR}</span></span>
-<svg class="pl-forme" viewBox="0 0 200 260" aria-hidden="true" focusable="false"><rect class="fo-cadre" x="8" y="6" width="184" height="248"/><g class="fo-reseau"><path d="M150 32v-6M158 32v-10M166 32v-14M174 32v-18"/></g><path class="fo-titre" d="M28 30h70"/>${[0, 1, 2, 3].map(i => `<g style="--i:${i}" transform="translate(0 ${60 + i * 42})"><path class="fo-ligne" d="M28 4h${[80, 104, 66, 92][i]}"/><path class="fo-rep" d="M28 18h${[56, 74, 96, 48][i]}"/><rect class="fo-case" x="156" y="0" width="18" height="18"/><path class="fo-coche" d="M160 9l4 4 7-8"/></g>`).join("")}<rect class="fo-envoi" x="28" y="228" width="146" height="12"/></svg></a>
+${formulaire()}</a>
 <a class="pl pl--hub" href="/plateformes/"><span class="pl-txt"><span class="pl-t">${nomPlat(hub)}</span><span class="pl-d">${esc(hub.t)}</span><span class="ac-lien">Voir la plateforme ${ARR}</span></span>
 <svg class="pl-paliers" viewBox="0 0 240 80" aria-hidden="true" focusable="false">${Array.from({ length: 10 }, (_, i) => `<g style="--i:${i}">${Array.from({ length: 1 + Math.floor(i / 2) }, (_, j) => `<circle cx="${i * 24 + 12}" cy="${72 - j * 16}" r="6"/>`).join("")}</g>`).join("")}</svg></a>
 </div></section>`;

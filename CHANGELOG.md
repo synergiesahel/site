@@ -4,6 +4,10 @@ Une ligne par changement visible sur le site, la plus récente en haut.
 
 ## 24 décembre 2026
 
+- Plateformes : nouvelle page, dans le langage de l'accueil. À l'ouverture, un réseau que le visiteur coupe et rétablit montre la collecte hors ligne ; ensuite, un chapitre par plateforme avec son écran, ses fonctions et ses chiffres.
+- Plateformes : chaque plateforme mène à son récit d'impact ou à son mandat ; les événements du C-VIT sont dessinés par province, un point par événement.
+- HUB JEUNE : l'accueil, Plateformes et le récit du pilote parlent d'un téléphone Android, comme les résultats du pilote, et non plus d'un téléphone simple.
+- Technique : scène à onglets, styles et animations de l'ancienne page Plateformes retirés.
 - Expertises : nouvelle page, dans le langage de l'accueil. Chaque expertise a son dessin en points ; à côté du texte, les mêmes points passent d'un dessin à l'autre, et chaque expertise montre jusqu'à trois mandats de référence.
 - Expertises : les six pages détaillées reprennent ce dessin en tête, avec les mandats, leur partenaire et leur résultat ; les plateformes sont présentées à part des mandats.
 - Technique : styles et animations de l'ancienne page Expertises retirés.

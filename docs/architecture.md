@@ -35,6 +35,7 @@ Navigateur : <adresse>/index.html ──► assets/js/main.js ──► chargerI
 | `references.js` | « Projets » : filtres des références, et carte de points de la référence ou du domaine lu. |
 | `savoirs.js` | « Expertises » : à côté du texte, les mêmes points dessinent chaque expertise à son tour. |
 | `formes.js` | Les six dessins en points des expertises, calculés une fois : figure fixe dans les pages générées, points de départ de `savoirs.js`. |
+| `reseau.js` | « Plateformes » : des fiches attendent dans quatre téléphones, puis rejoignent la base au retour du réseau. |
 | `recits.js` | « Impact » : le chiffre du récit lu se décompose en points, qui se redistribuent d'un récit à l'autre. |
 | `lecture.js` | Suivi de la lecture, commun à « Notre histoire », à « Expertises » et à « Impact » : dit quelle étape est sous les yeux. |
 | `carte-voisins.js` | Frontières du Tchad avec ses voisins, noms des pays et position des villes, pour `scene.js` et `carte-points.js`. |
