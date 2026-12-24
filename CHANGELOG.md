@@ -4,6 +4,7 @@ Une ligne par changement visible sur le site, la plus récente en haut.
 
 ## 24 décembre 2026
 
+- Impact, récit HUB JEUNE : nouveau titre, « Au Salamat, 23 femmes ont su utiliser seules HUB JEUNE ».
 - Impact, récit Karima : la diffusion à la télévision est mentionnée, comme sur Projets.
 - Accueil, Expertises, Équipe, Notre histoire, Plateformes et descriptions pour les moteurs de recherche : Synergie Sahel est présentée par le Tchad et le Sahel ; N'Djaména reste citée pour les faits (siège, études, photos).
 - Accueil : la section des expertises s'intitule « Nous accompagnons vos programmes, du diagnostic à l'évaluation ».
@@ -38,7 +39,7 @@ Une ligne par changement visible sur le site, la plus récente en haut.
 - Technique : carrousel et styles de l'ancienne page Impact retirés.
 - RENFORT : les mêmes bailleurs sur toutes les pages, FIDA, FEM et Union européenne, comme sur la Cartographie.
 - Récit SWEDD+ sur Facebook, accueil et Impact : 1 196 637 vues du 1er janvier au 23 mai 2026, au lieu de 536 394 personnes. Ce total additionnait les spectateurs de chaque mois et pouvait compter une personne plusieurs fois. Le récit a aussi son image d'aperçu.
-- Partage : les images d'aperçu de Projets, d'Impact, d'Expertises, de Plateformes et de Cartographie portent le nouveau titre de leur page.
+- Partage : les images d'aperçu de Projets, d'Impact, d'Expertises, de Plateformes, de Cartographie et du récit HUB JEUNE portent le nouveau titre de leur page.
 - Partage : les pages Impact, Femmes et paix et Qualité de l'emploi ont leur propre image d'aperçu.
 - Menu : un onglet « Accueil » ouvre la liste, sur ordinateur et sur téléphone, en plus du logo.
 - Notre histoire : nouvelle page, dans le langage de l'accueil. En haut, une ligne par mandat et un point par année ; ensuite, une carte du Tchad en points suit la lecture et allume les provinces de chaque étape. Les titres disent l'idée à retenir et chaque chiffre porte ses partenaires et ses années.
