@@ -2266,7 +2266,7 @@ export default {
      {
       "fonction": "Directrice générale",
       "nom": "Kadidja Kadi Kriga",
-      "parcours": "Juriste spécialisée en gestion des risques et des crises, Kadidja Kadi Kriga dirige Synergie Sahel depuis octobre 2024 et représente l'organisation auprès de ses partenaires. Titulaire d'un master en gestion globale des risques et des crises de l'Université Senghor d'Alexandrie, elle a été instructrice à l'École de maintien de la paix Alioune Blondin Beye de Bamako, après des débuts dans les télécommunications et l'immobilier. Elle coordonne les enquêtes de terrain de l'organisation et les projets que Synergie Sahel met en œuvre avec la Banque mondiale (SWEDD+, SWEDD II, PRSA), l'Union européenne (Cognita), l'AFD (AT EDIFIS) et le FIDA (RENFORT).",
+      "parcours": "Juriste spécialisée en gestion des risques et des crises, Kadidja Kadi Kriga dirige Synergie Sahel depuis octobre 2024 et représente l'organisation auprès de ses partenaires. Titulaire d'un master en gestion globale des risques et des crises de l'Université Senghor d'Alexandrie, elle a été instructrice à l'École de maintien de la paix Alioune Blondin Beye de Bamako, après des débuts dans les télécommunications et l'immobilier. Elle coordonne les enquêtes de terrain de l'organisation et les projets que Synergie Sahel met en œuvre avec la Banque mondiale (SWEDD+, SWEDD II, PRSA), l'Union européenne (Coginta), l'AFD (AT EDIFIS) et le FIDA (RENFORT).",
       "linkedin": "https://www.linkedin.com/in/kadidja-kadi-kriga-46375b16b/",
       "photo": "kadidja-kadi-kriga.jpg"
      },
