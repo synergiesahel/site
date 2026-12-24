@@ -317,28 +317,21 @@ export default {
    "th": "Genre et cohésion sociale",
    "an": "2025-2026",
    "cl": "SWEDD+ · Banque mondiale",
-   "zo": "17 provinces d'intervention du SWEDD+",
+   "zo": "Dix provinces",
    "prov": [
-    "Barh El Gazel",
     "Batha",
     "Borkou",
     "Chari-Baguirmi",
-    "Ennedi-Est",
-    "Ennedi-Ouest",
     "Guéra",
     "Hadjer-Lamis",
-    "Kanem",
     "Lac",
     "Mandoul",
     "Mayo-Kebbi Est",
-    "Mayo-Kebbi Ouest",
-    "Ouaddaï",
     "Salamat",
-    "Tandjilé",
-    "Wadi Fira"
+    "Tandjilé"
    ],
-   "d": "Étude nationale sur les mécanismes locaux de prévention des conflits et la place des femmes. Échantillonnage stratifié, 2 405 répondantes consentantes.",
-   "re": "Rapport de 60 pages et cartographie des acteurs"
+   "d": "Enquête de référence dans dix provinces sur les mécanismes locaux et nationaux de prévention des conflits et la place des femmes. Échantillonnage stratifié, 2 405 répondantes consentantes.",
+   "re": "Rapport final d'août 2026 et cartographie des acteurs"
   },
   {
    "t": "Série animée Karima",

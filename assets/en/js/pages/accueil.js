@@ -226,7 +226,7 @@ const RESULTATS = [
   [500, "500+", "businesses created or formally registered", 36]
 ];
 const resultats = () => `<section class="ac result"><div class="ac-in">
-<div class="ac-tete">${titre("Results since 2018")}<p class="ac-p">Each dot stands for one person supported or one business.</p></div>
+<div class="ac-tete">${titre("Results since 2019")}<p class="ac-p">Each dot stands for one person supported or one business.</p></div>
 <div class="rs-grille">${RESULTATS.map(([n, a, l, c], i) => `<div class="rs-bloc rs-bloc--${i + 1}"><p class="rs-n" data-compte="${a}">${a}</p><p class="rs-l">${l}</p>${trame("rs" + i, n, c, "tr--large")}${trame("rm" + i, n, 80, "tr--etroit")}</div>`).join("")}</div>
 <p class="rs-note">Figures taken from our end-of-assignment reports. ${lienFleche("Stories from our assignments", "/en/impact/")}</p>
 </div></section>`;

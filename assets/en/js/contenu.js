@@ -317,28 +317,21 @@ export default {
    "th": "Gender and social cohesion",
    "an": "2025-2026",
    "cl": "SWEDD+ · World Bank",
-   "zo": "The 17 SWEDD+ provinces",
+   "zo": "Ten provinces",
    "prov": [
-    "Barh El Gazel",
     "Batha",
     "Borkou",
     "Chari-Baguirmi",
-    "Ennedi-Est",
-    "Ennedi-Ouest",
     "Guéra",
     "Hadjer-Lamis",
-    "Kanem",
     "Lac",
     "Mandoul",
     "Mayo-Kebbi Est",
-    "Mayo-Kebbi Ouest",
-    "Ouaddaï",
     "Salamat",
-    "Tandjilé",
-    "Wadi Fira"
+    "Tandjilé"
    ],
-   "d": "National study of local conflict prevention mechanisms and the place of women in them. Stratified sampling, 2,405 consenting respondents.",
-   "re": "60-page report and stakeholder mapping"
+   "d": "Baseline survey in ten provinces of local and national conflict prevention mechanisms and the place of women in them. Stratified sampling, 2,405 consenting respondents.",
+   "re": "Final report of August 2026 and stakeholder mapping"
   },
   {
    "t": "Karima animated series",

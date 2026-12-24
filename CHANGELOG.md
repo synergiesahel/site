@@ -6,6 +6,8 @@ Une ligne par changement visible sur le site, la plus récente en haut.
 
 - Notre histoire : nouvelle page, dans le langage de l'accueil. En haut, une ligne par mandat et un point par année ; ensuite, une carte du Tchad en points suit la lecture et allume les provinces de chaque étape. Les titres disent l'idée à retenir et chaque chiffre porte ses partenaires et ses années.
 - Notre histoire : l'enquête auprès des femmes reprend les chiffres du rapport final, 2 405 femmes dans dix provinces ; les « 2 ministères commanditaires » sont rattachés à l'Initiative 50 000 emplois (2020-2021) ; la carte de RENFORT montre ses neuf provinces ; la cartographie de 99 organisations a sa propre étape.
+- Accueil et Notre histoire : une seule année de départ, 2019, celle du premier mandat.
+- Projets : l'enquête auprès des femmes porte sur dix provinces, comme dans le rapport final, et non sur les 17 du SWEDD+.
 - Accueil : la carte du récit SWEDD+ sur Facebook donne la période du chiffre, de janvier à mai 2026.
 - Accueil : un nom de pays ne passe plus sous le bouton ou le texte de l'ouverture.
 - Accueil : l'ouverture situe le Tchad dans la bande du Sahel, de l'Atlantique à la mer Rouge, puis se resserre sur le pays au défilement. Titre et chapô réécrits en français ; la page anglaise garde ses titres. Zones écologiques : Ecoregions 2017 (RESOLVE, CC BY 4.0), citées sous la carte.
