@@ -4,7 +4,7 @@
    "slug": "marches-ndjamena",
    "publie": true,
    "titre": "In the markets of N'Djaména, fresh produce prices are measured by the kilo, scale in hand",
-   "chapo": "For the Swiss Cooperation Office in Chad, we are carrying out a diagnostic and forward-looking study of markets for fresh vegetables and processed food products in N'Djaména. From 2 to 5 December 2026, our teams interviewed 253 people and weighed 56 lots of produce to establish real prices.",
+   "chapo": "For the Swiss Cooperation Office in Chad, we are carrying out a diagnostic and forward-looking study of markets for fresh vegetables and processed food products in N'Djaména. From 2 to 5 December 2026, our teams interviewed 253 people and weighed 56 lots of produce to establish actual prices.",
    "programme": "Study of local produce markets",
    "partenaires": "Swiss Agency for Development and Cooperation (SDC)",
    "zone": "N'Djaména and surrounding area",
@@ -12,6 +12,36 @@
    "une": {
     "n": "253",
     "l": "traders, consumers, producers, transporters and women food processors interviewed over four days in the markets of N'Djaména"
+   },
+   "points": {
+    "n": "253",
+    "u": "One dot per person interviewed",
+    "g": [
+     [
+      101,
+      "Fresh produce traders"
+     ],
+     [
+      74,
+      "Consumers"
+     ],
+     [
+      26,
+      "Drivers and wholesalers at delivery points"
+     ],
+     [
+      24,
+      "Producers"
+     ],
+     [
+      22,
+      "Women fruit sellers"
+     ],
+     [
+      6,
+      "Women food processors"
+     ]
+    ]
    },
    "chiffres": [
     {
@@ -32,7 +62,7 @@
    ],
    "sections": [
     {
-     "h": "What the Office wants to know",
+     "h": "Which improvements would be viable",
      "p": [
       "The Swiss Cooperation Office wants to know how the markets for fresh vegetables and locally processed products work, what traders lose for lack of storage, and which improvements would be viable. The study compares three development scenarios over three to five years."
      ]
@@ -83,7 +113,7 @@
     {
      "h": "First findings",
      "p": [
-      "These findings relate to the data collected from 2 to 5 December 2026 and delivered to the Office on 7 December. They will be completed and checked as data collection continues.",
+      "These findings relate to the data collected from 2 to 5 December 2026 and delivered to the Office on 7 December. They will be supplemented and checked as data collection continues.",
       "Over the three days before the interview, 80% of traders were unable to sell all their goods at the normal price, and 30% lost at least a fifth of their stock. A typical trader loses 8% of their goods in three days: 12.5% for roots and tubers such as taro or sweet potato, 3% for leafy vegetables such as sorrel. Heat and a lack of customers are each mentioned by 60% of traders. A room where produce could be left overnight, 100 m from the stall, would interest 83% of them, and more than half of those traders would pay at least XAF 300 per crate per night.",
       "Among traders, 87% pay a pitch fee, most often XAF 100 per day, mainly to the collector of the municipality or the central city hall. With cleaning, security and water, half of them pay at least XAF 150 per day. Yet 83% have no document guaranteeing their pitch, 48% say they receive nothing in return for what they pay, and 36% have been moved or evicted from a place of sale in the past two years. Outside the markets, 72% of traders say they set up there because there was no space inside.",
       "Per-kilogram prices come from the 56 purchases weighed from 2 to 4 December 2026. Tomatoes commonly sell for XAF 664 per kilo, onions for XAF 775 and sorrel for XAF 281."
@@ -91,7 +121,7 @@
      "table": {
       "head": [
        "Product",
-       "Common price",
+       "Typical price",
        "Usual range"
       ],
       "rows": [
@@ -134,7 +164,7 @@
      }
     },
     {
-     "h": "Next steps",
+     "h": "Data collection continues",
      "p": [
       "Surveys in small supermarkets, at the Dombolo wholesale depot and among producers in the surrounding area complete the December data collection. The results will feed into the calculation of the three scenarios, one of which is a storage service paid per crate in existing markets."
      ]
@@ -155,6 +185,24 @@
     "n": "400",
     "l": "conflict and violence events geolocated in Logone Oriental, Mandoul and Moyen-Chari"
    },
+   "points": {
+    "n": "400",
+    "u": "One dot per event recorded",
+    "g": [
+     [
+      220,
+      "Between herders and farmers"
+     ],
+     [
+      98,
+      "Community conflicts"
+     ],
+     [
+      82,
+      "Other events"
+     ]
+    ]
+   },
    "chiffres": [
     {
      "n": "400",
@@ -174,14 +222,14 @@
    ],
    "sections": [
     {
-     "h": "What the platform does",
+     "h": "Events validated before publication",
      "p": [
       "C-VIT takes the historical series of the Centre for Research in Anthropology and Human Sciences (CRASH) and presents it as a map, a dashboard and event records. Gender-based violence is tracked on the same footing as other conflicts, together with a map of the services available to survivors.",
       "Field relays enter new cases, even without a connection: the record is sent when the network returns. No case is published before it has been validated by the platform administrator."
      ]
     },
     {
-     "h": "What the data shows",
+     "h": "More than half of the events in Logone Oriental",
      "p": [
       "Logone Oriental accounts for more than half of the recorded events. The tolls reported in the records add up to 385 deaths, 219 people injured and 2,259 people displaced over the period."
      ],
@@ -211,9 +259,9 @@
      }
     },
     {
-     "h": "What changes in 2027",
+     "h": "Nationwide monitoring from 2027",
      "p": [
-      "From 1 January 2027, C-VIT collects its own data and extends its monitoring to the country's 23 provinces. Community radio stations and associations working against violence become the relays for this national coverage. The platform can be viewed at www.cvit.synergiesahel.org."
+      "From 1 January 2027, C-VIT will collect its own data and extend its monitoring to the country's 23 provinces. Community radio stations and associations working against violence will become the relays for this national coverage. The platform can be viewed at www.cvit.synergiesahel.org."
      ]
     }
    ],
@@ -232,16 +280,34 @@
     "n": "18",
     "l": "action plans prepared with the management of companies in N'Djaména, Moundou and Sarh"
    },
+   "points": {
+    "n": "18",
+    "u": "One dot per company",
+    "g": [
+     [
+      11,
+      "N'Djaména"
+     ],
+     [
+      3,
+      "Moundou"
+     ],
+     [
+      4,
+      "Sarh"
+     ]
+    ]
+   },
    "chiffres": [
     {
      "n": "160",
-     "l": "employees interviewed about the quality of their job.",
+     "l": "employees interviewed about the quality of their jobs.",
      "d": "Income, material conditions, working time, social protection, voice and representation, satisfaction: each dimension is scored out of 10."
     },
     {
      "n": "0.8 out of 10",
      "l": "average score for social protection in the project's companies.",
-     "d": "This is the lowest dimension in the survey and an area of work shared by all the companies supported."
+     "d": "This is the lowest-scoring dimension in the survey and an area of work shared by all the companies supported."
     },
     {
      "n": "107",
@@ -253,31 +319,31 @@
     {
      "h": "Companies that volunteered",
      "p": [
-      "The project's companies chose to take up a social responsibility approach. They work in construction, agro-industry, digital services, solar energy, mechanics, hairdressing or vocational training. Eleven are based in N'Djaména, three in Moundou and four in Sarh."
+      "The project's companies chose to commit to a social responsibility process. They work in construction, agro-industry, digital services, solar energy, mechanics, hairdressing and vocational training. Eleven are based in N'Djaména, three in Moundou and four in Sarh."
      ]
     },
     {
-     "h": "What we did",
+     "h": "An assessment for each company, then an action plan",
      "p": [
       "In October and November 2026, the team held an interview with the management of each of the eighteen companies and interviewed 160 employees. Each company received an assessment based on the seven core subjects of the ISO 26000 standard, with four levels of maturity, from \"to be started\" to \"consolidated\".",
       "From 16 November to 2 December 2026, a trainer held a session in each company combining management training, staff awareness-raising and a workshop to draw up the action plan together. Seventeen sessions took place; the eighteenth is to be rescheduled."
      ]
     },
     {
-     "h": "What employees say",
+     "h": "Social protection, a shared weak point",
      "p": [
       "Across the project, 91% of the employees interviewed consider their company to be honest, and the same share feel that everyone there is treated fairly. Social protection remains the shared weak point, with an average score of 0.8 out of 10."
      ]
     },
     {
-     "h": "What changes",
+     "h": "Eighteen draft plans sent to management",
      "p": [
       "Each management team receives a draft action plan within three working days of the session. By 3 December 2026, all eighteen drafts had been sent and two had already been approved by management.",
       "A second survey, at the end of the project, will measure what has changed for employees, using the same questions."
      ]
     }
    ],
-   "source": "Monitoring table of the support assignment, position at 3 December 2026; summary of the coverage of the job quality survey; CSR assessments based on the ISO 26000 standard, October and November 2026."
+   "source": "Monitoring table of the support assignment, status as at 3 December 2026; summary of the coverage of the job quality survey; CSR assessments based on the ISO 26000 standard, October and November 2026."
   },
   {
    "slug": "femmes-et-paix",
@@ -292,6 +358,27 @@
     "n": "18.0%",
     "l": "of the women interviewed take an active part in conflict prevention mechanisms"
    },
+   "points": {
+    "n": "18.0%",
+    "u": "One dot per woman interviewed",
+    "g": [
+     [
+      433,
+      "Active participation",
+      "18.0%"
+     ],
+     [
+      1022,
+      "Marginal role",
+      "42.5%"
+     ],
+     [
+      950,
+      "No participation",
+      "39.6%"
+     ]
+    ]
+   },
    "chiffres": [
     {
      "n": "18.0%",
@@ -304,14 +391,14 @@
      "d": "Women manage tensions every day, but this role is still rarely recognised."
     },
     {
-     "n": "1.2 billion",
-     "l": "XAF over three years, the indicative amount for the five recommended investments.",
+     "n": "XAF 1.2 billion",
+     "l": "over three years, the indicative amount for the five recommended investments.",
      "d": "A corps of women mediators, mixed committees, literacy, early warning led by women, and monitoring of the National Action Plan on Resolution 1325."
     }
    ],
    "sections": [
     {
-     "h": "What the survey measured",
+     "h": "Recent crises, starting within families",
      "p": [
       "The questionnaire was administered to 2,405 women aged 18 to 49, with a margin of error of 2 points at the 95% confidence level. Interviews with institutions, focus group discussions and a document review complement the answers.",
       "Domestic and family violence is reported most often (63.0%), ahead of inter-community (55.0%), pastoral (51.1%) and land conflicts (40.5%). In 62.8% of cases, the most recent crisis reported dates back less than two years."
@@ -327,7 +414,7 @@
     {
      "h": "The obstacles women mention",
      "p": [
-      "The obstacles are of different kinds, cultural, institutional and political, and call for different responses."
+      "The obstacles are of different kinds (cultural, institutional and political) and call for different responses."
      ],
      "table": {
       "head": [
@@ -363,7 +450,7 @@
      }
     },
     {
-     "h": "What the survey makes possible",
+     "h": "A baseline for measuring progress",
      "p": [
       "The values measured serve as the project's baseline: the same indicators, measured again, will show whether the place of women in mediation is growing, province by province.",
       "The recommendations are ranked by level of responsibility and costed at about XAF 1.2 billion over three years. The report sets one condition for their sustainability: the gradual inclusion of this expenditure in public budgets."
@@ -376,21 +463,30 @@
    "slug": "renfort-salamat",
    "publie": true,
    "titre": "In Salamat, agripreneurs are coached on their own farms",
-   "chapo": "The RENFORT project, funded by the Government of Chad and IFAD, aims to raise rural incomes by supporting young people and women who produce and process. From Am Timan, our incubation centre supports 480 agripreneurs in Salamat. A first cohort of 58 entrepreneurs was assessed, then coached close to where they work.",
+   "chapo": "The RENFORT project, funded by IFAD, the GEF and the European Union, aims to raise rural incomes by supporting young people and women working in production and processing. From Am-Timan, our incubation centre supports 480 agripreneurs in Salamat. A first cohort of 58 entrepreneurs was assessed, then coached close to where they work.",
    "programme": "RENFORT",
-   "partenaires": "IFAD, Government of Chad",
+   "partenaires": "IFAD, GEF, European Union",
    "zone": "Salamat province",
    "periode": "Since January 2026",
    "une": {
     "n": "480",
-    "l": "agripreneurs supported in Salamat by our incubation centre in Am Timan"
+    "l": "agripreneurs supported in Salamat by our incubation centre in Am-Timan"
+   },
+   "points": {
+    "n": "480",
+    "u": "One dot per agripreneur",
+    "g": [
+     [
+      58,
+      "Assessed in January 2026, first cohort"
+     ],
+     [
+      422,
+      "Other agripreneurs supported"
+     ]
+    ]
    },
    "chiffres": [
-    {
-     "n": "67%",
-     "l": "women among the 58 entrepreneurs of the first cohort.",
-     "d": "Women are strongly represented in market gardening but are less often formally registered than men: 3.4% against 10.3%."
-    },
     {
      "n": "72%",
      "l": "of entrepreneurs had no administrative documents at the start.",
@@ -398,30 +494,30 @@
     },
     {
      "n": "8 pairs",
-     "l": "of coaches, in technical and agribusiness skills, led by 2 supervisors based in Am Timan.",
+     "l": "of coaches, combining technical and agribusiness skills, led by 2 supervisors based in Am-Timan.",
      "d": "\"See, do, analyse\" method and GPS tracking of visits."
     }
    ],
    "sections": [
     {
-     "h": "What the assessment showed",
+     "h": "Financial management, a common weak point",
      "p": [
       "In January 2026, 58 of the 60 entrepreneurs in the first cohort answered a full questionnaire. On average they are 33.8 years old and have 6.5 years of experience. Livestock (47%) and market gardening (43%) dominate, far ahead of processing (5%).",
       "Financial management is the shared weak point: 24% have a dedicated account, with a bank or mobile money service, and 96.6% finance their activity from their own funds. Mixing household and business finances prevents them from building up working capital for the next season."
      ]
     },
     {
-     "h": "What we did",
+     "h": "One shared module and support for each value chain",
      "p": [
       "Coaching takes place on the farm, so that women who cannot be away from home can benefit from it.",
       "A module taken by everyone covers business registration, with help in preparing the file and going to the registration desk; management, with a picture-based cash book designed for people with low literacy; and digital tools, with the set-up of WhatsApp Business.",
-      "Market gardeners work on irrigation, storing onions in ventilated huts and selling jointly to Am Timan. Livestock farmers work on vaccination, feed rations and timing sales around Tabaski (Eid al-Adha) and Ramadan."
+      "Market gardeners work on irrigation, storing onions in ventilated huts and selling jointly to Am-Timan. Livestock farmers work on vaccination, feed rations and timing sales around Tabaski (Eid al-Adha) and Ramadan."
      ]
     },
     {
-     "h": "What changes",
+     "h": "Monthly monitoring until the end of each cohort",
      "p": [
-      "The second cohort, in Am Timan and the department of Aboudeïa, follows the same path. The indicators tracked each month, broken down by sex and age, count the entrepreneurs supported, the support plans approved, the coaching sessions and the business plans produced. At the end of each cohort, they will show what the coaching has achieved."
+      "The second cohort, in Am-Timan and the department of Aboudeïa, follows the same path. The indicators tracked each month, broken down by sex and age, count the entrepreneurs supported, the support plans approved, the coaching sessions and the business plans produced. At the end of each cohort, they will show what the coaching has achieved."
      ]
     }
    ],
@@ -430,21 +526,33 @@
   {
    "slug": "swedd-communication",
    "publie": true,
-   "titre": "SWEDD+ messages reached 536,394 people on Facebook in five months",
-   "chapo": "We run digital communication for the SWEDD+ project in Chad. From January to May 2026, with no advertising budget, the project's Facebook page recorded nearly 1.2 million views on girls' schooling, women's economic empowerment and reproductive health.",
+   "titre": "SWEDD+ messages drew 1.2 million views on Facebook in five months, with no advertising",
+   "chapo": "We run digital communication for the SWEDD+ project in Chad. From January to May 2026, with no advertising budget, the project's Facebook page published content on girls' schooling, women's economic empowerment and reproductive health.",
    "programme": "SWEDD+",
    "partenaires": "World Bank, Government of Chad",
    "zone": "Chad",
    "periode": "January to October 2026",
    "une": {
-    "n": "536,394",
-    "l": "people reached in five months by SWEDD+ messages on Facebook, with no paid advertising"
+    "n": "1,196,637",
+    "l": "views in five months for SWEDD+ messages on Facebook, with no paid advertising",
+    "p": "January to May 2026"
+   },
+   "points": {
+    "n": "1,196,637",
+    "u": "One dot for every 1,000 views",
+    "g": [
+     [
+      1197,
+      "Views, with no paid advertising",
+      "1,196,637"
+     ]
+    ]
    },
    "chiffres": [
     {
-     "n": "536,394",
-     "l": "unique viewers on Facebook, from 1 January to 23 May 2026.",
-     "d": "With 1,196,637 views and 20,759 reactions, comments and shares, and no sponsored posts."
+     "n": "1,196,637",
+     "l": "views on Facebook, from 1 January to 23 May 2026.",
+     "d": "With 20,759 reactions, comments and shares, and no sponsored posts."
     },
     {
      "n": "32,043",
@@ -454,7 +562,7 @@
     {
      "n": "38.2%",
      "l": "female audience on Instagram.",
-     "d": "Launched as a secondary channel, Instagram targets connected young people and a more mixed audience than Facebook's."
+     "d": "Launched as a secondary channel, the Instagram account targets connected young people and a more mixed audience than Facebook's."
     }
    ],
    "sections": [
@@ -472,10 +580,10 @@
      ]
     },
     {
-     "h": "What we take from this",
+     "h": "An audience with too few women",
      "p": [
       "The Facebook audience remains mostly male, and links to external resources were clicked only five times between January and May.",
-      "Since 24 May 2026, three campaigns of sponsored posts have been launched for the first time, with a total budget of USD 66.10. Reaching more women is one of the priorities set for the next phase."
+      "Since 24 May 2026, three campaigns of sponsored posts have been launched, the project's first, with a total budget of USD 66.10. Reaching more women is one of the priorities set for the next phase."
      ]
     }
    ],
@@ -485,7 +593,7 @@
    "slug": "serie-karima",
    "publie": true,
    "titre": "In the Karima series, a Chadian teenager stands up for her right to choose",
-   "chapo": "Karima is 12 in the first season and 16 in the second. With the SWEDD+ project, we produced the 25 animated episodes that tell the story of her life in the village of Illalsalam, to open a dialogue about school and early marriage between teenagers and their families.",
+   "chapo": "Karima is 12 in the first season and 16 in the second. With the SWEDD+ project, we produced the 25 animated episodes that tell the story of her life in the village of Illalsalam, to open a dialogue between teenagers and their families about school and early marriage.",
    "programme": "SWEDD+",
    "partenaires": "World Bank, Government of Chad, Green Concept",
    "zone": "Chad",
@@ -493,6 +601,20 @@
    "une": {
     "n": "25",
     "l": "animated episodes produced over two seasons for the SWEDD+ project in Chad"
+   },
+   "points": {
+    "n": "25",
+    "u": "One dot per episode",
+    "g": [
+     [
+      10,
+      "Season 1"
+     ],
+     [
+      15,
+      "Season 2, \"Choisir pour Demain\" (Choosing for Tomorrow)"
+     ]
+    ]
    },
    "chiffres": [
     {
@@ -527,17 +649,29 @@
      ]
     },
     {
-     "h": "Scripts discussed with the project and the administration",
+     "h": "The series as seen by SWEDD Africa",
      "p": [
-      "We carried out season 2 in a consortium with Green Concept, from January to July 2026. The scripts, characters, drawings, voices and then the episodes were submitted step by step to a committee made up of the SWEDD+ project management unit and officials from the ministry in charge of planning.",
-      "These sessions shaped the story. In June 2026, the committee recommended that Karima consult a village dignitary before renovating the Safe Space, so that the young people's initiative would respect community customs."
+      "In May 2025, SWEDD Africa, the regional website of the SWEDD+ initiative, published an article about the series. It introduces Karima, who questions tradition while respecting her culture; her aunt Adjiné, pregnant and exhausted; and her classmate Geneviève, whose father announces her arranged marriage.",
+      "The article quotes a question Karima asks her mother: \"In our community, tradition is a source of pride... but is it always fair?\""
+     ],
+     "lien": [
+      "Read article",
+      "https://www.sweddafrica.org/en/karima-new-animated-series-sparks-dialogue-girls-rights-chad",
+      "Read article from SWEDD Africa about the Karima series, new tab"
      ]
     },
     {
-     "h": "Broadcasting has begun, the effect remains to be measured",
+     "h": "Scripts discussed with the project and the administration",
      "p": [
-      "Season 2 episodes have been released on the project's YouTube channel since August 2026. We also recommended broadcasting on television and community radio, and screenings in villages.",
-      "We do not yet know whether the series is changing opinions. Our closing report proposes tracking its audience, then the knowledge and attitudes reported by viewers. The series belongs to the SWEDD+ project in Chad, which can go on broadcasting it after our work ends."
+      "We carried out season 2 in a consortium with Green Concept, from January to July 2026. The scripts, characters, drawings, voices and then the episodes were submitted step by step to a committee made up of the SWEDD+ project management unit and officials from the ministry in charge of planning.",
+      "These discussions shaped the story. In June 2026, the committee recommended that Karima consult a village dignitary before renovating the Safe Space, so that the young people's initiative would respect community customs."
+     ]
+    },
+    {
+     "h": "Broadcasting has begun; the effect remains to be measured",
+     "p": [
+      "The series has been broadcast on television and online, where the project's YouTube channel has been releasing season 2 episodes since August 2026. We also recommended broadcasts on community radio and screenings in villages.",
+      "We do not yet know whether the series is changing opinions. Our closing report proposes tracking the series' audience, then the knowledge and attitudes reported by viewers. The series belongs to the SWEDD+ project in Chad, which can go on broadcasting it after our work ends."
      ]
     }
    ],
@@ -546,20 +680,38 @@
   {
    "slug": "hub-jeune-salamat",
    "publie": true,
-   "titre": "In Salamat, every woman with a phone was able to use HUB JEUNE on her own",
-   "chapo": "In October 2026, 48 women in Am Timan discovered HUB JEUNE, the SWEDD+ project's learning platform. Within two weeks, 17 of them had completed a course and passed the final test. Nineteen others could not register because they had no Android phone.",
+   "titre": "In Salamat, 23 women were able to use HUB JEUNE on their own",
+   "chapo": "In October 2026, 48 women in Am-Timan were introduced to HUB JEUNE, the SWEDD+ project's learning platform. Within two weeks, 17 of them had completed a course and passed the final test. Nineteen others could not register because they had no Android phone.",
    "programme": "SWEDD+",
    "partenaires": "World Bank, Government of Chad, Hub Jeune Consortium, AJRPS-BADIA",
    "zone": "Salamat province",
    "periode": "October 2026",
    "une": {
     "n": "48",
-    "l": "women trained on the HUB JEUNE platform in Am Timan in October 2026"
+    "l": "women trained on the HUB JEUNE platform in Am-Timan in October 2026"
+   },
+   "points": {
+    "n": "48",
+    "u": "One dot per participant",
+    "g": [
+     [
+      17,
+      "Certificate of completion earned"
+     ],
+     [
+      12,
+      "Account opened, no certificate"
+     ],
+     [
+      19,
+      "No Android phone"
+     ]
+    ]
    },
    "chiffres": [
     {
      "n": "48",
-     "l": "women trained, out of the 50 members of two groups in Am Timan.",
+     "l": "women trained, out of the 50 members of two groups in Am-Timan.",
      "d": "Four groups, two days each, from 12 to 22 October 2026."
     },
     {
@@ -575,21 +727,21 @@
    ],
    "sections": [
     {
-     "h": "A platform designed for basic phones",
+     "h": "Lessons to download, then follow offline",
      "p": [
-      "Online since August 2026, HUB JEUNE offers ten modules: literacy, financial education, digital skills, violence prevention and four vocational tracks, from market gardening to small ruminant farming. Lessons can be downloaded, then followed offline.",
+      "Online since August 2026, HUB JEUNE offers ten modules: literacy, financial education, digital skills, violence prevention and four vocational tracks, from market gardening to small-ruminant farming. Lessons can be downloaded, then followed offline.",
       "The platform was built for the SWEDD+ project management unit by the Hub Jeune Consortium, of which Synergie Sahel is a member."
      ]
     },
     {
      "h": "Learning by imitation",
      "p": [
-      "The pilot took place from 6 to 29 October 2026 with the local partner AJRPS-BADIA, among two women's groups running income-generating activities.",
+      "The pilot took place from 6 to 29 October 2026 with the local partner AJRPS-BADIA, for two women's groups running income-generating activities.",
       "Each group watched a video guide on the first day, then used the platform on a phone on the second, with a trainer. The session ended with an unaided exercise, projector off. All 23 women with a phone completed it, out of 43 present on those days. One week after the last training session, the participants who came to the follow-up presented the platform to the group themselves."
      ]
     },
     {
-     "h": "The shortage of phones weighs on the results",
+     "h": "The shortage of phones held back the results",
      "p": [
       "Nineteen of the 48 participants had no Android phone. They followed the lessons on a neighbour's device, without being able to open an account. Of the numerical targets set at the start, only the one for completed courses was met."
      ],
@@ -629,9 +781,9 @@
      }
     },
     {
-     "h": "Literacy draws more interest than economic gain",
+     "h": "Literacy draws more interest than the prospect of an income",
      "p": [
-      "We expected the prospect of an income to be the main motivation. Of the 23 registrations made during the training, 18 were for literacy and five for the vocational tracks. The trainers link this choice to the participants' level of education.",
+      "We expected the prospect of an income to be the main motivation. Of the 23 registrations made during the training, 18 were for literacy and 5 for the vocational tracks. The trainers link this choice to the participants' level of education.",
       "The pilot measures use of the platform. It does not yet tell us what the participants have retained, or whether their income has changed.",
       "The report recommends extending the roll-out to the project's other provinces on three conditions: equipping participants, funding connectivity during sessions and giving local facilitators time for follow-up. The decision rests with the SWEDD+ project."
      ]

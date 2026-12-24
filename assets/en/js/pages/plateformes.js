@@ -1,144 +1,105 @@
-// Rubrique Plateformes (/plateformes/) : la gamme présentée dans une scène à barre latérale.
-// Sur grand écran, la scène reste fixe pendant le défilement et chaque plateforme prend le relais à son tour ;
-// un clic dans la barre latérale y mène directement. Sur petit écran, la barre devient horizontale (clic ou glissé).
+// Rubrique Plateformes (/plateformes/) : à l'ouverture, un réseau que l'on coupe et que l'on rétablit (reseau.js) ;
+// ensuite un chapitre par plateforme, avec son écran, ses fonctions et ses chiffres.
 import { PLATS } from "../donnees.js";
-import { ICO } from "../icones.js";
-import { tete, bande } from "../composants.js";
-import { esc, ARR, SYNEX } from "../outils.js";
+import { lienFleche, nomLu } from "../composants.js";
+import { esc, typo, ARR } from "../outils.js";
+import { mots, trame, formulaire } from "./accueil.js";
+import { titre, figure, finDePage } from "./blocs.js";
+import { IMPACT } from "./impact.js";
 
+/* ===== Ouverture : quatre téléphones, un réseau, une base ===== */
+/* Longueur de chaque ligne de la base au départ, en colonnes de quatre fiches. */
+const DEPART = [9, 6, 8, 5];
+const tete = () => `<section class="ac hh"><div class="ac-in">
+<h1 class="oz-titre hh-titre page-title-anchor" tabindex="-1">${mots("Collecting and\u00a0learning, even without a\u00a0network")}</h1>
+<p class="oz-lede">Platforms designed in Chad for the realities of the Sahel: conflict monitoring, data collection and learning by phone.</p>
+<figure class="rx"><div class="rx-noms"><span>On the phone</span><div class="rx-cde"><button type="button" class="rx-bouton">Cut the network</button><p class="rx-etat">Network restored: the records reach the database.</p></div><span>In the database</span></div>
+<div class="rx-champ" aria-hidden="true">${DEPART.map((n, r) => `<div class="rx-l" style="--n:${n};--m:0" data-n="${n}"><span class="rx-tel"><span class="rx-fiches">${`<i></i>`.repeat(12)}</span></span><span class="rx-fil" style="--r:${r}"></span><span class="rx-base"></span></div>`).join("")}</div>
+<figcaption>${esc(typo("How it works: a record entered offline stays on the phone, then is sent when the network returns. In orange, the latest batch sent."))}</figcaption></figure>
+</div></section>`;
+
+/* ===== Un chapitre par plateforme ===== */
 const nom = p => p.k.split(" · ")[0],
   sous = p => p.k.split(" · ")[1] || "";
+/** cle : suffixe de classe ; t : titre ; nom : nom lu du bouton ; recit : [texte, adresse, options] ; vue : illustration ; points : figure en points. */
+const chapitre = (
+  p,
+  { cle, t, nom: lu, recit, vue, points = "" }
+) => `<section class="ac po po--${cle}"><div class="ac-in">
+<div class="po-haut"><div class="po-txt">${titre(t)}
+<p class="po-k"><b>${esc(nom(p))}</b>, ${esc(typo(sous(p)))}</p>
+<p class="ac-p">${esc(typo(p.d))}</p>
+<ul class="po-pts">${p.pts.map(x => `<li>${esc(typo(x))}</li>`).join("")}</ul>
+<div class="po-liens"><a class="ac-bouton" href="${p.l[1]}"${nomLu(lu)}>${esc(p.l[0])} ${ARR}</a>${lienFleche(...recit)}</div></div>
+<div class="po-vue">${vue}</div></div>
+<div class="po-bas${points ? " a-points" : ""}"><div><h3 class="po-ctx">${esc(typo(p.ctx))}</h3>
+<dl class="po-kpi">${p.kpi.map(([n, l]) => `<div><dt>${esc(typo(l))}</dt><dd>${esc(typo(n))}</dd></div>`).join("")}</dl></div>${points}</div>
+</div></section>`;
 
+/* C-VIT : événements recensés par province, tableau du récit d'impact ; un point par événement. */
+const VEILLE = "veille-conflits-c-vit";
+const evenements = () => {
+  const table = (IMPACT.find(a => a.slug === VEILLE)?.sections || []).map(x => x.table).find(Boolean),
+    l = (table ? table.rows : []).map(([z, n]) => [z, Number(n)]).filter(([z, n]) => z !== "Total" && n > 0);
+  return l.length
+    ? `<div class="po-points"><p class="po-un">One dot per event recorded by CRASH, from May 2021 to February 2026</p>
+<ul>${l.map(([z, n], i) => `<li><p><b>${n}</b> ${esc(z)}</p>${trame("po" + i, n, 72, "po-tr tr--large")}${trame("pe" + i, n, 36, "po-tr tr--etroit")}</li>`).join("")}</ul></div>`
+    : "";
+};
+
+/* HUB JEUNE : les participantes du pilote, en clair celles qui ont obtenu l'attestation. */
+const participantes = (n, vif) => {
+  const trait = (a, b) =>
+    Array.from({ length: b - a }, (_, k) => a + k)
+      .map(i => `M${(i % 16) * 10 + 5} ${Math.floor(i / 16) * 10 + 5}h0`)
+      .join("");
+  return `<div class="po-points"><p class="po-un">One dot per pilot participant; in orange, the certificates earned</p>
+<svg class="po-pil" viewBox="0 0 160 ${Math.ceil(n / 16) * 10}" aria-hidden="true" focusable="false"><path d="${trait(vif, n)}"/><path class="est-vif" d="${trait(0, vif)}"/></svg></div>`;
+};
+
+const preuve = () => `<section class="ac hg"><div class="ac-in hg-grille">
+<div>${titre("Zottle, tested on our own assignments first")}
+<p class="ac-p">${esc(typo("Our Data and AI team developed the platform, which we offer to our partners. For the Swiss Agency for Development and Cooperation (SDC), it is used to collect data for the study of local produce markets in N'Djaména."))}</p>
+<p class="hg-liens">${lienFleche("The story", "/en/impact/ndjamena-markets/", { nom: "The story of the markets study" })}</p></div>
+${figure("marches-enqueteur-tablette-1000.jpg", "hg-photo", "(max-width: 899px) calc(100vw - 40px), 640px")}
+</div></section>`;
+
+const TAILLES = "(max-width: 899px) calc(100vw - 40px), 50vw";
+const SUITES = [
+  [
+    "Project map",
+    "The register of entrepreneurship support projects, to filter and download.",
+    "/en/project-map/"
+  ],
+  ["Projects", "Our assignments in Chad, province by province.", "/en/projects/"],
+  ["Impact", "Figures recorded on our assignments, with the method used.", "/en/impact/"]
+];
 export function pagePlateformes() {
-  return (
-    tete(
-      "Our digital platforms.",
-      "Platforms designed in N'Djaména. Zottle was developed by our Data and AI team and tested on our own assignments before being offered to our partners. HUB JEUNE was built by the Hub Jeune Consortium, of which we are a member. The Chad Conflict and Violence Tracker presents CRASH data on conflicts and on services for GBV survivors in southern Chad.",
-      18
-    ) +
-    `<section class="pf" style="--n:${PLATS.length}" aria-label="Our range of platforms"><div class="pf-colle">
-<div class="pf-barre" role="tablist" aria-label="Choose a platform" aria-orientation="vertical">${PLATS.map((p, i) => `<button class="pf-choix${i ? "" : " actif"}" type="button" role="tab" id="pf-c${i}" aria-controls="pf-f${i}" aria-selected="${i ? "false" : "true"}" tabindex="${i ? -1 : 0}"><span class="pf-jauge" aria-hidden="true"><span></span></span><span class="pf-ico" aria-hidden="true">${ICO[p.ic]}</span><span class="pf-choix-t"><b>${esc(nom(p))}</b><span>${esc(sous(p))}</span></span></button>`).join("")}
-<p class="pf-aide" aria-hidden="true">Scroll or click</p></div>
-<div class="pf-scene">${PLATS.map(
-      (
-        p,
-        i
-      ) => `<article class="pf-fiche pf-c${i}" role="tabpanel" id="pf-f${i}" aria-labelledby="pf-c${i}"${i ? " hidden" : ""}>
-<div class="pf-texte"><p class="pf-sur">${esc(nom(p))}</p><h2 class="pf-titre">${esc(p.t)}</h2><p class="pf-lede">${esc(p.d)}</p>
-<ul class="pf-pts">${p.pts.map(x => `<li>${esc(x)}</li>`).join("")}</ul>
-<a class="pf-lien" href="${p.l[1]}"${p.l[2] && p.l[1] !== SYNEX ? ' target="_blank" rel="noopener"' : ""}>${esc(p.l[0])} ${ARR}</a></div>
-<div class="pf-chiffres"><p class="pf-ctx">${esc(p.ctx)}</p>${p.kpi.map((k, j) => `<div class="pf-kpi pf-kpi--${j + 1}"><span class="pf-kpi-n">${esc(k[0])}</span><span class="pf-kpi-l">${esc(k[1])}</span></div>`).join("")}</div>
-</article>`
-    ).join("")}</div></div></section>` +
-    bande("Run a data collection exercise in the provinces", "Contact us", "/en/contact/")
-  );
-}
-
-/* Comportements : défilement (grand écran), clic, flèches du clavier, glissé du doigt (petit écran). */
-let nettoyer = null;
-export function liePlateformes() {
-  if (nettoyer) nettoyer();
-  const sec = document.querySelector(".pf");
-  if (!sec) return;
-  const btn = [...sec.querySelectorAll(".pf-choix")],
-    n = btn.length,
-    grand = matchMedia("(min-width: 900px)");
-  let cur = 0;
-  const montrer = (i, focus) => {
-    if (i === cur && !focus) return;
-    cur = i;
-    btn.forEach((b, j) => {
-      const on = j === i;
-      b.classList.toggle("actif", on);
-      b.classList.toggle("passe", j < i);
-      b.setAttribute("aria-selected", on);
-      b.tabIndex = on ? 0 : -1;
-      const f = document.getElementById(b.getAttribute("aria-controls"));
-      f.hidden = !on;
-      /* Fiche affichée par un changement de plateforme : volet mécanique (pf-entre dans site.css). Pas au
-         chargement de la page, pour que le texte s'affiche tout de suite. */
-      f.classList.remove("pf-entre");
-      if (on) {
-        void f.offsetWidth;
-        f.classList.add("pf-entre");
-      }
-    });
-    if (focus) btn[i].focus({ preventScroll: true });
-    if (!grand.matches) {
-      const bar = btn[i].parentElement;
-      bar.scrollTo({ left: btn[i].offsetLeft - 20, behavior: "smooth" });
-    }
-  };
-  /* Grand écran : la position dans la section choisit la plateforme et remplit sa jauge. */
-  const course = () => sec.offsetHeight - innerHeight;
-  const surDefil = () => {
-    if (!grand.matches) return;
-    const r = sec.getBoundingClientRect(),
-      p = Math.min(0.9999, Math.max(0, -r.top / Math.max(1, course()))) * n,
-      i = Math.floor(p);
-    btn.forEach((b, j) => b.style.setProperty("--g", j < i ? 1 : j > i ? 0 : (p - i).toFixed(3)));
-    montrer(i);
-  };
-  const aller = (i, focus) => {
-    if (grand.matches) {
-      const y = scrollY + sec.getBoundingClientRect().top + (course() * (i + 0.02)) / n;
-      scrollTo({ top: y, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
-      if (focus) btn[i].focus({ preventScroll: true });
-    } else {
-      btn.forEach((b, j) => b.style.setProperty("--g", j <= i ? 1 : 0));
-      montrer(i, focus);
-    }
-  };
-  btn.forEach((b, i) => {
-    b.addEventListener("click", () => aller(i));
-    b.addEventListener("keydown", e => {
-      const j = { ArrowDown: i + 1, ArrowRight: i + 1, ArrowUp: i - 1, ArrowLeft: i - 1, Home: 0, End: n - 1 }[e.key];
-      if (j === undefined) return;
-      e.preventDefault();
-      aller((j + n) % n, true);
-    });
-  });
-  /* Petit écran : glisser la fiche vers la gauche ou la droite. */
-  let x0 = null;
-  const scene = sec.querySelector(".pf-scene");
-  scene.addEventListener(
-    "touchstart",
-    e => {
-      x0 = e.touches[0].clientX;
-    },
-    { passive: true }
-  );
-  scene.addEventListener(
-    "touchend",
-    e => {
-      if (x0 === null || grand.matches) return;
-      const dx = e.changedTouches[0].clientX - x0;
-      x0 = null;
-      if (Math.abs(dx) > 50) aller((cur + (dx < 0 ? 1 : -1) + n) % n);
-    },
-    { passive: true }
-  );
-  let att = false;
-  const tic = () => {
-    if (!sec.isConnected) {
-      nettoyer();
-      return;
-    }
-    if (!att) {
-      att = true;
-      requestAnimationFrame(() => {
-        att = false;
-        surDefil();
-      });
-    }
-  };
-  addEventListener("scroll", tic, { passive: true });
-  addEventListener("resize", tic);
-  nettoyer = () => {
-    removeEventListener("scroll", tic);
-    removeEventListener("resize", tic);
-    nettoyer = null;
-  };
-  if (!grand.matches) btn[0].style.setProperty("--g", 1);
-  surDefil();
+  const [cvit, zottle, hub] = PLATS;
+  return [
+    tete(),
+    chapitre(cvit, {
+      cle: "cvit",
+      t: "Tracking conflicts, village by village",
+      recit: ["The story", `/impact/${VEILLE}/`, { nom: "The story of conflict monitoring" }],
+      vue: figure("cvit-tableau-de-bord-1000.jpg", "hg-photo po-ecran", TAILLES),
+      points: evenements()
+    }),
+    chapitre(zottle, {
+      cle: "zottle",
+      t: "Collecting offline, deciding every\u00a0week",
+      recit: ["The assignment", "/en/projects/?projet=0", { nom: "The assignment: N'Djaména markets study" }],
+      vue: `<div class="po-formulaire">${formulaire()}</div>`
+    }),
+    preuve(),
+    chapitre(hub, {
+      cle: "hub",
+      nom: "Contact us for a demonstration of HUB JEUNE",
+      t: "Learning on an Android phone, even\u00a0offline",
+      recit: ["The story", "/impact/hub-jeune-salamat/", { nom: "The story of the HUB JEUNE pilot" }],
+      vue: figure("hub-jeune-telephone-1000.jpg", "hg-photo", TAILLES),
+      points: participantes(...hub.kpi.slice(1).map(k => Number(k[0])))
+    }),
+    finDePage("Run a data collection exercise in the provinces", SUITES)
+  ].join("\n");
 }

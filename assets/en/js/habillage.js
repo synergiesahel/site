@@ -9,13 +9,7 @@ import { tuile } from "./composants.js";
    avant que la jointure n'entre dans l'écran (engrener() dans animations.js), rien du tout si le visiteur demande
    moins d'animations. */
 const TONS = [
-  [/blocs--chaine/, "chaine"],
-  [/blocs--joint/, "blocsj"],
-  /* Autres grilles de blocs de couleur (Impact) : jointives avec une section sombre, comme sur Expertises. */
-  [/^blocs\b/, "chaine"],
-  [/joint-blanc/, "blancj"],
-  [/band--rouille/, "rouille"],
-  [/hero--sombre|\bdiapo\b|band--sombre|cta-band|tete-motion--sombre/, "sombre"],
+  [/hero--sombre|band--sombre|cta-band|tete-motion--sombre/, "sombre"],
   [/band--sable/, "sable"],
   [/band--tint|tete-motion--clair/, "creme"]
 ];
@@ -49,19 +43,6 @@ const joint = (a, b) =>
       ? `<div class="joint joint--meca joint--de-${a}" aria-hidden="true"><span class="joint-cremaillere"></span>${ROUES}</div>`
       : ""
     : `<div class="joint joint--de-${a} joint--vers-${b}" aria-hidden="true"><span class="joint-dents">${dents(DENTS)}</span></div>`;
-/* Page Projets : sous les blocs de domaines, les dents pendent de la couleur des blocs de la dernière rangée. */
-const JOINTS = {
-  "blocsj>blancj": `<div class="joint joint--pendant joint--de-blanc" aria-hidden="true"><span class="joint-dents">${dents(12)}</span></div>`,
-  /* Blocs de couleur enchaînés (Expertises) : jointifs entre eux et avec le bandeau rouille qui suit. */
-  "sombre>chaine": "",
-  "chaine>chaine": "",
-  "chaine>rouille": ""
-};
-const SANS_J = t => (t === "blocsj" || t === "blancj" || t === "chaine" ? "blanc" : t);
-function liaison(a, b) {
-  if (a + ">" + b in JOINTS) return JOINTS[a + ">" + b];
-  return joint(SANS_J(a), SANS_J(b));
-}
 function decouper(h) {
   const blocs = [],
     re = /<(\/?)(section|article|div)\b[^>]*>/g;
@@ -99,11 +80,11 @@ function transitions(h) {
       return;
     }
     const t = tonDe(m[2]);
-    if (prec) out += liaison(prec, t);
+    if (prec) out += joint(prec, t);
     out += b;
     prec = t;
   });
-  return out + (prec ? liaison(prec, "brun") : "");
+  return out + (prec ? joint(prec, "brun") : "");
 }
 export const avecTransitions = r => {
   if (r.__t) return r;
@@ -116,25 +97,16 @@ export const avecTransitions = r => {
 const VERS = {
   expertises: ["Expertise", "What we do, from field surveys to business incubation."],
   projets: ["Projects", "Our assignments in Chad, province by province."],
-  cartographie: ["Project map", "Projects supporting entrepreneurship, which you can filter and download."],
-  impact: ["Impact", "Figures recorded at the end of our assignments, with the method used."],
+  cartographie: ["Project map", "The register of entrepreneurship support projects, to filter and download."],
+  impact: ["Impact", "Figures recorded on our assignments, with the method used."],
   plateformes: ["Platforms", "Zottle, HUB JEUNE and the Chad Conflict and Violence Tracker."],
   histoire: ["Our history", "Our assignments since 2019, place by place."],
   equipe: ["Team", "Management, advisory board, team and associate consultants."],
-  candidature: ["Join our roster", "Enumerators, supervisors, coaches and consultants across Chad."]
+  candidature: ["Join us", "Enumerators, supervisors, coaches and consultants across Chad."]
 };
 const SUITES = {
-  expertises: ["projets", "impact", "cartographie"],
-  projets: ["impact", "cartographie", "histoire"],
-  cartographie: ["projets", "plateformes", "impact"],
-  impact: ["projets", "expertises", "histoire"],
-  plateformes: ["cartographie", "projets", "impact"],
-  histoire: ["projets", "impact", "equipe"],
-  equipe: ["candidature", "histoire", "projets"],
   candidature: ["equipe", "histoire", "projets"],
-  contact: ["projets", "impact", "expertises"],
-  "expertises/*": ["projets", "impact", "equipe"],
-  "impact/*": ["impact", "projets", "expertises"]
+  contact: ["projets", "impact", "expertises"]
 };
 const blocSuite = k => {
   const l = SUITES[k] || SUITES[k.split("/")[0] + "/*"];
@@ -153,21 +125,8 @@ export const avecSuite = (k, r) => q => {
    après l'autre au chargement, comme les pistons d'une mécanique (CSS seul, figé si le visiteur demande moins
    d'animations). La valeur donne le ton de l'en-tête ; le motif des colonnes change d'une rubrique à l'autre. */
 export const MOTIONS_PAGES = {
-  expertises: "sombre",
-  projets: "clair",
-  cartographie: "sombre",
-  plateformes: "sombre",
-  impact: "clair",
-  histoire: "sombre",
-  equipe: "clair",
   candidature: "sombre",
   contact: "sombre",
-  "expertises/etudes-et-enquetes": "clair",
-  "expertises/entrepreneuriat-et-incubation": "clair",
-  "expertises/assistance-technique": "sombre",
-  "expertises/suivi-evaluation": "clair",
-  "expertises/numerique-et-formation": "sombre",
-  "expertises/genre-et-cohesion-sociale": "clair",
   404: "clair"
 };
 const TETE = '<section class="sec pt-page pb-md">';

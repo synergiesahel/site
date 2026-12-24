@@ -7,7 +7,7 @@ export function pageContact() {
   return (
     tete(
       "Contact Synergie Sahel.",
-      "Describe what you need in a few lines. We will reply within 48 hours with an initial reading and a proposed scope of work.",
+      "Describe what you need in a few lines. We will reply within 48 hours with an initial assessment and a proposed scope of work.",
       15
     ) +
     `
@@ -23,18 +23,19 @@ export function pageContact() {
 <div class="form" id="cform">
 <div class="two"><label>Name<input id="c-n" type="text" autocomplete="name"></label><label>Organisation<input id="c-o" type="text" autocomplete="organization"></label></div>
 <label>Email<input id="c-e" type="email" autocomplete="email"></label>
-<label>Type of need<select id="c-t"><option>Study or survey</option><option>Incubation and entrepreneurship</option><option>Technical assistance</option><option>Monitoring and evaluation</option><option>Data platform</option><option>Other</option></select></label>
+<label>Type of need<select id="c-t" required><option value="">Choose a type of need</option><option>Study or survey</option><option>Incubation and entrepreneurship</option><option>Technical assistance</option><option>Monitoring and evaluation</option><option>Data platform</option><option>Other</option></select></label>
 <label>Your message<textarea id="c-m" placeholder="Context, area, timeline, funder"></textarea></label>
-<div><button class="btn btn-primary" id="c-send" type="button">Prepare the email ${ARR}</button></div>
+<div><button class="btn btn-primary" id="c-send" type="button" aria-label="Prepare email with my message">Prepare email ${ARR}</button></div>
 <p class="note">The button opens your email application with the message already filled in. No data is stored on this site.</p>
 </div>
 </div></section>` +
     `
-${bande("Apply as an enumerator, supervisor or consultant", "Join our roster", "/en/join-our-roster/")}`
+${bande("Apply as an enumerator, supervisor or consultant", "Join us", "/en/join-our-roster/")}`
   );
 }
 export function lieContact() {
   $("#c-send").addEventListener("click", () => {
+    if (!$("#c-t").reportValidity()) return;
     const v = id => (document.getElementById(id) || {}).value || "";
     const body = `Name: ${v("c-n")}\nOrganisation: ${v("c-o")}\nEmail: ${v("c-e")}\nNeed: ${v("c-t")}\n\n${v("c-m")}`;
     location.href = `mailto:salamat@synergiesahel.org?subject=${encodeURIComponent("Assignment request: " + v("c-t"))}&body=${encodeURIComponent(body)}`;

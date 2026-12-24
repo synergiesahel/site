@@ -47,7 +47,8 @@ function traduireContenu(x, dico, absents, cle) {
     return Object.fromEntries(
       Object.entries(x).map(([c, v]) => [c, FIGES.has(c) ? v : traduireContenu(v, dico, absents, c)])
     );
-  if (typeof x !== "string" || !x.trim() || x.startsWith("http")) return x;
+  if (typeof x !== "string" || !x.trim()) return x;
+  if (x.startsWith("http")) return dico[x] ?? x;
   if (x.startsWith("/")) return lienInterne(x);
   if (x in dico) return dico[x];
   if (NOMBRE.test(x)) return nombre(x);
