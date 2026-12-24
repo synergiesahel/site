@@ -8,9 +8,8 @@ import { MAP } from "./carte-tchad.js";
 import { VILLES } from "./carte-voisins.js";
 import { DATA } from "./donnees.js";
 import { local } from "./carte.js";
-import { $ } from "./outils.js";
+import { $, calme } from "./outils.js";
 
-const calme = () => window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
 const borne = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
 const doux = x => x * x * (3 - 2 * x);
 /* Suite pseudo-aléatoire fixe : la scène est la même à chaque visite. */
@@ -18,11 +17,13 @@ const hasard = n => {
   const x = Math.sin(n * 127.1 + 311.7) * 43758.5453;
   return x - Math.floor(x);
 };
-/* Teintes : base, accent, discret ; sur fond sombre puis sur fond crème. */
+/* Teintes des points (variables de site.css) : base, accent, discret ; sur fond sombre puis sur fond crème. */
 const TEINTES = [
-  ["#e9d6c7", "#f0a26f", "#6d5344"],
-  ["#5e2c10", "#b5541f", "#d3b6a2"]
+  ["--sable", "--orange-clair", "--sable-ombre"],
+  ["--brun-2", "--orange", "--sable-moyen"]
 ];
+/* Écrans où le texte passe sous la carte ; même condition que « Ouverture sur écran étroit » dans site.css. */
+const ETROIT = "(max-width: 599px), (max-width: 899px) and (orientation: portrait)";
 const BASE = 0,
   ACCENT = 1,
   DISCRET = 2;
@@ -156,12 +157,29 @@ function etatRapport(n, b) {
   return pts.slice(0, n);
 }
 
-/** Lance la scène ; renvoie la fonction qui l'arrête. */
+/* Un disque par teinte, dessiné une fois puis recopié : tracer les 1 600 points un par un à chaque image bloque
+   l'affichage plusieurs secondes sur les machines sans carte graphique rapide. */
+function pastilles(couleurs) {
+  return couleurs.map(l =>
+    l.map(c => {
+      const t = document.createElement("canvas"),
+        x = t.getContext("2d");
+      t.width = t.height = 32;
+      x.fillStyle = c;
+      x.beginPath();
+      x.arc(16, 16, 15, 0, TAU);
+      x.fill();
+      return t;
+    })
+  );
+}
+
+/** Lance la scène ; renvoie { arreter, figer } : figer(true) arrête les mouvements qui tournent seuls. */
 export function lancerScene() {
   const sec = $(".ouv"),
     toile = sec && sec.querySelector(".oz-points"),
     ctx = toile && toile.getContext("2d");
-  if (!ctx || !window.Path2D) return () => {};
+  if (!ctx || !window.Path2D) return { arreter() {}, figer() {} };
   const scene = sec.querySelector(".oz-scene"),
     svg = sec.querySelector(".oz-carte"),
     cadre = sec.querySelector(".oz-cadre"),
@@ -170,7 +188,12 @@ export function lancerScene() {
     regle = [...sec.querySelectorAll(".oz-regle li")],
     etiq = sec.querySelector(".oz-etiq"),
     photos = [...sec.querySelectorAll(".oz-photo")],
-    fixe = calme();
+    fixe = calme(),
+    styles = getComputedStyle(sec),
+    couleurs = TEINTES.map(l => l.map(v => styles.getPropertyValue(v).trim())),
+    points = pastilles(couleurs),
+    entete = $(".site-header"),
+    colonne = matchMedia(ETROIT);
   sec.classList.add("prete");
 
   const villes = Object.entries(VILLES).map(([nom, [x, y]]) => {
@@ -207,17 +230,18 @@ export function lancerScene() {
 
   const projeter = ([x, y], c) => [c.x + x * c.k, c.y + y * c.k];
   function mesurer() {
-    /* Hauteur réelle de l'en-tête fixe, qui passe sur deux lignes sur tablette. */
-    sec.style.setProperty("--tete", `${$(".site-header").offsetHeight}px`);
+    /* Hauteur réelle de l'en-tête : deux lignes sur tablette, et rien s'il défile avec la page (écrans très bas). */
+    sec.style.setProperty("--tete", `${getComputedStyle(entete).position === "sticky" ? entete.offsetHeight : 0}px`);
     const r = scene.getBoundingClientRect(),
       rs = svg.getBoundingClientRect(),
       rc = cadre.getBoundingClientRect();
     L = r.width;
     H = r.height;
-    etroit = L < 900;
+    etroit = colonne.matches;
     dpr = Math.min(2, window.devicePixelRatio || 1);
     toile.width = Math.round(L * dpr);
     toile.height = Math.round(H * dpr);
+    ctx.imageSmoothingQuality = "high";
     const voulu = etroit ? 19.5 : 14.8;
     if (voulu !== pasCarte) {
       pasCarte = voulu;
@@ -241,7 +265,7 @@ export function lancerScene() {
       provinces[i].textContent = nom;
       provinces[i].style.transform = `translate(${x}px, ${y}px) translate(-100%, -50%)`;
     });
-    legende.style.transform = `translate(${etats[3].noms[0][1] + 18}px, ${b.y - (etroit ? 2 : 16)}px) translateY(-100%)`;
+    legende.style.transform = `translate(${etroit ? b.x : etats[3].noms[0][1] + 18}px, ${b.y - (etroit ? 2 : 16)}px) translateY(-100%)`;
     /* Largeur des noms de ville : les points s'effacent dessous pour qu'ils se lisent. */
     villes.forEach(v => ((v.l = v.e.offsetWidth), (v.h = v.e.offsetHeight)));
     /* Position de défilement où chaque état est en place. */
@@ -267,7 +291,8 @@ export function lancerScene() {
     visible = true,
     demande = 0,
     dernier = 0,
-    tPrec = 0;
+    tPrec = 0,
+    fige = false;
   const souris = { x: -1e4, y: -1e4 };
 
   /* Photos : l'une après l'autre, ouvertes depuis leur ville. */
@@ -281,8 +306,57 @@ export function lancerScene() {
   const minuteur = fixe
     ? 0
     : setInterval(() => {
-        if (s < 0.05 && visible && !document.hidden) montrerPhoto(vue + 1);
+        if (s < 0.05 && visible && !fige && !document.hidden) montrerPhoto(vue + 1);
       }, 6000);
+
+  /* Villes, bureaux et trait qui relie la photo à son lieu. */
+  function dessinerVilles(t, noms, bord) {
+    const ph = photos[vue];
+    noms.forEach(({ v, x, y, cible, o }, k) => {
+      const sombre = y < bord;
+      v.e.style.opacity = o;
+      v.e.classList.toggle("sur-creme", !sombre);
+      v.e.style.transform = `translate(${(x + 13).toFixed(1)}px, ${(y - v.h / 2).toFixed(1)}px)`;
+      if (o <= 0) return;
+      ctx.globalAlpha = o;
+      ctx.fillStyle = couleurs[sombre ? 0 : 1][ACCENT];
+      ctx.beginPath();
+      ctx.arc(x, y, 5.5, 0, TAU);
+      ctx.fill();
+      if (!fixe && !fige) {
+        const q = ((t / 3200 + k * 0.23) % 1) * (cible || v.bureau ? 1 : 0);
+        ctx.strokeStyle = ctx.fillStyle;
+        ctx.globalAlpha = o * (1 - q) * 0.8;
+        ctx.lineWidth = 1.4;
+        ctx.beginPath();
+        ctx.arc(x, y, 5 + q * 26, 0, TAU);
+        ctx.stroke();
+      }
+      ctx.globalAlpha = 1;
+      if (cible && s < 0.3 && ph.offsetWidth) {
+        const re = ph.getBoundingClientRect(),
+          rs = scene.getBoundingClientRect(),
+          bx = re.left - rs.left,
+          by = re.top - rs.top + 1,
+          q = fixe ? 1 : doux(borne((t - vueT) / 700));
+        ctx.strokeStyle = couleurs[0][ACCENT];
+        ctx.globalAlpha = o * borne(1 - s * 4);
+        ctx.lineWidth = 1.2;
+        ctx.beginPath();
+        ctx.moveTo(x, y);
+        if (etroit) ctx.lineTo(x + (bx + ph.offsetWidth - x) * q, y + (by + 40 - y) * q);
+        else {
+          const long = Math.abs(by - y) + Math.abs(bx - x) || 1,
+            fait = long * q,
+            v1 = Math.min(fait, Math.abs(by - y));
+          ctx.lineTo(x, y + Math.sign(by - y) * v1);
+          if (fait > v1) ctx.lineTo(x + (fait - v1) * Math.sign(bx - x), by);
+        }
+        ctx.stroke();
+        ctx.globalAlpha = 1;
+      }
+    });
+  }
 
   function dessiner(t) {
     demande = 0;
@@ -294,7 +368,7 @@ export function lancerScene() {
     if (Math.abs(vise - s) < 0.0008) s = vise;
     const enRoute = s !== vise || avant !== s,
       intro = fixe ? 1 : borne((t - t0) / 2600),
-      ambiance = !fixe && (s < 1.4 || Math.abs(s - 2) < 0.02);
+      ambiance = !fixe && !fige && (s < 1.4 || Math.abs(s - 2) < 0.02);
     /* Hors transition, 30 images par seconde suffisent. */
     if (!enRoute && intro >= 1 && t - dernier < 30) return programmer();
     dernier = t;
@@ -304,8 +378,7 @@ export function lancerScene() {
       A = etats[i],
       B = etats[i + 1],
       bord = pas.getBoundingClientRect().top - scene.getBoundingClientRect().top,
-      n = graines.length,
-      lots = [0, 1, 2, 3, 4, 5].map(() => []);
+      n = graines.length;
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     ctx.clearRect(0, 0, L, H);
 
@@ -358,7 +431,7 @@ export function lancerScene() {
           dist = Math.hypot(dx, dy),
           o = ((t - t0) / 1000) * 150 - 420 - dist,
           onde = Math.exp(-(((((o % 1100) + 1100) % 1100) - 90) ** 2) / 5200);
-        r *= 1 + 0.85 * onde * force;
+        if (!fige) r *= 1 + 0.85 * onde * force;
         const sx = x - souris.x,
           sy = y - souris.y,
           pr = Math.exp(-(sx * sx + sy * sy) / 3600) * force;
@@ -381,20 +454,13 @@ export function lancerScene() {
       }
       if (balai && c === ACCENT && y < balai) c = BASE;
       for (const m of caches) if (x > m.x - 9 && x < m.x + 19 + m.v.l && y > m.y - 13 && y < m.y + 13) r *= 1 - m.o;
-      if (r > 0.15) lots[(y > bord ? 3 : 0) + c].push(x, y, r);
-    }
-    lots.forEach((l, q) => {
-      if (!l.length) return;
-      ctx.fillStyle = TEINTES[q > 2 ? 1 : 0][q % 3];
-      ctx.beginPath();
-      for (let k = 0; k < l.length; k += 3) {
-        ctx.moveTo(l[k] + l[k + 2], l[k + 1]);
-        ctx.arc(l[k], l[k + 1], l[k + 2], 0, TAU);
+      if (r > 0.15) {
+        const q = (r * 16) / 15;
+        ctx.drawImage(points[y > bord ? 1 : 0][c], x - q, y - q, 2 * q, 2 * q);
       }
-      ctx.fill();
-    });
+    }
     if (balai && balai < etats[2].bas - 1) {
-      ctx.strokeStyle = TEINTES[1][ACCENT];
+      ctx.strokeStyle = couleurs[1][ACCENT];
       ctx.lineWidth = 1.5;
       ctx.beginPath();
       ctx.moveTo(cadreX(), balai);
@@ -402,51 +468,7 @@ export function lancerScene() {
       ctx.stroke();
     }
 
-    /* Villes, bureaux et trait qui relie la photo à son lieu. */
-    noms.forEach(({ v, x, y, cible, o }, k) => {
-      const sombre = y < bord;
-      v.e.style.opacity = o;
-      v.e.style.color = sombre ? "#fff" : "#1e1916";
-      v.e.style.transform = `translate(${(x + 13).toFixed(1)}px, ${(y - v.h / 2).toFixed(1)}px)`;
-      if (o <= 0) return;
-      ctx.globalAlpha = o;
-      ctx.fillStyle = TEINTES[sombre ? 0 : 1][ACCENT];
-      ctx.beginPath();
-      ctx.arc(x, y, 5.5, 0, TAU);
-      ctx.fill();
-      if (!fixe) {
-        const q = ((t / 3200 + k * 0.23) % 1) * (cible || v.bureau ? 1 : 0);
-        ctx.strokeStyle = ctx.fillStyle;
-        ctx.globalAlpha = o * (1 - q) * 0.8;
-        ctx.lineWidth = 1.4;
-        ctx.beginPath();
-        ctx.arc(x, y, 5 + q * 26, 0, TAU);
-        ctx.stroke();
-      }
-      ctx.globalAlpha = 1;
-      if (cible && s < 0.3 && ph.offsetWidth) {
-        const re = ph.getBoundingClientRect(),
-          rs = scene.getBoundingClientRect(),
-          bx = re.left - rs.left,
-          by = re.top - rs.top + 1,
-          q = fixe ? 1 : doux(borne((t - vueT) / 700));
-        ctx.strokeStyle = TEINTES[0][ACCENT];
-        ctx.globalAlpha = o * borne(1 - s * 4);
-        ctx.lineWidth = 1.2;
-        ctx.beginPath();
-        ctx.moveTo(x, y);
-        if (etroit) ctx.lineTo(x + (bx + ph.offsetWidth - x) * q, y + (by + 40 - y) * q);
-        else {
-          const long = Math.abs(by - y) + Math.abs(bx - x) || 1,
-            fait = long * q,
-            v1 = Math.min(fait, Math.abs(by - y));
-          ctx.lineTo(x, y + Math.sign(by - y) * v1);
-          if (fait > v1) ctx.lineTo(x + (fait - v1) * Math.sign(bx - x), by);
-        }
-        ctx.stroke();
-        ctx.globalAlpha = 1;
-      }
-    });
+    dessinerVilles(t, noms, bord);
     const ob = borne(1 - Math.abs(s - 3) * 3.2);
     etiq.style.setProperty("--barres", ob.toFixed(3));
     svg.style.opacity = (borne(1 - s * 2.2) * borne(intro * 2.2 - 0.6)).toFixed(3);
@@ -487,7 +509,7 @@ export function lancerScene() {
   oeil.observe(sec);
   document.fonts?.ready.then(() => sec.isConnected && remesurer());
   programmer();
-  return () => {
+  const arreter = () => {
     cancelAnimationFrame(demande);
     clearInterval(minuteur);
     removeEventListener("scroll", programmer);
@@ -495,4 +517,9 @@ export function lancerScene() {
     document.removeEventListener("visibilitychange", programmer);
     oeil.disconnect();
   };
+  const figer = v => {
+    fige = v;
+    programmer();
+  };
+  return { arreter, figer };
 }

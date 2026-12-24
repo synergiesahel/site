@@ -4,6 +4,10 @@ Une ligne par changement visible sur le site, la plus récente en haut.
 
 ## 24 décembre 2026
 
+- Accueil : défilement plus fluide sur les ordinateurs et téléphones modestes ; les points de l'ouverture sont recopiés au lieu d'être retracés à chaque image.
+- Accueil : l'ouverture s'adapte aux petits téléphones, aux téléphones tenus à l'horizontale et aux petits ordinateurs, où la photo couvrait le bouton ou des noms de ville. Un bouton met en pause la carte et la suite de photos.
+- Accueil : un défilement en biais ne change plus la photo plein écran ; la page s'imprime en entier ; marges alignées sur l'en-tête quand la barre de défilement est visible.
+- Technique : styles de l'ancien accueil retirés de `assets/site.css`.
 - Partage : chaque page partagée sur une messagerie ou un réseau social montre sa propre image, avec son titre et une photo ou un dessin en points. Les pages sans image validée montrent celle de l'accueil ; les pages anglaises gardent l'image commune.
 - Version anglaise : toutes les pages existent en anglais sous `/en/`. Un lien « English » ou « Français », dans la barre du haut, ouvre la même page dans l'autre langue.
 - Accueil en anglais : le repère de la date du jour, sur la frise des mandats, dit « Today ».
