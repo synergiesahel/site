@@ -3242,7 +3242,7 @@ export default {
    {
     "slug": "hub-jeune-salamat",
     "publie": true,
-    "titre": "Au Salamat, toutes les femmes équipées d'un téléphone ont su utiliser seules HUB JEUNE",
+    "titre": "Au Salamat, 23 femmes ont su utiliser seules HUB JEUNE",
     "chapo": "En octobre 2026, 48 femmes d'Am-Timan ont découvert HUB JEUNE, la plateforme d'apprentissage du projet SWEDD+. En quinze jours, 17 d'entre elles ont terminé une formation et réussi le test final. Dix-neuf autres n'ont pas pu s'inscrire, faute de téléphone Android.",
     "programme": "SWEDD+",
     "partenaires": "Banque mondiale, Gouvernement du Tchad, Consortium Hub Jeune, AJRPS-BADIA",
