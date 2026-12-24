@@ -76,10 +76,10 @@ const recits = l => `<section class="ac hi ir">
     return `<li class="hi-etape" data-slug="${a.slug}">
 <p class="hi-lieu"><b>${esc(a.une.n)}</b> <span>${esc(a.une.l)}</span></p>
 <div class="hi-fig">${pointsFixes(a, "p-" + a.slug)}</div>
-<div class="hi-txt"><p class="ir-ou">${[a.programme, a.zone, a.periode].filter(Boolean).map(esc).join(" · ")}</p>
+<div class="hi-txt"><p class="ir-ou">${[a.programme, a.zone, a.periode, `${lecture(a)} min de lecture`].filter(Boolean).map(esc).join(" · ")}</p>
 ${titre(a.titre)}
 <p class="ac-p">${esc(a.chapo)}</p>
-<p>${lienFleche(`Lire le récit, ${lecture(a)} min`, `/impact/${a.slug}/`)}</p>
+<p>${lienFleche("Le récit", `/impact/${a.slug}/`, { nom: `Le récit : ${a.titre}` })}</p>
 ${p ? figure(p.f, "hi-photo", "(max-width: 899px) calc(100vw - 40px), 46vw") : ""}</div></li>`;
   })
   .join("")}</ol>

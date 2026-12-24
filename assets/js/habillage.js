@@ -106,7 +106,7 @@ const VERS = {
   plateformes: ["Plateformes", "Zottle, HUB JEUNE et le Chad Conflict and Violence Tracker."],
   histoire: ["Notre histoire", "Nos mandats depuis 2019, lieu par lieu."],
   equipe: ["Équipe", "Direction, board consultatif, équipe et consultants associés."],
-  candidature: ["Rejoindre le vivier", "Enquêteurs, superviseurs, coachs et consultants dans tout le Tchad."]
+  candidature: ["Nous rejoindre", "Enquêteurs, superviseurs, coachs et consultants dans tout le Tchad."]
 };
 const SUITES = {
   cartographie: ["projets", "plateformes", "impact"],

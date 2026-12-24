@@ -199,7 +199,7 @@ export default {
    "d": "Étude diagnostique et prospective des marchés de produits maraîchers frais et agroalimentaires transformés localement : six à huit sites, prix ramenés au kilogramme par pesée, pertes mesurées sur les étals, trois scénarios comparés sur un horizon de trois à cinq ans.",
    "re": "Mission en cours : 253 personnes interrogées et 56 lots pesés du 2 au 5 décembre 2026, collecte sur Zottle, trois experts pour 65 jours-experts",
    "u": [
-    "Lire le récit",
+    "Le récit",
     "/impact/marches-ndjamena/"
    ]
   },
@@ -219,7 +219,7 @@ export default {
    "recit": "/impact/veille-conflits-c-vit/",
    "re": "400 événements recensés depuis mai 2021, 134 localités géolocalisées, 3 provinces sous veille continue",
    "u": [
-    "Ouvrir la plateforme",
+    "Ouvrir C-VIT",
     "https://www.cvit.synergiesahel.org/"
    ]
   },
@@ -291,7 +291,7 @@ export default {
    "re": "10 modules en ligne, 48 femmes formées lors du pilote au Salamat (octobre 2026)",
    "feat": true,
    "u": [
-    "Lire le récit",
+    "Le récit",
     "/impact/hub-jeune-salamat/"
    ]
   },
@@ -310,7 +310,7 @@ export default {
    "re": "160 employés interrogés, 18 diagnostics RSE, 17 séances en entreprise avec 107 participants",
    "feat": true,
    "u": [
-    "Lire le récit",
+    "Le récit",
     "/impact/qualite-emploi-entreprises/"
    ]
   },
@@ -365,7 +365,7 @@ export default {
    "recit": "/impact/serie-karima/",
    "re": "25 épisodes produits en deux saisons",
    "u": [
-    "Lire l'article du bureau régional du SWEDD",
+    "Lire l'article",
     "https://www.sweddafrica.org/en/karima-new-animated-series-sparks-dialogue-girls-rights-chad"
    ],
    "feat": true
@@ -539,7 +539,7 @@ export default {
     ]
    ],
    "l": [
-    "Ouvrir la plateforme",
+    "Ouvrir C-VIT",
     "https://www.cvit.synergiesahel.org/",
     1
    ]
@@ -603,7 +603,7 @@ export default {
     ]
    ],
    "l": [
-    "Demander une présentation",
+    "Nous contacter",
     "/contact/",
     0
    ]
@@ -1947,7 +1947,7 @@ export default {
    ],
    "tx": "La saison 2 de la série animée Karima s'achève en juillet 2026 et porte la série à 25 épisodes. La plateforme HUB JEUNE, réalisée par le Consortium Hub Jeune, dont nous sommes membre, ouvre en août avec dix modules. En octobre, son pilote au Salamat forme 48 femmes.",
    "u": [
-    "Lire l'article du bureau régional du SWEDD",
+    "Lire l'article",
     "https://www.sweddafrica.org/en/karima-new-animated-series-sparks-dialogue-girls-rights-chad"
    ],
    "photo": "hub-jeune-telephone-1000.jpg"

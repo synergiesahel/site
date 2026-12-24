@@ -35,7 +35,7 @@ export function pageCandidature() {
 <label>Autres langues<input id="k-la" type="text"></label>
 <label>Outils maîtrisés<input id="k-o" type="text" placeholder="KoboCollect, ODK, Excel, Stata, QGIS"></label>
 <label>Expériences récentes<textarea id="k-m" placeholder="Enquêtes, projets, employeurs, années"></textarea></label>
-<div><button class="btn btn-primary" id="k-send" type="button">Préparer ma candidature ${ARR}</button></div>
+<div><button class="btn btn-primary" id="k-send" type="button" aria-label="Préparer l'envoi de ma candidature par courriel">Préparer l'envoi ${ARR}</button></div>
 <p class="note">Le bouton ouvre votre messagerie avec la candidature préremplie ; joignez-y votre CV. Aucune donnée n'est stockée sur ce site.</p>
 </div>
 </div></section>` +

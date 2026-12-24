@@ -28,8 +28,8 @@ Références de Synergie Sahel : page Projets, cartes, pages des expertises, ac
 | `re` | Résultat livré |
 | `feat` | `true` pour figurer parmi les quatre références de l'accueil (les quatre premières fiches marquées) |
 | `produit` | `true` pour une plateforme de Synergie Sahel : rangée et comptée à part des mandats |
-| `u` | Facultatif : lien vers une source externe, `[libellé, adresse]`, affiché sous le résultat sur la page Projets |
-| `recit` | Facultatif : adresse du récit d'impact de ce mandat, `/impact/.../`, quand `u` sert déjà ou manque ; lien « Lire le récit » sur la page Projets |
+| `u` | Facultatif : lien vers une source externe, `[libellé, adresse]`, affiché sous le résultat sur la page Projets ; libellé de deux mots au plus |
+| `recit` | Facultatif : adresse du récit d'impact de ce mandat, `/impact/.../`, quand `u` sert déjà ou manque ; lien « Le récit » sur la page Projets |
 
 ## expertises.json
 
@@ -70,7 +70,7 @@ Rubrique Plateformes et section Plateformes de l'accueil. L'ordre compte : C-VIT
 | `pts` | Liste de points forts |
 | `ctx` | Contexte des chiffres (« Enquête vaccinale, Salamat et Sila ») |
 | `kpi` | Chiffres : paires `[chiffre, libellé]` |
-| `l` | Bouton : `[libellé, adresse, 1]` pour un site externe, `[libellé, adresse, 0]` pour une page du site |
+| `l` | Bouton : `[libellé, adresse, 1]` pour un site externe, `[libellé, adresse, 0]` pour une page du site ; libellé de deux mots au plus |
 
 La première plateforme (Synex) a une présentation propre sur l'accueil, écrite dans `assets/js/pages/accueil.js`.
 
@@ -119,7 +119,7 @@ Cartographie de l'appui à l'entrepreneuriat et au secteur privé (`/cartographi
 | `ch` | Chiffre mis en avant : `[chiffre, libellé]` |
 | `tx` | Récit de l'étape |
 | `photo` | Facultatif : fichier décrit dans `photos.json` |
-| `u` | Facultatif : lien vers une source externe, `[libellé, adresse]` |
+| `u` | Facultatif : lien vers une source externe, `[libellé, adresse]` ; libellé de deux mots au plus |
 
 ## photos.json
 

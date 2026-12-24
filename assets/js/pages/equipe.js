@@ -80,7 +80,7 @@ const provinces = () =>
   PROVINCE
     ? `<section class="ac hg"><div class="ac-in hg-grille"><div>${titre("Des équipes de terrain dans chaque province")}
 <p class="ac-p">${esc(typo(PROVINCE.bio))}</p><p class="pe-lieux">Bureaux provinciaux : ${esc(PROVINCE.r)}</p>
-<p class="hg-liens">${lienFleche("Les mandats par province", "/projets/")}</p></div>
+<p class="hg-liens">${lienFleche("Nos références", "/projets/")}</p></div>
 ${figure("accompagnement-incubation-1000.jpg", "hg-photo", "(max-width: 899px) calc(100vw - 40px), 640px")}
 </div></section>`
     : "";
@@ -108,9 +108,6 @@ export function pageEquipe() {
     equipe(),
     provinces(),
     consultants(),
-    finDePage("Proposer sa candidature comme enquêteur, coach ou analyste", SUITES, [
-      "Rejoindre le vivier",
-      "/candidature/"
-    ])
+    finDePage("Proposer sa candidature comme enquêteur, coach ou analyste", SUITES, ["Nous rejoindre", "/candidature/"])
   ].join("\n");
 }

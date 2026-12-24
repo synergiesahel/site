@@ -69,7 +69,7 @@ const parcours = () => `<section class="ac hi">${contours()}
 <p class="hi-lieu"><b>${esc(h.an)}</b> <span>${esc(typo(h.lieu))}</span></p>
 <div class="hi-fig">${carteFixe(h)}</div>
 <div class="hi-txt">${titre(h.t)}
-<p class="ac-p">${esc(typo(h.tx))}</p>${h.u ? `<p>${lienFleche(esc(h.u[0]), h.u[1], { externe: true })}</p>` : ""}
+<p class="ac-p">${esc(typo(h.tx))}</p>${h.u ? `<p>${lienFleche(esc(h.u[0]), h.u[1], { externe: true, nom: `${h.u[0]} : ${h.t}` })}</p>` : ""}
 <p class="hi-n" data-compte="${esc(typo(h.ch[0]))}">${esc(typo(h.ch[0]))}</p><p class="hi-l">${esc(typo(h.ch[1]))}</p><p class="hi-s">${sources(h)}</p>
 ${h.photo ? figure(h.photo, "hi-photo", "(max-width: 899px) calc(100vw - 40px), 46vw") : ""}</div></li>`;
 }).join("")}</ol>
@@ -82,7 +82,7 @@ ${h.photo ? figure(h.photo, "hi-photo", "(max-width: 899px) calc(100vw - 40px), 
 const engagements = () => `<section class="ac hg"><div class="ac-in hg-grille">
 <div>${titre("La donnée revient à ceux qui décident")}
 <p class="ac-p">${esc(typo("La donnée est collectée sur place, contrôlée, puis remise aux décideurs. Les références de la page Projets suivent cette règle, de la note de politique nationale au relevé de prix sur un étal."))}</p>
-<p class="hg-liens">${lienFleche("Lire nos références", "/projets/")} ${lienFleche("Lire les récits d'impact", "/impact/")}</p></div>
+<p class="hg-liens">${lienFleche("Nos références", "/projets/")} ${lienFleche("Nos récits", "/impact/")}</p></div>
 ${figure("ceremonie-cloture-groupe-1000.jpg", "hg-photo", "(max-width: 899px) calc(100vw - 40px), 640px")}
 </div></section>`;
 const SUITES = [

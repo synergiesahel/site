@@ -25,12 +25,12 @@ export function pageContact() {
 <label>Courriel<input id="c-e" type="email" autocomplete="email"></label>
 <label>Type de besoin<select id="c-t" required><option value="">Choisir un type de besoin</option><option>Étude ou enquête</option><option>Incubation et entrepreneuriat</option><option>Assistance technique</option><option>Suivi-évaluation</option><option>Plateforme de données</option><option>Autre</option></select></label>
 <label>Votre message<textarea id="c-m" placeholder="Contexte, zone, calendrier, bailleur"></textarea></label>
-<div><button class="btn btn-primary" id="c-send" type="button">Préparer le courriel ${ARR}</button></div>
+<div><button class="btn btn-primary" id="c-send" type="button" aria-label="Préparer l'envoi du message par courriel">Préparer l'envoi ${ARR}</button></div>
 <p class="note">Le bouton ouvre votre messagerie avec le message prérempli. Aucune donnée n'est stockée sur ce site.</p>
 </div>
 </div></section>` +
     `
-${bande("Proposer sa candidature comme enquêteur, superviseur ou consultant", "Rejoindre le vivier", "/candidature/")}`
+${bande("Proposer sa candidature comme enquêteur, superviseur ou consultant", "Nous rejoindre", "/candidature/")}`
   );
 }
 export function lieContact() {
