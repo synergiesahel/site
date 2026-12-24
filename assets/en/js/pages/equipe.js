@@ -1,237 +1,113 @@
-// Rubrique Équipe (/equipe/) : direction, board consultatif, équipe, consultants associés (src/data/equipe.json).
-// Quatre blocs de couleur servent d'onglets ; dans chaque onglet, une barre horizontale de profils (ou de domaines)
-// choisit la fiche affichée dans le panneau de la même couleur. Sans JavaScript, toutes les fiches restent lisibles.
+// Rubrique Équipe (/equipe/) : à l'ouverture, un point par personne et une recherche de compétence (annuaire.js) ;
+// ensuite la direction, le board consultatif, l'équipe et les consultants associés (src/data/equipe.json).
 import { DATA } from "../donnees.js";
-import { ICO } from "../icones.js";
-import { bande, tete } from "../composants.js";
+import { lienFleche } from "../composants.js";
+import { GROUPES, PROVINCES, ancre } from "../annuaire.js";
 import { esc, typo, sourceWebp } from "../outils.js";
+import { mots } from "./accueil.js";
+import { titre, figure, finDePage } from "./blocs.js";
 
+const [DIRECTION, BOARD, EQUIPE] = DATA.team;
+const PROVINCE = EQUIPE.p.find(m => m.n === PROVINCES);
+
+/* ===== Ouverture ===== */
+const EXEMPLES = ["Water", "Livestock", "GIS", "Training", "Urban planning"];
+/* Position de départ de chaque point, en pixels : toujours la même, pour que la page générée ne change pas. */
+const ecart = (i, k) => Math.round((((Math.sin(i * 12.9898 + k * 78.233) * 43758.5453) % 1) + 1) * 180 - 180);
+const tete = () => {
+  let i = 0;
+  const groupes = GROUPES.map(
+    g =>
+      `<li><a href="#${g.id}">${esc(g.t)}</a><span class="an-l" aria-hidden="true">${g.l.map(() => `<i style="--x:${ecart(++i, 1) * 2}px;--y:${ecart(i, 2)}px;--i:${i}"></i>`).join("")}</span></li>`
+  ).join("");
+  return `<section class="ac hh an-ouv"><div class="ac-in">
+<h1 class="oz-titre hh-titre an-titre page-title-anchor" tabindex="-1">${mots("We go and find information where\u00a0it\u00a0is")}</h1>
+<p class="oz-lede">${esc(typo("A management team, an advisory board and permanent staff in Chad, with associate consultants called on as assignments require."))}</p>
+<div class="an"><div class="an-cherche" role="search"><label for="an-q">Search for a skill, a sector or a name</label>
+<input id="an-q" type="search" autocomplete="off" spellcheck="false">
+<div class="an-puces">${EXEMPLES.map(m => `<button type="button" class="an-puce" aria-pressed="false">${m}</button>`).join("")}</div>
+<p class="an-etat" role="status"></p><ul class="an-liste"></ul></div>
+<figure class="an-champ"><ul class="an-groupes">${groupes}</ul><figcaption>One dot per person</figcaption></figure></div>
+</div></section>`;
+};
+
+/* ===== Personnes ===== */
 /** Initiales affichées quand un profil n'a pas de portrait. */
 const initiales = n =>
   n
     .replace(/^Dr /, "")
     .split(/\s+/)
-    .filter(Boolean)
     .slice(0, 2)
     .map(w => w[0].toUpperCase())
     .join("");
-const slug = s =>
-  s
-    .normalize("NFD")
-    .replace(/[̀-ͯ]/g, "")
-    .toLowerCase()
-    .replace(/[^a-z0-9]+/g, "-")
-    .replace(/^-|-$/g, "");
-const avatar = (m, cl) =>
+const portrait = (m, taille) =>
   m.img
-    ? `<picture>${sourceWebp("equipe", m.img, 240, cl === "eq-mini" ? "40px" : "240px", [96, 240])}<img class="${cl}" src="/assets/equipe/${esc(m.img)}" alt="" width="120" height="120" loading="lazy" decoding="async"></picture>`
-    : `<span class="${cl} ${cl}--i" aria-hidden="true">${m.n === "Provincial team" ? ICO.pin : esc(initiales(m.n))}</span>`;
+    ? `<picture class="pe-photo">${sourceWebp("equipe", m.img, 240, `${taille}px`, [96, 240])}<img src="/assets/equipe/${esc(m.img)}" alt="" width="${taille}" height="${taille}" loading="lazy" decoding="async"></picture>`
+    : `<span class="pe-photo" aria-hidden="true">${esc(initiales(m.n))}</span>`;
+const parcours = m =>
+  m.bio
+    .split(/\n\s*\n/)
+    .filter(Boolean)
+    .map(x => `<p>${esc(typo(x.trim()))}</p>`)
+    .join("");
+const linkedin = m =>
+  m.li
+    ? `<a class="pe-li" href="${esc(m.li)}" target="_blank" rel="noopener" aria-label="LinkedIn, profile of ${esc(m.n)}">LinkedIn <span aria-hidden="true">&#8599;</span></a>`
+    : "";
 
-/** Barre horizontale de sélection : un bouton par élément, avec sa jauge de progression. */
-const barre = (id, items) =>
-  `<div class="eq-barre" role="tablist" aria-label="Choose a profile">${items.map((x, i) => `<button class="eq-choix${i ? "" : " actif"}" type="button" role="tab" id="${id}-c${i}" aria-controls="${id}-f${i}" aria-selected="${i ? "false" : "true"}" tabindex="${i ? -1 : 0}"><span class="eq-jauge" aria-hidden="true"><span></span></span>${x.av || ""}<span class="eq-choix-t"><b>${esc(x.t)}</b><span>${esc(x.s)}</span></span></button>`).join("")}</div>`;
-const fiche = (id, i, html) =>
-  `<div class="eq-fiche" role="tabpanel" id="${id}-f${i}" aria-labelledby="${id}-c${i}"${i ? " hidden" : ""}>${html}</div>`;
+const direction = () => `<section class="ac pe pe--direction" id="${GROUPES[0].id}"><div class="ac-in">
+${titre("Shared leadership across fieldwork, programmes and digital")}
+<ul class="pe-rangs">${DIRECTION.p.map(m => `<li id="${ancre(m.n)}">${portrait(m, 180)}<div class="pe-qui"><h3>${esc(m.n)}</h3><p class="pe-role">${esc(m.r)}</p>${linkedin(m)}</div><div class="pe-bio">${parcours(m)}</div></li>`).join("")}</ul>
+</div></section>`;
 
-function panneauProfils(g, k) {
-  const id = "eq-" + slug(g.g);
-  return (
-    `<div class="eq-panneau eq-c${k}" role="tabpanel" id="${id}" aria-labelledby="${id}-o"${k ? " hidden" : ""}><h2 class="eq-titre">${esc(g.g)}</h2>` +
-    barre(
-      id,
-      g.p.map(m => ({ t: m.n, s: m.r, av: avatar(m, "eq-mini") }))
-    ) +
-    `<div class="eq-scene">${g.p
-      .map((m, i) =>
-        fiche(
-          id,
-          i,
-          `<div class="eq-portrait">${avatar(m, "eq-ph")}</div><div class="eq-texte"><p class="eq-role">${esc(m.r)}</p><h3 class="eq-nom">${esc(m.n)}</h3>${
-            m.bio
-              ? m.bio
-                  .split(/\n\s*\n/)
-                  .map(x => `<p class="eq-bio">${esc(typo(x.trim()))}</p>`)
-                  .join("")
-              : ""
-          }${m.li ? `<a class="eq-li" href="${esc(m.li)}" target="_blank" rel="noopener" aria-label="LinkedIn profile of ${esc(m.n)}">LinkedIn <span aria-hidden="true">&#8599;</span></a>` : ""}</div>`
-        )
-      )
-      .join("")}</div></div>`
-  );
-}
-function panneauConsultants(k) {
-  const id = "eq-consultants";
-  return (
-    `<div class="eq-panneau eq-c${k}" role="tabpanel" id="${id}" aria-labelledby="${id}-o" hidden><h2 class="eq-titre">Associate consultants</h2>` +
-    barre(
-      id,
-      DATA.assoc.map(g => ({ t: g[0], s: g[1].length + (g[1].length > 1 ? " specialists" : " specialist") }))
-    ) +
-    `<div class="eq-scene">${DATA.assoc.map((g, i) => fiche(id, i, `<div class="eq-texte eq-texte--large"><p class="eq-role">${g[1].length} ${g[1].length > 1 ? "specialists" : "specialist"}</p><h3 class="eq-nom">${esc(g[0])}</h3><ul class="eq-liste">${g[1].map(c => `<li><b>${esc(c[0])}</b><span>${esc(typo(c[1]))}</span>${c[2] ? `<i>${esc(c[2])}</i>` : ""}</li>`).join("")}</ul></div>`)).join("")}</div></div>`
-  );
-}
+const board = () => `<section class="ac pe pe--board" id="${GROUPES[1].id}"><div class="ac-in">
+${titre("An advisory board with senior public service experience")}
+<ul class="pe-cols">${BOARD.p.map(m => `<li id="${ancre(m.n)}"><h3>${esc(m.n)}</h3><div class="pe-bio">${parcours(m)}</div></li>`).join("")}</ul>
+</div></section>`;
 
+const equipe = () => `<section class="ac pe pe--equipe" id="${GROUPES[2].id}"><div class="ac-in">
+<div class="pe-grille"><div>${titre("Permanent staff in Chad, present in the provinces")}</div>
+${EQUIPE.p
+  .filter(m => m !== PROVINCE)
+  .map(
+    m =>
+      `<article id="${ancre(m.n)}">${portrait(m, 96)}<div><h3>${esc(m.n)}</h3><p class="pe-role">${esc(m.r)}</p><div class="pe-bio">${parcours(m)}</div>${linkedin(m)}</div></article>`
+  )
+  .join("")}</div>
+</div></section>`;
+
+const provinces = () =>
+  PROVINCE
+    ? `<section class="ac hg"><div class="ac-in hg-grille"><div>${titre("Field teams in every province")}
+<p class="ac-p">${esc(typo(PROVINCE.bio))}</p><p class="pe-lieux">Provincial offices: ${esc(PROVINCE.r)}</p>
+<p class="hg-liens">${lienFleche("Our references", "/en/projects/")}</p></div>
+${figure("accompagnement-incubation-1000.jpg", "hg-photo", "(max-width: 899px) calc(100vw - 40px), 640px")}
+</div></section>`
+    : "";
+
+const consultants = () => `<section class="ac pe pe--associes"><div class="ac-in">
+${titre("Associate consultants called on as assignments require")}
+<div class="pe-domaines">${DATA.assoc
+  .map(
+    ([t, l]) =>
+      `<section id="${ancre(t)}"><h3>${esc(t)}</h3><ul>${l.map(([n, s, m]) => `<li id="${ancre(n)}"><b>${esc(n)}</b><span>${esc(typo(s))}</span>${m ? `<i>${esc(typo(m))}</i>` : ""}</li>`).join("")}</ul></section>`
+  )
+  .join("")}</div>
+</div></section>`;
+
+const SUITES = [
+  ["Our history", "Our assignments since 2019, place by place.", "/en/history/"],
+  ["Projects", "Our assignments in Chad, province by province.", "/en/projects/"],
+  ["Expertise", "Our work, from field surveys to business incubation.", "/en/expertise/"]
+];
 export function pageEquipe() {
-  const nA = DATA.assoc.reduce((t, g) => t + g[1].length, 0);
-  const groupes = DATA.team.map(g => {
-    const n = g.p.filter(m => m.n !== "Provincial team").length,
-      prov = n < g.p.length;
-    return {
-      id: "eq-" + slug(g.g),
-      n,
-      t: g.g,
-      d:
-        g.p
-          .filter(m => m.n !== "Provincial team")
-          .map(m => (m.n.split(" ")[0] === "Dr" ? m.n.split(" ").slice(0, 2).join(" ") : m.n.split(" ")[0]))
-          .join(", ") + (prov ? " and the provincial team" : "")
-    };
-  });
-  groupes.push({
-    id: "eq-consultants",
-    n: nA,
-    t: "Associate consultants",
-    d: `${DATA.assoc.length} fields, called on as assignments require`
-  });
-  return (
-    tete(
-      "We go and find information where it is.",
-      `A management team, an advisory board and permanent staff in N'Djaména and in our provincial offices, with associate consultants called on as assignments require.`,
-      18
-    ) +
-    `<section class="eq"><div class="blocs eq-onglets meca"><div class="blocs-grille blocs-grille--4" role="tablist" aria-label="Team sections">${groupes.map((g, i) => `<button class="bloc bloc--chiffre bloc--${i + 1} eq-onglet${i ? "" : " actif"}" style="--d:${i * 130}ms" type="button" role="tab" id="${g.id}-o" aria-controls="${g.id}" aria-selected="${i ? "false" : "true"}" tabindex="${i ? -1 : 0}"><span class="bloc-t">${esc(g.t)}</span><span class="eq-onglet-barre" aria-hidden="true"></span></button>`).join("")}</div></div>` +
-    `${DATA.team.map((g, k) => panneauProfils(g, k)).join("")}${panneauConsultants(DATA.team.length)}</section>` +
-    '<div class="pb-md"></div>' +
-    bande("Apply as an enumerator, coach or analyst", "Join our roster", "/en/join-our-roster/")
-  );
-}
-
-/* Comportements : onglets (blocs), barre de profils, flèches du clavier, défilement automatique des fiches
-   (jauge qui se remplit, durée selon la longueur du texte), suspendu au survol et arrêté au premier choix manuel. */
-let minuteur = null;
-export function lieEquipe() {
-  clearTimeout(minuteur);
-  const racine = document.querySelector(".eq");
-  if (!racine) return;
-  const calme = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
-  let auto = !calme,
-    pause = false;
-
-  const activer = (liste, i, focus) => {
-    liste.forEach((b, j) => {
-      const on = j === i;
-      b.classList.toggle("actif", on);
-      b.setAttribute("aria-selected", on);
-      b.tabIndex = on ? 0 : -1;
-      const p = document.getElementById(b.getAttribute("aria-controls"));
-      if (p) p.hidden = !on;
-    });
-    if (focus) liste[i].focus();
-  };
-  const clavier = (liste, e, rappel) => {
-    const i = liste.indexOf(e.currentTarget),
-      n = liste.length;
-    const j = {
-      ArrowRight: (i + 1) % n,
-      ArrowDown: (i + 1) % n,
-      ArrowLeft: (i - 1 + n) % n,
-      ArrowUp: (i - 1 + n) % n,
-      Home: 0,
-      End: n - 1
-    }[e.key];
-    if (j === undefined) return;
-    e.preventDefault();
-    rappel(j, true);
-  };
-
-  /* Défilement automatique dans le panneau visible */
-  const panneau = () => racine.querySelector(".eq-panneau:not([hidden])");
-  const lancer = () => {
-    clearTimeout(minuteur);
-    racine.querySelectorAll(".eq-choix.en-cours").forEach(b => b.classList.remove("en-cours"));
-    if (!auto || pause) return;
-    const p = panneau();
-    if (!p) return;
-    const liste = [...p.querySelectorAll(".eq-choix")],
-      i = liste.findIndex(b => b.classList.contains("actif"));
-    const f = document.getElementById(liste[i].getAttribute("aria-controls"));
-    const ms = Math.min(16000, Math.max(6000, f.textContent.split(/\s+/).length * 180));
-    const b = liste[i];
-    b.style.setProperty("--duree", ms + "ms");
-    void b.offsetWidth;
-    b.classList.add("en-cours");
-    minuteur = setTimeout(() => {
-      activer(liste, (i + 1) % liste.length);
-      centrer(liste[(i + 1) % liste.length]);
-      lancer();
-    }, ms);
-  };
-  const centrer = b => {
-    const bar = b.parentElement;
-    bar.scrollTo({ left: b.offsetLeft - (bar.clientWidth - b.offsetWidth) / 2, behavior: calme ? "auto" : "smooth" });
-  };
-  const arreter = () => {
-    auto = false;
-    lancer();
-  };
-
-  /* Onglets : les quatre blocs de couleur */
-  const onglets = [...document.querySelectorAll(".eq-onglet")];
-  const choisirOnglet = (i, focus) => {
-    activer(onglets, i, focus);
-    lancer();
-  };
-  onglets.forEach((b, i) => {
-    b.addEventListener("click", () => choisirOnglet(i));
-    b.addEventListener("keydown", e => clavier(onglets, e, choisirOnglet));
-  });
-
-  /* Barres de profils ou de domaines */
-  racine.querySelectorAll(".eq-barre").forEach(bar => {
-    const liste = [...bar.querySelectorAll(".eq-choix")];
-    const choisir = (i, focus) => {
-      arreter();
-      activer(liste, i, focus);
-      centrer(liste[i]);
-    };
-    liste.forEach((b, i) => {
-      b.addEventListener("click", () => choisir(i));
-      b.addEventListener("keydown", e => clavier(liste, e, choisir));
-    });
-  });
-  racine.addEventListener("pointerenter", () => {
-    pause = true;
-    lancer();
-  });
-  racine.addEventListener("pointerleave", () => {
-    pause = false;
-    lancer();
-  });
-  racine.addEventListener("focusin", () => {
-    pause = true;
-    lancer();
-  });
-  racine.addEventListener("focusout", e => {
-    if (!racine.contains(e.relatedTarget)) {
-      pause = false;
-      lancer();
-    }
-  });
-
-  /* Le défilement automatique ne démarre que lorsque le panneau est à l'écran. */
-  if ("IntersectionObserver" in window) {
-    const o = new IntersectionObserver(
-      l => {
-        if (!racine.isConnected) {
-          o.disconnect();
-          clearTimeout(minuteur);
-          return;
-        }
-        pause = !l[0].isIntersecting;
-        lancer();
-      },
-      { threshold: 0.35 }
-    );
-    o.observe(racine);
-  } else lancer();
+  return [
+    tete(),
+    direction(),
+    board(),
+    equipe(),
+    provinces(),
+    consultants(),
+    finDePage("Apply as an enumerator, coach or analyst", SUITES, ["Join us", "/en/join-our-roster/"])
+  ].join("\n");
 }

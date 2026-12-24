@@ -9,11 +9,21 @@ Une ligne par changement visible sur le site, la plus récente en haut.
 - Page introuvable : redessinée, avec toutes les rubriques.
 - Récits d'Impact : la page n'est plus réécrite à l'ouverture, ses photos ne se chargent qu'une fois.
 - Technique : jointures dentées, en-têtes à colonnes, bandeaux, tuiles et styles des anciennes pages retirés.
+- Impact, récit HUB JEUNE : nouveau titre, « Au Salamat, 23 femmes ont su utiliser seules HUB JEUNE ».
+- Expertises : à l'ouverture, six photos de terrain se relaient avec les six dessins. La colonne de gauche montre de grandes photos au bord de l'écran, trois compositions et trois fonds. Le panneau de droite ne change pas.
+- Expertises : quatre expertises montrent un chiffre tiré d'un récit d'impact, dessiné en points et relié à son mandat ; Assistance technique et Suivi-évaluation n'en ont pas.
+- Expertises : sur ordinateur, le petit dessin de chaque expertise ne double plus celui du panneau.
+- Expertises : sur l'échelle des mandats, le repère « Aujourd'hui » ne couvre plus les années.
+- Expertises : le dessin de droite ne disparaît plus quand la page défile vite.
+- Expertises : tous les mandats se lisent sur une seule échelle des années, avec leur bailleur ; un défilé mène à cinq récits ; les quatre engagements de la méthode sont dessinés en points.
+- Impact, récit Karima : la diffusion à la télévision est mentionnée, comme sur Projets.
 - Accueil, Expertises, Équipe, Notre histoire, Plateformes et descriptions pour les moteurs de recherche : Synergie Sahel est présentée par le Tchad et le Sahel ; N'Djaména reste citée pour les faits (siège, études, photos).
 - Accueil : la section des expertises s'intitule « Nous accompagnons vos programmes, du diagnostic à l'évaluation ».
 - Cartographie : nouvelle page, dans le langage de l'accueil. À l'ouverture, une trame croise les provinces et les projets, domaine par domaine ; ensuite, le registre se lit fiche par fiche à côté d'une carte de points, avec les mêmes fichiers à télécharger. La carte en PNG se télécharge de nouveau. PROFISEM, absent des références, n'est plus signalé comme un mandat.
 - Technique : carte SVG, blocs de couleur, encart Zottle et styles de l'ancienne page Cartographie retirés.
 - Impact, récit RENFORT : le bloc des chiffres par sexe est retiré.
+- Accueil : la série Karima a sa section, après les plateformes, avec l'article de SWEDD Africa et le récit de la mission.
+- Karima : le récit présente l'article de SWEDD Africa ; depuis Projets et Notre histoire, le lien ouvre sa version française.
 - Boutons et liens d'action : deux mots au plus sur les pages françaises, sauf « Confier un mandat » à l'ouverture de l'accueil, avec le même libellé pour la même action ; un lecteur d'écran lit un nom complet quand plusieurs boutons se ressemblent.
 - Impact : la durée de lecture de chaque récit passe du lien à la ligne qui décrit la mission.
 - Textes : second contrôle des pages françaises, avec les pages Expertises, Plateformes et Équipe publiées depuis ; une trentaine de corrections de construction et de vocabulaire.
@@ -39,9 +49,11 @@ Une ligne par changement visible sur le site, la plus récente en haut.
 - Impact : les récits ont une nouvelle mise en page, avec le chiffre, sa figure et la fiche de la mission en tête ; les intertitres nomment leur sujet.
 - Technique : carrousel et styles de l'ancienne page Impact retirés.
 - RENFORT : les mêmes bailleurs sur toutes les pages, FIDA, FEM et Union européenne, comme sur la Cartographie.
-- Partage : les images d'aperçu de Projets, d'Impact, d'Expertises et de Plateformes portent le nouveau titre de leur page.
+- Récit SWEDD+ sur Facebook, accueil et Impact : 1 196 637 vues du 1er janvier au 23 mai 2026, au lieu de 536 394 personnes. Ce total additionnait les spectateurs de chaque mois et pouvait compter une personne plusieurs fois. Le récit a aussi son image d'aperçu.
+- Partage : les images d'aperçu de Projets, d'Impact, d'Expertises, de Plateformes, de Cartographie et du récit HUB JEUNE portent le nouveau titre de leur page.
 - Partage : les pages Impact, Femmes et paix et Qualité de l'emploi ont leur propre image d'aperçu.
 - Menu : un onglet « Accueil » ouvre la liste, sur ordinateur et sur téléphone, en plus du logo.
+- Pages anglaises : textes traduits de l'accueil Sahel, « In the Sahel, decisions built on facts », de Notre histoire, « From ministry tables to market stalls », de Projets, « For every assignment, a partner and a result », d'Impact, « Results measured in the field, with their sources », d'Expertises, « From the field to the decision », de Plateformes, « Collecting and learning, even without a network », d'Équipe, « We go and find information where it is », et de Cartographie, « Who supports entrepreneurship in Chad, and where ». Boutons et liens d'action de deux mots au plus. Relecture de tout l'anglais.
 - Notre histoire : nouvelle page, dans le langage de l'accueil. En haut, une ligne par mandat et un point par année ; ensuite, une carte du Tchad en points suit la lecture et allume les provinces de chaque étape. Les titres disent l'idée à retenir et chaque chiffre porte ses partenaires et ses années.
 - Notre histoire : l'enquête auprès des femmes reprend les chiffres du rapport final, 2 405 femmes dans dix provinces ; les « 2 ministères commanditaires » sont rattachés à l'Initiative 50 000 emplois (2020-2021) ; la carte de RENFORT montre ses neuf provinces ; la cartographie de 99 organisations a sa propre étape.
 - Version anglaise : pages laissées telles quelles le temps de traduire la nouvelle page Notre histoire (`src/anglais/gel.md`).

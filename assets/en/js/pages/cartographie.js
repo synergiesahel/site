@@ -1,427 +1,153 @@
 // Cartographie de l'appui à l'entrepreneuriat (/cartographie/), appelée CORDIS Entrepreneuriat dans le code.
-// Registre filtrable (src/data/cartographie.json), lecture par province, carte qui suit les filtres,
-// exports PNG, SVG et CSV. Paramètres d'adresse : ?p=<province>, ?projet=<index>.
+// À l'ouverture, une trame provinces × projets ; ensuite le registre (src/data/cartographie.json) à côté d'une carte de
+// points, ses enseignements et sa méthode. Tout le contenu est dans la page ; registre.js y ajoute les filtres et la carte.
+// Paramètres d'adresse : ?p=<province>, ?projet=<index>.
 import { CORDIS, CORDIS_MAJ, DOMS } from "../donnees.js";
 import { MAP } from "../carte-tchad.js";
-import { carteGen, lieCarte, peindreProjet, choixProjet } from "../carte.js";
-import { bande, tete, pubZottle, enteteSection } from "../composants.js";
-import { $, esc, typo } from "../outils.js";
-import { replierFiltres } from "../animations.js";
+import { lienFleche } from "../composants.js";
+import { esc, typo } from "../outils.js";
+import { compter, lignes, nomProjet, provs } from "../registre.js";
+import { mots } from "./accueil.js";
+import { titre, figure, finDePage } from "./blocs.js";
 
-/* Champs d'une fiche : voir docs/contenu.md, section « cartographie.json ». */
+/* Espaces insécables entre un nombre et ce qu'il compte. */
 const tyC = t =>
   typo(t).replace(
-    /(\d) (millions?|milliards?|USD|EUR|FCFA|MPME|jeunes|personnes|projets|provinces|ans|OSC|bénéficiaires)/g,
-    "$1 $2"
+    /(\d) (million|billion|MSMEs|people|projects|provinces|years|CSOs|beneficiaries)/g,
+    "$1\u00a0$2"
   );
-const cNom = p => p.s || p.t;
-const cLocal = n => CORDIS.filter(p => !p.nat && (p.prov || []).includes(n));
-const cNat = CORDIS.filter(p => p.nat).length;
-const cProvs = new Set(CORDIS.flatMap(p => p.prov || []));
-const cBailleurs = [...new Set(CORDIS.flatMap(p => p.b))].sort((a, b) => a.localeCompare(b, "en"));
-const ST_CLS = { "Ongoing": "s-on", Completed: "s-end", "In preparation": "s-prep" };
+const REG = CORDIS.map((p, i) => ({ p, i }));
+const PROVINCES = Object.keys(MAP.paths);
+const parProvince = new Map(PROVINCES.map(n => [n, CORDIS.filter(p => provs(p).includes(n)).length]));
+const RANG = [...PROVINCES].sort((a, b) => parProvince.get(b) - parProvince.get(a) || a.localeCompare(b, "en"));
+const BAILLEURS = compter(CORDIS, p => p.b);
+const DOMAINES = compter(CORDIS, p => p.dm);
+const STATUTS = compter(CORDIS, p => [p.st]);
+const TYPES = compter(CORDIS, p => [p.ty]).map(([t]) => t);
+const NAT = CORDIS.filter(p => p.nat).length;
+const enumerer = l => (l.length > 1 ? `${l.slice(0, -1).join(", ")} and ${l.at(-1)}` : l[0] || "");
 
-const cCompte = (l, f) => {
-  const m = new Map();
-  l.forEach(p => f(p).forEach(k => m.set(k, (m.get(k) || 0) + 1)));
-  return [...m].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], "en"));
+/* ===== Ouverture : une ligne par province, une colonne par projet ===== */
+/* Les programmes nationaux d'abord, puis les projets du plus étendu au plus local : la trame descend en escalier. */
+const COLONNES = REG.filter(({ p }) => p.nat || provs(p).length).sort(
+  (a, b) => (b.p.nat ? 99 : provs(b.p).length) - (a.p.nat ? 99 : provs(a.p).length)
+);
+const trame = () => `<figure class="tm">
+<div class="tm-champ" aria-hidden="true"><ul class="tm-prov">${RANG.map(n => `<li>${esc(n)}<b data-p="${esc(n)}">${parProvince.get(n) || ""}</b></li>`).join("")}</ul>
+<div class="tm-cols" style="--n:${COLONNES.length}">${COLONNES.map(({ p, i }, x) => `<span class="tm-col${p.nat ? " est-nat" : ""}" data-i="${i}" style="--x:${x}">${(p.nat ? RANG : RANG.filter(n => provs(p).includes(n))).map(n => `<i style="--y:${RANG.indexOf(n) + 1}"></i>`).join("")}</span>`).join("")}</div></div>
+<div class="tm-cote"><div class="tm-dom" role="group" aria-label="Sector"><p>Choose a sector</p>${DOMAINES.map(([d, n]) => `<button type="button" data-t="${esc(d)}" aria-pressed="false"><span>${esc(d)}</span><b>${n}</b></button>`).join("")}</div>
+<p class="tm-fiche"><b>Provinces named most often</b><span>${esc(enumerer(RANG.slice(0, 3)))}</span></p></div>
+<figcaption>${typo("One column per project, one dot per province named in its sources. Brown marks national or regional programmes.")}</figcaption></figure>`;
+const tete = () => `<section class="ac hh"><div class="ac-in">
+<h1 class="oz-titre hh-titre page-title-anchor" tabindex="-1">${mots("Who supports entrepreneurship in\u00a0Chad, and\u00a0where")}</h1>
+<p class="oz-lede">Projects that support entrepreneurship and the private sector, including crop and livestock farming, with their funder, published amount, area and sources.</p>
+${trame()}
+</div></section>`;
+
+/* ===== Registre ===== */
+const lien = ([t, u]) =>
+  `<a class="rg-src" href="${esc(u)}" target="_blank" rel="noopener">${esc(typo(t))}<span aria-hidden="true"> &#8599;</span></a>`;
+const fiche = ({ p, i }) => {
+  const champs = [
+    ["Funders", p.b.join(", ")],
+    ["Period", p.an || "Not published"],
+    ["Implementation", p.op],
+    ["Area", p.zo],
+    ["Targets", p.c],
+    ["Sectors", p.dm.join(", ")]
+  ].filter(([, v]) => v);
+  return `<li><details class="rf" id="fiche-${i}" data-i="${i}" name="registre">
+<summary><span class="rf-an">${esc(p.st)}</span><span class="rf-tx"><span class="rf-t">${esc(typo(nomProjet(p)))}</span>${p.s ? `<span class="rf-p">${esc(typo(p.t))}</span>` : ""}<span class="rf-r">${esc(tyC(p.m || p.b.join(", ")))}</span></span><span class="rf-s" aria-hidden="true"></span></summary>
+<div class="rf-d"><p>${esc(tyC(p.d))}</p>
+<dl class="rg-dl">${champs.map(([k, v]) => `<div><dt>${k}</dt><dd>${esc(tyC(v))}</dd></div>`).join("")}${p.ct ? `<div><dt>Contact</dt><dd>${esc(typo(p.ct[0]))}, ${lien(["source page", p.ct[1]])}</dd></div>` : ""}<div><dt>Sources</dt><dd>${p.src.map(lien).join("<br>")}</dd></div></dl>
+${p.ss ? `<p>${lienFleche("Our assignment", "/en/projects/")}</p>` : ""}</div></details></li>`;
 };
-const cBarres = (l, max) =>
-  `<ul class="bars">${l.map(([k, n]) => `<li><span class="bars-k">${esc(k)}</span><span class="bars-b"><i style="width:${Math.round((n / max) * 100)}%"></i></span><span class="bars-n">${n}</span></li>`).join("")}</ul>`;
-function ficheCordis(p, i) {
-  return `<article class="news-row pr cx">
-<div class="news-date">${esc(p.an ? typo(p.an) : "Period not published")}</div>
-<div><div class="cx-top"><span class="cx-st ${ST_CLS[p.st] || "s-na"}">${esc(p.st)}</span>${p.ss ? '<a class="cx-ss" href="/en/projects/">Synergie Sahel assignment</a>' : ""}</div>
-<h3 class="news-title">${p.s ? esc(p.s) : esc(p.t)}</h3>${p.s ? `<p class="cx-long">${esc(p.t)}</p>` : ""}
-<p class="news-desc">${esc(tyC(p.d))}</p>
-${p.m ? `<p class="news-res">${esc(tyC(p.m))}</p>` : ""}
-<dl class="cx-dl"><div><dt>Funders</dt><dd>${esc(p.b.join(", "))}</dd></div>${p.op ? `<div><dt>Implementation</dt><dd>${esc(p.op)}</dd></div>` : ""}<div><dt>Area</dt><dd>${esc(tyC(p.zo || ""))}</dd></div>${p.c ? `<div><dt>Targets</dt><dd>${esc(tyC(p.c))}</dd></div>` : ""}<div><dt>Sectors</dt><dd>${esc(p.dm.join(", "))}</dd></div>${p.ct ? `<div><dt>Contact</dt><dd>${esc(typo(p.ct[0]))} · <a class="cx-src" href="${esc(p.ct[1])}" target="_blank" rel="noopener">source page<span aria-hidden="true"> &#8599;</span></a></dd></div>` : ""}</dl>
-<div class="news-meta"><b>${esc(p.ty)}</b> · ${p.src.map(s => `<a class="cx-src" href="${esc(s[1])}" target="_blank" rel="noopener">${esc(s[0])}<span aria-hidden="true"> &#8599;</span></a>`).join(" · ")}</div>
-<button class="row-map" type="button" data-i="${i}">Show on the map</button></div><span></span></article>`;
-}
-/* Lecture d'une province : projets qui la nomment, bailleurs, domaines */
-function ficheProvince(n) {
-  const l = cLocal(n),
-    dom = cCompte(l, p => p.dm),
-    ba = cCompte(l, p => p.b);
-  const rang = Object.keys(MAP.paths)
-    .map(k => [k, cLocal(k).length])
-    .sort((a, b) => b[1] - a[1]);
-  const pos = rang.findIndex(r => r[0] === n) + 1;
-  return `<div class="pv-card"><div class="pv-head"><h3 class="h3">${esc(n)}</h3><p>${typo(l.length ? `${l.length} project${l.length > 1 ? "s name" : " names"} this province, ranked ${pos} out of 23. ${cNat} national programmes also apply.` : `No project in the register names this province. In principle, ${cNat} national programmes cover it.`)}</p></div>
-${
-  l.length
-    ? `<div class="pv-cols"><div><h4>Sectors</h4>${cBarres(dom, l.length)}</div><div><h4>Funders</h4>${cBarres(ba.slice(0, 7), l.length)}</div></div>
-<h4>Projects</h4><ul class="pv-list">${l.map(p => `<li><button type="button" class="row-map" data-i="${CORDIS.indexOf(p)}">${esc(cNom(p))}</button><span>${esc(p.st)} · ${esc(p.b.join(", "))}${p.m ? " · " + esc(tyC(p.m)) : ""}</span></li>`).join("")}</ul>`
-    : ""
-}</div>`;
-}
+const choix = (id, nom, tous, l) =>
+  `<label class="rf-champ"><span>${nom}</span><select id="${id}"><option value="">${tous}</option>${l.map(n => `<option>${esc(n)}</option>`).join("")}</select></label>`;
+const alpha = l => [...l].sort((a, b) => a.localeCompare(b, "en"));
+const registre = () => `<section class="ac rfs rg" id="registre">
+<div class="rfs-g">${titre("Find a project, a funder or a province")}
+<div class="rf-filtres" role="search" aria-label="Register">
+<label class="rf-champ"><span>Search</span><input id="cx-q" type="search" placeholder="Acronym, town, value chain" autocomplete="off"></label>
+${choix("cx-b", "Funder", "All funders", alpha(BAILLEURS.map(([b]) => b)))}
+${choix("cx-pv", "Province", "All provinces", alpha(PROVINCES))}
+${choix(
+  "cx-st",
+  "Status",
+  "All statuses",
+  STATUTS.map(([s]) => s)
+)}
+<div class="rf-puces" id="cx-d" role="group" aria-label="Sector">${["", ...DOMS].map(d => `<button type="button" data-t="${esc(d)}" aria-pressed="${!d}">${esc(d || "All sectors")}</button>`).join("")}</div>
+</div>
+<div class="rg-barre"><p class="rf-compte" id="cx-count" aria-live="polite">${CORDIS.length} projects</p>
+<div class="rg-exp" id="cx-exp" role="group" aria-label="Download the selection"><button type="button" id="cx-png" aria-label="PNG map, download">PNG map</button><button type="button" id="cx-svg" aria-label="SVG map, download">SVG map</button><button type="button" id="cx-csv" aria-label="CSV data, download">CSV data</button></div></div>
+<div class="rg-prov" id="cx-prov" aria-live="polite" hidden></div>
+${TYPES.map(t => {
+  const l = REG.filter(({ p }) => p.ty === t);
+  return `<section class="rf-g"><h3 class="rf-gt">${esc(t)}</h3><p class="rf-gd">${l.length} project${l.length > 1 ? "s" : ""}</p><ul class="rf-liste">${l.map(fiche).join("")}</ul></section>`;
+}).join("\n")}
+<p class="rf-vide" id="cx-vide" hidden>No project matches these criteria. <button type="button" id="cx-raz">Show all</button></p></div>
+<div class="hi-panneau" aria-hidden="true"><div class="hi-scene rfs-scene"><canvas></canvas>
+<p class="hi-p-an"></p><p class="hi-p-lieu"></p>
+<p class="rfs-cle"><span><i style="--v:0.45"></i>1 project</span><span><i style="--v:0.72"></i>2 or 3</span><span><i style="--v:1"></i>4 or more</span></p></div></div>
+</section>`;
+
+/* ===== Enseignements ===== */
+const flou = CORDIS.filter(p => !p.nat && !provs(p).length).length;
+const enseignements = () => `<section class="ac rg-ens"><div class="ac-in">
+${titre(DOMAINES[0][0] === "Youth and women" ? "Youth and women, the leading area of support" : `${DOMAINES[0][0]}, the leading area of support`)}
+<div class="rg-cols">
+<div><h3>By sector</h3>${lignes(DOMAINES)}<p>A project can belong to more than one sector.</p></div>
+<div><h3>By funder</h3>${lignes(BAILLEURS.slice(0, 7))}<p>${typo(`The top seven out of ${BAILLEURS.length}. A co-financed project counts for each of its funders.`)}</p></div>
+<div><h3>By status</h3>${lignes(STATUTS)}<p>${typo(`The map shows neither the ${NAT} national or regional programmes nor the ${flou} projects whose source does not name all the provinces.`)}</p></div>
+</div></div></section>`;
+
+const NOS = CORDIS.filter(p => p.ss).map(nomProjet);
+const terrain = () =>
+  NOS.length
+    ? `<section class="ac hg"><div class="ac-in hg-grille"><div>${titre("Our assignments, held to the same rule")}
+<p class="ac-p">${esc(typo(`${enumerer(NOS)} are also among our references: the Projects page gives their dates and results. In the register, their entries rest on a public source like all the others.`))}</p>
+<p class="hg-liens">${lienFleche("Our assignments", "/en/projects/")} ${lienFleche("Our stories", "/en/impact/")}</p></div>
+${figure("renfort-rhizome-1000.jpg", "hg-photo", "(max-width: 899px) calc(100vw - 40px), 640px")}
+</div></section>`
+    : "";
+
+/* ===== Méthode ===== */
+const METHODE = [
+  [
+    "Scope",
+    "The register includes projects and schemes active in Chad since 2017 that fund, train or support entrepreneurs, cooperatives or businesses, as well as crop and livestock projects with a component on value chains, sub-projects run by entrepreneurs or the private sector."
+  ],
+  [
+    "Sources",
+    "Each entry is based on a public page we consulted: first the funder's project page or press release, otherwise the Chadian press. The link is given in the entry. Amounts stay in the currency of the source and are not added together, because several are regional or include co-financing."
+  ],
+  [
+    "Limits",
+    `The register is not exhaustive. A missing field means that the source does not give the information. Projects marked "Status not published" need to be confirmed with the funder. A contact is given only if it appears on a public page of the funder or the project; the telephone number and email address can be read on that page, which is authoritative. The map counts only provinces named by a source. Last updated: ${CORDIS_MAJ}.`
+  ],
+  [
+    "Citing and reusing",
+    `Synergie Sahel, Mapping of support for entrepreneurship and the private sector in Chad, version of ${CORDIS_MAJ}, synergiesahel.org/en/project-map.`
+  ]
+];
+const methode = () => `<section class="ac rg-met"><div class="ac-in">
+${titre("A public source for every entry")}
+<div class="rg-met-g">${METHODE.map(([t, x], i) => `<div><h3>${t}</h3><p>${esc(typo(x))}</p>${i === METHODE.length - 1 ? '<button type="button" class="ac-bouton" id="cx-csv2">Full register</button>' : ""}</div>`).join("")}</div>
+</div></section>`;
+
+const SUITES = [
+  ["Projects", "Our assignments in Chad, province by province.", "/en/projects/"],
+  ["Platforms", "Zottle, HUB JEUNE and the Chad Conflict and Violence Tracker.", "/en/platforms/"],
+  ["Impact", "Figures recorded on our assignments, with the method used.", "/en/impact/"]
+];
 export function pageCordis() {
-  const types = [...new Set(CORDIS.map(p => p.ty))],
-    sts = ["All", ...new Set(CORDIS.map(p => p.st))];
-  const provs = Object.keys(MAP.paths).sort((a, b) => a.localeCompare(b, "en"));
-  const dom = cCompte(CORDIS, p => p.dm),
-    ba = cCompte(CORDIS, p => p.b),
-    st = cCompte(CORDIS, p => [p.st]);
-  const rang = Object.keys(MAP.paths)
-    .map(k => [k, cLocal(k).length])
-    .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], "en"));
-  const vides = rang.filter(r => !r[1]).map(r => r[0]),
-    flou = CORDIS.filter(p => !p.nat && !(p.prov || []).length).length;
-  return (
-    tete(
-      "Mapping support for entrepreneurship.",
-      `Who funds what, where and until when: the projects and schemes that support entrepreneurship and the private sector in Chad, including crop and livestock projects with a business component, with their funder, published amount, area and a link to the source.`,
-      16
-    ) +
-    `
-<section class="blocs"><div class="blocs-grille">
-<div class="bloc bloc--chiffre bloc--1"><span class="bloc-n">${CORDIS.length}</span><p class="bloc-d">projects and schemes recorded</p></div>
-<div class="bloc bloc--chiffre bloc--4"><span class="bloc-n">${cBailleurs.length}</span><p class="bloc-d">funders and financing institutions</p></div>
-<div class="bloc bloc--chiffre bloc--5"><span class="bloc-n">${cProvs.size}/23</span><p class="bloc-d">provinces named by at least one source</p></div>
-</div></section>
-<div class="pt-xl"></div>
-<section class="sec sec--large pb-xl"><div class="proj proj--3">
-<aside class="filtres" aria-label="Register filters"><details class="filtres-box" open><summary>Filter the register</summary>
-<label class="fld"><span>Search</span><input id="cx-q" type="search" placeholder="Acronym, funder, town, value chain" autocomplete="off"></label>
-<p class="filtres-t">Sector</p>
-<div class="facets" id="cx-d">${["", ...DOMS].map(t => `<button type="button" class="pill facet${t ? "" : " on"}" data-t="${esc(t)}"><span>${esc(t || "All sectors")}</span><span class="facet-n">${t ? CORDIS.filter(p => p.dm.includes(t)).length : CORDIS.length}</span></button>`).join("")}</div>
-<p class="filtres-t">Status</p>
-<div class="facets" id="cx-st">${sts.map(t => `<button type="button" class="pill facet${t === "All" ? " on" : ""}" data-t="${esc(t)}"><span>${esc(t === "All" ? "All statuses" : t)}</span><span class="facet-n">${t === "All" ? CORDIS.length : CORDIS.filter(p => p.st === t).length}</span></button>`).join("")}</div>
-<label class="fld"><span>Funder</span><select id="cx-b"><option value="">All funders</option>${cBailleurs.map(b => `<option>${esc(b)}</option>`).join("")}</select></label>
-<label class="fld"><span>Type of support</span><select id="cx-ty"><option value="">All types</option>${types.map(t => `<option>${esc(t)}</option>`).join("")}</select></label>
-<label class="fld"><span>Province</span><select id="cx-pv"><option value="">All provinces</option>${provs.map(t => `<option>${esc(t)}</option>`).join("")}</select></label>
-<button type="button" class="row-map" id="cx-raz">Clear filters</button>
-</details></aside>
-<div class="liste">
-<h2 class="count" id="cx-count" aria-live="polite">${CORDIS.length} projects</h2>
-<div id="cx-prov"></div>
-<div class="rows" id="cx-list">${CORDIS.map(ficheCordis).join("")}</div>
-</div>
-<div class="side">
-<div class="map-card">${choixProjet("cx-p", CORDIS, cNom)}
-${carteGen("carte-cordis", n => cLocal(n).length, `<span><span class="ld ld-1"></span>1 project</span><span><span class="ld ld-2"></span>2 or 3</span><span><span class="ld ld-3"></span>4 or more</span>`, "Map of Chad's 23 provinces with the number of projects in the register that name them, according to the filters selected")}
-<p class="map-note" id="cx-note" aria-live="polite"></p>
-<div class="map-dl"><button type="button" class="btn btn-ghost" id="cx-png">Download the map (PNG)</button><button type="button" class="btn btn-ghost" id="cx-svg">SVG</button><button type="button" class="btn btn-ghost" id="cx-csv">Data (CSV)</button></div></div>
-${pubZottle()}
-</div>
-</div></section>
-<section class="sec band band--tint pb-xl">${enteteSection("Main lessons from the register")}
-<div class="cx-ana">
-<div><h3 class="h3">By sector</h3>${cBarres(dom, CORDIS.length)}<p class="note">${typo("A project can belong to more than one sector.")}</p></div>
-<div><h3 class="h3">By funder</h3>${cBarres(ba.slice(0, 8), ba[0][1])}<p class="note">${typo(`The top eight out of ${ba.length}. A co-financed project counts for each of its funders.`)}</p></div>
-<div><h3 class="h3">By province</h3>${cBarres(rang.filter(r => r[1]).slice(0, 8), rang[0][1])}<p class="note">${typo(`Provinces named most often. ${vides.length ? "No source names: " + vides.join(", ") + "." : "Every province is named at least once."}`)}</p></div>
-<div><h3 class="h3">By status</h3>${cBarres(st, CORDIS.length)}<p class="note">${typo(`${cNat} programmes have national or regional coverage. ${flou} projects mention provinces without naming them, so they do not appear on the map.`)}</p></div>
-</div></section>
-<section class="sec pb-xl">${enteteSection("How the register is compiled")}
-<div class="cx-met">
-<div><h3 class="h3">Scope</h3><p>${typo("The register includes projects and schemes active in Chad since 2017 that fund, train or support entrepreneurs, cooperatives or businesses, as well as crop and livestock projects with a component on value chains, sub-projects run by entrepreneurs or the private sector.")}</p></div>
-<div><h3 class="h3">Sources</h3><p>${typo("Each entry is based on a public page we consulted: first the funder's project page or press release, otherwise the Chadian press. The link is given in the entry. Amounts stay in the currency of the source and are not added together, because several are regional or include co-financing.")}</p></div>
-<div><h3 class="h3">Limits</h3><p>${typo(`The register is not exhaustive. A missing field means that the source does not give the information. Projects marked "Status not published" need to be confirmed with the funder. A contact is given only if it appears on a public page of the funder or the project; the telephone number and email address can be read on that page, which is authoritative. The map counts only provinces named by a source. Last updated: ${CORDIS_MAJ}.`)}</p></div>
-<div><h3 class="h3">Citing and reusing</h3><p>${typo(`Synergie Sahel, Mapping of support for entrepreneurship and the private sector in Chad, version of ${CORDIS_MAJ}, synergiesahel.org/en/project-map.`)}</p><p><button type="button" class="row-map" id="cx-csv2">Download the full register (CSV)</button></p></div>
-</div></section>
-${bande("Report a missing project or an entry to correct", "Write to us", "/en/contact/")}`
-  );
-}
-export function lieCordis(q) {
-  const par = new URLSearchParams(q || "");
-  let st = "All",
-    dm = "",
-    prov = par.get("p") || "",
-    sel = "";
-  const v = id => document.getElementById(id).value,
-    norm = s => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
-  const courant = (sansProv, sauf) => {
-    const mot = norm(v("cx-q").trim()),
-      b = v("cx-b"),
-      ty = v("cx-ty"),
-      d = sauf === "d" ? "" : dm,
-      s0 = sauf === "st" ? "All" : st;
-    let l = CORDIS.map((p, i) => [p, i]);
-    if (sel !== "") return l.filter(([, i]) => i === +sel);
-    return l.filter(
-      ([p]) =>
-        (s0 === "All" || p.st === s0) &&
-        (!b || p.b.includes(b)) &&
-        (!ty || p.ty === ty) &&
-        (!d || p.dm.includes(d)) &&
-        (sansProv || !prov || p.nat || (p.prov || []).includes(prov)) &&
-        (!mot || norm([p.s, p.t, p.d, p.op, p.zo, p.c, p.b.join(" "), p.ty, p.dm.join(" ")].join(" ")).includes(mot))
-    );
-  };
-  const titre = () => {
-    const f = [
-      dm,
-      v("cx-b"),
-      v("cx-ty"),
-      st === "All" ? "" : st,
-      v("cx-q").trim() ? "\"" + v("cx-q").trim() + "\"" : ""
-    ].filter(Boolean);
-    return sel !== "" ? cNom(CORDIS[+sel]) : f.length ? f.join(" · ") : "All projects";
-  };
-  const comptes = () => {
-    const l = courant(true),
-      c = {};
-    Object.keys(MAP.paths).forEach(n => (c[n] = l.filter(([p]) => !p.nat && (p.prov || []).includes(n)).length));
-    return c;
-  };
-  const draw = () => {
-    const l = courant(false),
-      c = comptes();
-    $("#cx-list").innerHTML =
-      l.map(([p, i]) => ficheCordis(p, i)).join("") || '<p class="note">No project matches these filters.</p>';
-    $("#cx-count").innerHTML =
-      `${l.length} project${l.length > 1 ? "s" : ""}` +
-      (prov ? ` · ${esc(prov)}<a href="#" data-clr="p">Remove province filter</a>` : "") +
-      (sel !== "" ? `<a href="#" data-clr="s">Back to all projects</a>` : "");
-    $("#cx-prov").innerHTML = prov && sel === "" ? ficheProvince(prov) : "";
-    $("#cx-pv").value = prov;
-    const nd = courant(false, "d").map(([p]) => p),
-      ns = courant(false, "st").map(([p]) => p);
-    document.querySelectorAll("#cx-d .facet").forEach(x => {
-      const t = x.dataset.t,
-        n = t ? nd.filter(p => p.dm.includes(t)).length : nd.length;
-      x.querySelector(".facet-n").textContent = n;
-      x.classList.toggle("vide", !n);
-    });
-    document.querySelectorAll("#cx-st .facet").forEach(x => {
-      const t = x.dataset.t,
-        n = t === "All" ? ns.length : ns.filter(p => p.st === t).length;
-      x.querySelector(".facet-n").textContent = n;
-      x.classList.toggle("vide", !n);
-    });
-    document.querySelectorAll("#carte-cordis .pv").forEach(x => {
-      const n = c[x.dataset.p];
-      x.classList.toggle("sel", x.dataset.p === prov);
-      x.classList.toggle("on", n > 0);
-      x.classList.toggle("on2", n >= 2 && n < 4);
-      x.classList.toggle("on3", n >= 4);
-    });
-    peindreProjet("carte-cordis", sel === "" ? null : CORDIS[+sel], "cx-note");
-  };
-  const choisir = i => {
-    sel = String(i);
-    prov = "";
-    $("#cx-p").value = sel;
-    draw();
-  };
-  const libre = () => {
-    sel = "";
-    $("#cx-p").value = "";
-  };
-  ["cx-q", "cx-b", "cx-ty"].forEach(id =>
-    document.getElementById(id).addEventListener("input", () => {
-      libre();
-      draw();
-    })
-  );
-  $("#cx-pv").addEventListener("change", e => {
-    prov = e.target.value;
-    libre();
-    draw();
-  });
-  $("#cx-p").addEventListener("change", e => {
-    sel = e.target.value;
-    prov = "";
-    draw();
-  });
-  $("#cx-st").addEventListener("click", e => {
-    const bt = e.target.closest("button");
-    if (!bt) return;
-    document.querySelectorAll("#cx-st .pill").forEach(x => x.classList.toggle("on", x === bt));
-    st = bt.dataset.t;
-    libre();
-    draw();
-  });
-  $("#cx-d").addEventListener("click", e => {
-    const bt = e.target.closest("button");
-    if (!bt) return;
-    document.querySelectorAll("#cx-d .facet").forEach(x => x.classList.toggle("on", x === bt));
-    dm = bt.dataset.t;
-    libre();
-    draw();
-  });
-  $("#cx-raz").addEventListener("click", () => {
-    ["cx-q", "cx-b", "cx-ty"].forEach(id => {
-      document.getElementById(id).value = "";
-    });
-    st = "All";
-    dm = "";
-    prov = "";
-    libre();
-    document
-      .querySelectorAll("#cx-d .facet, #cx-st .facet")
-      .forEach(x => x.classList.toggle("on", x.dataset.t === "" || x.dataset.t === "All"));
-    draw();
-  });
-  replierFiltres();
-  const versCarte = e => {
-    const bt = e.target.closest(".row-map");
-    if (!bt || !bt.dataset.i) return;
-    choisir(bt.dataset.i);
-    document.getElementById("carte-cordis").scrollIntoView({ block: "nearest", behavior: "smooth" });
-  };
-  $("#cx-list").addEventListener("click", versCarte);
-  $("#cx-prov").addEventListener("click", versCarte);
-  $("#cx-count").addEventListener("click", e => {
-    const a = e.target.closest("[data-clr]");
-    if (!a) return;
-    e.preventDefault();
-    if (a.dataset.clr === "p") prov = "";
-    else libre();
-    draw();
-  });
-  lieCarte(
-    "carte-cordis",
-    n => {
-      prov = prov === n ? "" : n;
-      libre();
-      draw();
-    },
-    n => {
-      const c = comptes()[n];
-      return `<b>${esc(n)}</b><span class="n">${c} project${c > 1 ? "s" : ""} for these filters</span>`;
-    }
-  );
-  /* Exports : la carte telle qu'affichée, et le registre en CSV */
-  const sauver = (nom, blob) => {
-    const a = document.createElement("a");
-    a.href = URL.createObjectURL(blob);
-    a.download = nom;
-    document.body.appendChild(a);
-    a.click();
-    a.remove();
-    setTimeout(() => URL.revokeObjectURL(a.href), 2000);
-  };
-  const carteSvg = () => {
-    const c = comptes(),
-      p = sel === "" ? null : CORDIS[+sel],
-      W = MAP.w + 80,
-      H = MAP.h + 290,
-      x = s => esc(String(s));
-    const teinte = n => {
-      if (p) return p.nat ? "#C9A894" : (p.prov || []).includes(n) ? "#7A3B17" : "#F5F2EF";
-      const k = c[n];
-      return k >= 4 ? "#B98E76" : k >= 2 ? "#D7BBAA" : k ? "#EBDCD2" : "#F5F2EF";
-    };
-    let g = "";
-    Object.entries(MAP.paths).forEach(([n, d]) => {
-      g += `<path d="${d}" fill="${n === prov && !p ? "#7A3B17" : teinte(n)}" stroke="#fff" stroke-width="1.4"/>`;
-    });
-    let t = "";
-    Object.entries(MAP.cent).forEach(([n, ce]) => {
-      const k = p ? 0 : c[n];
-      if (k)
-        t += `<text x="${ce[0]}" y="${ce[1] + 5}" text-anchor="middle" font-size="15" font-weight="700" fill="${n === prov ? "#fff" : "#4A2410"}">${k}</text>`;
-    });
-    const lg = p
-      ? [
-          ["#7A3B17", "Provinces named"],
-          ["#C9A894", "National coverage"]
-        ]
-      : [
-          ["#EBDCD2", "1 project"],
-          ["#D7BBAA", "2 or 3"],
-          ["#B98E76", "4 or more"]
-        ];
-    return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W * 2}" height="${H * 2}" font-family="Inter, Arial, sans-serif"><rect width="${W}" height="${H}" fill="#fff"/>
-<text x="40" y="52" font-size="24" font-weight="700" fill="#1A1814">Entrepreneurship and private sector in Chad</text>
-<text x="40" y="84" font-size="17" fill="#6F6355">${x(titre())}${prov && !p ? " · " + x(prov) + " highlighted" : ""}</text>
-<g transform="translate(40,110)">${g}${t}</g>
-<g transform="translate(40,${H - 138})">${lg.map((l, i) => `<rect x="${i * 190}" y="0" width="22" height="22" rx="4" fill="${l[0]}"/><text x="${i * 190 + 32}" y="17" font-size="15" fill="#1A1814">${l[1]}</text>`).join("")}</g>
-<text x="40" y="${H - 86}" font-size="13" fill="#6F6355">Number of projects in the register that name the province.</text>
-<text x="40" y="${H - 66}" font-size="13" fill="#6F6355">${cNat} national or regional programmes are not shown.</text>
-<text x="40" y="${H - 40}" font-size="13" fill="#6F6355">Source: Synergie Sahel, Mapping support for entrepreneurship, ${x(CORDIS_MAJ)}.</text>
-<text x="40" y="${H - 20}" font-size="13" fill="#6F6355">synergiesahel.org/en/project-map</text></svg>`;
-  };
-  const nomFichier = ext =>
-    "entrepreneurship-support-" +
-    norm(titre())
-      .replace(/[^a-z0-9]+/g, "-")
-      .replace(/^-|-$/g, "")
-      .slice(0, 40) +
-    "." +
-    ext;
-  $("#cx-svg").addEventListener("click", () =>
-    sauver(nomFichier("svg"), new Blob([carteSvg()], { type: "image/svg+xml" }))
-  );
-  $("#cx-png").addEventListener("click", () => {
-    const s = carteSvg(),
-      im = new Image(),
-      u = URL.createObjectURL(new Blob([s], { type: "image/svg+xml" }));
-    im.onload = () => {
-      const cv = document.createElement("canvas");
-      cv.width = im.width;
-      cv.height = im.height;
-      cv.getContext("2d").drawImage(im, 0, 0);
-      URL.revokeObjectURL(u);
-      cv.toBlob(b => sauver(nomFichier("png"), b), "image/png");
-    };
-    im.src = u;
-  });
-  const csv = l => {
-    const q = s => '"' + String(s == null ? "" : s).replace(/"/g, '""') + '"';
-    return (
-      "﻿" +
-      [
-        [
-          "acronym",
-          "title",
-          "funders",
-          "implementation",
-          "published_amount",
-          "period",
-          "status",
-          "support_type",
-          "sectors",
-          "national_coverage",
-          "named_provinces",
-          "area",
-          "targets",
-          "purpose",
-          "contact",
-          "contact_page",
-          "sources"
-        ].join(";")
-      ]
-        .concat(
-          l.map(([p]) =>
-            [
-              p.s,
-              p.t,
-              p.b.join(", "),
-              p.op,
-              p.m,
-              p.an,
-              p.st,
-              p.ty,
-              p.dm.join(", "),
-              p.nat ? "yes" : "no",
-              (p.prov || []).join(", "),
-              p.zo,
-              p.c,
-              p.d,
-              p.ct ? p.ct[0] : "",
-              p.ct ? p.ct[1] : "",
-              p.src.map(s => s[1]).join(" ")
-            ]
-              .map(q)
-              .join(";")
-          )
-        )
-        .join("\r\n")
-    );
-  };
-  $("#cx-csv").addEventListener("click", () =>
-    sauver(nomFichier("csv"), new Blob([csv(courant(false))], { type: "text/csv;charset=utf-8" }))
-  );
-  $("#cx-csv2").addEventListener("click", () =>
-    sauver(
-      "entrepreneurship-support-register.csv",
-      new Blob([csv(CORDIS.map((p, i) => [p, i]))], { type: "text/csv;charset=utf-8" })
-    )
-  );
-  const i0 = par.get("projet");
-  if (i0 !== null && CORDIS[+i0]) choisir(+i0);
-  else if (prov) draw();
+  return [
+    tete(),
+    registre(),
+    enseignements(),
+    methode(),
+    terrain(),
+    finDePage("Report a missing project or an entry to correct", SUITES, ["Contact us", "/en/contact/"])
+  ].join("\n");
 }

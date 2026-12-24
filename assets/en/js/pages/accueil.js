@@ -39,7 +39,7 @@ const RELEVES = [
     w: 1000,
     h: 563,
     alt: "An enumerator crouching in front of piles of tomatoes laid out on a tarpaulin, an electronic scale placed near the baskets",
-    c: "Weighing tomatoes, N'Djaména markets study for Swiss cooperation."
+    c: "Weighing tomatoes, N'Djaména markets study for SDC."
   },
   {
     v: "Faya",
@@ -55,8 +55,8 @@ const RELEVES = [
     f: "accompagnement-incubation-1000.jpg",
     w: 1000,
     h: 750,
-    alt: "Coaches seen from behind, in vests reading “Leader dans l'incubation et l'accélération au Salamat”, facing a table of participants",
-    c: "Coaching session with the coaches of the Salamat incubation centre."
+    alt: "Coaches seen from behind, wearing vests marked \"Leader dans l'incubation et l'accélération au Salamat\", facing a table of participants",
+    c: "Support session led by the coaches of the Salamat incubation centre."
   },
   {
     v: "Pala",
@@ -82,24 +82,24 @@ const ETAPES = [
     n: "Field",
     t: "Present across Chad, from our provincial offices",
     d: DATA.how[1].d,
-    l: ["Assignments by province", "/en/projects/"]
+    l: ["Our references", "/en/projects/"]
   },
   {
     n: "Collection",
-    t: "Reliable field data",
-    d: "Forms work offline, every submission is checked and anomalies are flagged before analysis.",
-    l: ["Our studies and surveys", "/en/expertise/studies-and-surveys/"]
+    t: "Every record is checked before analysis",
+    d: "Forms work offline, every submission is checked and anomalies are flagged.",
+    l: ["Our studies", "/en/expertise/studies-and-surveys/"]
   },
   {
     n: "Analysis",
-    t: "Data within a week",
+    t: "A dashboard every week",
     d: DATA.how[2].d,
-    l: ["Monitoring and evaluation", "/en/expertise/monitoring-and-evaluation/"]
+    l: ["M&E", "/en/expertise/monitoring-and-evaluation/"]
   },
   {
     n: "Decision",
-    t: "Documents that set commitments",
-    d: "National strategies, project documents, logical frameworks and advocacy notes, developed with ministries and partners.",
+    t: "Documents developed with ministries",
+    d: "National strategies, project documents, logical frameworks and advocacy briefs, developed with ministries and partners.",
     l: ["Technical assistance", "/en/expertise/technical-assistance/"]
   }
 ];
@@ -121,8 +121,8 @@ const ouverture = () => `<section class="ac ouv">
 <div class="oz-rail" aria-hidden="true"><div class="oz-scene">${carteOuverture()}<canvas class="oz-points"></canvas><div class="oz-cadre"></div><div class="oz-etiq"></div>
 <ol class="oz-regle">${ETAPES.map(e => `<li>${e.n}</li>`).join("")}</ol></div></div>
 <div class="oz-hero"><div class="oz-hero-in">
-<h1 class="oz-titre page-title-anchor" tabindex="-1">${mots("From field\u00a0data to\u00a0decisions")}</h1>
-<p class="oz-lede">Synergie Sahel designs, delivers and evaluates development programmes across Chad: studies and surveys, incubation, technical assistance and data platforms.</p>
+<h1 class="oz-titre page-title-anchor" tabindex="-1">${mots("In the\u00a0Sahel, decisions built\u00a0on\u00a0facts")}</h1>
+<p class="oz-lede">Synergie Sahel carries field data through to decisions: studies and surveys, incubation, technical assistance and data platforms across Chad.</p>
 <a class="ac-bouton" href="/en/contact/">Work with us ${ARR}</a>
 </div>
 <div class="oz-photos">${RELEVES.map((r, i) => `<figure class="oz-photo${i ? "" : " est-la"}" data-ville="${esc(r.v)}"><div class="oz-cache">${photo(r.f, r.w, r.h, r.alt, "(max-width: 899px) 33vw, 20vw", { tot: !i, pos: r.pos })}</div><figcaption><b>${esc(r.v === "Am-Timan" ? "Salamat" : r.v)}</b> ${esc(typo(r.c))}</figcaption></figure>`).join("")}</div>
@@ -136,7 +136,7 @@ const DIAPOS = [
     f: "marches-oranges-arrivage",
     w: 1000,
     t: "N'Djaména market prices recorded by the kilo",
-    l: "Read the story",
+    l: "The story",
     h: "/en/impact/ndjamena-markets/",
     alt: "A heap of oranges unloaded from a lorry onto a tarpaulin, buyers leaning over the fruit",
     c: "Oranges arriving at a market in N'Djaména."
@@ -145,7 +145,7 @@ const DIAPOS = [
     f: "swedd-entretien-terrain",
     w: 1600,
     t: "Data collected from the people concerned",
-    l: "Our studies and surveys",
+    l: "Our studies",
     h: "/en/expertise/studies-and-surveys/",
     alt: "A SWEDD Chad beneficiary in work clothes answers questions in an interview, her helmet resting on her knees",
     c: "Interview with a SWEDD Chad beneficiary."
@@ -172,7 +172,7 @@ const DIAPOS = [
     f: "insertion-batiment",
     w: 1080,
     t: "Entrepreneurship support projects recorded in Chad",
-    l: "Open the map",
+    l: "Project map",
     h: "/en/project-map/",
     alt: "About thirty young women in orange vests pose in front of a building under construction",
     c: "Young women from a job placement programme on a building site."
@@ -195,7 +195,7 @@ const PHOTOS_EXP = {
   "genre-et-cohesion-sociale": "femme-eleveuse-ovins-1000.jpg"
 };
 const expertises = () => `<section class="ac expert"><div class="ac-in">
-<div class="ac-tete">${titre("Our expertise")}${lienFleche("Our expertise in detail", "/en/expertise/")}</div>
+<div class="ac-tete">${titre("We support your programmes, from assessment to evaluation")}${lienFleche("Our expertise", "/en/expertise/")}</div>
 <div class="ex-grille"><ul class="ex-liste">${DATA.expertises
   .map(
     (e, i) =>
@@ -214,32 +214,33 @@ const expertises = () => `<section class="ac expert"><div class="ac-in">
 
 /* ===== Résultats : un point par personne ou par entreprise ===== */
 /** Trame de n points sur c colonnes : le nombre de points dessinés est exact. */
-function trame(id, n, c, cls) {
+export function trame(id, n, c, cls) {
   const l = Math.floor(n / c),
     r = n % c,
     h = (l + (r ? 1 : 0)) * 10;
   return `<svg class="tr ${cls}" viewBox="0 0 ${c * 10} ${h}" style="--l:${l + (r ? 1 : 0)}" aria-hidden="true" focusable="false"><defs><pattern id="${id}" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="3.3"/></pattern></defs><path fill="url(#${id})" d="M0 0H${c * 10}V${l * 10}H${r * 10}V${h}H0Z"/></svg>`;
 }
 const RESULTATS = [
-  [1500, "1,500+", "young entrepreneurs supported", 36],
-  [8000, "8,000+", "women trained or supported", 120],
-  [500, "500+", "businesses created or formally registered", 36]
+  [8000, "8,000+", "women trained or supported"],
+  [1500, "1,500+", "young entrepreneurs supported"],
+  [500, "500+", "businesses created or formally registered"]
 ];
+/* Même trame pour les trois lignes : la hauteur de points se compare d'un chiffre à l'autre. */
 const resultats = () => `<section class="ac result"><div class="ac-in">
-<div class="ac-tete">${titre("Results since 2018")}<p class="ac-p">Each dot stands for one person supported or one business.</p></div>
-<div class="rs-grille">${RESULTATS.map(([n, a, l, c], i) => `<div class="rs-bloc rs-bloc--${i + 1}"><p class="rs-n" data-compte="${a}">${a}</p><p class="rs-l">${l}</p>${trame("rs" + i, n, c, "tr--large")}${trame("rm" + i, n, 80, "tr--etroit")}</div>`).join("")}</div>
-<p class="rs-note">Figures taken from our end-of-assignment reports. ${lienFleche("Stories from our assignments", "/en/impact/")}</p>
+<div class="ac-tete">${titre("Since 2019, women and young people first")}<p class="ac-p">Each dot stands for one person supported or one business.</p></div>
+<div class="rs-grille">${RESULTATS.map(([n, a, l], i) => `<div class="rs-bloc rs-bloc--${i + 1}"><div><p class="rs-n" data-compte="${a}">${a}</p><p class="rs-l">${l}</p></div>${trame("rs" + i, n, 160, "tr--large")}${trame("rm" + i, n, 100, "tr--etroit")}</div>`).join("")}</div>
+<p class="rs-note">Figures taken from our end-of-assignment reports. ${lienFleche("Our stories", "/en/impact/")}</p>
 </div></section>`;
 
 /* ===== Récits : rail de photos et de chiffres ===== */
 const recits = () => {
   const l = IMPACT.filter(a => a.une.n).slice(0, 6);
   if (!l.length) return "";
-  return `<section class="ac recits"><div class="ac-in"><div class="ac-tete">${titre("Results from our latest assignments")}${lienFleche("All stories", "/en/impact/")}</div></div>
+  return `<section class="ac recits"><div class="ac-in"><div class="ac-tete">${titre("Measured results, assignment by assignment")}${lienFleche("Our stories", "/en/impact/")}</div></div>
 <div class="rc-rail" tabindex="0" role="group" aria-label="Stories from our assignments, scroll to browse">${l
     .map(a => {
       const p = (PHOTOS["impact/" + a.slug] || [])[0];
-      return `<a class="rc-carte" href="/impact/${a.slug}/">${p ? `<span class="rc-photo">${photo(p.f, p.w, p.h, "", "(max-width: 899px) 80vw, 420px")}</span>` : '<span class="rc-photo rc-photo--vide"></span>'}<span class="rc-n">${esc(a.une.n)}</span><span class="rc-l">${esc(a.une.l)}</span><span class="rc-s">${esc(typo(a.partenaires + " · " + a.periode))}</span><span class="rc-f">Read the story ${ARR}</span></a>`;
+      return `<a class="rc-carte" href="/impact/${a.slug}/">${p ? `<span class="rc-photo">${photo(p.f, p.w, p.h, "", "(max-width: 899px) 80vw, 420px")}</span>` : '<span class="rc-photo rc-photo--vide"></span>'}<span class="rc-n">${esc(a.une.n)}</span><span class="rc-l">${esc(a.une.l)}</span><span class="rc-s">${esc(typo(a.partenaires + " · " + (a.une.p || a.periode)))}</span><span class="rc-f">The story ${ARR}</span></a>`;
     })
     .join("")}</div></section>`;
 };
@@ -252,7 +253,7 @@ const mandats = () => {
     a1 = Math.max(...ans.map(a => a[a.length - 1])),
     n = a1 - a0 + 1;
   return `<section class="ac mandats"><div class="ac-in">
-<div class="ac-tete">${titre("Current and recent assignments")}${lienFleche("All references", "/en/projects/")}</div>
+<div class="ac-tete">${titre("Multi-year assignments for international funders")}${lienFleche("Our references", "/en/projects/")}</div>
 <div class="md" style="--n:${n}" data-debut="${a0}"><div class="md-ans" aria-hidden="true">${Array.from({ length: n }, (_, i) => `<span style="grid-column:${i + 1}">${a0 + i}</span>`).join("")}</div>
 ${l
   .map((p, i) => {
@@ -265,16 +266,31 @@ ${l
 
 /* ===== Plateformes : trois scènes ===== */
 const nomPlat = p => esc(p.k.split(" · ")[0]);
+/** Formulaire Zottle dessiné : les réponses se remplissent, puis partent au retour du réseau. */
+export const formulaire = () =>
+  `<svg class="pl-forme" viewBox="0 0 200 260" aria-hidden="true" focusable="false"><rect class="fo-cadre" x="8" y="6" width="184" height="248"/><g class="fo-reseau"><path d="M150 32v-6M158 32v-10M166 32v-14M174 32v-18"/></g><path class="fo-titre" d="M28 30h70"/>${[0, 1, 2, 3].map(i => `<g style="--i:${i}" transform="translate(0 ${60 + i * 42})"><path class="fo-ligne" d="M28 4h${[80, 104, 66, 92][i]}"/><path class="fo-rep" d="M28 18h${[56, 74, 96, 48][i]}"/><rect class="fo-case" x="156" y="0" width="18" height="18"/><path class="fo-coche" d="M160 9l4 4 7-8"/></g>`).join("")}<rect class="fo-envoi" x="28" y="228" width="146" height="12"/></svg>`;
 const plateformes = () => {
   const [, zottle, hub] = PLATS,
     cap = FICHES["cvit-tableau-de-bord-1000.jpg"];
-  return `<section class="ac plats"><div class="ac-in"><div class="ac-tete">${titre("Our platforms")}${lienFleche("All platforms", "/en/platforms/")}</div></div>
+  return `<section class="ac plats"><div class="ac-in"><div class="ac-tete">${titre("Platforms designed for fieldwork in Chad")}${lienFleche("All platforms", "/en/platforms/")}</div></div>
 <div class="pl-grille">
-<a class="pl pl--cvit" href="${SYNEX}"><span class="pl-txt"><span class="pl-t">Chad Conflict and Violence Tracker, monitoring conflict</span><span class="pl-d">Logone Oriental, Mandoul and Moyen-Chari under continuous monitoring: events recorded by CRASH since 2021, geolocated to village level, with a map of services for GBV survivors.</span><span class="ac-lien">Open the platform ${ARR}</span></span><span class="pl-ecran">${photo(cap.f, cap.w, cap.h, "", "(max-width: 899px) 90vw, 50vw")}</span></a>
+<a class="pl pl--cvit" href="${SYNEX}"><span class="pl-txt"><span class="pl-t">Chad Conflict and Violence Tracker, monitoring conflict</span><span class="pl-d">Logone Oriental, Mandoul and Moyen-Chari under continuous monitoring: events recorded by CRASH since 2021, geolocated to village level, with a map of services for GBV survivors.</span><span class="ac-lien">Open C-VIT ${ARR}</span></span><span class="pl-ecran">${photo(cap.f, cap.w, cap.h, "", "(max-width: 899px) 90vw, 50vw")}</span></a>
 <a class="pl pl--zottle" href="${zottle.l[1]}"><span class="pl-txt"><span class="pl-t">${nomPlat(zottle)}</span><span class="pl-d">${esc(typo(zottle.t))}</span><span class="ac-lien">${esc(zottle.l[0])} ${ARR}</span></span>
-<svg class="pl-forme" viewBox="0 0 200 260" aria-hidden="true" focusable="false"><rect class="fo-cadre" x="8" y="6" width="184" height="248"/><g class="fo-reseau"><path d="M150 32v-6M158 32v-10M166 32v-14M174 32v-18"/></g><path class="fo-titre" d="M28 30h70"/>${[0, 1, 2, 3].map(i => `<g style="--i:${i}" transform="translate(0 ${60 + i * 42})"><path class="fo-ligne" d="M28 4h${[80, 104, 66, 92][i]}"/><path class="fo-rep" d="M28 18h${[56, 74, 96, 48][i]}"/><rect class="fo-case" x="156" y="0" width="18" height="18"/><path class="fo-coche" d="M160 9l4 4 7-8"/></g>`).join("")}<rect class="fo-envoi" x="28" y="228" width="146" height="12"/></svg></a>
-<a class="pl pl--hub" href="/en/platforms/"><span class="pl-txt"><span class="pl-t">${nomPlat(hub)}</span><span class="pl-d">${esc(hub.t)}</span><span class="ac-lien">View the platform ${ARR}</span></span>
+${formulaire()}</a>
+<a class="pl pl--hub" href="/en/platforms/"><span class="pl-txt"><span class="pl-t">${nomPlat(hub)}</span><span class="pl-d">${esc(hub.t)}</span><span class="ac-lien">The platform ${ARR}</span></span>
 <svg class="pl-paliers" viewBox="0 0 240 80" aria-hidden="true" focusable="false">${Array.from({ length: 10 }, (_, i) => `<g style="--i:${i}">${Array.from({ length: 1 + Math.floor(i / 2) }, (_, j) => `<circle cx="${i * 24 + 12}" cy="${72 - j * 16}" r="6"/>`).join("")}</g>`).join("")}</svg></a>
+</div></section>`;
+};
+
+/* ===== Karima : la série animée, et l'article que lui consacre le site régional de l'initiative SWEDD+ ===== */
+const karima = () => {
+  const p = FICHES["karima-heroine-1000.jpg"],
+    u = DATA.projets.map(x => x.u || []).find(x => /sweddafrica\.org/.test(x[1]));
+  return `<section class="ac hg"><div class="ac-in hg-grille">
+<div>${titre("Karima, a\u00a0series about school and early\u00a0marriage")}
+<p class="ac-p">We produced all 25 episodes of this animated series for the SWEDD+ project. In them, Karima grows up from 12 to 16 in the village of Illalsalam. SWEDD Africa, the regional website of the SWEDD+ initiative, published an article about the series in May 2025.</p>
+<p class="hg-liens">${lienFleche(u[0], u[1], { externe: true, nom: `${u[0]} from SWEDD Africa about the Karima series, new tab` })}${lienFleche("The story", "/en/impact/karima-series/", { nom: "The story of the Karima series" })}</p></div>
+<figure class="hg-photo">${photo(p.f, p.w, p.h, p.alt, "(max-width: 899px) calc(100vw - 40px), 640px")}<figcaption>${esc(typo(p.l))} ${esc(p.c)}</figcaption></figure>
 </div></section>`;
 };
 
@@ -283,14 +299,14 @@ const partenaires =
   () => `<section class="ac parten"><div class="ac-in"><div class="ac-tete">${titre("Organisations that trust us")}</div>
 <ul class="pt">${DATA.funders.map(([n, d, f]) => `<li><span class="pt-l">${f ? `<img src="/assets/logos/${f}" alt="" height="48" loading="lazy" decoding="async">` : ""}</span><span class="pt-n"><b>${esc(n)}</b>${d ? `<span>${esc(d)}</span>` : ""}</span></li>`).join("")}</ul></div></section>`;
 const SUITES = [
-  ["Check our references", "Our assignments, with their funders, provinces and results.", "/en/projects/"],
+  ["Our references", "Our assignments, with their funders, provinces and results.", "/en/projects/"],
   [
-    "Explore the project map",
+    "Project map",
     "Projects supporting entrepreneurship in Chad, which you can filter by sector and by province.",
     "/en/project-map/"
   ],
-  ["Read our measured results", "Results measured at the close of our assignments.", "/en/impact/"],
-  ["Join our roster", "Enumerators, supervisors, coaches and consultants across Chad.", "/en/join-our-roster/"]
+  ["Our stories", "Figures recorded on our assignments, with the method used.", "/en/impact/"],
+  ["Join us", "Enumerators, supervisors, coaches and consultants across Chad.", "/en/join-our-roster/"]
 ];
 const fin = () => `<section class="ac fin"><div class="ac-in">
 <div class="fi-appel">${titre("Commission a study or an evaluation", "ac-t--xl")}<a class="ac-bouton" href="/en/contact/">Contact us ${ARR}</a></div>
@@ -301,14 +317,27 @@ const fin = () => `<section class="ac fin"><div class="ac-in">
 /* ===== Scènes dessinées (assets/motions/) ===== */
 /** Le marché : la page contient l'image fixe ; mouvement.js pose la version animée à l'entrée dans l'écran. */
 const marche = () =>
-  `<div class="ac sc sc--marche"><picture><source media="(max-width: 640px)" srcset="/assets/motions/marche-mobile-fixe.svg" width="800" height="1400"><img src="/assets/motions/marche-fixe.svg" alt="${esc("At a market, under a shelter of woven straw, an enumerator crouches to record a trader's answers on a tablet; the answers become a chart, which a meeting then uses to tick off decisions.")}" width="1600" height="580" loading="lazy" decoding="async"></picture>${boutonPause()}</div>`;
+  `<div class="ac sc sc--marche"><picture><source media="(max-width: 640px)" srcset="/assets/motions/marche-mobile-fixe.svg" width="800" height="1400"><img src="/assets/motions/marche-fixe.svg" alt="${esc("At a market, under a shelter of woven straw, an enumerator crouches to record a trader's answers on a tablet; the answers become a chart, which the participants in a meeting then use to tick off their decisions.")}" width="1600" height="580" loading="lazy" decoding="async"></picture>${boutonPause()}</div>`;
 /** La piste : le ciel, les collines, les villages et les points relevés sont des plans séparés que la feuille de style
     fait glisser à des vitesses différentes. Seule la moto est une image animée. */
 const piste = () =>
   `<div class="ac sc sc--piste"><div class="pi" aria-hidden="true"><i class="pi-ciel"></i><i class="pi-loin"></i><i class="pi-villages"></i><span class="pi-avant"><i></i></span><span class="pi-releves"><i></i></span><img class="pi-moto" src="/assets/motions/piste-moto-fixe.svg" alt="" width="210" height="148" loading="lazy" decoding="async"></div>${boutonPause()}</div>`;
 
 export function pageHome() {
-  return [ouverture, marche, defile, expertises, resultats, recits, mandats, plateformes, partenaires, fin, piste]
+  return [
+    ouverture,
+    marche,
+    defile,
+    expertises,
+    resultats,
+    recits,
+    mandats,
+    plateformes,
+    karima,
+    partenaires,
+    fin,
+    piste
+  ]
     .map(f => f())
     .join("\n");
 }

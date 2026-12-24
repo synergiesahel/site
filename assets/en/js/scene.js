@@ -7,8 +7,10 @@
 import { MAP } from "./carte-tchad.js";
 import { SAHEL, VILLES } from "./carte-voisins.js";
 import { DATA } from "./donnees.js";
-import { local } from "./carte.js";
 import { $, calme } from "./outils.js";
+
+/* Mandats propres à la province n, hors programmes nationaux. */
+const local = n => DATA.projets.filter(p => !p.nat && (p.prov || []).includes(n));
 
 const borne = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
 const doux = x => x * x * (3 - 2 * x);
@@ -32,13 +34,16 @@ const TAU = Math.PI * 2;
 const SAHEL_OUEST = Math.min(...SAHEL.map(p => p[0]));
 
 /** Points de la carte, sur une grille en quinconce de pas p : [x, y, indice de province]. */
-function semis(p) {
+export function semis(p) {
   const c = document.createElement("canvas").getContext("2d"),
     formes = Object.values(MAP.paths).map(d => new Path2D(d)),
+    dans = (x, y) => formes.findIndex(f => c.isPointInPath(f, x, y)),
     out = [];
   for (let l = 0, y = p / 2; y < MAP.h; l++, y += p * 0.866)
     for (let x = l % 2 ? p : p / 2; x < MAP.w; x += p) {
-      const k = formes.findIndex(f => c.isPointInPath(f, x, y));
+      let k = dans(x, y);
+      /* Fente entre deux contours de provinces : le point revient à la province de gauche. */
+      if (k < 0 && dans(x + 4, y) >= 0) k = dans(x - 4, y);
       if (k >= 0) out.push([x, y, k]);
     }
   return out;
@@ -161,15 +166,15 @@ function etatRapport(n, b) {
 
 /* Un disque par teinte, dessiné une fois puis recopié : tracer les 1 600 points un par un à chaque image bloque
    l'affichage plusieurs secondes sur les machines sans carte graphique rapide. */
-function pastilles(couleurs) {
+export function pastilles(couleurs, cote = 32) {
   return couleurs.map(l =>
     l.map(c => {
       const t = document.createElement("canvas"),
         x = t.getContext("2d");
-      t.width = t.height = 32;
+      t.width = t.height = cote;
       x.fillStyle = c;
       x.beginPath();
-      x.arc(16, 16, 15, 0, TAU);
+      x.arc(cote / 2, cote / 2, cote / 2 - 1, 0, TAU);
       x.fill();
       return t;
     })
@@ -219,7 +224,7 @@ export function lancerScene() {
   legende.textContent = "Field assignments by province";
   const source = document.createElement("span");
   source.className = "oz-source";
-  source.textContent = "Each block of dots is one assignment. Source: Synergie Sahel references";
+  source.textContent = "Each block of dots represents one assignment. Source: Synergie Sahel references";
   etiq.append(legende, source);
 
   let L = 0,
@@ -244,6 +249,18 @@ export function lancerScene() {
       rc = cadre.getBoundingClientRect();
     L = r.width;
     H = r.height;
+    /* Un nom de pays qui tomberait sous le titre, le chapô ou le bouton n'est pas affiché. */
+    const textes = [...sec.querySelectorAll(".oz-titre, .oz-lede, .oz-hero .ac-bouton")].map(e =>
+      e.getBoundingClientRect()
+    );
+    svg.querySelectorAll(".oz-voisins text").forEach(e => {
+      const n = e.getBoundingClientRect();
+      e.style.visibility = textes.some(
+        b => n.right > b.left - 12 && n.left < b.right + 12 && n.bottom > b.top - 8 && n.top < b.bottom + 8
+      )
+        ? "hidden"
+        : "";
+    });
     etroit = colonne.matches;
     dpr = Math.min(2, window.devicePixelRatio || 1);
     toile.width = Math.round(L * dpr);

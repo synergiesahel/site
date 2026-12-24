@@ -53,7 +53,7 @@
   },
   "cartographie": {
     "fichier": "cartographie.jpg",
-    "alt": "Cartographie de l'appui à l'entrepreneuriat : la carte du Tchad en points, plus gros dans les provinces qui comptent le plus de projets"
+    "alt": "Qui appuie l'entrepreneuriat au Tchad, et où : la carte du Tchad en points, plus gros dans les provinces qui comptent le plus de projets"
   },
   "equipe": {
     "fichier": "equipe.jpg",
@@ -78,6 +78,10 @@
   "impact/qualite-emploi-entreprises": {
     "fichier": "impact-qualite-emploi-entreprises.jpg",
     "alt": "Dix-huit entreprises mesurent la qualité de leurs emplois : un formateur debout dans une salle de réunion"
+  },
+  "impact/swedd-communication": {
+    "fichier": "impact-swedd-communication.jpg",
+    "alt": "1,2 million de vues en cinq mois pour les messages du SWEDD+ sur Facebook, sans publicité : une bénéficiaire en casque et tenue de chantier parle pendant un entretien"
   },
   "en": {
     "fichier": "en.jpg",
@@ -153,7 +157,7 @@
   },
   "impact/hub-jeune-salamat": {
     "fichier": "impact-hub-jeune-salamat.jpg",
-    "alt": "Au Salamat, toutes les femmes équipées d'un téléphone ont su utiliser seules HUB JEUNE : assis sur un tapis, un formateur tient un téléphone devant une participante vue de dos"
+    "alt": "Au Salamat, 23 femmes ont su utiliser seules HUB JEUNE : assis sur un tapis, un formateur tient un téléphone devant une participante vue de dos"
   },
   "en/impact/karima-series": {
     "fichier": "en-impact-karima-series.jpg",

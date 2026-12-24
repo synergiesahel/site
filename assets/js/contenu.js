@@ -366,7 +366,7 @@ export default {
    "re": "25 épisodes produits en deux saisons",
    "u": [
     "Lire l'article",
-    "https://www.sweddafrica.org/en/karima-new-animated-series-sparks-dialogue-girls-rights-chad"
+    "https://www.sweddafrica.org/karima-une-nouvelle-serie-animee-ouvre-le-dialogue-sur-les-droits-des-filles-au-tchad"
    ],
    "feat": true
   },
@@ -1947,7 +1947,7 @@ export default {
    "tx": "La saison 2 de la série animée Karima s'achève en juillet 2026 et porte la série à 25 épisodes. La plateforme HUB JEUNE, réalisée par le Consortium Hub Jeune, dont nous sommes membre, ouvre en août avec dix modules. En octobre, son pilote au Salamat forme 48 femmes.",
    "u": [
     "Lire l'article",
-    "https://www.sweddafrica.org/en/karima-new-animated-series-sparks-dialogue-girls-rights-chad"
+    "https://www.sweddafrica.org/karima-une-nouvelle-serie-animee-ouvre-le-dialogue-sur-les-droits-des-filles-au-tchad"
    ],
    "photo": "hub-jeune-telephone-1000.jpg"
   },
@@ -3088,33 +3088,33 @@ export default {
    {
     "slug": "swedd-communication",
     "publie": true,
-    "titre": "536 394 personnes touchées en cinq mois par les messages du SWEDD+ sur Facebook",
-    "chapo": "Nous animons la communication digitale du projet SWEDD+ Tchad. De janvier à mai 2026, sans aucun budget publicitaire, la page Facebook du projet a enregistré près de 1,2 million de vues pour des contenus sur la scolarisation des filles, l'autonomisation économique des femmes et la santé de la reproduction.",
+    "titre": "1,2 million de vues en cinq mois pour les messages du SWEDD+ sur Facebook, sans publicité",
+    "chapo": "Nous animons la communication digitale du projet SWEDD+ Tchad. De janvier à mai 2026, la page Facebook du projet a publié, sans aucun budget publicitaire, des contenus sur la scolarisation des filles, l'autonomisation économique des femmes et la santé de la reproduction.",
     "programme": "SWEDD+",
     "partenaires": "Banque mondiale, Gouvernement du Tchad",
     "zone": "Tchad",
     "periode": "Janvier à octobre 2026",
     "une": {
-     "n": "536 394",
-     "l": "personnes touchées en cinq mois par les messages du SWEDD+ sur Facebook, sans publicité payante",
+     "n": "1 196 637",
+     "l": "vues en cinq mois pour les messages du SWEDD+ sur Facebook, sans publicité payante",
      "p": "Janvier à mai 2026"
     },
     "points": {
-     "n": "536 394",
-     "u": "Un point pour 1 000 personnes",
+     "n": "1 196 637",
+     "u": "Un point pour 1 000 vues",
      "g": [
       [
-       536,
-       "Personnes touchées, sans publicité payante",
-       "536 394"
+       1197,
+       "Vues, sans publicité payante",
+       "1 196 637"
       ]
      ]
     },
     "chiffres": [
      {
-      "n": "536 394",
-      "l": "spectateurs uniques sur Facebook, du 1er janvier au 23 mai 2026.",
-      "d": "Pour 1 196 637 vues et 20 759 réactions, commentaires et partages, sans aucune publication sponsorisée."
+      "n": "1 196 637",
+      "l": "vues sur Facebook, du 1er janvier au 23 mai 2026.",
+      "d": "Avec 20 759 réactions, commentaires et partages, sans aucune publication sponsorisée."
      },
      {
       "n": "32 043",
@@ -3211,6 +3211,18 @@ export default {
       ]
      },
      {
+      "h": "La série vue par SWEDD Africa",
+      "p": [
+       "En mai 2025, SWEDD Africa, le site régional de l'initiative SWEDD+, a consacré un article à la série. Il présente Karima, qui s'interroge sur la tradition tout en respectant sa culture, sa tante Adjiné, enceinte et épuisée, et sa camarade Geneviève, dont le père annonce le mariage arrangé.",
+       "L'article cite une question que Karima pose à sa mère : « Dans notre communauté, la tradition est une source de fierté... mais est-elle toujours juste ? »"
+      ],
+      "lien": [
+       "Lire l'article",
+       "https://www.sweddafrica.org/karima-une-nouvelle-serie-animee-ouvre-le-dialogue-sur-les-droits-des-filles-au-tchad",
+       "Lire l'article de SWEDD Africa sur la série Karima, nouvel onglet"
+      ]
+     },
+     {
       "h": "Une écriture discutée avec le projet et l'administration",
       "p": [
        "Nous avons conduit la saison 2 en consortium avec Green Concept, de janvier à juillet 2026. Les scénarios, les personnages, les dessins, les voix puis les épisodes ont été soumis étape par étape à un comité qui réunit l'unité de gestion du SWEDD+ et des cadres du ministère chargé du Plan.",
@@ -3220,7 +3232,7 @@ export default {
      {
       "h": "La diffusion a commencé, l'effet reste à mesurer",
       "p": [
-       "Les épisodes de la saison 2 sont mis en ligne depuis août 2026 sur la chaîne YouTube du projet. Nous avons aussi recommandé une diffusion à la télévision, sur les radios communautaires et lors de projections dans les villages.",
+       "La série a été diffusée à la télévision et en ligne, où la chaîne YouTube du projet publie les épisodes de la saison 2 depuis août 2026. Nous avons aussi recommandé une diffusion sur les radios communautaires et lors de projections dans les villages.",
        "Nous ne savons pas encore si la série fait évoluer les opinions. Notre rapport de clôture propose de suivre l'audience de la série, puis les connaissances et les attitudes déclarées par le public. La série appartient au projet SWEDD+ Tchad, qui peut continuer à la diffuser après la fin de nos travaux."
       ]
      }
@@ -3230,7 +3242,7 @@ export default {
    {
     "slug": "hub-jeune-salamat",
     "publie": true,
-    "titre": "Au Salamat, toutes les femmes équipées d'un téléphone ont su utiliser seules HUB JEUNE",
+    "titre": "Au Salamat, 23 femmes ont su utiliser seules HUB JEUNE",
     "chapo": "En octobre 2026, 48 femmes d'Am-Timan ont découvert HUB JEUNE, la plateforme d'apprentissage du projet SWEDD+. En quinze jours, 17 d'entre elles ont terminé une formation et réussi le test final. Dix-neuf autres n'ont pas pu s'inscrire, faute de téléphone Android.",
     "programme": "SWEDD+",
     "partenaires": "Banque mondiale, Gouvernement du Tchad, Consortium Hub Jeune, AJRPS-BADIA",

@@ -3,6 +3,15 @@
 // JavaScript, ni quand le visiteur demande moins d'animations.
 import { $, calme } from "./outils.js";
 import { lancerScene } from "./scene.js";
+import { lancerParcours } from "./parcours.js";
+import { lancerReferences } from "./references.js";
+import { lancerRecits } from "./recits.js";
+import { lancerSavoirs } from "./savoirs.js";
+import { lancerRelais } from "./relais.js";
+import { lancerReseau } from "./reseau.js";
+import { lancerAnnuaire } from "./annuaire.js";
+import { lancerRegistre } from "./registre.js";
+import { lancerContact, lancerCandidature } from "./formulaires.js";
 
 let nettoyer = [];
 
@@ -29,7 +38,7 @@ function compter(e) {
     t0 = performance.now(),
     ecrire = v => fin.replace(/[\d,]*\d/, v.toLocaleString("en-GB"));
   const pas = t => {
-    const k = Math.min(1, (t - t0) / 1800);
+    const k = Math.min(1, Math.max(0, (t - t0) / 1800)); // la première image peut dater d'avant t0
     e.textContent = k < 1 ? ecrire(Math.round(n * (1 - (1 - k) ** 3))) : fin;
     if (k < 1) requestAnimationFrame(pas);
   };
@@ -318,7 +327,7 @@ function lancerOuverture() {
   };
 }
 
-/** Débranche les mouvements de l'accueil ; appelé par routeur.js avant chaque changement de page. */
+/** Débranche les mouvements de la page composée affichée ; appelé par routeur.js avant chaque changement de page. */
 export function quitterAccueil() {
   nettoyer.forEach(f => f());
   nettoyer = [];
@@ -335,5 +344,78 @@ export function lieAccueil() {
   guetter(".ouv .oz-titre", "0px");
   guetter("[data-mots]", "0px 0px -6% 0px");
   guetter(".rs-bloc", "0px 0px -18% 0px", e => compter(e.querySelector("[data-compte]")));
-  guetter(".md-ligne, .pl, .rc-carte, .pt", "0px 0px -10% 0px");
+  guetter(".md-ligne, .pl, .rc-carte, .pt, .hg-photo", "0px 0px -10% 0px");
 }
+export function lieHistoire() {
+  nettoyer.push(lancerParcours());
+  if (calme() || !("IntersectionObserver" in window)) return;
+  document.documentElement.classList.add("mvt");
+  guetter("[data-mots]", "0px 0px -6% 0px");
+  guetter(".hi-photo, .hg-photo", "0px 0px -10% 0px");
+  guetter(".hi-n", "0px 0px -12% 0px", compter);
+}
+export function lieProjets(q) {
+  nettoyer.push(lancerReferences(q));
+  if (calme() || !("IntersectionObserver" in window)) return;
+  document.documentElement.classList.add("mvt");
+  guetter("[data-mots]", "0px 0px -6% 0px");
+  guetter(".hg-photo", "0px 0px -10% 0px");
+}
+export function lieImpact() {
+  nettoyer.push(lancerRecits());
+  if (calme() || !("IntersectionObserver" in window)) return;
+  document.documentElement.classList.add("mvt");
+  guetter("[data-mots]", "0px 0px -6% 0px");
+  guetter(".hi-photo, .hi-fig .tr", "0px 0px -10% 0px");
+}
+export function lieExpertises() {
+  nettoyer.push(lancerRelais(), lancerSavoirs());
+  lancerDefile();
+  marquerJour();
+  if (calme() || !("IntersectionObserver" in window)) return;
+  document.documentElement.classList.add("mvt");
+  guetter("[data-mots]", "0px 0px -6% 0px");
+  guetter(".xs-photo picture, .hg-photo", "0px 0px -10% 0px");
+  guetter(".xs-res", "0px 0px -18% 0px", e => {
+    const n = e.querySelector("[data-compte]");
+    if (n) compter(n);
+  });
+  guetter(".xa-g", "0px 0px -10% 0px");
+  guetter(".xm-e", "0px 0px -22% 0px");
+}
+export function liePlateformes() {
+  nettoyer.push(lancerReseau());
+  if (calme() || !("IntersectionObserver" in window)) return;
+  document.documentElement.classList.add("mvt");
+  guetter("[data-mots]", "0px 0px -6% 0px");
+  guetter(".hg-photo, .po-formulaire, .po-points", "0px 0px -10% 0px");
+}
+export function lieEquipe() {
+  nettoyer.push(lancerAnnuaire());
+  if (calme() || !("IntersectionObserver" in window)) return;
+  document.documentElement.classList.add("mvt");
+  guetter("[data-mots]", "0px 0px -6% 0px");
+  guetter(".hg-photo, .pe-photo", "0px 0px -8% 0px");
+}
+export function lieCordis(q) {
+  nettoyer.push(lancerRegistre(q));
+  if (calme() || !("IntersectionObserver" in window)) return;
+  document.documentElement.classList.add("mvt");
+  guetter("[data-mots]", "0px 0px -6% 0px");
+  guetter(".hg-photo, .rg-cols .rg-lignes", "0px 0px -10% 0px");
+}
+export function lieRecit() {
+  if (calme() || !("IntersectionObserver" in window)) return;
+  document.documentElement.classList.add("mvt");
+  guetter("[data-mots]", "0px 0px -6% 0px");
+  guetter(".hg-photo, .ra-une .tr, .ra-table--barres", "0px 0px -10% 0px");
+}
+const lieFormulaire = lancer => () => {
+  nettoyer.push(lancer());
+  if (calme() || !("IntersectionObserver" in window)) return;
+  document.documentElement.classList.add("mvt");
+  guetter("[data-mots]", "0px 0px -6% 0px");
+  guetter(".hg-photo", "0px 0px -10% 0px");
+};
+export const lieContact = lieFormulaire(lancerContact);
+export const lieCandidature = lieFormulaire(lancerCandidature);

@@ -5,10 +5,6 @@
       "Synergie Sahel · Consulting and research organisation in Chad"
     ],
     [
-      "Organisation de conseil à N'Djaména : enquêtes de terrain, suivi-évaluation, incubation d'entreprises et plateformes de données dans tout le Tchad.",
-      "Consulting organisation based in N'Djaména: field surveys, monitoring and evaluation, business incubation and data platforms across Chad."
-    ],
-    [
       "Expertises · Études, suivi-évaluation et incubation au Tchad",
       "Expertise · Research, monitoring and evaluation, and incubation in Chad"
     ],
@@ -29,16 +25,8 @@
       "Impact · Measured results of our assignments in Chad"
     ],
     [
-      "Résultats mesurés de nos missions au Tchad, récit par récit : le chiffre obtenu sur le terrain, la méthode suivie, ce qu'il change et le document source.",
-      "Measured results of our assignments in Chad, story by story: the figure obtained in the field, the method used, what it changes and the source document."
-    ],
-    [
       "Plateformes de données et de collecte au Tchad · Synergie Sahel",
       "Data and data collection platforms in Chad · Synergie Sahel"
-    ],
-    [
-      "Zottle (compatible ODK, interopérable DHIS2), HUB JEUNE et le Chad Conflict and Violence Tracker : collecte hors ligne, tableaux de bord et e-learning conçus à N'Djaména.",
-      "Zottle (ODK-compatible, interoperable with DHIS2), HUB JEUNE and the Chad Conflict and Violence Tracker: offline data collection, dashboards and e-learning designed in N'Djaména."
     ],
     [
       "Cartographie · Projets d'appui à l'entrepreneuriat et au secteur privé au Tchad",
@@ -53,16 +41,12 @@
       "Our history · Our path since 2019"
     ],
     [
-      "Depuis 2019, les mandats de Synergie Sahel racontés par leurs lieux : N'Djaména, Tandjilé, Am-Timan, Salamat, Sila.",
-      "Since 2019, the assignments of Synergie Sahel told through the places where they happened: N'Djaména, Tandjilé, Am-Timan, Salamat, Sila."
+      "Depuis 2019, les mandats de Synergie Sahel racontés par leurs lieux : N'Djaména, Tandjilé, Am-Timan, provinces du SWEDD+.",
+      "Since 2019, the assignments of Synergie Sahel told through the places where they happened: N'Djaména, Tandjilé, Am-Timan, SWEDD+ provinces."
     ],
     [
       "Équipe · Économistes, data scientists et enquêteurs au Tchad",
       "Team · Economists, data scientists and enumerators in Chad"
-    ],
-    [
-      "Une équipe à N'Djaména et des bureaux provinciaux, avec un vivier d'enquêteurs, de coachs et de superviseurs dans tout le Tchad.",
-      "A team in N'Djaména and provincial offices, with a roster of enumerators, coaches and supervisors across Chad."
     ],
     [
       "Rejoindre le vivier · Enquêteurs, coachs et consultants au Tchad",
@@ -73,12 +57,8 @@
       "Application form for the Synergie Sahel roster: enumerators, supervisors, coaches, analysts and consultants across Chad."
     ],
     [
-      "Contact · Synergie Sahel, organisation de conseil à N'Djaména",
-      "Contact · Synergie Sahel, consulting organisation in N'Djaména"
-    ],
-    [
-      "Écrivez à Synergie Sahel pour une étude, une enquête, un suivi-évaluation ou un programme d'incubation au Tchad. Réponse sous 48 heures, siège à N'Djaména.",
-      "Write to Synergie Sahel for a study, a survey, monitoring and evaluation or an incubation programme in Chad. Reply within 48 hours, head office in N'Djaména."
+      "Écrivez à Synergie Sahel pour une étude, une enquête, un suivi-évaluation ou un programme d'incubation au Tchad. Siège à N'Djaména.",
+      "Write to Synergie Sahel for a study, a survey, monitoring and evaluation or an incubation programme in Chad. Head office in N'Djaména."
     ],
     [
       "Page introuvable · Synergie Sahel",
@@ -123,6 +103,26 @@
     [
       "nom: \"Candidature\"",
       "nom: \"Application\""
+    ],
+    [
+      "Résultats mesurés de nos missions au Tchad, récit par récit : le chiffre obtenu sur le terrain, la méthode suivie, les effets observés et le document source.",
+      "Measured results of our assignments in Chad, story by story: the figure obtained in the field, the method used, the effects observed and the source document."
+    ],
+    [
+      "Organisation de conseil sahélienne, basée au Tchad : enquêtes de terrain, suivi-évaluation, incubation d'entreprises et plateformes de données dans tout le Tchad.",
+      "Sahelian consulting organisation based in Chad: field surveys, monitoring and evaluation, business incubation and data platforms across the country."
+    ],
+    [
+      "Zottle (compatible avec ODK, interopérable avec DHIS2), HUB JEUNE et le Chad Conflict and Violence Tracker : collecte hors ligne, tableaux de bord et e-learning conçus au Tchad, pour les réalités du Sahel.",
+      "Zottle (ODK-compatible, interoperable with DHIS2), HUB JEUNE and the Chad Conflict and Violence Tracker: offline data collection, dashboards and e-learning designed in Chad for the realities of the Sahel."
+    ],
+    [
+      "Une équipe permanente au Tchad, présente en province, avec un vivier d'enquêteurs, de coachs et de superviseurs dans tout le Tchad.",
+      "Permanent staff in Chad, present in the provinces, with a roster of enumerators, coaches and supervisors across the country."
+    ],
+    [
+      "Contact · Synergie Sahel, organisation de conseil au Tchad",
+      "Contact · Synergie Sahel, consulting organisation in Chad"
     ]
   ],
   "assets/js/pages/accueil.js": [
@@ -135,32 +135,12 @@
       "Find out more"
     ],
     [
-      "Vérifier nos références",
-      "Check our references"
-    ],
-    [
       "Nos mandats, avec leurs bailleurs, leurs provinces et leurs résultats.",
       "Our assignments, with their funders, provinces and results."
     ],
     [
-      "Explorer la cartographie",
-      "Explore the project map"
-    ],
-    [
       "Les projets d'appui à l'entrepreneuriat au Tchad, filtrables par domaine et par province.",
       "Projects supporting entrepreneurship in Chad, which you can filter by sector and by province."
-    ],
-    [
-      "Lire les résultats mesurés",
-      "Read our measured results"
-    ],
-    [
-      "Résultats mesurés à la clôture de nos missions.",
-      "Results measured at the close of our assignments."
-    ],
-    [
-      "Rejoindre le vivier",
-      "Join our roster"
     ],
     [
       "Enquêteurs, superviseurs, coachs et consultants dans tout le Tchad.",
@@ -169,14 +149,6 @@
     [
       "Présents dans tout le Tchad, depuis nos bureaux provinciaux",
       "Present across Chad, from our provincial offices"
-    ],
-    [
-      "Les mandats par province",
-      "Assignments by province"
-    ],
-    [
-      "Le détail des expertises",
-      "Our expertise in detail"
     ],
     [
       "jeunes entrepreneurs accompagnés",
@@ -193,14 +165,6 @@
     [
       "Chiffres tirés de nos rapports de fin de mission.",
       "Figures taken from our end-of-assignment reports."
-    ],
-    [
-      "Les récits de mission",
-      "Stories from our assignments"
-    ],
-    [
-      "Toutes les références",
-      "All references"
     ],
     [
       "Les plateformes",
@@ -232,7 +196,7 @@
     ],
     [
       "l: \"Le récit\"",
-      "l: \"Read the story\""
+      "l: \"The story\""
     ],
     [
       "Un enquêteur accroupi devant des tas de tomates étalés sur une bâche, une balance électronique posée près des paniers",
@@ -240,15 +204,11 @@
     ],
     [
       "Pesée des tomates, étude des marchés de N'Djaména pour la Coopération suisse.",
-      "Weighing tomatoes, N'Djaména markets study for Swiss cooperation."
+      "Weighing tomatoes, N'Djaména markets study for SDC."
     ],
     [
       "Des données recueillies auprès des personnes concernées",
       "Data collected from the people concerned"
-    ],
-    [
-      "Les études et enquêtes",
-      "Our studies and surveys"
     ],
     [
       "Une bénéficiaire du SWEDD Tchad en tenue de chantier répond à un entretien, son casque posé sur les genoux",
@@ -295,10 +255,6 @@
       "Entrepreneurship support projects recorded in Chad"
     ],
     [
-      "l: \"La cartographie\"",
-      "l: \"Open the map\""
-    ],
-    [
       "Une trentaine de jeunes femmes en gilet orange posent devant un bâtiment en construction",
       "About thirty young women in orange vests pose in front of a building under construction"
     ],
@@ -320,11 +276,7 @@
     ],
     [
       "Des coachs de dos, gilets marqués « Leader dans l'incubation et l'accélération au Salamat », face à une table de participants",
-      "Coaches seen from behind, in vests reading “Leader dans l'incubation et l'accélération au Salamat”, facing a table of participants"
-    ],
-    [
-      "Séance d'accompagnement des coachs du centre d'incubation du Salamat.",
-      "Coaching session with the coaches of the Salamat incubation centre."
+      "Coaches seen from behind, wearing vests marked \\\"Leader dans l'incubation et l'accélération au Salamat\\\", facing a table of participants"
     ],
     [
       "Participants assis dans une salle aux murs orange, le rapport d'étude ouvert sur les genoux",
@@ -357,18 +309,6 @@
     [
       "n: \"Décision\"",
       "n: \"Decision\""
-    ],
-    [
-      "Les formulaires fonctionnent sans réseau, chaque soumission est contrôlée et les anomalies sont signalées avant l'analyse.",
-      "Forms work offline, every submission is checked and anomalies are flagged before analysis."
-    ],
-    [
-      "Le suivi-évaluation",
-      "Monitoring and evaluation"
-    ],
-    [
-      "Stratégies nationales, documents de projet, cadres logiques et notes de plaidoyer, construits avec les ministères et les partenaires.",
-      "National strategies, project documents, logical frameworks and advocacy notes, developed with ministries and partners."
     ],
     [
       "[\"L'assistance technique\"",
@@ -415,40 +355,12 @@
       "Each dot stands for one person supported or one business."
     ],
     [
-      "Tous les récits",
-      "All stories"
-    ],
-    [
       "Récits de mission, à faire défiler",
       "Stories from our assignments, scroll to browse"
     ],
     [
-      "Lire le récit",
-      "Read the story"
-    ],
-    [
-      "Ouvrir la plateforme",
-      "Open the platform"
-    ],
-    [
-      "Voir la plateforme",
-      "View the platform"
-    ],
-    [
-      "Sur un marché, sous un hangar de seko, un enquêteur accroupi note les réponses d'une vendeuse sur sa tablette ; les réponses deviennent un graphique, puis une réunion s'en sert pour cocher des décisions.",
-      "At a market, under a shelter of woven straw, an enumerator crouches to record a trader's answers on a tablet; the answers become a chart, which a meeting then uses to tick off decisions."
-    ],
-    [
       "Photo ${i + 1} :",
       "Photo ${i + 1}:"
-    ],
-    [
-      "Depuis N'Djaména, Synergie Sahel porte les données de terrain jusqu'aux décisions : études et enquêtes, incubation, assistance technique et plateformes de données, dans tout le Tchad.",
-      "Synergie Sahel designs, delivers and evaluates development programmes across Chad: studies and surveys, incubation, technical assistance and data platforms."
-    ],
-    [
-      "Au\\u00a0Sahel, décider sur\\u00a0des\\u00a0faits",
-      "From field\\u00a0data to\\u00a0decisions"
     ],
     [
       "Le Sahel, de l'Atlantique à la mer Rouge",
@@ -463,94 +375,382 @@
       "Ecological zones: Ecoregions 2017, RESOLVE, CC BY 4.0"
     ],
     [
+      "Au\\u00a0Sahel, décider sur\\u00a0des\\u00a0faits",
+      "In the\\u00a0Sahel, decisions built\\u00a0on\\u00a0facts"
+    ],
+    [
       "Chaque relevé est contrôlé avant l'analyse",
-      "Reliable field data"
+      "Every record is checked before analysis"
     ],
     [
       "Un tableau de bord chaque semaine",
-      "Data within a week"
+      "A dashboard every week"
     ],
     [
       "Des textes construits avec les ministères",
-      "Documents that set commitments"
-    ],
-    [
-      "Un programme suivi de l'enquête à l'évaluation",
-      "Our expertise"
-    ],
-    [
-      "Femmes et jeunes au premier plan depuis 2018",
-      "Results since 2018"
+      "Documents developed with ministries"
     ],
     [
       "Des résultats chiffrés, mission par mission",
-      "Results from our latest assignments"
+      "Measured results, assignment by assignment"
     ],
     [
       "Des mandats pluriannuels pour les bailleurs internationaux",
-      "Current and recent assignments"
+      "Multi-year assignments for international funders"
     ],
     [
       "Des plateformes conçues pour le terrain tchadien",
-      "Our platforms"
+      "Platforms designed for fieldwork in Chad"
+    ],
+    [
+      "Séance d'accompagnement animée par les coachs du centre d'incubation du Salamat.",
+      "Support session led by the coaches of the Salamat incubation centre."
+    ],
+    [
+      "Les formulaires fonctionnent sans réseau, chaque soumission est contrôlée et les anomalies sont signalées.",
+      "Forms work offline, every submission is checked and anomalies are flagged."
+    ],
+    [
+      "Stratégies nationales, documents de projet, cadres logiques et notes de plaidoyer, élaborés avec les ministères et les partenaires.",
+      "National strategies, project documents, logical frameworks and advocacy briefs, developed with ministries and partners."
+    ],
+    [
+      "Depuis 2019, femmes et jeunes au premier plan",
+      "Since 2019, women and young people first"
+    ],
+    [
+      "\"Nos références\"",
+      "\"Our references\""
+    ],
+    [
+      "\"Les études\"",
+      "\"Our studies\""
+    ],
+    [
+      "\"Nos expertises\"",
+      "\"Our expertise\""
+    ],
+    [
+      "\"Nos récits\"",
+      "\"Our stories\""
+    ],
+    [
+      "Le récit ${ARR}",
+      "The story ${ARR}"
+    ],
+    [
+      "Ouvrir C-VIT",
+      "Open C-VIT"
+    ],
+    [
+      "La plateforme ${ARR}",
+      "The platform ${ARR}"
+    ],
+    [
+      "l: \"La cartographie\"",
+      "l: \"Project map\""
+    ],
+    [
+      "\"La cartographie\"",
+      "\"Project map\""
+    ],
+    [
+      "\"Le suivi-évaluation\"",
+      "\"M&E\""
+    ],
+    [
+      "\"Nous rejoindre\"",
+      "\"Join us\""
+    ],
+    [
+      "Les chiffres relevés en mission, avec leur méthode.",
+      "Figures recorded on our assignments, with the method used."
+    ],
+    [
+      "Sur un marché, sous un hangar de seko, un enquêteur accroupi note sur sa tablette les réponses d'une vendeuse ; les réponses deviennent un graphique, puis les participants d'une réunion s'en servent pour cocher leurs décisions.",
+      "At a market, under a shelter of woven straw, an enumerator crouches to record a trader's answers on a tablet; the answers become a chart, which the participants in a meeting then use to tick off their decisions."
+    ],
+    [
+      "Synergie Sahel porte les données de terrain jusqu'aux décisions : études et enquêtes, incubation, assistance technique et plateformes de données, dans tout le Tchad.",
+      "Synergie Sahel carries field data through to decisions: studies and surveys, incubation, technical assistance and data platforms across Chad."
+    ],
+    [
+      "Nous accompagnons vos programmes, du diagnostic à l'évaluation",
+      "We support your programmes, from assessment to evaluation"
+    ],
+    [
+      "Karima, une\\u00a0série sur l'école et le\\u00a0mariage précoce",
+      "Karima, a\\u00a0series about school and early\\u00a0marriage"
+    ],
+    [
+      "Nous avons produit les 25 épisodes de cette série animée pour le projet SWEDD+. Karima y grandit, de 12 à 16 ans, dans le village d'Illalsalam. SWEDD Africa, le site régional de l'initiative SWEDD+, lui a consacré un article en mai 2025.",
+      "We produced all 25 episodes of this animated series for the SWEDD+ project. In them, Karima grows up from 12 to 16 in the village of Illalsalam. SWEDD Africa, the regional website of the SWEDD+ initiative, published an article about the series in May 2025."
+    ],
+    [
+      "${u[0]} de SWEDD Africa sur la série Karima, nouvel onglet",
+      "${u[0]} from SWEDD Africa about the Karima series, new tab"
+    ],
+    [
+      "\"Le récit\",",
+      "\"The story\","
+    ],
+    [
+      "Le récit de la série Karima",
+      "The story of the Karima series"
     ]
   ],
   "assets/js/pages/expertises.js": [
     [
-      "Nos domaines d'expertise.",
-      "Our areas of expertise."
-    ],
-    [
-      "Nous réunissons trois savoir-faire : la conduite d'opérations de terrain à grande échelle, l'analyse économique et l'ingénierie des données.",
-      "We bring together three skills: running large-scale field operations, economic analysis and data engineering."
-    ],
-    [
-      "Domaines d'expertise",
-      "Areas of expertise"
-    ],
-    [
-      "Méthode",
-      "Method"
-    ],
-    [
-      "Des engagements de protection sur chaque terrain",
-      "Protection commitments wherever we work"
-    ],
-    [
       "Politique de prévention de l'exploitation, des abus et du harcèlement sexuels (EAS/HS), mécanisme de gestion des plaintes, consentement éclairé et protection des données des répondants. Nos enquêteurs sont formés et signent un code de conduite avant chaque déploiement.",
       "Policy on preventing sexual exploitation, abuse and harassment (SEA/SH), grievance mechanism, informed consent and protection of respondents' data. Our enumerators are trained and sign a code of conduct before every deployment."
-    ],
-    [
-      "Demander nos politiques",
-      "Request our policies"
     ],
     [
       "Soumettre un besoin d'enquête ou d'accompagnement",
       "Tell us about a survey or support need"
     ],
     [
-      "Nous contacter",
-      "Contact us"
-    ],
-    [
       "Mandats de référence",
       "Reference assignments"
-    ],
-    [
-      "Toutes les références",
-      "All references"
-    ],
-    [
-      "Provinces concernées :",
-      "Provinces covered:"
     ],
     [
       "Autres expertises",
       "Other areas of expertise"
     ],
     [
-      "Un besoin en ${esc(e.k.toLowerCase())} au Tchad ?",
-      "Do you need support with ${esc(e.k.toLowerCase())} in Chad?"
+      "Mesurer avant de décider",
+      "Measuring before deciding"
+    ],
+    [
+      "De la formation à l'entreprise formalisée",
+      "From training to a registered business"
+    ],
+    [
+      "Des textes nationaux écrits avec les ministères",
+      "National policy documents written with ministries"
+    ],
+    [
+      "Du relevé de terrain au comité de pilotage",
+      "From field records to the steering committee"
+    ],
+    [
+      "Apprendre par l'écran et le téléphone",
+      "Learning by screen and phone"
+    ],
+    [
+      "La place des femmes, mesurée et soutenue",
+      "Women's participation, measured and supported"
+    ],
+    [
+      "Porter le\\u00a0terrain jusqu'à\\u00a0la\\u00a0décision",
+      "From the\\u00a0field to\\u00a0the\\u00a0decision"
+    ],
+    [
+      "Nous réunissons la conduite d'opérations de terrain à grande échelle, l'analyse économique et l'ingénierie des données.",
+      "We bring together large-scale field operations, economic analysis and data engineering."
+    ],
+    [
+      "Le\\u00a0terrain d'abord, les\\u00a0données en\\u00a0une\\u00a0semaine",
+      "Fieldwork first, data within\\u00a0a\\u00a0week"
+    ],
+    [
+      "Protéger les personnes que nous interrogeons",
+      "Protecting the people we interview"
+    ],
+    [
+      "[\"Projets\"",
+      "[\"Projects\""
+    ],
+    [
+      "Nos mandats au Tchad, par partenaire et par domaine.",
+      "Our assignments in Chad, by partner and sector."
+    ],
+    [
+      "Les chiffres relevés en mission, avec leur méthode.",
+      "Figures recorded on assignment, with the method used."
+    ],
+    [
+      "[\"Équipe\"",
+      "[\"Team\""
+    ],
+    [
+      "Direction, board consultatif, équipe et consultants associés.",
+      "Management, advisory board, team and associate consultants."
+    ],
+    [
+      ">Expertises</a>",
+      ">Expertise</a>"
+    ],
+    [
+      "${zones.length > 1 ? \"Provinces concernées\" : \"Province concernée\"} : ",
+      "${zones.length > 1 ? \"Provinces\" : \"Province\"} covered: "
+    ],
+    [
+      "Plateformes conçues par Synergie Sahel",
+      "Platforms designed by Synergie Sahel"
+    ],
+    [
+      "\"Les plateformes\"",
+      "\"All platforms\""
+    ],
+    [
+      "Un besoin en ${e.k.toLowerCase()} au Tchad ?",
+      "Do you need support with ${e.k.toLowerCase()} in Chad?"
+    ],
+    [
+      "Voir l'expertise",
+      "View expertise"
+    ],
+    [
+      "Voir l'expertise : ${",
+      "View expertise: ${"
+    ],
+    [
+      "\"Nous contacter\"",
+      "\"Contact us\""
+    ],
+    [
+      "Nous contacter pour demander nos politiques",
+      "Contact us to request our policies"
+    ],
+    [
+      "\"Nos références\"",
+      "\"Our references\""
+    ],
+    [
+      "\"Le récit\"",
+      "\"The story\""
+    ],
+    [
+      "Le récit : ${",
+      "The story: ${"
+    ],
+    [
+      "Un enquêteur accroupi devant des tas de tomates étalés sur une bâche, une balance électronique posée près des paniers",
+      "An enumerator crouching in front of piles of tomatoes laid out on a tarpaulin, an electronic scale placed near the baskets"
+    ],
+    [
+      "Pesée des tomates, étude des marchés de N'Djaména pour la Coopération suisse.",
+      "Weighing tomatoes, N'Djaména markets study for SDC."
+    ],
+    [
+      "Un amas d'oranges déversé d'un camion sur une bâche, des acheteurs penchés sur les fruits",
+      "A heap of oranges unloaded from a lorry onto a tarpaulin, buyers leaning over the fruit"
+    ],
+    [
+      "Arrivage d'oranges sur un marché de N'Djaména.",
+      "Oranges arriving at a market in N'Djaména."
+    ],
+    [
+      "Des bénéficiaires assis sur des nattes sous un arbre suivent une formation en aviculture, couveuse et abreuvoirs devant eux",
+      "Beneficiaries sitting on mats under a tree attend a poultry farming course, an incubator and drinkers in front of them"
+    ],
+    [
+      "Formation en aviculture sur le terrain, encadrée par Synergie Sahel.",
+      "Poultry farming training in the field, supervised by Synergie Sahel."
+    ],
+    [
+      "Une panéliste prend la parole au micro devant les drapeaux des pays du projet SWEDD",
+      "A panellist speaks into the microphone in front of the flags of the SWEDD project countries"
+    ],
+    [
+      "Panel de la Semaine d'informations sur les résultats du projet SWEDD.",
+      "Panel at the information week on the results of the SWEDD project."
+    ],
+    [
+      "Une bénéficiaire du SWEDD Tchad en tenue de chantier répond à un entretien, son casque posé sur les genoux",
+      "A SWEDD Chad beneficiary in work clothes answers questions in an interview, her helmet resting on her knees"
+    ],
+    [
+      "Entretien avec une bénéficiaire du SWEDD Tchad.",
+      "Interview with a SWEDD Chad beneficiary."
+    ],
+    [
+      "Une trentaine de jeunes femmes en gilet orange posent devant un bâtiment en construction",
+      "About thirty young women in orange vests pose in front of a building under construction"
+    ],
+    [
+      "Jeunes femmes d'un programme d'insertion professionnelle sur un chantier.",
+      "Young women from a job placement programme on a building site."
+    ],
+    [
+      "En orange, {n} vendeurs de produits frais.",
+      "In orange, {n} fresh produce traders."
+    ],
+    [
+      "En orange, les {n} qui ont obtenu une attestation de réussite.",
+      "In orange, the {n} who earned a certificate of completion."
+    ],
+    [
+      "En orange, les {n} qui y participent activement.",
+      "In orange, the {n} who take an active part."
+    ],
+    [
+      "Mettre en pause l'animation",
+      "Pause the animation"
+    ],
+    [
+      "Mettre en pause le défilement",
+      "Pause the slideshow"
+    ],
+    [
+      "/^\\d[\\d\\s]*$/",
+      "/^\\d[\\d,]*$/"
+    ],
+    [
+      "toLocaleString(\"fr-FR\")",
+      "toLocaleString(\"en-GB\")"
+    ],
+    [
+      "\"Le mandat\"",
+      "\"The assignment\""
+    ],
+    [
+      "Le mandat : ${",
+      "The assignment: ${"
+    ],
+    [
+      "Nos mandats depuis ${a0}, expertise par expertise",
+      "Our assignments since ${a0}, by area of expertise"
+    ],
+    [
+      "En orange, les mandats dont vous pouvez lire le récit.",
+      "In orange, the assignments with a story you can read."
+    ],
+    [
+      "aria-roledescription=\"carrousel\" aria-label=\"Récits de mission par expertise\"",
+      "aria-roledescription=\"carousel\" aria-label=\"Stories by area of expertise\""
+    ],
+    [
+      "aria-roledescription=\"diapositive\"",
+      "aria-roledescription=\"slide\""
+    ],
+    [
+      "${i + 1} sur ${l.length}",
+      "${i + 1} of ${l.length}"
+    ],
+    [
+      ">Le récit ${ARR}",
+      ">The story ${ARR}"
+    ],
+    [
+      "aria-label=\"Récit ${i + 1} : ${",
+      "aria-label=\"Story ${i + 1}: ${"
+    ],
+    [
+      "En orange, {n} entrepreneurs de la première cohorte, diagnostiqués en janvier 2026.",
+      "In orange, {n} entrepreneurs from the first cohort, assessed in January 2026."
+    ],
+    [
+      "import { engagement } from \"../engagements.js\";",
+      "import { engagement } from \"../engagements.js\"; import { enAnglais } from \"../langue.js\";"
+    ],
+    [
+      "/^\\/impact\\//.test",
+      "/^\\/en\\/impact\\//.test"
+    ],
+    [
+      "recitDe(p) === `/impact/${r}/`",
+      "recitDe(p) === `/${enAnglais(\"impact/\" + r)}/`"
     ]
   ],
   "assets/js/pages/projets.js": [
@@ -559,253 +759,297 @@
       "Studies and surveys"
     ],
     [
-      "Entrepreneuriat:",
-      "Entrepreneurship:"
-    ],
-    [
       "Assistance technique",
       "Technical assistance"
-    ],
-    [
-      "Suivi-évaluation",
-      "Monitoring and evaluation"
-    ],
-    [
-      "Numérique:",
-      "Digital:"
     ],
     [
       "Genre et cohésion sociale",
       "Gender and social cohesion"
     ],
     [
-      "Parmi nos références : « ${esc(p.t)} ».",
-      "One of our references: \"${esc(p.t)}\"."
-    ],
-    [
-      "Couverture nationale ·",
-      "National coverage ·"
-    ],
-    [
-      "Revenir à l'ensemble",
-      "Back to all assignments"
-    ],
-    [
-      "Nos références au Tchad",
-      "Our references in Chad"
-    ],
-    [
-      "Bailleur, province, mot-clé",
-      "Funder, province, keyword"
-    ],
-    [
-      "Rechercher une référence",
-      "Search our references"
-    ],
-    [
       "aria-label=\"Domaine\"",
       "aria-label=\"Sector\""
     ],
     [
-      "\"Tous\"",
-      "\"All\""
+      "\"Entrepreneuriat\"",
+      "\"Entrepreneurship\""
     ],
     [
-      "length} mandats<",
-      "length} assignments<"
+      "\"Numérique\"",
+      "\"Digital\""
     ],
     [
-      "Aucun mandat ne correspond à ces critères.",
-      "No assignment matches these criteria."
+      "Mesurer avant de décider",
+      "Measuring before deciding"
     ],
     [
-      "Cartographie : les projets d'appui à l'entrepreneuriat au Tchad, tous bailleurs confondus",
-      "Project map: support for entrepreneurship in Chad, all funders combined"
+      "De la formation à l'entreprise formalisée",
+      "From training to a registered business"
     ],
     [
-      "Confier un mandat comparable au Tchad",
-      "Commission a similar assignment in Chad"
+      "La place des femmes, mesurée et soutenue",
+      "Women's participation, measured and supported"
     ],
     [
-      "Nous contacter",
-      "Contact us"
+      "Apprendre par l'écran et le téléphone",
+      "Learning by screen and phone"
     ],
     [
-      "Retirer la province",
-      "Remove province filter"
+      "Nos mandats, par partenaire et par domaine",
+      "Our assignments, by partner and sector"
     ],
     [
-      " mandat${",
-      " assignment${"
+      "Un point par mandat ; chaque point ouvre sa référence. Source : références de Synergie Sahel",
+      "One dot per assignment; each dot opens its reference. Source: Synergie Sahel references"
     ],
     [
-      "retenu${l.length > 1 ? \"s\" : \"\"}, dans ${",
-      "selected, in ${"
+      "À\\u00a0chaque mandat, un\\u00a0partenaire et\\u00a0un\\u00a0résultat",
+      "For\\u00a0every assignment, a\\u00a0partner and\\u00a0a\\u00a0result"
     ],
     [
-      ", dont ${nat} à couverture nationale",
-      ", including ${nat} with national coverage"
-    ]
-  ],
-  "assets/js/pages/plateformes.js": [
-    [
-      "Nos plateformes numériques.",
-      "Our digital platforms."
+      "Études, entrepreneuriat, assistance technique, genre et numérique : nos références au Tchad depuis",
+      "Studies, entrepreneurship, technical assistance, gender and digital solutions: our references in Chad since"
     ],
     [
-      "Gamme de plateformes",
-      "Our range of platforms"
+      ", avec leur lieu et leurs années.",
+      ", with their locations and years."
     ],
     [
-      "Choisir une plateforme",
-      "Choose a platform"
+      "\"Nationale\" ? \"Couverture nationale\"",
+      "\"National\" ? \"National coverage\""
     ],
     [
-      "Faites défiler ou cliquez",
-      "Scroll or click"
+      "Trouver un mandat comparable au vôtre",
+      "Find an assignment similar to yours"
     ],
     [
-      "Déployer une collecte de données dans les provinces",
-      "Run a data collection exercise in the provinces"
+      "aria-label=\"Références\"",
+      "aria-label=\"References\""
     ],
     [
-      "Nous contacter",
-      "Contact us"
-    ],
-    [
-      "Des plateformes conçues à N'Djaména. Zottle a été développée par notre équipe Données et IA et testée sur nos propres mandats avant d'être proposée à nos partenaires. HUB JEUNE a été réalisée par le Consortium Hub Jeune, dont nous sommes membre. Le Chad Conflict and Violence Tracker met en forme les données du CRASH sur les conflits et les services de prise en charge des VBG dans le Tchad méridional.",
-      "Platforms designed in N'Djaména. Zottle was developed by our Data and AI team and tested on our own assignments before being offered to our partners. HUB JEUNE was built by the Hub Jeune Consortium, of which we are a member. The Chad Conflict and Violence Tracker presents CRASH data on conflicts and on services for GBV survivors in southern Chad."
-    ]
-  ],
-  "assets/js/pages/cartographie.js": [
-    [
-      "Période non publiée",
-      "Period not published"
-    ],
-    [
-      "Mandat Synergie Sahel",
-      "Synergie Sahel assignment"
-    ],
-    [
-      ">Bailleurs<",
-      ">Funders<"
-    ],
-    [
-      ">Mise en œuvre<",
-      ">Implementation<"
-    ],
-    [
-      ">Zone<",
-      ">Area<"
-    ],
-    [
-      ">Cibles<",
-      ">Targets<"
-    ],
-    [
-      ">Domaines<",
-      ">Sectors<"
-    ],
-    [
-      "page source<",
-      "source page<"
-    ],
-    [
-      "Voir sur la carte",
-      "Show on the map"
-    ],
-    [
-      ">Projets<",
-      ">Projects<"
-    ],
-    [
-      "Tous les projets",
-      "All projects"
-    ],
-    [
-      "Cartographie de l'appui à l'entrepreneuriat.",
-      "Mapping support for entrepreneurship."
-    ],
-    [
-      "Qui finance quoi, où et jusqu'à quand : les projets et dispositifs qui appuient l'entrepreneuriat et le secteur privé au Tchad, dont les projets agricoles et d'élevage à composante entreprise, avec leur bailleur, leur montant publié, leur zone et le lien vers la source.",
-      "Who funds what, where and until when: the projects and schemes that support entrepreneurship and the private sector in Chad, including crop and livestock projects with a business component, with their funder, published amount, area and a link to the source."
-    ],
-    [
-      "projets et dispositifs recensés",
-      "projects and schemes recorded"
-    ],
-    [
-      "bailleurs et institutions de financement",
-      "funders and financing institutions"
-    ],
-    [
-      "provinces nommées par au moins une source",
-      "provinces named by at least one source"
-    ],
-    [
-      "Filtres du registre",
-      "Register filters"
-    ],
-    [
-      "Filtrer le registre",
-      "Filter the register"
-    ],
-    [
-      ">Recherche<",
+      ">Rechercher<",
       ">Search<"
     ],
     [
-      "Sigle, bailleur, ville, filière",
-      "Acronym, funder, town, value chain"
+      "Bailleur, thème, mot-clé",
+      "Funder, topic, keyword"
     ],
     [
-      ">Domaine<",
-      ">Sector<"
+      "Toutes les provinces",
+      "All provinces"
     ],
     [
       "Tous les domaines",
       "All sectors"
     ],
     [
-      ">Statut<",
-      ">Status<"
+      "${MANDATS.length} mandats et ${PRODUITS.length} plateformes",
+      "${MANDATS.length} assignments and ${PRODUITS.length} platforms"
     ],
     [
-      "Tous les statuts",
-      "All statuses"
+      "Nos plateformes, conçues pour le terrain",
+      "Our platforms, designed for fieldwork"
     ],
     [
-      ">Bailleur<",
-      ">Funder<"
+      "Produits de Synergie Sahel",
+      "Synergie Sahel products"
     ],
     [
-      "Tous les bailleurs",
-      "All funders"
+      "Aucune référence ne correspond à ces critères.",
+      "No reference matches these criteria."
     ],
     [
-      "Type d'appui",
-      "Type of support"
+      "Tout afficher",
+      "Show all"
     ],
     [
-      "Tous les types",
-      "All types"
+      "</i>1 mandat<",
+      "</i>1 assignment<"
     ],
     [
-      "Toutes les provinces<",
-      "All provinces<"
+      "</i>2 ou 3<",
+      "</i>2 or 3<"
     ],
     [
-      "Effacer les filtres",
-      "Clear filters"
+      "</i>4 et plus<",
+      "</i>4 or more<"
     ],
     [
-      "length} projets<",
-      "length} projects<"
+      "</i>Bureau<",
+      "</i>Office<"
     ],
     [
-      ">1 projet<",
-      ">1 project<"
+      "La preuve se relève sur place",
+      "Evidence is gathered on site"
     ],
+    [
+      "[\"Notre histoire\"",
+      "[\"Our history\""
+    ],
+    [
+      "Nos mandats depuis 2019, lieu par lieu.",
+      "Our assignments since 2019, place by place."
+    ],
+    [
+      "[\"Équipe\"",
+      "[\"Team\""
+    ],
+    [
+      "Direction, board consultatif, équipe et consultants associés.",
+      "Management, advisory board, team and associate consultants."
+    ],
+    [
+      "Nous confier un mandat du même type au Tchad",
+      "Commission a similar assignment in Chad"
+    ],
+    [
+      "Nos équipes pèsent, comptent et interrogent là où le mandat s'exécute. Les récits d'impact donnent la méthode et les chiffres de plusieurs de nos missions.",
+      "Our teams weigh, count and interview where the assignment takes place. The impact stories set out the method and figures for several of our assignments."
+    ],
+    [
+      "Des textes nationaux écrits avec les ministères",
+      "National policy documents written with ministries"
+    ],
+    [
+      "\"Le récit\"",
+      "\"The story\""
+    ],
+    [
+      "/^Ouvrir/",
+      "/^Open/"
+    ],
+    [
+      "${t} : ${p.t}",
+      "${t}: ${p.t}"
+    ],
+    [
+      "\"Nos récits\"",
+      "\"Our stories\""
+    ],
+    [
+      "\"La cartographie\"",
+      "\"Project map\""
+    ],
+    [
+      "La cartographie des projets d'appui à l'entrepreneuriat, tous bailleurs confondus",
+      "Project map of entrepreneurship support, all funders combined"
+    ],
+    [
+      "Les chiffres relevés en mission, avec leur méthode.",
+      "Figures recorded on our assignments, with the method used."
+    ]
+  ],
+  "assets/js/pages/plateformes.js": [
+    [
+      "Déployer une collecte de données dans les provinces",
+      "Run a data collection exercise in the provinces"
+    ],
+    [
+      "Collecter et\\u00a0apprendre, même sans\\u00a0réseau",
+      "Collecting and\\u00a0learning, even without a\\u00a0network"
+    ],
+    [
+      "Dans le téléphone",
+      "On the phone"
+    ],
+    [
+      "Couper le réseau",
+      "Cut the network"
+    ],
+    [
+      "Réseau rétabli : les fiches rejoignent la base.",
+      "Network restored: the records reach the database."
+    ],
+    [
+      "Dans la base",
+      "In the database"
+    ],
+    [
+      "Schéma de principe : une fiche saisie hors connexion reste dans le téléphone, puis part au retour du réseau. En orange, le dernier envoi.",
+      "How it works: a record entered offline stays on the phone, then is sent when the network returns. In orange, the latest batch sent."
+    ],
+    [
+      "Un point par événement recensé par le CRASH, de mai 2021 à février 2026",
+      "One dot per event recorded by CRASH, from May 2021 to February 2026"
+    ],
+    [
+      "Un point par participante du pilote ; en orange, les attestations obtenues",
+      "One dot per pilot participant; in orange, the certificates earned"
+    ],
+    [
+      "Zottle, testée sur nos mandats avant d'être proposée",
+      "Zottle, tested on our own assignments first"
+    ],
+    [
+      "[\"Projets\"",
+      "[\"Projects\""
+    ],
+    [
+      "Nos mandats au Tchad, province par province.",
+      "Our assignments in Chad, province by province."
+    ],
+    [
+      "Suivre les conflits, village par village",
+      "Tracking conflicts, village by village"
+    ],
+    [
+      "Collecter hors\\u00a0ligne, décider chaque semaine",
+      "Collecting offline, deciding every\\u00a0week"
+    ],
+    [
+      "Apprendre sur un téléphone Android, même hors\\u00a0connexion",
+      "Learning on an Android phone, even\\u00a0offline"
+    ],
+    [
+      "Notre équipe Données et IA a développé la plateforme, que nous proposons à nos partenaires. Pour la Coopération suisse, elle sert à collecter les données de l'étude des marchés de produits locaux de N'Djaména.",
+      "Our Data and AI team developed the platform, which we offer to our partners. For the Swiss Agency for Development and Cooperation (SDC), it is used to collect data for the study of local produce markets in N'Djaména."
+    ],
+    [
+      "\"Le récit\"",
+      "\"The story\""
+    ],
+    [
+      "Le récit de l'étude des marchés",
+      "The story of the markets study"
+    ],
+    [
+      "\"Cartographie\"",
+      "\"Project map\""
+    ],
+    [
+      "Le registre des projets d'appui à l'entrepreneuriat, filtrable et téléchargeable.",
+      "The register of entrepreneurship support projects, to filter and download."
+    ],
+    [
+      "Les chiffres relevés en mission, avec leur méthode.",
+      "Figures recorded on our assignments, with the method used."
+    ],
+    [
+      "Le récit de la veille des conflits",
+      "The story of conflict monitoring"
+    ],
+    [
+      "\"Le mandat\"",
+      "\"The assignment\""
+    ],
+    [
+      "Le mandat : étude des marchés de N'Djaména",
+      "The assignment: N'Djaména markets study"
+    ],
+    [
+      "Nous contacter pour une présentation de HUB JEUNE",
+      "Contact us for a demonstration of HUB JEUNE"
+    ],
+    [
+      "Le récit du pilote de HUB JEUNE",
+      "The story of the HUB JEUNE pilot"
+    ],
+    [
+      "Des plateformes conçues au Tchad, pour les réalités du Sahel : veille des conflits, collecte de données et apprentissage sur téléphone.",
+      "Platforms designed in Chad for the realities of the Sahel: conflict monitoring, data collection and learning by phone."
+    ]
+  ],
+  "assets/js/pages/cartographie.js": [
     [
       ">2 ou 3<",
       ">2 or 3<"
@@ -813,22 +1057,6 @@
     [
       ">4 et plus<",
       ">4 or more<"
-    ],
-    [
-      "Carte des 23 provinces du Tchad avec le nombre de projets du registre qui les nomment, selon les filtres choisis",
-      "Map of Chad's 23 provinces with the number of projects in the register that name them, according to the filters selected"
-    ],
-    [
-      "Télécharger la carte (PNG)",
-      "Download the map (PNG)"
-    ],
-    [
-      "Données (CSV)",
-      "Data (CSV)"
-    ],
-    [
-      "Principaux enseignements du registre",
-      "Main lessons from the register"
     ],
     [
       "Par domaine",
@@ -843,40 +1071,8 @@
       "By funder"
     ],
     [
-      "Les huit premiers sur ${ba.length}. Un projet cofinancé compte pour chacun de ses bailleurs.",
-      "The top eight out of ${ba.length}. A co-financed project counts for each of its funders."
-    ],
-    [
-      "Par province",
-      "By province"
-    ],
-    [
-      "Provinces les plus souvent nommées.",
-      "Provinces named most often."
-    ],
-    [
-      "Aucune source ne nomme : ",
-      "No source names: "
-    ],
-    [
-      "Toutes les provinces sont nommées au moins une fois.",
-      "Every province is named at least once."
-    ],
-    [
       "Par statut",
       "By status"
-    ],
-    [
-      "programmes ont une couverture nationale ou régionale.",
-      "programmes have national or regional coverage."
-    ],
-    [
-      "projets annoncent des provinces sans les nommer : ils n'apparaissent pas sur la carte.",
-      "projects mention provinces without naming them, so they do not appear on the map."
-    ],
-    [
-      "Comment le registre est établi",
-      "How the register is compiled"
     ],
     [
       "Périmètre",
@@ -907,326 +1103,214 @@
       "Synergie Sahel, Mapping of support for entrepreneurship and the private sector in Chad, version of"
     ],
     [
-      "Télécharger le registre complet (CSV)",
-      "Download the full register (CSV)"
-    ],
-    [
       "Signaler un projet absent ou une fiche à corriger",
       "Report a missing project or an entry to correct"
-    ],
-    [
-      "Nous écrire",
-      "Write to us"
-    ],
-    [
-      "Aucun projet ne correspond à ces filtres.",
-      "No project matches these filters."
-    ],
-    [
-      "Retirer la province",
-      "Remove province filter"
-    ],
-    [
-      "Revenir à tous les projets",
-      "Back to all projects"
-    ],
-    [
-      "Provinces nommées",
-      "Provinces named"
-    ],
-    [
-      "Couverture nationale",
-      "National coverage"
-    ],
-    [
-      "1 projet\"",
-      "1 project\""
-    ],
-    [
-      "2 ou 3\"",
-      "2 or 3\""
-    ],
-    [
-      "4 et plus\"",
-      "4 or more\""
-    ],
-    [
-      "Entrepreneuriat et secteur privé au Tchad",
-      "Entrepreneurship and private sector in Chad"
-    ],
-    [
-      "en évidence",
-      "highlighted"
-    ],
-    [
-      "Nombre de projets du registre qui nomment la province.",
-      "Number of projects in the register that name the province."
-    ],
-    [
-      "programmes nationaux ou régionaux ne sont pas représentés.",
-      "national or regional programmes are not shown."
-    ],
-    [
-      "Source : Synergie Sahel, Cartographie de l'appui à l'entrepreneuriat,",
-      "Source: Synergie Sahel, Mapping support for entrepreneurship,"
-    ],
-    [
-      "\"En cours\":",
-      "\"Ongoing\":"
-    ],
-    [
-      "Achevé:",
-      "Completed:"
-    ],
-    [
-      "\"En préparation\":",
-      "\"In preparation\":"
-    ],
-    [
-      "\"Tous\"",
-      "\"All\""
-    ],
-    [
-      "projet${l.length > 1 ? \"s\" : \"\"} nomme${l.length > 1 ? \"nt\" : \"\"} cette province, ${pos}e rang sur 23. ${cNat} programmes nationaux s'y ajoutent.",
-      "project${l.length > 1 ? \"s name\" : \" names\"} this province, ranked ${pos} out of 23. ${cNat} national programmes also apply."
-    ],
-    [
-      "Aucun projet du registre ne nomme cette province. ${cNat} programmes nationaux la couvrent en principe.",
-      "No project in the register names this province. In principle, ${cNat} national programmes cover it."
-    ],
-    [
-      "${l.length} projet${l.length > 1 ? \"s\" : \"\"}` +",
-      "${l.length} project${l.length > 1 ? \"s\" : \"\"}` +"
-    ],
-    [
-      "projet${c > 1 ? \"s\" : \"\"} pour ces filtres",
-      "project${c > 1 ? \"s\" : \"\"} for these filters"
-    ],
-    [
-      "p.nat ? \"oui\" : \"non\"",
-      "p.nat ? \"yes\" : \"no\""
-    ],
-    [
-      "\"« \" + v(\"cx-q\").trim() + \" »\"",
-      "\"\\\"\" + v(\"cx-q\").trim() + \"\\\"\""
-    ],
-    [
-      "cartographie-entrepreneuriat-registre.csv",
-      "entrepreneurship-support-register.csv"
-    ],
-    [
-      "\"cartographie-entrepreneuriat-\"",
-      "\"entrepreneurship-support-\""
     ],
     [
       "synergiesahel.org/cartographie",
       "synergiesahel.org/en/project-map"
     ],
     [
-      "\"sigle\"",
-      "\"acronym\""
+      "Nous écrire",
+      "Contact us"
     ],
     [
-      "\"intitule\"",
-      "\"title\""
+      "(millions?|milliards?|USD|EUR|FCFA|MPME|jeunes|personnes|projets|provinces|ans|OSC|bénéficiaires)",
+      "(million|billion|MSMEs|people|projects|provinces|years|CSOs|beneficiaries)"
     ],
     [
-      "\"bailleurs\"",
-      "\"funders\""
+      ".join(\", \")} et ${l.at(-1)}",
+      ".join(\", \")} and ${l.at(-1)}"
     ],
     [
-      "\"mise_en_oeuvre\"",
-      "\"implementation\""
+      "aria-label=\"Domaine\"",
+      "aria-label=\"Sector\""
     ],
     [
-      "\"montant_publie\"",
-      "\"published_amount\""
+      "Choisir un domaine",
+      "Choose a sector"
     ],
     [
-      "\"periode\"",
-      "\"period\""
+      "Provinces les plus nommées",
+      "Provinces named most often"
     ],
     [
-      "\"statut\"",
-      "\"status\""
+      "Une colonne par projet, un point par province nommée dans ses sources. En brun, les programmes nationaux ou régionaux.",
+      "One column per project, one dot per province named in its sources. Brown marks national or regional programmes."
     ],
     [
-      "\"type_appui\"",
-      "\"support_type\""
+      "Qui appuie l'entrepreneuriat au\\u00a0Tchad, et\\u00a0où",
+      "Who supports entrepreneurship in\\u00a0Chad, and\\u00a0where"
     ],
     [
-      "\"domaines\"",
-      "\"sectors\""
+      "Les projets qui appuient l'entrepreneuriat et le secteur privé, agriculture et élevage compris, avec leur bailleur, leur montant publié, leur zone et leurs sources.",
+      "Projects that support entrepreneurship and the private sector, including crop and livestock farming, with their funder, published amount, area and sources."
     ],
     [
-      "\"couverture_nationale\"",
-      "\"national_coverage\""
+      "[\"Bailleurs\",",
+      "[\"Funders\","
     ],
     [
-      "\"provinces_nommees\"",
-      "\"named_provinces\""
+      "[\"Période\", p.an || \"Non publiée\"]",
+      "[\"Period\", p.an || \"Not published\"]"
     ],
     [
-      "\"zone\"",
-      "\"area\""
+      "[\"Mise en œuvre\",",
+      "[\"Implementation\","
     ],
     [
-      "\"cibles\"",
-      "\"targets\""
+      "[\"Zone\",",
+      "[\"Area\","
     ],
     [
-      "\"objet\"",
-      "\"purpose\""
+      "[\"Cibles\",",
+      "[\"Targets\","
     ],
     [
-      "\"page_contact\"",
-      "\"contact_page\""
+      "[\"Domaines\",",
+      "[\"Sectors\","
+    ],
+    [
+      "\"page source\"",
+      "\"source page\""
+    ],
+    [
+      "\"Notre mandat\"",
+      "\"Our assignment\""
+    ],
+    [
+      "Trouver un projet, un bailleur ou une province",
+      "Find a project, a funder or a province"
+    ],
+    [
+      "aria-label=\"Registre\"",
+      "aria-label=\"Register\""
+    ],
+    [
+      "<span>Rechercher</span>",
+      "<span>Search</span>"
+    ],
+    [
+      "Sigle, ville, filière",
+      "Acronym, town, value chain"
+    ],
+    [
+      "\"Bailleur\", \"Tous les bailleurs\"",
+      "\"Funder\", \"All funders\""
+    ],
+    [
+      "\"Toutes les provinces\"",
+      "\"All provinces\""
+    ],
+    [
+      "\"Statut\",",
+      "\"Status\","
+    ],
+    [
+      "\"Tous les statuts\"",
+      "\"All statuses\""
+    ],
+    [
+      "\"Tous les domaines\"",
+      "\"All sectors\""
+    ],
+    [
+      "${CORDIS.length} projets",
+      "${CORDIS.length} projects"
+    ],
+    [
+      "Télécharger la sélection",
+      "Download the selection"
+    ],
+    [
+      "aria-label=\"Carte PNG, télécharger\">Carte PNG<",
+      "aria-label=\"PNG map, download\">PNG map<"
+    ],
+    [
+      "aria-label=\"Carte SVG, télécharger\">Carte SVG<",
+      "aria-label=\"SVG map, download\">SVG map<"
+    ],
+    [
+      "aria-label=\"Données CSV, télécharger\">Données CSV<",
+      "aria-label=\"CSV data, download\">CSV data<"
+    ],
+    [
+      "${l.length} projet${l.length > 1 ? \"s\" : \"\"}</p>",
+      "${l.length} project${l.length > 1 ? \"s\" : \"\"}</p>"
+    ],
+    [
+      "Aucun projet ne correspond à ces critères.",
+      "No project matches these criteria."
+    ],
+    [
+      "Tout afficher",
+      "Show all"
+    ],
+    [
+      "</i>1 projet<",
+      "</i>1 project<"
+    ],
+    [
+      "DOMAINES[0][0] === \"Jeunes et femmes\" ? \"Les jeunes et les femmes, premier domaine d'appui\" : `${DOMAINES[0][0]}, premier domaine d'appui`",
+      "DOMAINES[0][0] === \"Youth and women\" ? \"Youth and women, the leading area of support\" : `${DOMAINES[0][0]}, the leading area of support`"
+    ],
+    [
+      "Les sept premiers sur ${BAILLEURS.length}. Un projet cofinancé compte pour chacun de ses bailleurs.",
+      "The top seven out of ${BAILLEURS.length}. A co-financed project counts for each of its funders."
+    ],
+    [
+      "La carte ne montre ni les ${NAT} programmes nationaux ou régionaux, ni les ${flou} projets dont la source ne nomme pas toutes les provinces.",
+      "The map shows neither the ${NAT} national or regional programmes nor the ${flou} projects whose source does not name all the provinces."
+    ],
+    [
+      "Nos mandats, soumis à la même règle",
+      "Our assignments, held to the same rule"
+    ],
+    [
+      "figurent aussi parmi nos références : la page Projets donne leurs dates et leurs résultats. Dans le registre, leurs fiches s'appuient comme les autres sur une source publique.",
+      "are also among our references: the Projects page gives their dates and results. In the register, their entries rest on a public source like all the others."
+    ],
+    [
+      "\"Nos mandats\"",
+      "\"Our assignments\""
+    ],
+    [
+      "\"Nos récits\"",
+      "\"Our stories\""
+    ],
+    [
+      "Une source publique pour chaque fiche",
+      "A public source for every entry"
+    ],
+    [
+      "Registre complet",
+      "Full register"
+    ],
+    [
+      "[\"Projets\",",
+      "[\"Projects\","
+    ],
+    [
+      "Nos mandats au Tchad, province par province.",
+      "Our assignments in Chad, province by province."
+    ],
+    [
+      "[\"Plateformes\",",
+      "[\"Platforms\","
+    ],
+    [
+      "Zottle, HUB JEUNE et le Chad Conflict and Violence Tracker.",
+      "Zottle, HUB JEUNE and the Chad Conflict and Violence Tracker."
+    ],
+    [
+      "Les chiffres relevés en mission, avec leur méthode.",
+      "Figures recorded on our assignments, with the method used."
     ]
   ],
   "assets/js/pages/impact.js": [
     [
-      "min de lecture",
-      "min read"
-    ],
-    [
-      "Lire le récit",
-      "Read the story"
-    ],
-    [
-      "Chiffres clés des récits",
-      "Key figures from the stories"
-    ],
-    [
-      "Coopération suisse · N'Djaména",
-      "Swiss cooperation · N'Djaména"
-    ],
-    [
-      "253 personnes interrogées et 56 lots pesés en quatre jours",
-      "253 people interviewed and 56 lots weighed in four days"
-    ],
-    [
-      "Un enquêteur accroupi devant des tas de tomates étalés sur une bâche, une balance électronique posée près des paniers",
-      "An enumerator crouching in front of piles of tomatoes laid out on a tarpaulin, an electronic scale placed near the baskets"
-    ],
-    [
-      "Pesée des tomates sur un marché de N'Djaména.",
-      "Weighing tomatoes in a N'Djaména market."
-    ],
-    [
-      "17 séances de formation tenues dans les entreprises",
-      "17 training sessions held in the companies"
-    ],
-    [
-      "Un formateur debout dans une salle de réunion, devant un écran qui affiche une diapositive du projet Tadrib & Khidmè",
-      "A trainer standing in a meeting room, in front of a screen showing a slide from the Tadrib & Khidmè project"
-    ],
-    [
-      "Séance en entreprise chez Challenger BTP.",
-      "In-company session at Challenger BTP."
-    ],
-    [
-      "Les arrivages relevés à l'aube, chargement par chargement",
-      "Deliveries recorded at dawn, load by load"
-    ],
-    [
-      "Un amas d'oranges déversé d'un camion sur une bâche, des acheteurs penchés sur les fruits",
-      "A heap of oranges tipped from a truck onto a tarpaulin, buyers bending over the fruit"
-    ],
-    [
-      "Arrivage d'oranges sur un marché de N'Djaména.",
-      "Oranges arriving at a N'Djaména market."
-    ],
-    [
-      "480 agri-preneurs accompagnés au Salamat",
-      "480 agripreneurs supported in Salamat"
-    ],
-    [
-      "Des bénéficiaires et des encadrants posent autour d'une bannière « Pilier de l'entrepreneuriat agro-pastoral au Salamat »",
-      "Beneficiaries and supervisors pose around a banner reading \\\"Pilier de l'entrepreneuriat agro-pastoral au Salamat\\\""
-    ],
-    [
-      "Bénéficiaires du centre d'incubation et de formation agro-pastoral du Salamat.",
-      "Beneficiaries of the Salamat agropastoral incubation and training centre."
-    ],
-    [
-      "SWEDD+ · Dix provinces",
-      "SWEDD+ · Ten provinces"
-    ],
-    [
-      "2 405 femmes interrogées sur leur place dans la prévention des conflits",
-      "2,405 women interviewed about their place in conflict prevention"
-    ],
-    [
-      "Une bénéficiaire du SWEDD Tchad en tenue de chantier répond à un entretien, son casque posé sur les genoux",
-      "A SWEDD Chad beneficiary in work clothes answers questions in an interview, her helmet resting on her knees"
-    ],
-    [
-      "Entretien avec une bénéficiaire du SWEDD Tchad.",
-      "Interview with a SWEDD Chad beneficiary."
-    ],
-    [
-      "Le coaching se tient sur l'exploitation",
-      "Coaching takes place on the farm"
-    ],
-    [
-      "Des coachs en gilet Synergie Sahel montrent une couveuse et des abreuvoirs à des bénéficiaires, en plein air",
-      "Coaches in Synergie Sahel vests show an incubator and drinkers to beneficiaries, outdoors"
-    ],
-    [
-      "Démonstration d'une couveuse avec les aviculteurs.",
-      "Demonstrating an incubator to poultry farmers."
-    ],
-    [
-      "536 394 personnes touchées en cinq mois sur Facebook",
-      "536,394 people reached on Facebook in five months"
-    ],
-    [
-      "Participants assis dans une salle de conférence, écharpes de la Semaine d'informations du projet SWEDD",
-      "Participants seated in a conference room, wearing sashes from the SWEDD project information week"
-    ],
-    [
-      "Semaine d'informations sur les résultats du projet SWEDD.",
-      "Information week on the results of the SWEDD project."
-    ],
-    [
-      "8 binômes de coachs, en technique et en agribusiness",
-      "8 pairs of coaches, in technical and agribusiness skills"
-    ],
-    [
-      "Des coachs de dos, gilets marqués « Leader dans l'incubation et l'accélération au Salamat », face à une table de participants",
-      "Coaches seen from behind, wearing vests marked \\\"Leader dans l'incubation et l'accélération au Salamat\\\", facing a table of participants"
-    ],
-    [
-      "Séance d'accompagnement des coachs du centre d'incubation du Salamat.",
-      "Support session for coaches from the Salamat incubation centre."
-    ],
-    [
-      "Résultats de nos missions.",
-      "Results of our assignments."
-    ],
-    [
-      "Tous les récits",
-      "All stories"
-    ],
-    [
-      "Chaque récit part d'un chiffre mesuré sur le terrain, explique comment il a été obtenu et ce qu'il change pour les personnes et les institutions concernées. Le document source figure au bas de chaque récit.",
-      "Each story starts from a figure measured in the field, explains how it was obtained and what it changes for the people and institutions concerned. The source document is given at the foot of each story."
-    ],
-    [
-      "Photos de terrain des missions",
-      "Field photos from our assignments"
-    ],
-    [
-      "Les récits sont en cours de mise à jour.",
-      "The stories are being updated."
-    ],
-    [
       "Faire mesurer les résultats d'un programme au Tchad",
       "Have the results of a programme in Chad measured"
-    ],
-    [
-      "Nous contacter",
-      "Contact us"
     ],
     [
       "\"Partenaires\"",
@@ -1241,134 +1325,234 @@
       "\"Period\""
     ],
     [
-      "Source : ${",
-      "Source: ${"
+      "n.toLocaleString(\"fr-FR\")",
+      "n.toLocaleString(\"en-GB\")"
     ],
     [
-      "Autres récits",
-      "Other stories"
+      "/^Depuis/",
+      "/^Since/"
+    ],
+    [
+      "/^\\d+(,\\d+)?\\s%$/",
+      "/^\\d+(\\.\\d+)?%$/"
+    ],
+    [
+      "Des\\u00a0résultats mesurés sur\\u00a0le\\u00a0terrain, source à\\u00a0l'appui",
+      "Results measured in\\u00a0the\\u00a0field, with\\u00a0their\\u00a0sources"
+    ],
+    [
+      "Chaque récit part d'un chiffre relevé en mission, explique comment il a été obtenu et cite son document source.",
+      "Each story starts from a figure recorded on assignment, explains how it was obtained and cites its source document."
+    ],
+    [
+      "[\"Projets\"",
+      "[\"Projects\""
+    ],
+    [
+      "Nos mandats au Tchad, par partenaire et par domaine.",
+      "Our assignments in Chad, by partner and sector."
+    ],
+    [
+      "[\"Expertises\"",
+      "[\"Expertise\""
+    ],
+    [
+      "Nos métiers, de l'enquête de terrain à l'incubation d'entreprises.",
+      "Our work, from field surveys to business incubation."
+    ],
+    [
+      "[\"Notre histoire\"",
+      "[\"Our history\""
+    ],
+    [
+      "Nos mandats depuis 2019, lieu par lieu.",
+      "Our assignments since 2019, place by place."
+    ],
+    [
+      "Autres récits de mission",
+      "Other stories from our assignments"
+    ],
+    [
+      "${lecture(a)} min de lecture",
+      "${lecture(a)} min read"
+    ],
+    [
+      "\"Le récit\"",
+      "\"The story\""
+    ],
+    [
+      "Le récit : ${",
+      "The story: ${"
     ]
   ],
   "assets/js/pages/histoire.js": [
     [
-      "Notre parcours depuis 2019.",
-      "Our path since 2019."
+      "De la table des ministères aux\\u00a0étals des\\u00a0marchés",
+      "From ministry tables to\\u00a0market\\u00a0stalls"
     ],
     [
-      "Depuis 2019, nos mandats vus depuis les endroits où ils se sont joués : une table de ministère, des jardins maraîchers, un bureau de province, des marchés.",
-      "Since 2019, our assignments seen from the places where they happened: a table in a ministry, market gardens, a provincial office, markets."
+      "Nos mandats, année par année",
+      "Our assignments, year by year"
     ],
     [
-      "Nos engagements",
-      "Our commitments"
+      "Une ligne par mandat, un point par année.",
+      "One line per assignment, one dot per year."
     ],
     [
-      "La donnée est collectée sur place, contrôlée, puis remise à ceux qui décident. Les références de la page Projets suivent cette règle, de la note de politique nationale au relevé de prix sur un étal.",
-      "Data is collected on site, checked, then handed to those who decide. The references on the Projects page follow this rule, from the national policy paper to the price recorded at a market stall."
+      "Mandats racontés plus bas. Source : références de Synergie Sahel",
+      "Assignments described below. Source: Synergie Sahel references"
     ],
     [
-      "Lire nos références",
-      "Read our references"
+      "Carte du Tchad : ",
+      "Map of Chad: "
     ],
     [
-      "Lire les récits d'impact",
-      "Read the impact stories"
+      "La donnée revient à ceux qui décident",
+      "Data goes back to those who decide"
     ],
     [
-      "Un mandat à confier au Tchad",
-      "Do you have an assignment in Chad?"
+      "[\"Projets\"",
+      "[\"Projects\""
     ],
     [
-      "Nous contacter",
-      "Contact us"
+      "Nos mandats au Tchad, province par province.",
+      "Our assignments in Chad, province by province."
+    ],
+    [
+      "[\"Équipe\"",
+      "[\"Team\""
+    ],
+    [
+      "Direction, board consultatif, équipe et consultants associés.",
+      "Management, advisory board, team and associate consultants."
+    ],
+    [
+      "Carte du Tchad, ${h.prov.length > 1 ? \"provinces concernées\" : \"province concernée\"} : ",
+      "Map of Chad, ${h.prov.length > 1 ? \"provinces\" : \"province\"} covered: "
+    ],
+    [
+      "h.lieu.replace(/^Les /, \"les \")",
+      "h.lieu.replace(/^The /, \"the \")"
+    ],
+    [
+      "La donnée est collectée sur place, contrôlée, puis remise aux décideurs. Les références de la page Projets suivent cette règle, de la note de politique nationale au relevé de prix sur un étal.",
+      "Data is collected on site, checked, then handed to decision-makers. The references on the Projects page follow this rule, from the national policy paper to the price recorded at a market stall."
+    ],
+    [
+      "Un mandat à nous confier au Tchad ?",
+      "Commission an assignment in Chad"
+    ],
+    [
+      "${h.u[0]} : ${h.t}",
+      "${h.u[0]}: ${h.t}"
+    ],
+    [
+      "\"Nos références\"",
+      "\"Our references\""
+    ],
+    [
+      "\"Nos récits\"",
+      "\"Our stories\""
+    ],
+    [
+      "Les chiffres relevés en mission, avec leur méthode.",
+      "Figures recorded on our assignments, with the method used."
+    ],
+    [
+      "Depuis 2019, nos mandats suivis dans les lieux où ils ont été conduits, des ministères aux provinces du Tchad.",
+      "Our assignments since 2019, in the places where they were carried out, from the ministries to the provinces of Chad."
     ]
   ],
   "assets/js/pages/equipe.js": [
-    [
-      "\"Équipe provinciale\"",
-      "\"Provincial team\""
-    ],
-    [
-      "Choisir une fiche",
-      "Choose a profile"
-    ],
-    [
-      "Profil LinkedIn de",
-      "LinkedIn profile of"
-    ],
-    [
-      "Consultants associés",
-      "Associate consultants"
-    ],
-    [
-      "\" spécialistes\"",
-      "\" specialists\""
-    ],
-    [
-      "\" spécialiste\"",
-      "\" specialist\""
-    ],
-    [
-      "\"spécialistes\"",
-      "\"specialists\""
-    ],
-    [
-      "\"spécialiste\"",
-      "\"specialist\""
-    ],
-    [
-      " et l'équipe provinciale",
-      " and the provincial team"
-    ],
-    [
-      "domaines, mobilisés selon les mandats",
-      "fields, called on as assignments require"
-    ],
-    [
-      "Nous allons chercher l'information là où elle se trouve.",
-      "We go and find information where it is."
-    ],
-    [
-      "Une direction, un board consultatif et une équipe permanente à N'Djaména et dans nos bureaux provinciaux, avec des consultants associés mobilisés selon les mandats.",
-      "A management team, an advisory board and permanent staff in N'Djaména and in our provincial offices, with associate consultants called on as assignments require."
-    ],
-    [
-      "Rubriques de l'équipe",
-      "Team sections"
-    ],
     [
       "Proposer sa candidature comme enquêteur, coach ou analyste",
       "Apply as an enumerator, coach or analyst"
     ],
     [
-      "Rejoindre le vivier",
-      "Join our roster"
+      "[\"Hydraulique\", \"Élevage\", \"SIG\", \"Formation\", \"Urbanisme\"]",
+      "[\"Water\", \"Livestock\", \"GIS\", \"Training\", \"Urban planning\"]"
+    ],
+    [
+      "Nous allons chercher l'information là\\u00a0où elle se\\u00a0trouve",
+      "We go and find information where\\u00a0it\\u00a0is"
+    ],
+    [
+      "Chercher une compétence, un secteur ou un nom",
+      "Search for a skill, a sector or a name"
+    ],
+    [
+      "Un point par personne</figcaption>",
+      "One dot per person</figcaption>"
+    ],
+    [
+      "Une direction partagée entre terrain, programmes et numérique",
+      "Shared leadership across fieldwork, programmes and digital"
+    ],
+    [
+      "Un board consultatif rompu à l'administration publique",
+      "An advisory board with senior public service experience"
+    ],
+    [
+      "Des équipes de terrain dans chaque province",
+      "Field teams in every province"
+    ],
+    [
+      "Bureaux provinciaux : ${",
+      "Provincial offices: ${"
+    ],
+    [
+      "Des consultants associés mobilisés selon les mandats",
+      "Associate consultants called on as assignments require"
+    ],
+    [
+      "LinkedIn, profil ${/^[AEIOUYÀÂÉÈÊÎÔ]/.test(m.n) ? \"d'\" : \"de \"}",
+      "LinkedIn, profile of "
+    ],
+    [
+      "[\"Notre histoire\"",
+      "[\"Our history\""
+    ],
+    [
+      "Nos mandats depuis 2019, lieu par lieu.",
+      "Our assignments since 2019, place by place."
+    ],
+    [
+      "[\"Projets\"",
+      "[\"Projects\""
+    ],
+    [
+      "Nos mandats au Tchad, province par province.",
+      "Our assignments in Chad, province by province."
+    ],
+    [
+      "[\"Expertises\"",
+      "[\"Expertise\""
+    ],
+    [
+      "Nos métiers, de l'enquête de terrain à l'incubation d'entreprises.",
+      "Our work, from field surveys to business incubation."
+    ],
+    [
+      "\"Nos références\"",
+      "\"Our references\""
+    ],
+    [
+      "\"Nous rejoindre\"",
+      "\"Join us\""
+    ],
+    [
+      "Une direction, un board consultatif et une équipe permanente au Tchad, avec des consultants associés mobilisés selon les mandats.",
+      "A management team, an advisory board and permanent staff in Chad, with associate consultants called on as assignments require."
+    ],
+    [
+      "Une équipe permanente au Tchad, présente en province",
+      "Permanent staff in Chad, present in the provinces"
     ]
   ],
   "assets/js/pages/contact.js": [
     [
-      "Contacter Synergie Sahel.",
-      "Contact Synergie Sahel."
-    ],
-    [
-      "Décrivez votre besoin en quelques lignes. Nous revenons vers vous sous 48 heures avec une première lecture et une proposition de cadrage.",
-      "Describe what you need in a few lines. We will reply within 48 hours with an initial reading and a proposed scope of work."
-    ],
-    [
-      ">Courriel<",
-      ">Email<"
-    ],
-    [
-      ">Siège<",
-      ">Head office<"
-    ],
-    [
       "Chari Mongo, km 1, EET14, N'Djaména, Tchad",
       "Chari Mongo, km 1, EET14, N'Djaména, Chad"
-    ],
-    [
-      ">Téléphone<",
-      ">Telephone<"
     ],
     [
       "Salles de formation",
@@ -1379,40 +1563,12 @@
       "Four rooms at head office for training courses and workshops"
     ],
     [
-      ">Statut<",
-      ">Legal status<"
-    ],
-    [
       "Organisation tchadienne · RCCM TC-MOU-2024/A-0282 · NIF 9052382V",
       "Chadian organisation · Trade register (RCCM) TC-MOU-2024/A-0282 · Tax ID (NIF) 9052382V"
     ],
     [
       "Type de besoin",
       "Type of need"
-    ],
-    [
-      "Étude ou enquête",
-      "Study or survey"
-    ],
-    [
-      "Incubation et entrepreneuriat",
-      "Incubation and entrepreneurship"
-    ],
-    [
-      "Assistance technique",
-      "Technical assistance"
-    ],
-    [
-      "Suivi-évaluation",
-      "Monitoring and evaluation"
-    ],
-    [
-      "Plateforme de données",
-      "Data platform"
-    ],
-    [
-      ">Autre<",
-      ">Other<"
     ],
     [
       "Votre message",
@@ -1423,10 +1579,6 @@
       "Context, area, timeline, funder"
     ],
     [
-      "Préparer le courriel",
-      "Prepare the email"
-    ],
-    [
       "Le bouton ouvre votre messagerie avec le message prérempli. Aucune donnée n'est stockée sur ce site.",
       "The button opens your email application with the message already filled in. No data is stored on this site."
     ],
@@ -1435,36 +1587,112 @@
       "Apply as an enumerator, supervisor or consultant"
     ],
     [
-      "Rejoindre le vivier",
-      "Join our roster"
-    ],
-    [
-      "Nom : ${",
-      "Name: ${"
-    ],
-    [
-      "Organisation : ${",
-      "Organisation: ${"
-    ],
-    [
-      "Courriel : ${",
-      "Email: ${"
-    ],
-    [
-      "Besoin : ${",
-      "Need: ${"
-    ],
-    [
-      "Demande de mandat : ",
-      "Assignment request: "
-    ],
-    [
       "<label>Courriel",
       "<label>Email"
     ],
     [
       "<label>Nom",
       "<label>Name"
+    ],
+    [
+      "\"Nous rejoindre\"",
+      "\"Join us\""
+    ],
+    [
+      "Choisir un type de besoin",
+      "Choose a type of need"
+    ],
+    [
+      "Parlons de votre programme au\\u00a0Tchad",
+      "Let's talk about your programme in\\u00a0Chad"
+    ],
+    [
+      "Décrivez votre besoin en quelques lignes. Nous revenons vers vous avec une première lecture et une proposition de cadrage.",
+      "Describe what you need in a few lines. We will come back to you with an initial assessment and a proposed scope of work."
+    ],
+    [
+      "[\"Étude ou enquête\", 'data-th=\"Études et enquêtes\"']",
+      "[\"Study or survey\", 'data-th=\"Studies and surveys\"']"
+    ],
+    [
+      "[\"Incubation et entrepreneuriat\", 'data-th=\"Entrepreneuriat\"']",
+      "[\"Incubation and entrepreneurship\", 'data-th=\"Entrepreneurship\"']"
+    ],
+    [
+      "[\"Assistance technique\", 'data-th=\"Assistance technique\"']",
+      "[\"Technical assistance\", 'data-th=\"Technical assistance\"']"
+    ],
+    [
+      "[\"Suivi-évaluation\"",
+      "[\"Monitoring and evaluation\""
+    ],
+    [
+      "[\"Numérique et formation\", 'data-th=\"Numérique\"']",
+      "[\"Digital and training\", 'data-th=\"Digital\"']"
+    ],
+    [
+      "[\"Genre et cohésion sociale\", 'data-th=\"Genre et cohésion sociale\"']",
+      "[\"Gender and social cohesion\", 'data-th=\"Gender and social cohesion\"']"
+    ],
+    [
+      "[\"Plateforme de données\"",
+      "[\"Data platform\""
+    ],
+    [
+      "[\"Autre\"",
+      "[\"Other\""
+    ],
+    [
+      "<legend>Votre besoin",
+      "<legend>What you need"
+    ],
+    [
+      "<legend>Vos coordonnées",
+      "<legend>Your contact details"
+    ],
+    [
+      "Préparer l'envoi du message par courriel",
+      "Prepare email with my message"
+    ],
+    [
+      "Un siège à N'Djaména, des bureaux en province",
+      "A head office in N'Djaména, offices in the provinces"
+    ],
+    [
+      "\"Siège\"",
+      "\"Head office\""
+    ],
+    [
+      "\"Bureaux provinciaux\"",
+      "\"Provincial offices\""
+    ],
+    [
+      "Sarh, Abéché et Am-Timan",
+      "Sarh, Abéché and Am-Timan"
+    ],
+    [
+      "\"Statut\"",
+      "\"Legal status\""
+    ],
+    [
+      "[\"Projets\"",
+      "[\"Projects\""
+    ],
+    [
+      "Nos mandats au Tchad, province par province.",
+      "Our assignments in Chad, province by province."
+    ],
+    [
+      "Les chiffres relevés en mission, avec leur méthode.",
+      "Figures recorded on our assignments, with the method used."
+    ],
+    [
+      "[\"Expertises\"",
+      "[\"Expertise\""
+    ],
+    [
+      "Nos métiers, de l'enquête de terrain à l'incubation d'entreprises.",
+      "Our work, from field surveys to business incubation."
     ]
   ],
   "assets/js/pages/candidature.js": [
@@ -1485,10 +1713,6 @@
       "Data analyst"
     ],
     [
-      "Consultant thématique",
-      "Subject specialist consultant"
-    ],
-    [
       "\"Français\"",
       "\"French\""
     ],
@@ -1501,22 +1725,6 @@
       "\"English\""
     ],
     [
-      "Rejoindre le vivier.",
-      "Join our roster."
-    ],
-    [
-      "Enquêteurs, superviseurs, coachs, analystes et consultants : indiquez votre profil et votre province. Nous vous contactons quand un mandat correspond.",
-      "Enumerators, supervisors, coaches, analysts and consultants: tell us your profile and your province. We contact you when an assignment matches."
-    ],
-    [
-      "Qui peut candidater",
-      "Who can apply"
-    ],
-    [
-      "Toute personne qui réside au Tchad, quelle que soit sa province, et a une expérience de collecte, de supervision, de coaching ou d'analyse.",
-      "Anyone living in Chad, in any province, with experience in data collection, supervision, coaching or analysis."
-    ],
-    [
       "Pièce à joindre",
       "What to attach"
     ],
@@ -1527,10 +1735,6 @@
     [
       "Suite donnée",
       "What happens next"
-    ],
-    [
-      "Votre profil est enregistré dans la base des consultants et des enquêteurs. Vous êtes contacté à l'ouverture d'un mandat dans votre province ou votre domaine.",
-      "Your profile is added to our database of consultants and enumerators. We contact you when an assignment opens in your province or your field."
     ],
     [
       "Nom et prénom",
@@ -1581,10 +1785,6 @@
       "Surveys, projects, employers, years"
     ],
     [
-      "Préparer ma candidature",
-      "Prepare my application"
-    ],
-    [
       "Le bouton ouvre votre messagerie avec la candidature préremplie ; joignez-y votre CV. Aucune donnée n'est stockée sur ce site.",
       "The button opens your email application with your application already filled in; please attach your CV. No data is stored on this site."
     ],
@@ -1593,42 +1793,90 @@
       "Commission an assignment from Synergie Sahel"
     ],
     [
-      "Nous contacter",
-      "Contact us"
+      "Consultant ou consultante thématique",
+      "Thematic consultant"
     ],
     [
-      "Profil : $",
-      "Profile: $"
+      "Ngambaye",
+      "Ngambay"
     ],
     [
-      "Diplôme : $",
-      "Qualification: $"
+      "Enquêteurs, superviseurs, coachs, analystes et consultants : indiquez votre profil et votre province. Nous vous contactons quand un mandat correspond à votre profil.",
+      "Enumerators, supervisors, coaches, analysts and consultants: tell us your profile and your province. We will contact you when an assignment matches your profile."
     ],
     [
-      "Langues : $",
-      "Languages: $"
+      "Votre profil est enregistré dans la base des consultants et des enquêteurs. Nous vous contactons à l'ouverture d'un mandat dans votre province ou votre domaine.",
+      "Your profile is added to our database of consultants and enumerators. We will contact you when an assignment opens in your province or your field."
     ],
     [
-      "Outils : $",
-      "Tools: $"
+      "Choisir une province",
+      "Choose a province"
     ],
     [
-      "CV en pièce jointe.",
-      "CV attached."
+      "Choisir un profil",
+      "Choose a profile"
     ],
     [
-      "Candidature au vivier : ",
-      "Roster application: "
+      "Travailler avec\\u00a0nous, depuis votre\\u00a0province",
+      "Work with\\u00a0us from your\\u00a0province"
+    ],
+    [
+      "Le vivier est ouvert à toute personne qui réside au Tchad, quelle que soit sa province, et qui a une expérience de collecte, de supervision, de coaching ou d'analyse.",
+      "The roster is open to anyone living in Chad, in any province, with experience in data collection, supervision, coaching or analysis."
+    ],
+    [
+      "<legend>Votre profil",
+      "<legend>Your profile"
+    ],
+    [
+      "<legend>Votre expérience",
+      "<legend>Your experience"
+    ],
+    [
+      "<legend>Vos coordonnées",
+      "<legend>Your contact details"
+    ],
+    [
+      "Préparer l'envoi de ma candidature par courriel",
+      "Prepare email with my application"
+    ],
+    [
+      "Votre profil attend le mandat qui lui correspond",
+      "Your profile, ready for the right assignment"
+    ],
+    [
+      "[\"Équipe\"",
+      "[\"Team\""
+    ],
+    [
+      "Direction, board consultatif, équipe et consultants associés.",
+      "Management, advisory board, team and associate consultants."
+    ],
+    [
+      "[\"Notre histoire\"",
+      "[\"Our history\""
+    ],
+    [
+      "Nos mandats depuis 2019, lieu par lieu.",
+      "Our assignments since 2019, place by place."
+    ],
+    [
+      "[\"Projets\"",
+      "[\"Projects\""
+    ],
+    [
+      "Nos mandats au Tchad, province par province.",
+      "Our assignments in Chad, province by province."
     ]
   ],
   "assets/js/pages/introuvable.js": [
     [
-      "Page introuvable.",
-      "Page not found."
+      "Cette page n'existe pas",
+      "This page does not exist"
     ],
     [
-      "Cette adresse ne correspond à aucune page du site. Les rubriques restent accessibles depuis le menu.",
-      "This address does not match any page on the site. You can still reach every section from the menu."
+      "L'adresse a peut-être changé. Les rubriques du site restent accessibles.",
+      "The address may have changed. You can still reach every section of the site."
     ],
     [
       "\"Accueil\"",
@@ -1643,204 +1891,16 @@
       "\"Projects\""
     ],
     [
+      "\"Cartographie\"",
+      "\"Project map\""
+    ],
+    [
       "\"Plateformes\"",
       "\"Platforms\""
     ],
     [
       "\"Équipe\"",
       "\"Team\""
-    ],
-    [
-      "Une question sur nos missions ?",
-      "A question about our work?"
-    ],
-    [
-      "Nous contacter",
-      "Contact us"
-    ]
-  ],
-  "assets/js/composants.js": [
-    [
-      "Voir sur la carte",
-      "Show on the map"
-    ],
-    [
-      "Une plateforme de Synergie Sahel",
-      "A Synergie Sahel platform"
-    ],
-    [
-      "Collectez sur le terrain, en ligne ou hors ligne.",
-      "Collect data in the field, online or offline."
-    ],
-    [
-      "Formulaires XLSForm compatibles KoboCollect et ODK, validation des soumissions, tableaux de bord, cartes et export vers DHIS2.",
-      "XLSForm forms compatible with KoboCollect and ODK, validation of submissions, dashboards, maps and export to DHIS2."
-    ],
-    [
-      "Découvrir zottle.org",
-      "Visit zottle.org"
-    ],
-    [
-      "aria-roledescription=\"carrousel\"",
-      "aria-roledescription=\"carousel\""
-    ],
-    [
-      "aria-roledescription=\"diapositive\"",
-      "aria-roledescription=\"slide\""
-    ],
-    [
-      " sur ${n}",
-      " of ${n}"
-    ],
-    [
-      "Photo précédente",
-      "Previous photo"
-    ],
-    [
-      "Mettre en pause le défilement",
-      "Pause the slideshow"
-    ],
-    [
-      "Photo suivante",
-      "Next photo"
-    ]
-  ],
-  "assets/js/habillage.js": [
-    [
-      "Voir aussi<",
-      "See also<"
-    ],
-    [
-      "[\"Expertises\"",
-      "[\"Expertise\""
-    ],
-    [
-      "Nos métiers, de l'enquête de terrain à l'incubation d'entreprises.",
-      "What we do, from field surveys to business incubation."
-    ],
-    [
-      "[\"Projets\"",
-      "[\"Projects\""
-    ],
-    [
-      "Nos mandats au Tchad, province par province.",
-      "Our assignments in Chad, province by province."
-    ],
-    [
-      "[\"Cartographie\"",
-      "[\"Project map\""
-    ],
-    [
-      "Les projets d'appui à l'entrepreneuriat, filtrables et téléchargeables.",
-      "Projects supporting entrepreneurship, which you can filter and download."
-    ],
-    [
-      "Les chiffres relevés à la fin de nos missions, avec leur méthode.",
-      "Figures recorded at the end of our assignments, with the method used."
-    ],
-    [
-      "[\"Plateformes\"",
-      "[\"Platforms\""
-    ],
-    [
-      "Zottle, HUB JEUNE et le Chad Conflict and Violence Tracker.",
-      "Zottle, HUB JEUNE and the Chad Conflict and Violence Tracker."
-    ],
-    [
-      "[\"Notre histoire\"",
-      "[\"Our history\""
-    ],
-    [
-      "Nos mandats depuis 2019, lieu par lieu.",
-      "Our assignments since 2019, place by place."
-    ],
-    [
-      "[\"Équipe\"",
-      "[\"Team\""
-    ],
-    [
-      "Direction, board consultatif, équipe et consultants associés.",
-      "Management, advisory board, team and associate consultants."
-    ],
-    [
-      "[\"Rejoindre le vivier\"",
-      "[\"Join our roster\""
-    ],
-    [
-      "Enquêteurs, superviseurs, coachs et consultants dans tout le Tchad.",
-      "Enumerators, supervisors, coaches and consultants across Chad."
-    ]
-  ],
-  "assets/js/carte.js": [
-    [
-      "Carte des 23 provinces du Tchad avec les zones d'intervention et les bureaux de Synergie Sahel",
-      "Map of Chad's 23 provinces showing where Synergie Sahel works and its offices"
-    ],
-    [
-      "Mandats provinciaux",
-      "Provincial assignments"
-    ],
-    [
-      "Programmes nationaux",
-      "National programmes"
-    ],
-    [
-      ">Bureaux<",
-      ">Offices<"
-    ],
-    [
-      "Pas de mandat de terrain",
-      "No field assignment"
-    ],
-    [
-      "Projet affiché sur la carte",
-      "Project shown on the map"
-    ],
-    [
-      "Tous les projets",
-      "All projects"
-    ],
-    [
-      "Carte du Tchad, mandat de portée nationale",
-      "Map of Chad, assignment of national scope"
-    ],
-    [
-      "Carte du Tchad, provinces concernées : ",
-      "Map of Chad, provinces covered: "
-    ],
-    [
-      "mandat${l.length > 1 ? \"s\" : \"\"} de terrain",
-      "field assignment${l.length > 1 ? \"s\" : \"\"}"
-    ],
-    [
-      "et ${l.length - 4} autre${l.length > 5 ? \"s\" : \"\"}",
-      "and ${l.length - 4} more"
-    ],
-    [
-      "\" : couverture nationale. \"",
-      "\": national coverage. \""
-    ],
-    [
-      "\" : \" + n + \" province\"",
-      "\": \" + n + \" province\""
-    ],
-    [
-      "\" sur la carte. \"",
-      "\" on the map. \""
-    ],
-    [
-      "\" : aucune province nommée. \"",
-      "\": no province named. \""
-    ]
-  ],
-  "assets/js/animations.js": [
-    [
-      "Relancer le défilement",
-      "Resume the slideshow"
-    ],
-    [
-      "Mettre en pause le défilement",
-      "Pause the slideshow"
     ]
   ],
   "src/composants/entete.html": [
@@ -1859,10 +1919,6 @@
     [
       ">Plateformes<",
       ">Platforms<"
-    ],
-    [
-      ">Rejoindre le vivier<",
-      ">Join our roster<"
     ],
     [
       "Synergie Sahel, accueil",
@@ -1895,6 +1951,14 @@
     [
       "hreflang=\"en\" lang=\"en\">English<",
       "hreflang=\"fr\" lang=\"fr\">Français<"
+    ],
+    [
+      "data-nav=\"\">Accueil<",
+      "data-nav=\"\">Home<"
+    ],
+    [
+      ">Nous rejoindre<",
+      ">Join us<"
     ]
   ],
   "src/composants/pied-de-page.html": [
@@ -2040,7 +2104,7 @@
     ],
     [
       "Un bloc de points représente un mandat. Source : références de Synergie Sahel",
-      "Each block of dots is one assignment. Source: Synergie Sahel references"
+      "Each block of dots represents one assignment. Source: Synergie Sahel references"
     ]
   ],
   "assets/js/carte-voisins.js": [
@@ -2071,6 +2135,446 @@
     [
       "\"Érythrée\"",
       "\"Eritrea\""
+    ]
+  ],
+  "assets/js/pages/blocs.js": [
+    [
+      "Nous contacter",
+      "Contact us"
+    ],
+    [
+      "Voir aussi<",
+      "See also<"
+    ],
+    [
+      "Préparer l'envoi ${ARR}",
+      "Prepare email ${ARR}"
+    ],
+    [
+      "Votre messagerie ne s'ouvre pas\\u00a0? Envoyez le message à salamat@synergiesahel.org.",
+      "Your email application does not open? Send the message to salamat@synergiesahel.org."
+    ],
+    [
+      "aria-label=\"Copier le message\">Copier<",
+      "aria-label=\"Copy message\">Copy<"
+    ],
+    [
+      "Nos mandats au Tchad",
+      "Our assignments in Chad"
+    ],
+    [
+      "Choisissez un type de besoin, la carte montre nos mandats dans ce domaine.",
+      "Choose a type of need and the map shows our assignments in that field."
+    ],
+    [
+      "\"Votre province\"",
+      "\"Your province\""
+    ],
+    [
+      "Choisissez-la sur la carte ou dans le formulaire.",
+      "Choose it on the map or in the form."
+    ]
+  ],
+  "assets/js/references.js": [
+    [
+      "`${n || \"aucun\"} ${mot}${n > 1 ? \"s\" : \"\"}`",
+      "`${n || \"no\"} ${mot}${n === 1 ? \"\" : \"s\"}`"
+    ],
+    [
+      "\"Nationale\" ? \"Couverture nationale\"",
+      "\"National\" ? \"National coverage\""
+    ],
+    [
+      "\"mandat\")} de terrain",
+      "\"field assignment\")}"
+    ],
+    [
+      "\"mandat\")",
+      "\"assignment\")"
+    ],
+    [
+      "\"plateforme\")",
+      "\"platform\")"
+    ],
+    [
+      ".join(\" et \")",
+      ".join(\" and \")"
+    ],
+    [
+      "\"Tout le pays\"",
+      "\"Whole country\""
+    ],
+    [
+      "${nom} : ",
+      "${nom}: "
+    ],
+    [
+      "${n} : ",
+      "${n}: "
+    ],
+    [
+      "\"mandat\")} de portée nationale",
+      "\"assignment\")} of national scope"
+    ],
+    [
+      ", dont ${nat} de portée nationale",
+      ", including ${nat} of national scope"
+    ]
+  ],
+  "assets/js/recits.js": [
+    [
+      "toLocaleString(\"fr-FR\")",
+      "toLocaleString(\"en-GB\")"
+    ]
+  ],
+  "assets/js/reseau.js": [
+    [
+      "Réseau coupé : les fiches restent dans le téléphone.",
+      "Network cut: the records stay on the phone."
+    ],
+    [
+      "Rétablir le réseau",
+      "Restore the network"
+    ],
+    [
+      "Réseau rétabli : les fiches rejoignent la base.",
+      "Network restored: the records reach the database."
+    ],
+    [
+      "Couper le réseau",
+      "Cut the network"
+    ]
+  ],
+  "assets/js/annuaire.js": [
+    [
+      "\"Équipe provinciale\"",
+      "\"Provincial team\""
+    ],
+    [
+      "[\"de\", \"du\", \"des\", \"la\", \"le\", \"les\", \"et\", \"en\", \"d\", \"l\", \"a\", \"un\", \"une\"]",
+      "[\"of\", \"the\", \"and\", \"in\", \"for\", \"to\", \"at\", \"on\", \"with\", \"by\", \"an\"]"
+    ],
+    [
+      "${n} personne${n > 1 ? \"s\" : \"\"}${reste > 0 ? `, dont ${MONTREES} ci-dessous` : \"\"}",
+      "${n} ${n > 1 ? \"people\" : \"person\"}${reste > 0 ? `, ${MONTREES} shown below` : \"\"}"
+    ],
+    [
+      "Aucune fiche ne porte ce mot.",
+      "No profile contains this word."
+    ],
+    [
+      "${p.r} : ${debut",
+      "${p.r}: ${debut"
+    ]
+  ],
+  "assets/js/registre.js": [
+    [
+      "`${n || \"aucun\"} ${mot}${n > 1 ? \"s\" : \"\"}`",
+      "`${n || \"no\"} ${mot}${n === 1 ? \"\" : \"s\"}`"
+    ],
+    [
+      "\"Couverture nationale ou régionale\"",
+      "\"National or regional coverage\""
+    ],
+    [
+      "\"couverture nationale ou régionale\"",
+      "\"national or regional coverage\""
+    ],
+    [
+      "\"Provinces non nommées par la source\"",
+      "\"Provinces not named by the source\""
+    ],
+    [
+      "\"provinces non nommées par la source\"",
+      "\"provinces not named by the source\""
+    ],
+    [
+      "${nomProjet(p)} : ${partout",
+      "${nomProjet(p)}: ${partout"
+    ],
+    [
+      ", \"projet\")",
+      ", \"project\")"
+    ],
+    [
+      "${nb(prov) > 1 ? \"nomment\" : nb(prov) ? \"nomme\" : \"ne nomme\"} cette province",
+      "${nb(prov) === 1 ? \"names\" : \"name\"} this province"
+    ],
+    [
+      ", dont ${nat} de portée nationale ou régionale",
+      ", ${nat} of them national or regional"
+    ],
+    [
+      "`${l.length} projets nomment` : l.length ? \"un projet nomme\" : \"aucun projet ne nomme\"",
+      "`${l.length} projects name` : l.length ? \"one project names\" : \"no project names\""
+    ],
+    [
+      "</b> : ${esc",
+      "</b>: ${esc"
+    ],
+    [
+      "${nomment} cette province. ${nat} programmes nationaux ou régionaux ${l.length ? \"s'y ajoutent\" : \"la couvrent en principe\"}.",
+      "${nomment} this province. ${nat} national or regional programmes ${l.length ? \"also apply\" : \"cover it in principle\"}."
+    ],
+    [
+      "<h4>Domaines</h4>",
+      "<h4>Sectors</h4>"
+    ],
+    [
+      "<h4>Bailleurs</h4>",
+      "<h4>Funders</h4>"
+    ],
+    [
+      "`${n} : ${pluriel",
+      "`${n}: ${pluriel"
+    ],
+    [
+      "`« ${champ.value.trim()} »`",
+      "`\"${champ.value.trim()}\"`"
+    ],
+    [
+      "\"Tous les projets\"",
+      "\"All projects\""
+    ]
+  ],
+  "assets/js/exports-registre.js": [
+    [
+      "`cartographie-entrepreneuriat-${",
+      "`entrepreneurship-support-${"
+    ],
+    [
+      "cartographie-entrepreneuriat-registre.csv",
+      "entrepreneurship-support-register.csv"
+    ],
+    [
+      "\"1 projet\"",
+      "\"1 project\""
+    ],
+    [
+      "\"2 ou 3\"",
+      "\"2 or 3\""
+    ],
+    [
+      "\"4 et plus\"",
+      "\"4 or more\""
+    ],
+    [
+      "Entrepreneuriat et secteur privé au Tchad",
+      "Entrepreneurship and the private sector in Chad"
+    ],
+    [
+      "en évidence",
+      "highlighted"
+    ],
+    [
+      "Nombre de projets du registre qui nomment la province.",
+      "Number of projects in the register that name the province."
+    ],
+    [
+      "Programmes nationaux ou régionaux non représentés :",
+      "National or regional programmes not shown:"
+    ],
+    [
+      "Source : Synergie Sahel, Cartographie de l'appui à l'entrepreneuriat,",
+      "Source: Synergie Sahel, Mapping support for entrepreneurship,"
+    ],
+    [
+      "synergiesahel.org/cartographie",
+      "synergiesahel.org/en/project-map"
+    ],
+    [
+      "(p.nat ? \"oui\" : \"non\")",
+      "(p.nat ? \"yes\" : \"no\")"
+    ],
+    [
+      "\"sigle\"",
+      "\"acronym\""
+    ],
+    [
+      "\"intitule\"",
+      "\"title\""
+    ],
+    [
+      "\"bailleurs\"",
+      "\"funders\""
+    ],
+    [
+      "\"mise_en_oeuvre\"",
+      "\"implementation\""
+    ],
+    [
+      "\"montant_publie\"",
+      "\"published_amount\""
+    ],
+    [
+      "\"periode\"",
+      "\"period\""
+    ],
+    [
+      "\"statut\"",
+      "\"status\""
+    ],
+    [
+      "\"type_appui\"",
+      "\"support_type\""
+    ],
+    [
+      "\"domaines\"",
+      "\"sectors\""
+    ],
+    [
+      "\"couverture_nationale\"",
+      "\"national_coverage\""
+    ],
+    [
+      "\"provinces_nommees\"",
+      "\"named_provinces\""
+    ],
+    [
+      "\"zone\"",
+      "\"area\""
+    ],
+    [
+      "\"cibles\"",
+      "\"targets\""
+    ],
+    [
+      "\"objet\"",
+      "\"purpose\""
+    ],
+    [
+      "\"page_contact\"",
+      "\"contact_page\""
+    ]
+  ],
+  "assets/js/engagements.js": [
+    [
+      "\"J+7\": semaine",
+      "\"D+7\": semaine"
+    ]
+  ],
+  "assets/js/relais.js": [
+    [
+      "Relancer l'animation",
+      "Resume the animation"
+    ],
+    [
+      "Mettre en pause l'animation",
+      "Pause the animation"
+    ]
+  ],
+  "assets/js/formulaires.js": [
+    [
+      "Message copié.",
+      "Message copied."
+    ],
+    [
+      "La copie n'est pas possible dans ce navigateur.",
+      "This browser does not allow copying."
+    ],
+    [
+      "${nom}\\u00a0: ${v(id)}",
+      "${nom}: ${v(id)}"
+    ],
+    [
+      "Nos plateformes, conçues pour le terrain tchadien.",
+      "Our platforms, designed for fieldwork in Chad."
+    ],
+    [
+      "Notre expertise",
+      "Our expertise"
+    ],
+    [
+      "`/expertises/${e.s}/`",
+      "`/en/expertise/monitoring-and-evaluation/`"
+    ],
+    [
+      "Des mandats conduits dans ces provinces.",
+      "Assignments carried out in these provinces."
+    ],
+    [
+      "Des mandats de portée nationale.",
+      "Assignments of national scope."
+    ],
+    [
+      "Demande de mission : ",
+      "Assignment request: "
+    ],
+    [
+      "[\"Nom\", ",
+      "[\"Name\", "
+    ],
+    [
+      "[\"Courriel\", ",
+      "[\"Email\", "
+    ],
+    [
+      "[\"Besoin\", ",
+      "[\"Need\", "
+    ],
+    [
+      "\"Siège\"",
+      "\"Head office\""
+    ],
+    [
+      "Notre siège s'y trouve. ",
+      "Our head office is here. "
+    ],
+    [
+      "Nous avons un bureau à ${b.c}. ",
+      "We have an office in ${b.c}. "
+    ],
+    [
+      "Nous y avons déjà travaillé.",
+      "We have already worked here."
+    ],
+    [
+      "Nos mandats nationaux couvrent cette province.",
+      "Our national assignments cover this province."
+    ],
+    [
+      "Candidature au vivier : ",
+      "Roster application: "
+    ],
+    [
+      "\"Nom et prénom\"",
+      "\"Full name\""
+    ],
+    [
+      "\"Téléphone\"",
+      "\"Telephone\""
+    ],
+    [
+      "\"Province de résidence\"",
+      "\"Province of residence\""
+    ],
+    [
+      "\"Profil\"",
+      "\"Profile\""
+    ],
+    [
+      "\"Années d'expérience\"",
+      "\"Years of experience\""
+    ],
+    [
+      "\"Diplôme\"",
+      "\"Qualification\""
+    ],
+    [
+      "Langues : $",
+      "Languages: $"
+    ],
+    [
+      "Outils : $",
+      "Tools: $"
+    ],
+    [
+      "Expériences récentes :",
+      "Recent experience:"
+    ],
+    [
+      "CV en pièce jointe.",
+      "CV attached."
     ]
   ]
 }
