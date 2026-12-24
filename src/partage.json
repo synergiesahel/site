@@ -85,11 +85,11 @@
   },
   "en": {
     "fichier": "en.jpg",
-    "alt": "From field data to decisions: Chad drawn in dots among its neighbouring countries"
+    "alt": "In the Sahel, decisions built on facts: the Sahel belt in dots, from the Atlantic to the Red Sea, with Chad lit up at its centre"
   },
   "en/expertise": {
     "fichier": "en-expertise.jpg",
-    "alt": "Our areas of expertise: a SWEDD Chad participant answers an interview, her hard hat on her lap"
+    "alt": "From the field to the decision: a SWEDD Chad participant answers an interview, her hard hat on her lap"
   },
   "en/expertise/studies-and-surveys": {
     "fichier": "en-expertise-studies-and-surveys.jpg",
@@ -117,7 +117,7 @@
   },
   "en/projects": {
     "fichier": "en-projects.jpg",
-    "alt": "Our references in Chad: a truck loaded with banana bunches is unloaded at a market in N'Djaména"
+    "alt": "For every assignment, a partner and a result: a truck loaded with banana bunches is unloaded at a market in N'Djaména"
   },
   "en/impact/ndjamena-markets": {
     "fichier": "en-impact-ndjamena-markets.jpg",
@@ -133,11 +133,11 @@
   },
   "en/platforms": {
     "fichier": "en-platforms.jpg",
-    "alt": "Our digital platforms: scattered dots turn into a data table"
+    "alt": "Collecting and learning, even without a network: scattered dots turn into a data table"
   },
   "en/project-map": {
     "fichier": "en-project-map.jpg",
-    "alt": "Mapping support for entrepreneurship: the map of Chad in dots, larger in the provinces with the most projects"
+    "alt": "Who supports entrepreneurship in Chad, and where: the map of Chad in dots, larger in the provinces with the most projects"
   },
   "en/team": {
     "fichier": "en-team.jpg",
@@ -165,10 +165,30 @@
   },
   "en/impact/hub-jeune-salamat": {
     "fichier": "en-impact-hub-jeune-salamat.jpg",
-    "alt": "In Salamat, every woman with a phone was able to use HUB JEUNE on her own: seated on a rug, a trainer holds a phone in front of a participant seen from behind"
+    "alt": "In Salamat, 23 women were able to use HUB JEUNE on their own: seated on a rug, a trainer holds a phone in front of a participant seen from behind"
   },
   "histoire": {
     "fichier": "histoire.jpg",
     "alt": "De la table des ministères aux étals des marchés : les mandats de Synergie Sahel depuis 2019, une ligne par mandat et un point par année"
+  },
+  "en/history": {
+    "fichier": "en-history.jpg",
+    "alt": "From ministry tables to market stalls: Synergie Sahel's assignments since 2019, one line per assignment and one dot per year"
+  },
+  "en/impact/job-quality-in-companies": {
+    "fichier": "en-impact-job-quality-in-companies.jpg",
+    "alt": "Eighteen companies measure the quality of their jobs and prepare an action plan: a trainer standing in a meeting room"
+  },
+  "en/impact/swedd-communication": {
+    "fichier": "en-impact-swedd-communication.jpg",
+    "alt": "SWEDD+ messages drew 1.2 million views on Facebook in five months, with no advertising: a participant in a hard hat and work clothes speaks during an interview"
+  },
+  "en/impact/women-and-peace": {
+    "fichier": "en-impact-women-and-peace.jpg",
+    "alt": "Women manage tensions every day but remain excluded from decisions on peace: women seated in a circle on mats, one of them holding sheets of paper"
+  },
+  "en/impact": {
+    "fichier": "en-impact.jpg",
+    "alt": "Results measured in the field, with their sources: a young dressmaker behind her sewing machine"
   }
 }
