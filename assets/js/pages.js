@@ -46,7 +46,7 @@ export const PAGES = {
     nav: "",
     nom: "Accueil",
     t: "Synergie Sahel · Organisation de conseil et d'études au Tchad",
-    d: "Organisation de conseil à N'Djaména : enquêtes de terrain, suivi-évaluation, incubation d'entreprises et plateformes de données dans tout le Tchad."
+    d: "Organisation de conseil sahélienne, basée au Tchad : enquêtes de terrain, suivi-évaluation, incubation d'entreprises et plateformes de données dans tout le Tchad."
   },
   expertises: {
     r: pageExpertises,
@@ -78,7 +78,7 @@ export const PAGES = {
     nav: "plateformes",
     nom: "Plateformes",
     t: "Plateformes de données et de collecte au Tchad · Synergie Sahel",
-    d: "Zottle (compatible avec ODK, interopérable avec DHIS2), HUB JEUNE et le Chad Conflict and Violence Tracker : collecte hors ligne, tableaux de bord et e-learning conçus à N'Djaména."
+    d: "Zottle (compatible avec ODK, interopérable avec DHIS2), HUB JEUNE et le Chad Conflict and Violence Tracker : collecte hors ligne, tableaux de bord et e-learning conçus au Tchad, pour les réalités du Sahel."
   },
   cartographie: {
     r: pageCordis,
@@ -102,7 +102,7 @@ export const PAGES = {
     nav: "equipe",
     nom: "Équipe",
     t: "Équipe · Économistes, data scientists et enquêteurs au Tchad",
-    d: "Une équipe à N'Djaména et des bureaux provinciaux, avec un vivier d'enquêteurs, de coachs et de superviseurs dans tout le Tchad."
+    d: "Une équipe permanente au Tchad, présente en province, avec un vivier d'enquêteurs, de coachs et de superviseurs dans tout le Tchad."
   },
   candidature: {
     r: pageCandidature,
@@ -118,7 +118,7 @@ export const PAGES = {
     b: lieContact,
     nav: "contact",
     nom: "Contact",
-    t: "Contact · Synergie Sahel, organisation de conseil à N'Djaména",
+    t: "Contact · Synergie Sahel, organisation de conseil au Tchad",
     d: "Écrivez à Synergie Sahel pour une étude, une enquête, un suivi-évaluation ou un programme d'incubation au Tchad. Réponse sous 48 heures, siège à N'Djaména."
   }
 };

@@ -52,7 +52,7 @@ export default {
    {
     "b": "23",
     "t": "Un réseau provincial",
-    "d": "Des enquêteurs, coachs et relais communautaires mobilisables dans chacune des 23 provinces, sans passer par N'Djaména."
+    "d": "Des enquêteurs, coachs et relais communautaires mobilisables dans chacune des 23 provinces."
    },
    {
     "b": "J+7",
@@ -3049,11 +3049,6 @@ export default {
      ]
     },
     "chiffres": [
-     {
-      "n": "67 %",
-      "l": "de femmes parmi les 58 entrepreneurs de la première cohorte.",
-      "d": "Très présentes dans le maraîchage, elles sont moins souvent formalisées que les hommes : 3,4 % contre 10,3 %."
-     },
      {
       "n": "72 %",
       "l": "des entrepreneurs n'avaient aucun document administratif au départ.",
