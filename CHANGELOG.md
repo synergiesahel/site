@@ -5,6 +5,7 @@ Une ligne par changement visible sur le site, la plus récente en haut.
 ## 24 décembre 2026
 
 - Version anglaise : toutes les pages existent en anglais sous `/en/`. Un lien « English » ou « Français », dans la barre du haut, ouvre la même page dans l'autre langue.
+- Accueil en anglais : le repère de la date du jour, sur la frise des mandats, dit « Today ».
 - Accueil : nouvelle page. À l'ouverture, des points dessinent le Tchad parmi ses voisins, avec des photos de terrain rattachées à leur ville ; au défilement, les mêmes points deviennent un tableau de données, les mandats de terrain par province, puis un rapport. Les photos plein écran, les expertises, les résultats, les récits, les mandats sur une frise d'années, les plateformes et les partenaires suivent, sans engrenages ni vagues entre les sections.
 - Accueil : la phrase « Des missions conduites depuis 2019 » et les trois chiffres de couverture sont retirés ; la page ne donne plus qu'une année de départ, 2018. La carte des mandats par province reste accessible par un lien vers les références.
 - Accueil : deux scènes dessinées, un relevé de marché qui devient une décision après l'ouverture, et un enquêteur à moto sur la piste au-dessus du pied de page. Elles ne chargent qu'à l'approche, s'arrêtent hors écran et ont un bouton pause.
