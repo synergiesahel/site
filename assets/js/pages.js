@@ -119,7 +119,7 @@ export const PAGES = {
     nav: "contact",
     nom: "Contact",
     t: "Contact · Synergie Sahel, organisation de conseil au Tchad",
-    d: "Écrivez à Synergie Sahel pour une étude, une enquête, un suivi-évaluation ou un programme d'incubation au Tchad. Réponse sous 48 heures, siège à N'Djaména."
+    d: "Écrivez à Synergie Sahel pour une étude, une enquête, un suivi-évaluation ou un programme d'incubation au Tchad. Siège à N'Djaména."
   }
 };
 

@@ -18,7 +18,7 @@ export function pageContact() {
   return (
     pageFormulaire({
       h1: "Parlons de votre programme au\u00a0Tchad",
-      lede: "Décrivez votre besoin en quelques lignes. Nous revenons vers vous sous 48 heures avec une première lecture et une proposition de cadrage.",
+      lede: "Décrivez votre besoin en quelques lignes. Nous revenons vers vous avec une première lecture et une proposition de cadrage.",
       direct: `<ul class="fo-direct"><li><a href="mailto:salamat@synergiesahel.org">salamat@synergiesahel.org</a></li><li><a href="tel:+23562081100">+235 62 08 11 00</a></li></ul>`,
       champs: `<fieldset><legend>Votre besoin</legend>
 <label>Type de besoin<select id="c-t" required><option value="">Choisir un type de besoin</option>${BESOINS.map(([b, d]) => `<option${d && " " + d}>${b}</option>`).join("")}</select></label>
