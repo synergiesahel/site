@@ -221,13 +221,14 @@ export function trame(id, n, c, cls) {
   return `<svg class="tr ${cls}" viewBox="0 0 ${c * 10} ${h}" style="--l:${l + (r ? 1 : 0)}" aria-hidden="true" focusable="false"><defs><pattern id="${id}" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="3.3"/></pattern></defs><path fill="url(#${id})" d="M0 0H${c * 10}V${l * 10}H${r * 10}V${h}H0Z"/></svg>`;
 }
 const RESULTATS = [
-  [1500, "1 500+", "jeunes entrepreneurs accompagnés", 36],
-  [8000, "8 000+", "femmes formées ou accompagnées", 120],
-  [500, "500+", "entreprises créées ou formalisées", 36]
+  [8000, "8 000+", "femmes formées ou accompagnées"],
+  [1500, "1 500+", "jeunes entrepreneurs accompagnés"],
+  [500, "500+", "entreprises créées ou formalisées"]
 ];
+/* Même trame pour les trois lignes : la hauteur de points se compare d'un chiffre à l'autre. */
 const resultats = () => `<section class="ac result"><div class="ac-in">
-<div class="ac-tete">${titre("Femmes et jeunes au premier plan depuis 2019")}<p class="ac-p">Un point représente une personne accompagnée ou une entreprise.</p></div>
-<div class="rs-grille">${RESULTATS.map(([n, a, l, c], i) => `<div class="rs-bloc rs-bloc--${i + 1}"><p class="rs-n" data-compte="${a}">${a}</p><p class="rs-l">${l}</p>${trame("rs" + i, n, c, "tr--large")}${trame("rm" + i, n, 80, "tr--etroit")}</div>`).join("")}</div>
+<div class="ac-tete">${titre("Depuis 2019, femmes et jeunes au premier plan")}<p class="ac-p">Un point représente une personne accompagnée ou une entreprise.</p></div>
+<div class="rs-grille">${RESULTATS.map(([n, a, l], i) => `<div class="rs-bloc rs-bloc--${i + 1}"><div><p class="rs-n" data-compte="${a}">${a}</p><p class="rs-l">${l}</p></div>${trame("rs" + i, n, 160, "tr--large")}${trame("rm" + i, n, 100, "tr--etroit")}</div>`).join("")}</div>
 <p class="rs-note">Chiffres tirés de nos rapports de fin de mission. ${lienFleche("Les récits de mission", "/impact/")}</p>
 </div></section>`;
 

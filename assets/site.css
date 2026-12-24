@@ -5181,31 +5181,38 @@ a.row:focus-visible .row-arrow {
 .rs-note {
   color: var(--on-dark-muted);
 }
+.result .ac-tete {
+  margin-bottom: clamp(32px, 3.4vw, 48px);
+}
 .result .ac-tete .ac-p {
   max-width: 22em;
 }
-.rs-grille {
-  display: grid;
-  grid-template-columns: 36fr 120fr;
-  grid-template-rows: auto 1fr;
-  gap: 48px;
+@media (min-width: 900px) {
+  .result .ac-tete {
+    flex-wrap: nowrap;
+  }
+  .result .ac-tete .ac-p {
+    flex: none;
+  }
 }
-.rs-bloc--2 {
-  grid-area: 1 / 2 / 3 / 3;
+/* Une ligne par chiffre : le nombre à gauche, ses points à droite, tous à la même échelle */
+.rs-bloc {
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 9fr);
+  gap: 24px clamp(32px, 4vw, 64px);
+  align-items: start;
+  padding-block: 28px;
+  border-top: 1px solid rgba(255, 255, 255, 0.16);
 }
 .rs-n {
   font-weight: 300;
-  font-size: clamp(44px, 5vw, 72px);
+  font-size: clamp(48px, 5.4vw, 80px);
   line-height: 1;
   letter-spacing: -0.04em;
   font-variant-numeric: tabular-nums;
 }
-.rs-bloc--2 .rs-n {
-  font-size: clamp(64px, 9.4vw, 140px);
-  margin-top: -0.12em;
-}
 .rs-l {
-  margin: 10px 0 20px;
+  margin-top: 10px;
   font-weight: 600;
   font-size: var(--t-17);
   line-height: 1.35;
@@ -5222,7 +5229,7 @@ a.row:focus-visible .row-arrow {
 .tr circle {
   fill: var(--sable);
 }
-.rs-bloc--1 .tr circle {
+.rs-bloc--2 .tr circle {
   fill: var(--orange-clair);
 }
 .rs-bloc--3 .tr circle {
@@ -5236,7 +5243,8 @@ a.row:focus-visible .row-arrow {
   flex-wrap: wrap;
   gap: 6px 24px;
   align-items: center;
-  margin-top: 48px;
+  padding-top: 24px;
+  border-top: 1px solid rgba(255, 255, 255, 0.16);
   font-size: var(--t-15);
 }
 .result .link-arrow {
@@ -6235,14 +6243,12 @@ a.row:focus-visible .row-arrow {
     font-size: var(--t-15);
     color: var(--text-muted);
   }
-  .rs-grille {
-    grid-template: none / minmax(0, 1fr);
-  }
-  .rs-bloc--2 {
-    grid-area: auto;
+  .rs-bloc {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
   }
   .rs-l {
-    margin: 6px 0 14px;
+    margin-top: 6px;
   }
   .tr--large {
     display: none;
