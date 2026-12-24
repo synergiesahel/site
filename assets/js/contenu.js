@@ -366,7 +366,7 @@ export default {
    "re": "25 épisodes produits en deux saisons",
    "u": [
     "Lire l'article",
-    "https://www.sweddafrica.org/en/karima-new-animated-series-sparks-dialogue-girls-rights-chad"
+    "https://www.sweddafrica.org/karima-une-nouvelle-serie-animee-ouvre-le-dialogue-sur-les-droits-des-filles-au-tchad"
    ],
    "feat": true
   },
@@ -1947,7 +1947,7 @@ export default {
    "tx": "La saison 2 de la série animée Karima s'achève en juillet 2026 et porte la série à 25 épisodes. La plateforme HUB JEUNE, réalisée par le Consortium Hub Jeune, dont nous sommes membre, ouvre en août avec dix modules. En octobre, son pilote au Salamat forme 48 femmes.",
    "u": [
     "Lire l'article",
-    "https://www.sweddafrica.org/en/karima-new-animated-series-sparks-dialogue-girls-rights-chad"
+    "https://www.sweddafrica.org/karima-une-nouvelle-serie-animee-ouvre-le-dialogue-sur-les-droits-des-filles-au-tchad"
    ],
    "photo": "hub-jeune-telephone-1000.jpg"
   },
@@ -3208,6 +3208,18 @@ export default {
       "p": [
        "Aïcha affronte les manœuvres d'un notable autour de son mariage. Kadji, piégée par un photomontage diffusé en ligne, trouve de l'aide auprès de son groupe. Adjiné, vendeuse de beignets mariée à quatorze ans, rompt vingt années de silence.",
        "Les hommes ont leur part dans le récit : Idriss est un allié constant, Ousmane change peu à peu d'avis et l'imam Hassan joue le rôle de médiateur. Chaque épisode de la saison 2 se termine par la confidence d'un personnage, à la première personne."
+      ]
+     },
+     {
+      "h": "La série vue par SWEDD Africa",
+      "p": [
+       "En mai 2025, SWEDD Africa, le site régional de l'initiative SWEDD+, a consacré un article à la série. Il présente Karima, qui s'interroge sur la tradition tout en respectant sa culture, sa tante Adjiné, enceinte et épuisée, et sa camarade Geneviève, dont le père annonce le mariage arrangé.",
+       "L'article cite une question que Karima pose à sa mère : « Dans notre communauté, la tradition est une source de fierté... mais est-elle toujours juste ? »"
+      ],
+      "lien": [
+       "Lire l'article",
+       "https://www.sweddafrica.org/karima-une-nouvelle-serie-animee-ouvre-le-dialogue-sur-les-droits-des-filles-au-tchad",
+       "Lire l'article de SWEDD Africa sur la série Karima, nouvel onglet"
       ]
      },
      {
