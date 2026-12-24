@@ -44,11 +44,11 @@ function ficheProvince(n) {
   const l = cLocal(n),
     dom = cCompte(l, p => p.dm),
     ba = cCompte(l, p => p.b);
-  const rang = Object.keys(MAP.paths)
-    .map(k => [k, cLocal(k).length])
-    .sort((a, b) => b[1] - a[1]);
-  const pos = rang.findIndex(r => r[0] === n) + 1;
-  return `<div class="pv-card"><div class="pv-head"><h3 class="h3">${esc(n)}</h3><p>${typo(l.length ? `${l.length} projet${l.length > 1 ? "s" : ""} nomme${l.length > 1 ? "nt" : ""} cette province, ${pos}${pos === 1 ? "er" : "e"} rang sur 23. ${cNat} programmes nationaux s'y ajoutent.` : `Aucun projet du registre ne nomme cette province. ${cNat} programmes nationaux la couvrent en principe.`)}</p></div>
+  /* Deux provinces au même nombre de projets ont le même rang. */
+  const nombres = Object.keys(MAP.paths).map(k => cLocal(k).length),
+    pos = nombres.filter(x => x > l.length).length + 1,
+    exaequo = nombres.filter(x => x === l.length).length > 1;
+  return `<div class="pv-card"><div class="pv-head"><h3 class="h3">${esc(n)}</h3><p>${typo(l.length ? `${l.length} projet${l.length > 1 ? "s" : ""} nomme${l.length > 1 ? "nt" : ""} cette province, au ${pos}${pos === 1 ? "er" : "e"} rang sur 23${exaequo ? " à égalité" : ""}. ${cNat} programmes nationaux ou régionaux s'y ajoutent.` : `Aucun projet du registre ne nomme cette province. ${cNat} programmes nationaux ou régionaux la couvrent en principe.`)}</p></div>
 ${
   l.length
     ? `<div class="pv-cols"><div><h4>Domaines</h4>${cBarres(dom, l.length)}</div><div><h4>Bailleurs</h4>${cBarres(ba.slice(0, 7), l.length)}</div></div>
@@ -110,8 +110,8 @@ ${pubZottle()}
 <div class="cx-ana">
 <div><h3 class="h3">Par domaine</h3>${cBarres(dom, CORDIS.length)}<p class="note">${typo("Un projet peut relever de plusieurs domaines.")}</p></div>
 <div><h3 class="h3">Par bailleur</h3>${cBarres(ba.slice(0, 8), ba[0][1])}<p class="note">${typo(`Les huit premiers sur ${ba.length}. Un projet cofinancé compte pour chacun de ses bailleurs.`)}</p></div>
-<div><h3 class="h3">Par province</h3>${cBarres(rang.filter(r => r[1]).slice(0, 8), rang[0][1])}<p class="note">${typo(`Provinces les plus souvent nommées. ${vides.length ? "Aucune source ne nomme : " + vides.join(", ") + "." : "Toutes les provinces sont nommées au moins une fois."}`)}</p></div>
-<div><h3 class="h3">Par statut</h3>${cBarres(st, CORDIS.length)}<p class="note">${typo(`Le registre compte ${cNat} programmes à couverture nationale ou régionale, ainsi que ${flou} projets qui annoncent des provinces sans les nommer : ces derniers n'apparaissent pas sur la carte.`)}</p></div>
+<div><h3 class="h3">Par province</h3>${cBarres(rang.filter(r => r[1]).slice(0, 8), rang[0][1])}<p class="note">${typo(`Provinces les plus souvent nommées. ${vides.length ? "Aucune source ne nomme ces provinces : " + vides.join(", ") + "." : "Toutes les provinces sont nommées au moins une fois."}`)}</p></div>
+<div><h3 class="h3">Par statut</h3>${cBarres(st, CORDIS.length)}<p class="note">${typo(`Le registre compte ${cNat} programmes à couverture nationale ou régionale, ainsi que ${flou} projets dont la source ne nomme pas toutes les provinces : ces derniers n'apparaissent pas sur la carte.`)}</p></div>
 </div></section>
 <section class="sec pb-xl">${enteteSection("Comment le registre est établi")}
 <div class="cx-met">
