@@ -4,6 +4,8 @@ Une ligne par changement visible sur le site, la plus récente en haut.
 
 ## 24 décembre 2026
 
+- Boutons et liens d'action : deux mots au plus sur toutes les pages françaises, avec le même libellé pour la même action ; un lecteur d'écran lit un nom complet quand plusieurs boutons se ressemblent.
+- Impact : la durée de lecture de chaque récit passe du lien à la ligne qui décrit la mission.
 - Équipe : nouvelle page, dans le langage de l'accueil. À l'ouverture, un point par personne ; une recherche allume celles qui portent une compétence et mène à leur présentation. Ensuite, chaque personne est présentée sans onglet ni défilement automatique.
 - Équipe et Team : composition du board consultatif mise à jour.
 - Technique : onglets, barres de profils et styles de l'ancienne page Équipe retirés ; un lien vers une ancre ne recharge plus la page.

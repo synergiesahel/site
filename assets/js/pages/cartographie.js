@@ -37,7 +37,7 @@ function ficheCordis(p, i) {
 ${p.m ? `<p class="news-res">${esc(tyC(p.m))}</p>` : ""}
 <dl class="cx-dl"><div><dt>Bailleurs</dt><dd>${esc(p.b.join(", "))}</dd></div>${p.op ? `<div><dt>Mise en œuvre</dt><dd>${esc(p.op)}</dd></div>` : ""}<div><dt>Zone</dt><dd>${esc(tyC(p.zo || ""))}</dd></div>${p.c ? `<div><dt>Cibles</dt><dd>${esc(tyC(p.c))}</dd></div>` : ""}<div><dt>Domaines</dt><dd>${esc(p.dm.join(", "))}</dd></div>${p.ct ? `<div><dt>Contact</dt><dd>${esc(typo(p.ct[0]))} · <a class="cx-src" href="${esc(p.ct[1])}" target="_blank" rel="noopener">page source<span aria-hidden="true"> &#8599;</span></a></dd></div>` : ""}</dl>
 <div class="news-meta"><b>${esc(p.ty)}</b> · ${p.src.map(s => `<a class="cx-src" href="${esc(s[1])}" target="_blank" rel="noopener">${esc(s[0])}<span aria-hidden="true"> &#8599;</span></a>`).join(" · ")}</div>
-<button class="row-map" type="button" data-i="${i}">Voir sur la carte</button></div><span></span></article>`;
+<button class="row-map" type="button" data-i="${i}" aria-label="Localiser ${esc(cNom(p))} sur la carte">Localiser</button></div><span></span></article>`;
 }
 /* Lecture d'une province : projets qui la nomment, bailleurs, domaines */
 function ficheProvince(n) {
@@ -82,7 +82,7 @@ export function pageCordis() {
 </div></section>
 <div class="pt-xl"></div>
 <section class="sec sec--large pb-xl"><div class="proj proj--3">
-<aside class="filtres" aria-label="Filtres du registre"><details class="filtres-box" open><summary>Filtrer le registre</summary>
+<aside class="filtres" aria-label="Filtres du registre"><details class="filtres-box" open><summary>Filtrer</summary>
 <label class="fld"><span>Recherche</span><input id="cx-q" type="search" placeholder="Sigle, bailleur, ville, filière" autocomplete="off"></label>
 <p class="filtres-t">Domaine</p>
 <div class="facets" id="cx-d">${["", ...DOMS].map(t => `<button type="button" class="pill facet${t ? "" : " on"}" data-t="${esc(t)}"><span>${esc(t || "Tous les domaines")}</span><span class="facet-n">${t ? CORDIS.filter(p => p.dm.includes(t)).length : CORDIS.length}</span></button>`).join("")}</div>
@@ -91,7 +91,7 @@ export function pageCordis() {
 <label class="fld"><span>Bailleur</span><select id="cx-b"><option value="">Tous les bailleurs</option>${cBailleurs.map(b => `<option>${esc(b)}</option>`).join("")}</select></label>
 <label class="fld"><span>Type d'appui</span><select id="cx-ty"><option value="">Tous les types</option>${types.map(t => `<option>${esc(t)}</option>`).join("")}</select></label>
 <label class="fld"><span>Province</span><select id="cx-pv"><option value="">Toutes les provinces</option>${provs.map(t => `<option>${esc(t)}</option>`).join("")}</select></label>
-<button type="button" class="row-map" id="cx-raz">Effacer les filtres</button>
+<button type="button" class="row-map" id="cx-raz">Tout effacer</button>
 </details></aside>
 <div class="liste">
 <h2 class="count" id="cx-count" aria-live="polite">${CORDIS.length} projets</h2>
@@ -102,7 +102,7 @@ export function pageCordis() {
 <div class="map-card">${choixProjet("cx-p", CORDIS, cNom)}
 ${carteGen("carte-cordis", n => cLocal(n).length, `<span><span class="ld ld-1"></span>1 projet</span><span><span class="ld ld-2"></span>2 ou 3</span><span><span class="ld ld-3"></span>4 et plus</span>`, "Carte des 23 provinces du Tchad avec le nombre de projets du registre qui les nomment, selon les filtres choisis")}
 <p class="map-note" id="cx-note" aria-live="polite"></p>
-<div class="map-dl"><button type="button" class="btn btn-ghost" id="cx-png">Télécharger la carte (PNG)</button><button type="button" class="btn btn-ghost" id="cx-svg">SVG</button><button type="button" class="btn btn-ghost" id="cx-csv">Données (CSV)</button></div></div>
+<div class="map-dl"><button type="button" class="btn btn-ghost" id="cx-png" aria-label="Télécharger la carte (PNG)">Carte (PNG)</button><button type="button" class="btn btn-ghost" id="cx-svg" aria-label="Télécharger la carte (SVG)">SVG</button><button type="button" class="btn btn-ghost" id="cx-csv" aria-label="Télécharger les données (CSV) de la sélection">Données (CSV)</button></div></div>
 ${pubZottle()}
 </div>
 </div></section>
@@ -118,7 +118,7 @@ ${pubZottle()}
 <div><h3 class="h3">Périmètre</h3><p>${typo("Entrent dans le registre les projets et dispositifs actifs au Tchad depuis 2017 qui financent, forment ou accompagnent des entrepreneurs, des coopératives ou des entreprises, ainsi que les projets agricoles et d'élevage dont une composante porte sur les chaînes de valeur, les sous-projets de promoteurs ou le secteur privé.")}</p></div>
 <div><h3 class="h3">Sources</h3><p>${typo("Chaque fiche repose sur une page publique consultée : fiche projet ou communiqué du bailleur en premier lieu, presse tchadienne à défaut. Le lien figure sur la fiche. Les montants restent dans la devise de la source et ne sont pas additionnés, car plusieurs sont régionaux ou incluent des cofinancements.")}</p></div>
 <div><h3 class="h3">Limites</h3><p>${typo(`Le registre n'est pas exhaustif. Un champ absent signifie que la source ne donne pas l'information. Les projets marqués « Statut non publié » demandent une confirmation auprès du bailleur. Un contact n'est indiqué que s'il figure sur une page publique du bailleur ou du projet ; le téléphone et le courriel se lisent sur cette page, qui fait foi. La carte ne compte que les provinces nommées par une source. Dernière mise à jour : ${CORDIS_MAJ}.`)}</p></div>
-<div><h3 class="h3">Citer et réutiliser</h3><p>${typo(`Synergie Sahel, Cartographie de l'appui à l'entrepreneuriat et au secteur privé au Tchad, version du ${CORDIS_MAJ}, synergiesahel.org/cartographie.`)}</p><p><button type="button" class="row-map" id="cx-csv2">Télécharger le registre complet (CSV)</button></p></div>
+<div><h3 class="h3">Citer et réutiliser</h3><p>${typo(`Synergie Sahel, Cartographie de l'appui à l'entrepreneuriat et au secteur privé au Tchad, version du ${CORDIS_MAJ}, synergiesahel.org/cartographie.`)}</p><p><button type="button" class="row-map" id="cx-csv2" aria-label="Télécharger le registre (CSV) en entier">Registre (CSV)</button></p></div>
 </div></section>
 ${bande("Signaler un projet absent ou une fiche à corriger", "Nous écrire", "/contact/")}`
   );
@@ -172,8 +172,8 @@ export function lieCordis(q) {
       l.map(([p, i]) => ficheCordis(p, i)).join("") || '<p class="note">Aucun projet ne correspond à ces filtres.</p>';
     $("#cx-count").innerHTML =
       `${l.length} projet${l.length > 1 ? "s" : ""}` +
-      (prov ? ` · ${esc(prov)}<a href="#" data-clr="p">Retirer la province</a>` : "") +
-      (sel !== "" ? `<a href="#" data-clr="s">Revenir à tous les projets</a>` : "");
+      (prov ? ` · ${esc(prov)}<a href="#" data-clr="p" aria-label="Retirer la province">Retirer</a>` : "") +
+      (sel !== "" ? `<a href="#" data-clr="s" aria-label="Tout afficher, tous les projets">Tout afficher</a>` : "");
     $("#cx-prov").innerHTML = prov && sel === "" ? ficheProvince(prov) : "";
     $("#cx-pv").value = prov;
     const nd = courant(false, "d").map(([p]) => p),

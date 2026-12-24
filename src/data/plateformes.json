@@ -16,7 +16,7 @@
       ["134", "localités géolocalisées"],
       ["3", "provinces sous veille continue"]
     ],
-    "l": ["Ouvrir la plateforme", "https://www.cvit.synergiesahel.org/", 1]
+    "l": ["Ouvrir C-VIT", "https://www.cvit.synergiesahel.org/", 1]
   },
   {
     "ic": "phone",
@@ -54,6 +54,6 @@
       ["48", "femmes formées"],
       ["17", "attestations obtenues"]
     ],
-    "l": ["Demander une présentation", "/contact/", 0]
+    "l": ["Nous contacter", "/contact/", 0]
   }
 ]
