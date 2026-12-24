@@ -17,7 +17,7 @@ import { blocPhotos } from "./composants.js";
 import { resume, typoPage } from "./outils.js";
 import { avecTransitions, avecSuite, avecMotion, MOTIONS_PAGES } from "./habillage.js";
 import { pageHome } from "./pages/accueil.js";
-import { lieAccueil, lieHistoire, lieProjets, lieImpact, lieRecit } from "./mouvement.js";
+import { lieAccueil, lieHistoire, lieProjets, lieImpact, lieRecit, lieExpertises } from "./mouvement.js";
 import { pageExpertises, pageExpertise } from "./pages/expertises.js";
 import { pageProjets } from "./pages/projets.js";
 import { IMPACT, pageImpact, pageArticle } from "./pages/impact.js";
@@ -40,6 +40,7 @@ export const PAGES = {
   },
   expertises: {
     r: pageExpertises,
+    b: lieExpertises,
     nav: "expertises",
     nom: "Expertises",
     t: "Expertises · Études, suivi-évaluation et incubation au Tchad",
@@ -116,6 +117,7 @@ export const PAGES = {
 DATA.expertises.forEach(e => {
   PAGES["expertises/" + e.s] = {
     r: () => pageExpertise(e),
+    b: lieRecit,
     nav: "expertises",
     nom: e.k,
     parent: "expertises",
@@ -126,7 +128,14 @@ DATA.expertises.forEach(e => {
 });
 
 /* Pages composées en entier par leur module : pas de photos, de bloc « Voir aussi » ni de transitions ajoutés. */
-const COMPOSEES = new Set(["", "histoire", "projets", "impact"]);
+const COMPOSEES = new Set([
+  "",
+  "histoire",
+  "projets",
+  "impact",
+  "expertises",
+  ...DATA.expertises.map(e => "expertises/" + e.s)
+]);
 
 /* Photos d'action (src/data/photos.json) : insérées après la première section des pages concernées. */
 const avecPhotos = (k, r0) =>
