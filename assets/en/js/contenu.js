@@ -3025,7 +3025,7 @@ export default {
     "slug": "renfort-salamat",
     "publie": true,
     "titre": "In Salamat, agripreneurs are coached on their own farms",
-    "chapo": "The RENFORT project, funded by IFAD, the GEF and the European Union, aims to raise rural incomes by supporting young people and women working in production and processing. From Am-Timan, our incubation centre supports 480 agripreneurs in Salamat. A first cohort of 58 entrepreneurs was assessed, then coached close to where they work.",
+    "chapo": "The RENFORT project, funded by IFAD, the GEF and the European Union, aims to raise rural incomes by supporting young people and women working in production and processing. From Am-Timan, our incubation centre supports 480 agripreneurs in Salamat. A first cohort of 60 entrepreneurs, 58 of whom completed the assessment, was then coached close to where they work.",
     "programme": "RENFORT",
     "partenaires": "IFAD, GEF, European Union",
     "zone": "Salamat province",

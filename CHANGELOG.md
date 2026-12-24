@@ -5,6 +5,7 @@ Une ligne par changement visible sur le site, la plus récente en haut.
 ## 24 décembre 2026
 
 - Partage : chaque page anglaise a son image d'aperçu, au titre actuel de la page.
+- Impact, récit RENFORT : la première cohorte compte 60 entrepreneurs, dont 58 ont répondu au diagnostic (français et anglais).
 - Impact, récit HUB JEUNE : nouveau titre, « Au Salamat, 23 femmes ont su utiliser seules HUB JEUNE ».
 - Expertises : à l'ouverture, six photos de terrain se relaient avec les six dessins. La colonne de gauche montre de grandes photos au bord de l'écran, trois compositions et trois fonds. Le panneau de droite ne change pas.
 - Expertises : quatre expertises montrent un chiffre tiré d'un récit d'impact, dessiné en points et relié à son mandat ; Assistance technique et Suivi-évaluation n'en ont pas.
