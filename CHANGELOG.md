@@ -4,6 +4,7 @@ Une ligne par changement visible sur le site, la plus récente en haut.
 
 ## 24 décembre 2026
 
+- RENFORT : les mêmes bailleurs sur toutes les pages, FIDA, FEM et Union européenne, comme sur la Cartographie.
 - Menu : un onglet « Accueil » ouvre la liste, sur ordinateur et sur téléphone, en plus du logo.
 - Notre histoire : nouvelle page, dans le langage de l'accueil. En haut, une ligne par mandat et un point par année ; ensuite, une carte du Tchad en points suit la lecture et allume les provinces de chaque étape. Les titres disent l'idée à retenir et chaque chiffre porte ses partenaires et ses années.
 - Notre histoire : l'enquête auprès des femmes reprend les chiffres du rapport final, 2 405 femmes dans dix provinces ; les « 2 ministères commanditaires » sont rattachés à l'Initiative 50 000 emplois (2020-2021) ; la carte de RENFORT montre ses neuf provinces ; la cartographie de 99 organisations a sa propre étape.
