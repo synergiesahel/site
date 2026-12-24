@@ -23,7 +23,7 @@ export function pageContact() {
 <div class="form" id="cform">
 <div class="two"><label>Nom<input id="c-n" type="text" autocomplete="name"></label><label>Organisation<input id="c-o" type="text" autocomplete="organization"></label></div>
 <label>Courriel<input id="c-e" type="email" autocomplete="email"></label>
-<label>Type de besoin<select id="c-t"><option>Étude ou enquête</option><option>Incubation et entrepreneuriat</option><option>Assistance technique</option><option>Suivi-évaluation</option><option>Plateforme de données</option><option>Autre</option></select></label>
+<label>Type de besoin<select id="c-t" required><option value="">Choisir un type de besoin</option><option>Étude ou enquête</option><option>Incubation et entrepreneuriat</option><option>Assistance technique</option><option>Suivi-évaluation</option><option>Plateforme de données</option><option>Autre</option></select></label>
 <label>Votre message<textarea id="c-m" placeholder="Contexte, zone, calendrier, bailleur"></textarea></label>
 <div><button class="btn btn-primary" id="c-send" type="button">Préparer le courriel ${ARR}</button></div>
 <p class="note">Le bouton ouvre votre messagerie avec le message prérempli. Aucune donnée n'est stockée sur ce site.</p>
@@ -35,8 +35,9 @@ ${bande("Proposer sa candidature comme enquêteur, superviseur ou consultant", "
 }
 export function lieContact() {
   $("#c-send").addEventListener("click", () => {
+    if (!$("#c-t").reportValidity()) return;
     const v = id => (document.getElementById(id) || {}).value || "";
     const body = `Nom : ${v("c-n")}\nOrganisation : ${v("c-o")}\nCourriel : ${v("c-e")}\nBesoin : ${v("c-t")}\n\n${v("c-m")}`;
-    location.href = `mailto:salamat@synergiesahel.org?subject=${encodeURIComponent("Demande de mandat : " + v("c-t"))}&body=${encodeURIComponent(body)}`;
+    location.href = `mailto:salamat@synergiesahel.org?subject=${encodeURIComponent("Demande de mission : " + v("c-t"))}&body=${encodeURIComponent(body)}`;
   });
 }

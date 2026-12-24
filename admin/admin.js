@@ -85,7 +85,7 @@ const champ = (nom, etiquette, valeur, aide) => `<label>${etiquette}${aide ? ` <
 const zone = (nom, etiquette, valeur, lignes, aide) => `<label>${etiquette}${aide ? ` <span class="aide">${aide}</span>` : ""}<textarea name="${nom}" rows="${lignes}">${esc(valeur)}</textarea></label>`;
 const blocChiffre = c => `<div class="ligne chiffre"><div class="trois">${champ("n", "Valeur", c.n)}${champ("l", "Ce que mesure le chiffre", c.l)}</div>${zone("d", "Précision", c.d, 2)}<div class="actions"><button type="button" class="petit" data-retirer>Retirer ce chiffre</button></div></div>`;
 const tableTexte = t => t ? [t.head].concat(t.rows).map(l => l.join(" | ")).join("\n") : "";
-const blocSection = s => `<div class="ligne section">${champ("h", "Titre de la section", s.h)}${zone("p", "Texte", (s.p || []).join("\n\n"), 6, "Séparez les paragraphes par une ligne vide.")}${zone("table", "Tableau, facultatif", tableTexte(s.table), 3, "Une ligne par rangée, colonnes séparées par « | », la première ligne donne les titres.")}<div class="actions"><button type="button" class="petit" data-haut>Monter</button><button type="button" class="petit" data-bas>Descendre</button><button type="button" class="petit" data-retirer>Retirer cette section</button></div></div>`;
+const blocSection = s => `<div class="ligne section">${champ("h", "Titre de la section", s.h)}${zone("p", "Texte", (s.p || []).join("\n\n"), 6, "Séparez les paragraphes par une ligne vide.")}${zone("table", "Tableau, facultatif", tableTexte(s.table), 3, "Une ligne par rangée, colonnes séparées par « | » ; la première ligne donne les titres.")}<div class="actions"><button type="button" class="petit" data-haut>Monter</button><button type="button" class="petit" data-bas>Descendre</button><button type="button" class="petit" data-retirer>Retirer cette section</button></div></div>`;
 
 function ouvrir(i) {
   courant = i; const a = donnees.recits[i];
@@ -101,7 +101,7 @@ ${zone("chapo", "Chapô", a.chapo, 4, "Deux ou trois phrases qui nomment la miss
 <div class="deux">${champ("programme", "Programme", a.programme)}${champ("partenaires", "Partenaires", a.partenaires)}${champ("zone", "Zone", a.zone)}${champ("periode", "Période", a.periode)}</div>
 </fieldset>
 <fieldset><legend>Chiffre à la une</legend>
-<p class="aide">Les quatre premiers récits de la liste donnent les chiffres de l'accueil. La page Impact montre celui de chaque récit affiché. Si vous changez la valeur, le dessin en points qui l'accompagne n'est plus affiché, jusqu'à la mise à jour de ses groupes dans src/data/impact.json.</p>
+<p class="aide">Les six premiers récits de la liste donnent les chiffres de l'accueil. La page Impact montre celui de chaque récit affiché. Si vous changez la valeur, le dessin en points qui l'accompagne n'est plus affiché, jusqu'à la mise à jour de ses groupes dans src/data/impact.json.</p>
 <div class="trois">${champ("une_n", "Valeur", (a.une || {}).n)}${champ("une_l", "Ce que mesure le chiffre", (a.une || {}).l)}</div>
 </fieldset>
 <fieldset><legend>Chiffres clés du récit</legend>
@@ -204,7 +204,7 @@ $("#b-publier").addEventListener("click", async () => {
     if (j.commit && j.commit.html_url) el.insertAdjacentHTML("beforeend", `<a href="${esc(j.commit.html_url)}" target="_blank" rel="noopener">Voir l'enregistrement sur GitHub</a>`);
   } catch (e) {
     b.disabled = false;
-    statut($("#etat"), e.status === 409 || e.status === 422 ? "Le fichier des récits a été modifié ailleurs entre-temps. Notez vos changements, rechargez la page, puis refaites-les." : e.status === 403 || e.status === 404 ? "GitHub refuse l'écriture : le jeton doit avoir la permission Contents en lecture et écriture sur le dépôt " + DEPOT + "." : "Échec de la publication : " + e.message, "erreur");
+    statut($("#etat"), e.status === 409 || e.status === 422 ? "Le fichier des récits a été modifié ailleurs entre-temps. Notez vos changements, rechargez la page, puis refaites-les." : e.status === 403 || e.status === 404 ? "GitHub refuse l'écriture : le jeton doit avoir la permission Contents en lecture et en écriture sur le dépôt " + DEPOT + "." : "Échec de la publication : " + e.message, "erreur");
   }
 });
 window.addEventListener("beforeunload", e => { if (modifie) { e.preventDefault(); e.returnValue = ""; } });

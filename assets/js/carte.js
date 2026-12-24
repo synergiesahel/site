@@ -60,7 +60,7 @@ export function peindreProjet(id, p, noteId) {
   }
   const n = (p.prov || []).length;
   note.innerHTML = p.nat
-    ? `<b>${esc(p.s || p.t)}</b>${typo(" : couverture nationale. " + (p.zo || ""))}`
+    ? `<b>${esc(p.s || p.t)}</b>${typo(" : couverture nationale ou régionale. " + (p.zo || ""))}`
     : n
       ? `<b>${esc(p.s || p.t)}</b>${typo(" : " + n + " province" + (n > 1 ? "s" : "") + " sur la carte. " + (p.zo || ""))}`
       : `<b>${esc(p.s || p.t)}</b>${typo(" : aucune province nommée. " + (p.zo || ""))}`;
