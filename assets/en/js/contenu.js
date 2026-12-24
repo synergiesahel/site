@@ -2241,11 +2241,6 @@ export default {
     "profils": [
      {
       "fonction": "Advisory Board member",
-      "nom": "Dr Kanika Djam Nargaye",
-      "parcours": "Public health physician, doctor of medicine (Donetsk, 1987) and holder of a master's degree in public health from the Institute of Tropical Medicine in Antwerp (1993). Thirty-eight years of experience, from the health district to central administration. Public health specialist for the Food and Nutrition Security programme of the 11th European Development Fund from 2020 to 2025."
-     },
-     {
-      "fonction": "Advisory Board member",
       "nom": "Walendom Koulamnodji Abel",
       "parcours": "Architect and urban planner, with more than thirty years in urban planning and infrastructure. Former Secretary General of the ministry in charge of urban planning, former UN-Habitat country programme manager in the Democratic Republic of the Congo. Urban development expert for the N'Djaména markets study for Swiss cooperation."
      },

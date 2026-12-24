@@ -24,7 +24,8 @@ import {
   lieImpact,
   lieRecit,
   lieExpertises,
-  liePlateformes
+  liePlateformes,
+  lieEquipe
 } from "./mouvement.js";
 import { pageExpertises, pageExpertise } from "./pages/expertises.js";
 import { pageProjets } from "./pages/projets.js";
@@ -32,7 +33,7 @@ import { IMPACT, pageImpact, pageArticle } from "./pages/impact.js";
 import { pagePlateformes } from "./pages/plateformes.js";
 import { pageCordis, lieCordis } from "./pages/cartographie.js";
 import { pageHistoire } from "./pages/histoire.js";
-import { pageEquipe, lieEquipe } from "./pages/equipe.js";
+import { pageEquipe } from "./pages/equipe.js";
 import { pageCandidature, lieCandidature } from "./pages/candidature.js";
 import { pageContact, lieContact } from "./pages/contact.js";
 import { page404 } from "./pages/introuvable.js";
@@ -142,6 +143,7 @@ const COMPOSEES = new Set([
   "projets",
   "impact",
   "plateformes",
+  "equipe",
   "expertises",
   ...DATA.expertises.map(e => "expertises/" + e.s)
 ]);

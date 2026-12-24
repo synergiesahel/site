@@ -34,7 +34,7 @@ export function animer() {
   engrener();
 }
 
-/* Blocs mécaniques (.meca, onglets de la page Équipe) et jointures entre sections (.joint) : ils s'engrènent à l'entrée dans l'écran. */
+/* Jointures entre sections (.joint) : elles s'engrènent à l'entrée dans l'écran. */
 let mecaDefil = null;
 function engrener() {
   if (mecaDefil) {
@@ -42,8 +42,7 @@ function engrener() {
     removeEventListener("resize", mecaDefil);
     mecaDefil = null;
   }
-  /* Mesure par position et non par IntersectionObserver : un bloc encore masqué par son volet (clip-path) n'y est pas vu. */
-  let reste = [...document.querySelectorAll(".meca .blocs-grille, .meca .bloc, #app > .joint")];
+  let reste = [...document.querySelectorAll("#app > .joint")];
   if (!reste.length) return;
   document.documentElement.classList.add("meca-pret");
   let attente = false;
@@ -80,7 +79,7 @@ function defilerBlocs() {
     removeEventListener("resize", blocsDefil);
     blocsDefil = null;
   }
-  const blocs = [...document.querySelectorAll(".bloc")].filter(b => !b.closest(".meca"));
+  const blocs = [...document.querySelectorAll(".bloc")];
   if (!blocs.length) return;
   let attente = false;
   const maj = () => {
