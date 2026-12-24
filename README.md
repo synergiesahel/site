@@ -158,7 +158,7 @@ La Cartographie (`/cartographie/`) lit le fichier `src/data/cartographie.json`. 
 - Police : Plus Jakarta Sans (titres en graisse 800, texte en 400 et 600, chiffres en 300), hébergée dans `assets/polices/` (licence SIL OFL 1.1). Tailles de texte : variables `--t-…` de `assets/site.css`.
 - Pictogrammes au trait d'une seule couleur : `assets/js/icones.js`.
 
-Logos sans mention de province dans `assets/` : `logo-horizontal.svg`, `logo-vertical.svg`, `symbole.svg`. Favicon : `favicon.svg`, `favicon.ico`, `apple-touch-icon.png`. Image de partage : `assets/partage.png`.
+Logos sans mention de province dans `assets/` : `logo-horizontal.svg`, `logo-vertical.svg`, `symbole.svg`. Favicon : `favicon.svg`, `favicon.ico`, `apple-touch-icon.png`. Images de partage : une par page dans `assets/partage/`, reliées aux pages par `src/partage.json` ; `assets/partage.png` sert aux pages anglaises.
 
 ## Chad Conflict and Violence Tracker
 

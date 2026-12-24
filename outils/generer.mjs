@@ -71,6 +71,18 @@ const gabarit = sansNotes(lire("src/gabarit/page.html"))
   .replace("<!-- composant:pied-de-page -->", () => composant("pied-de-page"));
 const attr = s => String(s).replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
 const url = k => SITE + "/" + (k ? k + "/" : "");
+
+/* Image d'aperçu montrée quand une page est partagée (messagerie, réseau social). src/partage.json donne l'image
+   de chaque page française ; une page sans image prend celle de l'accueil. Le titre écrit dans l'image est celui de
+   la page : le changer oblige à refaire l'image. Les pages anglaises gardent l'image commune. */
+const PARTAGES = lireJson("src/partage.json");
+function imagePartage(k) {
+  if (estAnglaise(k))
+    return { u: SITE + "/assets/partage.png", alt: "Synergie Sahel, organisation de conseil et d'études au Tchad" };
+  const p = PARTAGES[k] || PARTAGES[""],
+    f = "assets/partage/" + p.fichier;
+  return { u: `${SITE}/${f}?v=${empreinteFichier(f)}`, alt: p.alt };
+}
 const json = o => JSON.stringify(o, null, 1).replace(/</g, "\\u003c");
 
 /* Table d'import : chaque module de assets/js/ reçoit une adresse avec ?v=<empreinte>, pour que le navigateur
@@ -193,7 +205,8 @@ function alternes(k) {
 
 function blocSeo(k, page) {
   if (k === null) return `<title>${attr(page.t)}</title>\n<meta name="robots" content="noindex">`;
-  const u = url(k);
+  const u = url(k),
+    image = imagePartage(k);
   return [
     `<title>${attr(page.t)}</title>`,
     `<meta name="description" content="${attr(page.d)}">`,
@@ -205,10 +218,10 @@ function blocSeo(k, page) {
     `<meta property="og:type" content="website">`,
     `<meta property="og:url" content="${u}">`,
     `<meta property="og:locale" content="fr_FR">`,
-    `<meta property="og:image" content="${SITE}/assets/partage.png">`,
+    `<meta property="og:image" content="${image.u}">`,
     `<meta property="og:image:width" content="1200">`,
     `<meta property="og:image:height" content="630">`,
-    `<meta property="og:image:alt" content="Synergie Sahel, organisation de conseil et d'études au Tchad">`,
+    `<meta property="og:image:alt" content="${attr(image.alt)}">`,
     `<meta name="twitter:card" content="summary_large_image">`,
     `<script type="application/ld+json">\n${donneesStructurees(k, page)}\n</script>`
   ].join("\n");
