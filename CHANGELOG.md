@@ -4,6 +4,11 @@ Une ligne par changement visible sur le site, la plus récente en haut.
 
 ## 24 décembre 2026
 
+- Contact et Rejoindre le vivier : nouvelles pages, dans le langage de l'accueil. À côté du formulaire, une carte de points montre nos mandats dans le domaine choisi, ou dans la province choisie, qui se sélectionne aussi sur la carte. Si la messagerie ne s'ouvre pas, le message se copie.
+- Contact : le numéro et l'adresse sont en tête de page ; le délai de réponse de 48 heures est affiché ; deux types de besoin s'ajoutent, numérique et formation, genre et cohésion sociale.
+- Page introuvable : redessinée, avec toutes les rubriques.
+- Récits d'Impact : la page n'est plus réécrite à l'ouverture, ses photos ne se chargent qu'une fois.
+- Technique : jointures dentées, en-têtes à colonnes, bandeaux, tuiles et styles des anciennes pages retirés.
 - Accueil, Expertises, Équipe, Notre histoire, Plateformes et descriptions pour les moteurs de recherche : Synergie Sahel est présentée par le Tchad et le Sahel ; N'Djaména reste citée pour les faits (siège, études, photos).
 - Accueil : la section des expertises s'intitule « Nous accompagnons vos programmes, du diagnostic à l'évaluation ».
 - Cartographie : nouvelle page, dans le langage de l'accueil. À l'ouverture, une trame croise les provinces et les projets, domaine par domaine ; ensuite, le registre se lit fiche par fiche à côté d'une carte de points, avec les mêmes fichiers à télécharger. La carte en PNG se télécharge de nouveau. PROFISEM, absent des références, n'est plus signalé comme un mandat.

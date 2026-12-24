@@ -25,12 +25,12 @@ Navigateur : <adresse>/index.html ──► assets/js/main.js ──► chargerI
 | --- | --- |
 | `main.js` | Point d'entrée dans le navigateur. Relit les récits Impact en ligne, puis démarre le routeur. |
 | `routeur.js` | Associe l'adresse à une entrée de `PAGES`, affiche la page, met à jour le titre, la description, l'adresse canonique et le menu, intercepte les clics sur les liens internes, convertit les anciennes adresses en `#/`. |
-| `pages.js` | Table des pages : pour chaque adresse, fonction de rendu, comportements, titre et description. Ajoute une page par expertise et par récit Impact, et les photos d'action. |
+| `pages.js` | Table des pages : pour chaque adresse, fonction de rendu, comportements, titre et description. Ajoute une page par expertise et par récit Impact. |
 | `pages/*.js` | Une rubrique par fichier. `pageX()` renvoie le HTML de la page ; `lieX()` branche ses comportements une fois la page affichée. |
 | `composants.js` | Blocs HTML partagés : en-tête de page (`tete`), bandeau d'appel (`bande`), encart Zottle, photos d'action. |
 | `scene.js` | Ouverture animée de l'accueil : points dessinés sur un canevas, pilotés par le défilement. |
 | `mouvement.js` | Animations des autres sections de l'accueil : titres, photos, expertises, récits, compteurs. |
-| `carte-points.js` | Carte du Tchad en points, sur canevas, commune à « Notre histoire » et à « Projets ». |
+| `carte-points.js` | Carte du Tchad en points, sur canevas, commune à « Notre histoire », à « Projets », à la « Cartographie », à « Contact » et au vivier. |
 | `parcours.js` | « Notre histoire » : la carte de points suit la lecture. |
 | `references.js` | « Projets » : filtres des références, et carte de points de la référence ou du domaine lu. |
 | `savoirs.js` | « Expertises » : à côté du texte, les mêmes points dessinent chaque expertise à son tour. |
@@ -38,6 +38,7 @@ Navigateur : <adresse>/index.html ──► assets/js/main.js ──► chargerI
 | `reseau.js` | « Plateformes » : des fiches attendent dans quatre téléphones, puis rejoignent la base au retour du réseau. |
 | `annuaire.js` | « Équipe » : un point par personne, rangé par groupe, et une recherche dans les fonctions, spécialités et parcours. |
 | `registre.js` | « Cartographie » : trame de l'ouverture, filtres du registre et carte de points. |
+| `formulaires.js` | « Contact » et « Rejoindre le vivier » : la carte de points répond au besoin ou à la province choisis ; le bouton prépare un courriel. |
 | `exports-registre.js` | « Cartographie » : carte en PNG ou en SVG, fiches en CSV. |
 | `recits.js` | « Impact » : le chiffre du récit lu se décompose en points, qui se redistribuent d'un récit à l'autre. |
 | `lecture.js` | Suivi de la lecture, commun à « Notre histoire », à « Expertises » et à « Impact » : dit quelle étape est sous les yeux. |
@@ -48,7 +49,7 @@ Navigateur : <adresse>/index.html ──► assets/js/main.js ──► chargerI
 | `outils.js` | Échappement HTML (`esc`), typographie française (`typo`), raccourci de description (`resume`), empreinte, navigation (`aller`), constantes (`SITE`, `SYNEX`, `ARR`). |
 | `icones.js` | Pictogrammes au trait, une entrée par pictogramme. |
 
-Les modules s'importent entre eux par des chemins relatifs (`import { esc } from "./outils.js"`). Aucun module ne touche au navigateur au moment de son chargement : c'est ce qui permet à `outils/generer.mjs` de les exécuter dans Node. Les accès à `document`, `window`, `location` ou `history` se trouvent seulement dans les fonctions `lie*()`, dans `animations.js`, `scene.js`, `carte-points.js`, `parcours.js`, `references.js`, `registre.js`, `exports-registre.js`, `mouvement.js` et dans `routeur.js`.
+Les modules s'importent entre eux par des chemins relatifs (`import { esc } from "./outils.js"`). Aucun module ne touche au navigateur au moment de son chargement : c'est ce qui permet à `outils/generer.mjs` de les exécuter dans Node. Les accès à `document`, `window`, `location` ou `history` se trouvent seulement dans les fonctions `lie*()`, dans `scene.js`, `carte-points.js`, `parcours.js`, `references.js`, `registre.js`, `exports-registre.js`, `formulaires.js`, `mouvement.js` et dans `routeur.js`.
 
 ## Gabarit et composants des pages
 
@@ -91,7 +92,7 @@ Les navigateurs qui ne connaissent pas les modules JavaScript affichent les page
 
 ## Ajouter une page
 
-1. Créer `assets/js/pages/<nom>.js` avec une fonction `page<Nom>()` qui renvoie le HTML (commencer par `tete(titre, chapô)` de `composants.js`), et si besoin une fonction `lie<Nom>()` pour les comportements.
+1. Créer `assets/js/pages/<nom>.js` avec une fonction `page<Nom>()` qui renvoie le HTML (titre, photo et fin de page viennent de `pages/blocs.js`), et si besoin une fonction `lie<Nom>()` dans `mouvement.js` pour les comportements.
 2. Dans `assets/js/pages.js`, importer ces fonctions et ajouter l'entrée : `"<adresse>": { r: page<Nom>, b: lie<Nom>, nav: "<nom>", nom: "<Nom>", t: "<titre>", d: "<description>" }`.
 3. Si la page doit figurer dans le menu, ajouter `<a class="nav-link" href="/<adresse>/" data-nav="<nom>">…</a>` dans `src/composants/entete.html`.
 4. Lancer `npm run generer`, `npm run verifier` et `npm run serveur`.
@@ -110,7 +111,7 @@ Pour une ancienne adresse à conserver, ajouter la correspondance dans `REDIRECT
 - Toute valeur insérée dans du HTML passe par `esc()`. Les textes en français passent par `typo()`, qui place les espaces insécables : le contenu garde des espaces ordinaires.
 - Les couleurs et les rayons viennent des variables de `:root` dans `assets/site.css`.
 - Les pages générées (`index.html` de chaque dossier, y compris celui de la racine, `404.html`, `sitemap.xml`, `robots.txt`) et `assets/js/contenu.js` ne se modifient jamais à la main.
-- Un bloc HTML qui se répète d'une page à l'autre devient une fonction de `assets/js/composants.js` (`tuile`, `ligne`, `enteteSection`, `lienFleche`, `ligneProjet`, `bande`, `tete`…), plutôt qu'une copie du HTML dans chaque rubrique.
+- Un bloc HTML qui se répète d'une page à l'autre devient une fonction de `assets/js/pages/blocs.js` (`titre`, `figure`, `infos`, `finDePage`…), plutôt qu'une copie du HTML dans chaque rubrique.
 - Le code suit ESLint (`eslint.config.js`) et Prettier (`.prettierrc.json`) : `npm run lint` et `npm run format` avant chaque demande de fusion.
 - Les outils d'`outils/` n'utilisent que Node, sauf `liens.mjs` (linkinator). Le site publié n'a aucune dépendance.
 - Accessibilité : un seul `h1` par page (classe `page-title-anchor`, qui reçoit le focus après une navigation), un texte alternatif pour chaque image, `aria-hidden="true"` sur les pictogrammes décoratifs, `aria-live` sur les compteurs qui changent avec les filtres.

@@ -4,7 +4,6 @@
 import { PAGES, P404 } from "./pages.js";
 import { $, SITE, calme, empreinte } from "./outils.js";
 import { autreLangue } from "./langue.js";
-import { animer } from "./animations.js";
 import { quitterAccueil } from "./mouvement.js";
 
 /** Clé de PAGES correspondant à une adresse (« projets », « expertises/suivi-evaluation »), ou null. */
@@ -49,7 +48,6 @@ function afficher() {
     if (t) t.focus({ preventScroll: true });
   }
   premier = false;
-  animer();
 }
 /** Changement de page : l'ancienne s'efface, la nouvelle monte légèrement (API View Transitions, styles « Changement
  * de page » de site.css). Sans cette API, ou si le visiteur demande moins d'animations, la page change aussitôt. */
