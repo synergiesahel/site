@@ -127,10 +127,6 @@
   ],
   "assets/js/pages/accueil.js": [
     [
-      "Synergie Sahel conçoit, déploie et évalue des programmes de développement dans tout le Tchad : études et enquêtes, incubation, assistance technique et plateformes de données.",
-      "Synergie Sahel designs, delivers and evaluates development programmes across Chad: studies and surveys, incubation, technical assistance and data platforms."
-    ],
-    [
       "Confier un mandat",
       "Work with us"
     ],
@@ -179,16 +175,8 @@
       "Assignments by province"
     ],
     [
-      "Nos expertises",
-      "Our expertise"
-    ],
-    [
       "Le détail des expertises",
       "Our expertise in detail"
-    ],
-    [
-      "Résultats depuis 2018",
-      "Results since 2018"
     ],
     [
       "jeunes entrepreneurs accompagnés",
@@ -211,16 +199,8 @@
       "Stories from our assignments"
     ],
     [
-      "Mandats en cours ou récents",
-      "Current and recent assignments"
-    ],
-    [
       "Toutes les références",
       "All references"
-    ],
-    [
-      "Nos plateformes",
-      "Our platforms"
     ],
     [
       "Les plateformes",
@@ -295,54 +275,6 @@
       "Poultry farming training in the field, supervised by Synergie Sahel."
     ],
     [
-      "Les chiffres relevés à la fin de nos missions",
-      "Figures recorded at the end of our assignments"
-    ],
-    [
-      "l: \"Les résultats\"",
-      "l: \"Results\""
-    ],
-    [
-      "Participants assis dans une salle de conférence, écharpes de la Semaine d'informations du projet SWEDD",
-      "Participants seated in a conference room, wearing sashes from the SWEDD project information week"
-    ],
-    [
-      "Semaine d'informations sur les résultats du projet SWEDD.",
-      "Information week on the results of the SWEDD project."
-    ],
-    [
-      "Le genre dans chaque indicateur",
-      "Gender in every indicator"
-    ],
-    [
-      "l: \"Genre et cohésion sociale\"",
-      "l: \"Our work on gender\""
-    ],
-    [
-      "Une bénéficiaire du SWEDD Tchad, casque blanc et combinaison de chantier, parle pendant un entretien en plein air",
-      "A SWEDD Chad beneficiary in a white helmet and work overalls speaks during an outdoor interview"
-    ],
-    [
-      "Bénéficiaire du SWEDD Tchad pendant un entretien.",
-      "SWEDD Chad beneficiary during an interview."
-    ],
-    [
-      "Nos références dans tout le Tchad",
-      "Our references across Chad"
-    ],
-    [
-      "l: \"Les références\"",
-      "l: \"References\""
-    ],
-    [
-      "Une jeune couturière assise derrière sa machine à coudre",
-      "A young seamstress sitting behind her sewing machine"
-    ],
-    [
-      "Couturière à son poste, Semaine d'informations sur les résultats du projet SWEDD.",
-      "Seamstress at work, information week on the results of the SWEDD project."
-    ],
-    [
       "Appui aux politiques publiques",
       "Support for public policy"
     ],
@@ -377,10 +309,6 @@
     [
       "Photos de terrain et rubriques du site",
       "Field photos and sections of the site"
-    ],
-    [
-      "Des données de\\u00a0terrain aux\\u00a0décisions",
-      "From field\\u00a0data to\\u00a0decisions"
     ],
     [
       "Une salle de réunion remplie de participants, hommes et femmes, pendant un atelier",
@@ -431,24 +359,12 @@
       "n: \"Decision\""
     ],
     [
-      "Des données de terrain fiables",
-      "Reliable field data"
-    ],
-    [
       "Les formulaires fonctionnent sans réseau, chaque soumission est contrôlée et les anomalies sont signalées avant l'analyse.",
       "Forms work offline, every submission is checked and anomalies are flagged before analysis."
     ],
     [
-      "Des données en une semaine",
-      "Data within a week"
-    ],
-    [
       "Le suivi-évaluation",
       "Monitoring and evaluation"
-    ],
-    [
-      "Des textes qui engagent",
-      "Documents that set commitments"
     ],
     [
       "Stratégies nationales, documents de projet, cadres logiques et notes de plaidoyer, construits avec les ministères et les partenaires.",
@@ -499,10 +415,6 @@
       "Each dot stands for one person supported or one business."
     ],
     [
-      "Résultats de nos dernières missions",
-      "Results from our latest assignments"
-    ],
-    [
       "Tous les récits",
       "All stories"
     ],
@@ -523,12 +435,64 @@
       "View the platform"
     ],
     [
-      "Sur un marché, un enquêteur note les réponses d'une vendeuse sur sa tablette ; les réponses deviennent un graphique, puis une réunion s'en sert pour cocher une liste de décisions.",
-      "At a market, an enumerator records a trader's answers on a tablet; the answers become a chart, which a meeting then uses to tick off a list of decisions."
+      "Sur un marché, sous un hangar de seko, un enquêteur accroupi note les réponses d'une vendeuse sur sa tablette ; les réponses deviennent un graphique, puis une réunion s'en sert pour cocher des décisions.",
+      "At a market, under a shelter of woven straw, an enumerator crouches to record a trader's answers on a tablet; the answers become a chart, which a meeting then uses to tick off decisions."
     ],
     [
       "Photo ${i + 1} :",
       "Photo ${i + 1}:"
+    ],
+    [
+      "Depuis N'Djaména, Synergie Sahel porte les données de terrain jusqu'aux décisions : études et enquêtes, incubation, assistance technique et plateformes de données, dans tout le Tchad.",
+      "Synergie Sahel designs, delivers and evaluates development programmes across Chad: studies and surveys, incubation, technical assistance and data platforms."
+    ],
+    [
+      "Au\\u00a0Sahel, décider sur\\u00a0des\\u00a0faits",
+      "From field\\u00a0data to\\u00a0decisions"
+    ],
+    [
+      "Le Sahel, de l'Atlantique à la mer Rouge",
+      "The Sahel, from the Atlantic to the Red Sea"
+    ],
+    [
+      "Le Tchad, où nous intervenons",
+      "Chad, where we work"
+    ],
+    [
+      "Zones écologiques : Ecoregions 2017, RESOLVE, CC BY 4.0",
+      "Ecological zones: Ecoregions 2017, RESOLVE, CC BY 4.0"
+    ],
+    [
+      "Chaque relevé est contrôlé avant l'analyse",
+      "Reliable field data"
+    ],
+    [
+      "Un tableau de bord chaque semaine",
+      "Data within a week"
+    ],
+    [
+      "Des textes construits avec les ministères",
+      "Documents that set commitments"
+    ],
+    [
+      "Un programme suivi de l'enquête à l'évaluation",
+      "Our expertise"
+    ],
+    [
+      "Femmes et jeunes au premier plan depuis 2018",
+      "Results since 2018"
+    ],
+    [
+      "Des résultats chiffrés, mission par mission",
+      "Results from our latest assignments"
+    ],
+    [
+      "Des mandats pluriannuels pour les bailleurs internationaux",
+      "Current and recent assignments"
+    ],
+    [
+      "Des plateformes conçues pour le terrain tchadien",
+      "Our platforms"
     ]
   ],
   "assets/js/pages/expertises.js": [
@@ -2077,6 +2041,10 @@
     [
       "Mandats de terrain par province",
       "Field assignments by province"
+    ],
+    [
+      "Un bloc de points représente un mandat. Source : références de Synergie Sahel",
+      "Each block of dots is one assignment. Source: Synergie Sahel references"
     ]
   ],
   "assets/js/carte-voisins.js": [
@@ -2095,6 +2063,18 @@
     [
       "\"Soudan\"",
       "\"Sudan\""
+    ],
+    [
+      "\"Mauritanie\"",
+      "\"Mauritania\""
+    ],
+    [
+      "\"Sénégal\"",
+      "\"Senegal\""
+    ],
+    [
+      "\"Érythrée\"",
+      "\"Eritrea\""
     ]
   ]
 }

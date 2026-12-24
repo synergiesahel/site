@@ -5,7 +5,7 @@
 // état ; entre deux états il va de l'une à l'autre avec un léger retard propre, en courbe. La section crème qui monte
 // sous les points les fait changer de couleur là où elle passe.
 import { MAP } from "./carte-tchad.js";
-import { VILLES } from "./carte-voisins.js";
+import { SAHEL, VILLES } from "./carte-voisins.js";
 import { DATA } from "./donnees.js";
 import { local } from "./carte.js";
 import { $, calme } from "./outils.js";
@@ -17,17 +17,19 @@ const hasard = n => {
   const x = Math.sin(n * 127.1 + 311.7) * 43758.5453;
   return x - Math.floor(x);
 };
-/* Teintes des points (variables de site.css) : base, accent, discret ; sur fond sombre puis sur fond crème. */
+/* Teintes des points (variables de site.css) : base, accent, discret, bande du Sahel ; sur fond sombre puis sur fond crème. */
 const TEINTES = [
-  ["--sable", "--orange-clair", "--sable-ombre"],
-  ["--brun-2", "--orange", "--sable-moyen"]
+  ["--sable", "--orange-clair", "--sable-ombre", "--orange"],
+  ["--brun-2", "--orange", "--sable-moyen", "--orange"]
 ];
 /* Écrans où le texte passe sous la carte ; même condition que « Ouverture sur écran étroit » dans site.css. */
 const ETROIT = "(max-width: 599px), (max-width: 899px) and (orientation: portrait)";
 const BASE = 0,
   ACCENT = 1,
-  DISCRET = 2;
+  DISCRET = 2,
+  BANDE = 3;
 const TAU = Math.PI * 2;
+const SAHEL_OUEST = Math.min(...SAHEL.map(p => p[0]));
 
 /** Points de la carte, sur une grille en quinconce de pas p : [x, y, indice de province]. */
 function semis(p) {
@@ -186,6 +188,7 @@ export function lancerScene() {
     pas = sec.querySelector(".oz-pas"),
     etapes = [...sec.querySelectorAll(".oz-etape")],
     regle = [...sec.querySelectorAll(".oz-regle li")],
+    bouton = sec.querySelector(".oz-hero .ac-bouton"),
     etiq = sec.querySelector(".oz-etiq"),
     photos = [...sec.querySelectorAll(".oz-photo")],
     fixe = calme(),
@@ -214,7 +217,10 @@ export function lancerScene() {
   const legende = document.createElement("span");
   legende.className = "oz-legende";
   legende.textContent = "Field assignments by province";
-  etiq.append(legende);
+  const source = document.createElement("span");
+  source.className = "oz-source";
+  source.textContent = "Each block of dots is one assignment. Source: Synergie Sahel references";
+  etiq.append(legende, source);
 
   let L = 0,
     H = 0,
@@ -233,7 +239,7 @@ export function lancerScene() {
     /* Hauteur réelle de l'en-tête : deux lignes sur tablette, et rien s'il défile avec la page (écrans très bas). */
     sec.style.setProperty("--tete", `${getComputedStyle(entete).position === "sticky" ? entete.offsetHeight : 0}px`);
     const r = scene.getBoundingClientRect(),
-      rs = svg.getBoundingClientRect(),
+      rs = (svg.style.transform = "") || svg.getBoundingClientRect(),
       rc = cadre.getBoundingClientRect();
     L = r.width;
     H = r.height;
@@ -255,7 +261,7 @@ export function lancerScene() {
     const bureaux = new Set(DATA.offices.map(o => Object.keys(MAP.paths).indexOf(o.prov)));
     const enCarte = (c, t) => graines.map(g => [...projeter(g, c), voulu * c.k * t(g)[0], t(g)[1]]);
     etats = [
-      enCarte(carte0, () => [0.215, BASE]),
+      enCarte(carte0, () => [etroit ? 0.3 : 0.27, BASE]),
       enCarte(carte1, g => (bureaux.has(g[2]) ? [0.36, ACCENT] : [0.24, BASE])),
       etatTableau(n, b),
       etatBarres(n, b, graines, etroit),
@@ -266,6 +272,7 @@ export function lancerScene() {
       provinces[i].style.transform = `translate(${x}px, ${y}px) translate(-100%, -50%)`;
     });
     legende.style.transform = `translate(${etroit ? b.x : etats[3].noms[0][1] + 18}px, ${b.y - (etroit ? 2 : 16)}px) translateY(-100%)`;
+    source.style.transform = `translate(${etroit ? b.x : etats[3].noms[0][1] + 18}px, ${b.y + b.h + (etroit ? 2 : 12)}px)`;
     /* Largeur des noms de ville : les points s'effacent dessous pour qu'ils se lisent. */
     villes.forEach(v => ((v.l = v.e.offsetWidth), (v.h = v.e.offsetHeight)));
     /* Position de défilement où chaque état est en place. */
@@ -309,6 +316,33 @@ export function lancerScene() {
         if (s < 0.05 && visible && !fige && !document.hidden) montrerPhoto(vue + 1);
       }, 6000);
 
+  /* Bande du Sahel, de l'Atlantique à la mer Rouge : elle s'allume d'ouest en est, puis sort du cadre quand la vue se
+     resserre sur le Tchad. */
+  function dessinerBande(t, intro, g, bord) {
+    const c = { x: carte0.x + (carte1.x - carte0.x) * g, y: carte0.y + (carte1.y - carte0.y) * g };
+    c.k = carte0.k + (carte1.k - carte0.k) * g;
+    const force = borne(1 - s * 2.4);
+    /* Vide autour du bouton : les points s'effacent à son approche. */
+    const re = bouton.getBoundingClientRect(),
+      rs = scene.getBoundingClientRect(),
+      bx = re.left - rs.left + re.width / 2,
+      by = re.top - rs.top + re.height / 2;
+    ctx.globalAlpha = force;
+    for (const m of SAHEL) {
+      const [x, y] = projeter(m, c);
+      if (x < -6 || x > L + 6 || y > bord) continue;
+      const q = borne(intro * 2.6 - 0.2 - x / L);
+      const loin = Math.max(Math.abs(x - bx) - re.width / 2, Math.abs(y - by) - re.height / 2);
+      let r = 5.6 * c.k * doux(q) * borne((loin - 14) / 22);
+      if (!fixe && !fige) {
+        const o = ((t - t0) / 1000) * 330 - 900 - (m[0] - SAHEL_OUEST);
+        r *= 1 + 0.55 * Math.exp(-(((((o % 4200) + 4200) % 4200) - 160) ** 2) / 26000);
+      }
+      if (r > 0.15) ctx.drawImage(points[0][BANDE], x - r, y - r, 2 * r, 2 * r);
+    }
+    ctx.globalAlpha = 1;
+  }
+
   /* Villes, bureaux et trait qui relie la photo à son lieu. */
   function dessinerVilles(t, noms, bord) {
     const ph = photos[vue];
@@ -337,14 +371,14 @@ export function lancerScene() {
         const re = ph.getBoundingClientRect(),
           rs = scene.getBoundingClientRect(),
           bx = re.left - rs.left,
-          by = re.top - rs.top + 1,
+          by = re.top - rs.top + (etroit ? 1 : ph.firstElementChild.offsetHeight - 1),
           q = fixe ? 1 : doux(borne((t - vueT) / 700));
         ctx.strokeStyle = couleurs[0][ACCENT];
         ctx.globalAlpha = o * borne(1 - s * 4);
         ctx.lineWidth = 1.2;
         ctx.beginPath();
         ctx.moveTo(x, y);
-        if (etroit) ctx.lineTo(x + (bx + ph.offsetWidth - x) * q, y + (by + 40 - y) * q);
+        if (etroit) ctx.lineTo(x + (bx + ph.offsetWidth - x) * q, y + (by + 24 - y) * q);
         else {
           const long = Math.abs(by - y) + Math.abs(bx - x) || 1,
             fait = long * q,
@@ -408,6 +442,7 @@ export function lancerScene() {
       }),
       caches = noms.filter(m => m.o > 0.05);
 
+    if (s < 0.6) dessinerBande(t, intro, gv, bord);
     for (let k = 0; k < n; k++) {
       const a = A[k],
         b = B[k],
@@ -471,7 +506,13 @@ export function lancerScene() {
     dessinerVilles(t, noms, bord);
     const ob = borne(1 - Math.abs(s - 3) * 3.2);
     etiq.style.setProperty("--barres", ob.toFixed(3));
-    svg.style.opacity = (borne(1 - s * 2.2) * borne(intro * 2.2 - 0.6)).toFixed(3);
+    svg.style.opacity = (borne(1 - s * 3.2) * borne(intro * 2.2 - 0.6)).toFixed(3);
+    if (s < 0.4) {
+      const z = 1 + (carte1.k / carte0.k - 1) * gv;
+      svg.style.transform = gv
+        ? `translate(${(carte1.x - carte0.x) * gv}px, ${(carte1.y - carte0.y) * gv}px) scale(${z})`
+        : "";
+    }
     scene.style.setProperty("--pas", borne(s - 1, 0, 3).toFixed(4));
     scene.style.setProperty("--regle", borne((H * 0.72 - bord) / (H * 0.3)).toFixed(3));
     const a = Math.round(s) - 1;
