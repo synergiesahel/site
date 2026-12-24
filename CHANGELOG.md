@@ -4,6 +4,7 @@ Une ligne par changement visible sur le site, la plus récente en haut.
 
 ## 24 décembre 2026
 
+- Impact, récit Karima : la diffusion à la télévision est mentionnée, comme sur Projets.
 - Accueil, Expertises, Équipe, Notre histoire, Plateformes et descriptions pour les moteurs de recherche : Synergie Sahel est présentée par le Tchad et le Sahel ; N'Djaména reste citée pour les faits (siège, études, photos).
 - Accueil : la section des expertises s'intitule « Nous accompagnons vos programmes, du diagnostic à l'évaluation ».
 - Cartographie : nouvelle page, dans le langage de l'accueil. À l'ouverture, une trame croise les provinces et les projets, domaine par domaine ; ensuite, le registre se lit fiche par fiche à côté d'une carte de points, avec les mêmes fichiers à télécharger. La carte en PNG se télécharge de nouveau. PROFISEM, absent des références, n'est plus signalé comme un mandat.
@@ -36,7 +37,7 @@ Une ligne par changement visible sur le site, la plus récente en haut.
 - Impact : les récits ont une nouvelle mise en page, avec le chiffre, sa figure et la fiche de la mission en tête ; les intertitres nomment leur sujet.
 - Technique : carrousel et styles de l'ancienne page Impact retirés.
 - RENFORT : les mêmes bailleurs sur toutes les pages, FIDA, FEM et Union européenne, comme sur la Cartographie.
-- Partage : les images d'aperçu de Projets, d'Impact, d'Expertises et de Plateformes portent le nouveau titre de leur page.
+- Partage : les images d'aperçu de Projets, d'Impact, d'Expertises, de Plateformes et de Cartographie portent le nouveau titre de leur page.
 - Partage : les pages Impact, Femmes et paix et Qualité de l'emploi ont leur propre image d'aperçu.
 - Menu : un onglet « Accueil » ouvre la liste, sur ordinateur et sur téléphone, en plus du logo.
 - Notre histoire : nouvelle page, dans le langage de l'accueil. En haut, une ligne par mandat et un point par année ; ensuite, une carte du Tchad en points suit la lecture et allume les provinces de chaque étape. Les titres disent l'idée à retenir et chaque chiffre porte ses partenaires et ses années.

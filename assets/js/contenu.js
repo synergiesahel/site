@@ -3232,7 +3232,7 @@ export default {
      {
       "h": "La diffusion a commencé, l'effet reste à mesurer",
       "p": [
-       "Les épisodes de la saison 2 sont mis en ligne depuis août 2026 sur la chaîne YouTube du projet. Nous avons aussi recommandé une diffusion à la télévision, sur les radios communautaires et lors de projections dans les villages.",
+       "La série a été diffusée à la télévision et en ligne, où la chaîne YouTube du projet publie les épisodes de la saison 2 depuis août 2026. Nous avons aussi recommandé une diffusion sur les radios communautaires et lors de projections dans les villages.",
        "Nous ne savons pas encore si la série fait évoluer les opinions. Notre rapport de clôture propose de suivre l'audience de la série, puis les connaissances et les attitudes déclarées par le public. La série appartient au projet SWEDD+ Tchad, qui peut continuer à la diffuser après la fin de nos travaux."
       ]
      }
