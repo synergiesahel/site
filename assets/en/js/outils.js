@@ -15,13 +15,17 @@ export const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").r
 
 /**
  * Typographie française : espace insécable dans les nombres (« 2 405 ») et avant « : ; ? ! % » ;
- * espace insécable après « ». Les fichiers de src/data/ gardent des espaces ordinaires.
+ * espace insécable après « » et entre un nombre et son unité. Les fichiers de src/data/ gardent des espaces ordinaires.
  */
 export const typo = t =>
   String(t == null ? "" : t)
     .replace(/(\d) (?=\d{3}(?!\d))/g, "$1 ")
     .replace(/ ([:;?!%»])/g, " $1")
-    .replace(/« /g, "« ");
+    .replace(/« /g, "« ")
+    .replace(/(\d) (?=(?:FCFA|EUR|USD|millions?|milliards?|m)(?![\wà-ÿ]))/g, "$1 ");
+
+/** Applique typo() aux textes d'une page déjà écrite en HTML ; les balises et leurs attributs ne changent pas. */
+export const typoPage = h => h.replace(/>([^<>]+)</g, (_, t) => ">" + typo(t) + "<");
 
 /** Applique typo() à toutes les chaînes d'un objet ou d'un tableau, sauf aux clés « slug ». */
 export const typoTout = x =>
