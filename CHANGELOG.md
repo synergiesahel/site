@@ -6,6 +6,7 @@ Une ligne par changement visible sur le site, la plus récente en haut.
 
 - Textes : second contrôle des pages françaises, avec les pages Expertises, Plateformes et Équipe publiées depuis ; une trentaine de corrections de construction et de vocabulaire.
 - Équipe : dans la recherche, les sigles et les noms propres gardent leur majuscule (RENFORT, Coginta).
+- Équipe : le mot donné en exemple s'efface quand le visiteur entre dans le champ de recherche.
 - Rejoindre le vivier et Contact : la province, le profil et le type de besoin sont à choisir ; le courriel ne part plus avec le premier choix de la liste.
 - Cartographie : deux provinces au même nombre de projets ont le même rang.
 - Équipe : nouvelle page, dans le langage de l'accueil. À l'ouverture, un point par personne ; une recherche allume celles qui portent une compétence et mène à leur présentation. Ensuite, chaque personne est présentée sans onglet ni défilement automatique.
