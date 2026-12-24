@@ -105,8 +105,8 @@ ${titre(DOMAINES[0][0] === "Jeunes et femmes" ? "Les jeunes et les femmes, premi
 const NOS = CORDIS.filter(p => p.ss).map(nomProjet);
 const terrain = () =>
   NOS.length
-    ? `<section class="ac hg"><div class="ac-in hg-grille"><div>${titre("Des projets où nous intervenons aussi")}
-<p class="ac-p">${esc(typo(`Synergie Sahel conduit un mandat dans ${enumerer(NOS)}. Ces fiches suivent la même règle que les autres : une source publique pour chaque information.`))}</p>
+    ? `<section class="ac hg"><div class="ac-in hg-grille"><div>${titre("Nos mandats, soumis à la même règle")}
+<p class="ac-p">${esc(typo(`${enumerer(NOS)} figurent aussi parmi nos références : la page Projets donne leurs dates et leurs résultats. Dans le registre, leurs fiches s'appuient comme les autres sur une source publique.`))}</p>
 <p class="hg-liens">${lienFleche("Nos mandats", "/projets/")} ${lienFleche("Nos récits", "/impact/")}</p></div>
 ${figure("renfort-rhizome-1000.jpg", "hg-photo", "(max-width: 899px) calc(100vw - 40px), 640px")}
 </div></section>`

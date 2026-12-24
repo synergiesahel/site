@@ -1470,7 +1470,6 @@ export default {
       "https://www.eda.admin.ch/dezaprojects/SDC/en/2013/7F08691/phase2.html"
      ]
     ],
-    "ss": true,
     "ct": [
      "Bureau de la coopération suisse au Tchad, +235 22 51 73 14, ndjamena@eda.admin.ch",
      "https://www.dfae.admin.ch/dam/countries/countries-content/chad/fr/Fiches_de_projets.pdf"
