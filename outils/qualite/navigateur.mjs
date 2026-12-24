@@ -46,7 +46,12 @@ async function examiner(contexte, base, adresse) {
   });
   await page.goto(base + adresse, { waitUntil: "load", timeout: 60000 });
   await page.evaluate(async () => {
-    document.querySelectorAll("img[loading=lazy]").forEach(i => (i.loading = "eager"));
+    /* decoding="async" laisse la capture partir avant le décodage d'une photo : la zone reste vide et la page
+       semble changée. Le décodage est donc attendu, de la même façon sur les deux copies. */
+    document.querySelectorAll("img").forEach(i => {
+      i.decoding = "sync";
+      i.loading = "eager";
+    });
     for (let y = 0; y < document.body.scrollHeight; y += 600) {
       window.scrollTo(0, y);
       await new Promise(r => setTimeout(r, 30));
@@ -54,6 +59,10 @@ async function examiner(contexte, base, adresse) {
     window.scrollTo(0, 0);
     await Promise.race([
       Promise.all([...document.images].map(i => (i.complete ? 0 : new Promise(r => (i.onload = i.onerror = r))))),
+      new Promise(r => setTimeout(r, 8000))
+    ]);
+    await Promise.race([
+      Promise.all([...document.images].map(i => i.decode().catch(() => 0))),
       new Promise(r => setTimeout(r, 8000))
     ]);
     await document.fonts.ready;
