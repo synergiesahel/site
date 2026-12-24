@@ -238,8 +238,9 @@ export function lancerScene() {
   function mesurer() {
     /* Hauteur réelle de l'en-tête : deux lignes sur tablette, et rien s'il défile avec la page (écrans très bas). */
     sec.style.setProperty("--tete", `${getComputedStyle(entete).position === "sticky" ? entete.offsetHeight : 0}px`);
+    svg.style.transform = "";
     const r = scene.getBoundingClientRect(),
-      rs = (svg.style.transform = "") || svg.getBoundingClientRect(),
+      rs = svg.getBoundingClientRect(),
       rc = cadre.getBoundingClientRect();
     L = r.width;
     H = r.height;
