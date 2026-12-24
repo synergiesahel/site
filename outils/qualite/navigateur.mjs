@@ -44,7 +44,9 @@ async function examiner(contexte, base, adresse) {
     if (adresse === "/adresse-introuvable/" && /status of 404/.test(t)) return;
     erreurs.push(t.split("\n")[0]);
   });
-  await page.goto(base + adresse, { waitUntil: "load", timeout: 60000 });
+  /* « networkidle » et non « load » : le script relit src/data/impact.json après le chargement, puis réécrit les
+     récits d'impact. Une capture prise pendant cette réécriture montrait des photos vides. */
+  await page.goto(base + adresse, { waitUntil: "networkidle", timeout: 60000 });
   await page.evaluate(async () => {
     /* decoding="async" laisse la capture partir avant le décodage d'une photo : la zone reste vide et la page
        semble changée. Le décodage est donc attendu, de la même façon sur les deux copies. */
@@ -129,20 +131,6 @@ async function parcourir(racine, port, format) {
     );
     await route.fulfill({ response: r, body: corps });
   });
-  /* Une photo peinte une première fois avec decoding="async" peut manquer sur la capture, même décodée ensuite :
-     changer l'attribut ne la fait pas repeindre. Les photos sont donc servies sans différé, dès le HTML et de la
-     même façon sur les deux copies. */
-  await contexte.route(
-    u => u.origin === new URL(base).origin && !/\.\w+$/.test(u.pathname),
-    async route => {
-      if (route.request().resourceType() !== "document") return route.fallback();
-      const r = await route.fetch();
-      const corps = (await r.text())
-        .replaceAll('decoding="async"', 'decoding="sync"')
-        .replaceAll('loading="lazy"', 'loading="eager"');
-      await route.fulfill({ response: r, body: corps });
-    }
-  );
   const resultats = {};
   const liste = adresses(racine);
   /* Trois pages à la fois. */
