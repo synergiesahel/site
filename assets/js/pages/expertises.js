@@ -39,7 +39,7 @@ const etapes = () => `<section class="ac hi xs">
 <p class="xs-k">${esc(typo(e.k))}</p>
 <p class="ac-p">${esc(typo(e.d))}</p>
 ${l.length ? `<ul class="xs-refs">${l.map(({ p, i }) => `<li><a href="/projets/?projet=${i}"><span class="xs-rt">${esc(typo(p.t))}</span><span class="xs-rp">${esc(typo(p.cl))} · ${esc(p.an)}</span></a></li>`).join("")}</ul>` : ""}
-<p>${lienFleche("Voir l'expertise", `/expertises/${e.s}/`)}</p>
+<p>${lienFleche("Voir l'expertise", `/expertises/${e.s}/`, { nom: `Voir l'expertise : ${e.k}` })}</p>
 ${photo ? figure(photo, "hi-photo", "(max-width: 899px) calc(100vw - 40px), 46vw") : ""}</div></li>`;
   })
   .join("")}</ol>
@@ -55,7 +55,7 @@ const methode = () => `<section class="ac xm"><div class="ac-in">
 const protection = () => `<section class="ac hg"><div class="ac-in hg-grille">
 <div>${titre("Protéger les personnes que nous interrogeons")}
 <p class="ac-p">${esc(typo("Politique de prévention de l'exploitation, des abus et du harcèlement sexuels (EAS/HS), mécanisme de gestion des plaintes, consentement éclairé et protection des données des répondants. Nos enquêteurs sont formés et signent un code de conduite avant chaque déploiement."))}</p>
-<p class="hg-liens">${lienFleche("Demander nos politiques", "/contact/")}</p></div>
+<p class="hg-liens">${lienFleche("Nous contacter", "/contact/", { nom: "Nous contacter pour demander nos politiques" })}</p></div>
 ${figure("marches-enqueteur-tablette-1000.jpg", "hg-photo", "(max-width: 899px) calc(100vw - 40px), 640px")}
 </div></section>`;
 
@@ -76,7 +76,7 @@ export function pageExpertises() {
 
 /* ===== Page d'une expertise ===== */
 const mandat = ({ p, i }) =>
-  `<li><div class="xd-m"><span class="xd-an">${esc(p.an)}</span><div><h3 class="xd-t"><a href="/projets/?projet=${i}">${esc(typo(p.t))}</a></h3><p class="xd-p">${esc(typo(p.cl))}</p></div><div><p class="xd-r">${esc(typo(p.re))}</p>${p.recit ? `<p>${lienFleche("Lire le récit", p.recit)}</p>` : ""}</div></div></li>`;
+  `<li><div class="xd-m"><span class="xd-an">${esc(p.an)}</span><div><h3 class="xd-t"><a href="/projets/?projet=${i}">${esc(typo(p.t))}</a></h3><p class="xd-p">${esc(typo(p.cl))}</p></div><div><p class="xd-r">${esc(typo(p.re))}</p>${p.recit ? `<p>${lienFleche("Le récit", p.recit, { nom: `Le récit : ${p.t}` })}</p>` : ""}</div></div></li>`;
 export function pageExpertise(e) {
   const l = mandatsDe(e),
     plateformes = refsDe(e, true),
@@ -93,7 +93,7 @@ export function pageExpertise(e) {
 ${
   l.length
     ? `<section class="ac xd"><div class="ac-in">
-<div class="ac-tete">${titre("Mandats de référence")}${lienFleche("Toutes les références", "/projets/")}</div>
+<div class="ac-tete">${titre("Mandats de référence")}${lienFleche("Nos références", "/projets/")}</div>
 <ul class="xd-liste">${l.map(mandat).join("")}</ul>
 ${zones.length ? `<p class="xd-zones">${esc(typo(`${zones.length > 1 ? "Provinces concernées" : "Province concernée"} : ${zones.join(", ")}.`))}</p>` : ""}
 ${plateformes.length ? `<div class="ac-tete xd-suite">${titre("Plateformes conçues par Synergie Sahel")}${lienFleche("Les plateformes", "/plateformes/")}</div><ul class="xd-liste">${plateformes.map(mandat).join("")}</ul>` : ""}

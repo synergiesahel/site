@@ -61,9 +61,12 @@ ${tableau()}
 const lieu = p => (p.zo === "Nationale" ? "Couverture nationale" : p.zo);
 /** Le récit d'impact d'abord, puis la source ou la plateforme. */
 const liens = p =>
-  [p.recit && ["Lire le récit", p.recit], p.u]
+  [p.recit && ["Le récit", p.recit], p.u]
     .filter(Boolean)
-    .map(([t, u]) => `<p>${lienFleche(esc(t), u, { externe: !u.startsWith("/") })}</p>`)
+    .map(
+      ([t, u]) =>
+        `<p>${lienFleche(esc(t), u, { externe: !u.startsWith("/"), nom: /^Ouvrir/.test(t) ? "" : `${t} : ${p.t}` })}</p>`
+    )
     .join("");
 const reference = ({ p, i }) => `<li><details class="rf" id="ref-${i}" data-i="${i}" name="reference">
 <summary><span class="rf-an">${esc(p.an)}</span><span class="rf-tx"><span class="rf-t">${esc(typo(p.t))}</span><span class="rf-p">${esc(typo(p.cl))}</span><span class="rf-r">${esc(typo(p.re))}</span></span><span class="rf-s" aria-hidden="true"></span></summary>
@@ -105,7 +108,7 @@ ${groupe("Numérique", "Nos plateformes, conçues pour le terrain", "Produits de
 const preuve = () => `<section class="ac hg"><div class="ac-in hg-grille">
 <div>${titre("La preuve se relève sur place")}
 <p class="ac-p">${esc(typo("Nos équipes pèsent, comptent et interrogent là où le mandat s'exécute. Les récits d'impact donnent la méthode et les chiffres de plusieurs de nos missions."))}</p>
-<p class="hg-liens">${lienFleche("Lire les récits d'impact", "/impact/")} ${lienFleche("Voir les projets d'appui à l'entrepreneuriat, tous bailleurs confondus", "/cartographie/")}</p></div>
+<p class="hg-liens">${lienFleche("Nos récits", "/impact/")} ${lienFleche("La cartographie", "/cartographie/", { nom: "La cartographie des projets d'appui à l'entrepreneuriat, tous bailleurs confondus" })}</p></div>
 ${figure("marches-pesee-marche-couvert-1000.jpg", "hg-photo", "(max-width: 899px) calc(100vw - 40px), 640px")}
 </div></section>`;
 const SUITES = [

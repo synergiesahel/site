@@ -4,6 +4,8 @@ Une ligne par changement visible sur le site, la plus récente en haut.
 
 ## 24 décembre 2026
 
+- Boutons et liens d'action : deux mots au plus sur les pages françaises, sauf « Confier un mandat » à l'ouverture de l'accueil, avec le même libellé pour la même action ; un lecteur d'écran lit un nom complet quand plusieurs boutons se ressemblent.
+- Impact : la durée de lecture de chaque récit passe du lien à la ligne qui décrit la mission.
 - Textes : second contrôle des pages françaises, avec les pages Expertises, Plateformes et Équipe publiées depuis ; une trentaine de corrections de construction et de vocabulaire.
 - Équipe : dans la recherche, les sigles et les noms propres gardent leur majuscule (RENFORT, Coginta).
 - Équipe : le mot donné en exemple s'efface quand le visiteur entre dans le champ de recherche.
@@ -27,6 +29,7 @@ Une ligne par changement visible sur le site, la plus récente en haut.
 - Impact : les récits ont une nouvelle mise en page, avec le chiffre, sa figure et la fiche de la mission en tête ; les intertitres nomment leur sujet.
 - Technique : carrousel et styles de l'ancienne page Impact retirés.
 - RENFORT : les mêmes bailleurs sur toutes les pages, FIDA, FEM et Union européenne, comme sur la Cartographie.
+- Partage : les images d'aperçu de Projets et d'Impact portent le nouveau titre de leur page.
 - Partage : les pages Impact, Femmes et paix et Qualité de l'emploi ont leur propre image d'aperçu.
 - Menu : un onglet « Accueil » ouvre la liste, sur ordinateur et sur téléphone, en plus du logo.
 - Notre histoire : nouvelle page, dans le langage de l'accueil. En haut, une ligne par mandat et un point par année ; ensuite, une carte du Tchad en points suit la lecture et allume les provinces de chaque étape. Les titres disent l'idée à retenir et chaque chiffre porte ses partenaires et ses années.

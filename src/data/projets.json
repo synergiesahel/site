@@ -8,7 +8,7 @@
     "prov": ["N'Djaména"],
     "d": "Étude diagnostique et prospective des marchés de produits maraîchers frais et agroalimentaires transformés localement : six à huit sites, prix ramenés au kilogramme par pesée, pertes mesurées sur les étals, trois scénarios comparés sur un horizon de trois à cinq ans.",
     "re": "Mission en cours : 253 personnes interrogées et 56 lots pesés du 2 au 5 décembre 2026, collecte sur Zottle, trois experts pour 65 jours-experts",
-    "u": ["Lire le récit", "/impact/marches-ndjamena/"]
+    "u": ["Le récit", "/impact/marches-ndjamena/"]
   },
   {
     "t": "Chad Conflict and Violence Tracker (C-VIT) : veille des conflits et des VBG",
@@ -21,7 +21,7 @@
     "d": "Plateforme conçue et développée par Synergie Sahel. Les incidents recensés par le CRASH sont géolocalisés au village et caractérisés selon les acteurs impliqués ; les relais de terrain saisissent les nouveaux cas, publiés après validation. Les violences basées sur le genre sont suivies au même titre que les autres conflits, avec la cartographie des services de prise en charge.",
     "recit": "/impact/veille-conflits-c-vit/",
     "re": "400 événements recensés depuis mai 2021, 134 localités géolocalisées, 3 provinces sous veille continue",
-    "u": ["Ouvrir la plateforme", "https://www.cvit.synergiesahel.org/"]
+    "u": ["Ouvrir C-VIT", "https://www.cvit.synergiesahel.org/"]
   },
   {
     "t": "Zottle : collecte, validation et tableaux de bord",
@@ -67,7 +67,7 @@
     "d": "Conception de la plateforme et de ses 10 modules au sein du Consortium Hub Jeune : alphabétisation, prévention des VBG, formation professionnelle, éducation financière et compétences numériques.",
     "re": "10 modules en ligne, 48 femmes formées lors du pilote au Salamat (octobre 2026)",
     "feat": true,
-    "u": ["Lire le récit", "/impact/hub-jeune-salamat/"]
+    "u": ["Le récit", "/impact/hub-jeune-salamat/"]
   },
   {
     "t": "Tadrib & Khidmè : accompagnement RSE de 20 entreprises",
@@ -79,7 +79,7 @@
     "d": "Étude de référence et accompagnement, pendant 24 mois, de 20 entreprises vers des pratiques de responsabilité sociale. Synergie Sahel est mandataire, avec BECK SARL en cotraitance.",
     "re": "160 employés interrogés, 18 diagnostics RSE, 17 séances en entreprise avec 107 participants",
     "feat": true,
-    "u": ["Lire le récit", "/impact/qualite-emploi-entreprises/"]
+    "u": ["Le récit", "/impact/qualite-emploi-entreprises/"]
   },
   {
     "t": "Participation des femmes aux mécanismes de prévention des conflits",
@@ -114,7 +114,7 @@
     "recit": "/impact/serie-karima/",
     "re": "25 épisodes produits en deux saisons",
     "u": [
-      "Lire l'article du bureau régional du SWEDD",
+      "Lire l'article",
       "https://www.sweddafrica.org/en/karima-new-animated-series-sparks-dialogue-girls-rights-chad"
     ],
     "feat": true
