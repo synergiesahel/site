@@ -122,7 +122,7 @@ export function lancerParcours() {
         disque(vif, g.x, g.y, PAS * k * (0.25 + 0.16 * g.v + bond));
       }
     }
-    const p = fixe ? 1 : Math.min(1, (t - t0) / 900);
+    const p = fixe ? 1 : Math.min(1, Math.max(0, (t - t0) / 900));
     if (p < 1) encore = true;
     ctx.globalAlpha = doux(p);
     if (vue.reunies)
