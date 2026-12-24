@@ -68,10 +68,15 @@ export function lancerSavoirs() {
     points = Array.from({ length: Math.max(avant, cibles.length) }, (_, i) => {
       const s = avant ? points[i] || points[(i * 7) % avant] : null,
         [x, y, r1, c] = cibles[i] || [s.x, s.y, 0, s.c1];
+      const depart = [s ? s.x : x, s ? s.y : y, points[i] ? s.r : 0];
+      /* Position posée dès maintenant : une autre expertise peut être appelée avant la première image. */
       return {
-        x0: s ? s.x : x,
-        y0: s ? s.y : y,
-        r0: points[i] ? s.r : 0,
+        x: depart[0],
+        y: depart[1],
+        r: depart[2],
+        x0: depart[0],
+        y0: depart[1],
+        r0: depart[2],
         c0: s ? s.c1 : c,
         x1: x,
         y1: y,

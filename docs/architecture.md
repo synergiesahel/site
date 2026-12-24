@@ -35,6 +35,8 @@ Navigateur : <adresse>/index.html ──► assets/js/main.js ──► chargerI
 | `references.js` | « Projets » : filtres des références, et carte de points de la référence ou du domaine lu. |
 | `savoirs.js` | « Expertises » : à côté du texte, les mêmes points dessinent chaque expertise à son tour. |
 | `formes.js` | Les six dessins en points des expertises, calculés une fois : figure fixe dans les pages générées, points de départ de `savoirs.js`. |
+| `relais.js` | « Expertises » : à l'ouverture, une photo par expertise, six secondes chacune ; le survol ou le clavier choisit la photo, un bouton arrête le relais. |
+| `engagements.js` | Les quatre scènes en points de la méthode, calculées une fois dans les pages générées ; la feuille de style les anime à l'entrée dans l'écran. |
 | `reseau.js` | « Plateformes » : des fiches attendent dans quatre téléphones, puis rejoignent la base au retour du réseau. |
 | `annuaire.js` | « Équipe » : un point par personne, rangé par groupe, et une recherche dans les fonctions, spécialités et parcours. |
 | `registre.js` | « Cartographie » : trame de l'ouverture, filtres du registre et carte de points. |
