@@ -4,6 +4,8 @@ Une ligne par changement visible sur le site, la plus récente en haut.
 
 ## 24 décembre 2026
 
+- Textes : relecture complète des pages françaises. Une centaine de corrections de syntaxe, d'accord, de vocabulaire et de graphie (Am-Timan, HUB JEUNE, Afdi, espace sûr) ; aucun chiffre changé.
+- Textes : espaces insécables devant la ponctuation double, dans les nombres et devant leur unité, sur tout le texte affiché.
 - Accueil : la section des chiffres commence par 2019 ; un chiffre par ligne, tous à la même taille, avec leurs points à la même échelle.
 - Impact : nouvelle page, dans le langage de l'accueil. Les huit chiffres ouvrent la page ; ensuite, chaque récit montre son chiffre décomposé en points, une personne, un événement, une entreprise ou un épisode par point.
 - Impact : les récits ont une nouvelle mise en page, avec le chiffre, sa figure et la fiche de la mission en tête ; les intertitres nomment leur sujet.

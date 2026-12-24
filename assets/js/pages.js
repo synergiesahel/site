@@ -14,7 +14,7 @@
 // son entrée ci-dessous, ajouter le lien dans le menu de index.html si besoin, puis lancer npm run generer.
 import { DATA, PHOTOS } from "./donnees.js";
 import { blocPhotos } from "./composants.js";
-import { resume } from "./outils.js";
+import { resume, typoPage } from "./outils.js";
 import { avecTransitions, avecSuite, avecMotion, MOTIONS_PAGES } from "./habillage.js";
 import { pageHome } from "./pages/accueil.js";
 import { lieAccueil, lieHistoire, lieProjets, lieImpact, lieRecit } from "./mouvement.js";
@@ -67,7 +67,7 @@ export const PAGES = {
     nav: "plateformes",
     nom: "Plateformes",
     t: "Plateformes de données et de collecte au Tchad · Synergie Sahel",
-    d: "Zottle (compatible ODK, interopérable DHIS2), HUB JEUNE et le Chad Conflict and Violence Tracker : collecte hors ligne, tableaux de bord et e-learning conçus à N'Djaména."
+    d: "Zottle (compatible avec ODK, interopérable avec DHIS2), HUB JEUNE et le Chad Conflict and Violence Tracker : collecte hors ligne, tableaux de bord et e-learning conçus à N'Djaména."
   },
   cartographie: {
     r: pageCordis,
@@ -172,9 +172,15 @@ Object.keys(PAGES).forEach(k => {
   PAGES[k].r = avecTransitions(PAGES[k].r);
 });
 
+/* Espaces insécables du français, sur tout le texte affiché. Les récits Impact les reçoivent déjà (pages/impact.js). */
+const avecTypo = r => q => typoPage(r(q));
+Object.keys(PAGES).forEach(k => {
+  if (!k.startsWith("impact/")) PAGES[k].r = avecTypo(PAGES[k].r);
+});
+
 /** Page affichée pour une adresse inconnue. */
 export const P404 = {
-  r: avecTransitions(avecMotion(MOTIONS_PAGES["404"], page404, "404")),
+  r: avecTypo(avecTransitions(avecMotion(MOTIONS_PAGES["404"], page404, "404"))),
   nav: null,
   nom: "Page introuvable",
   t: "Page introuvable · Synergie Sahel",

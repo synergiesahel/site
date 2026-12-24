@@ -6,7 +6,7 @@
     "cl": "Coopération suisse (DDC)",
     "zo": "N'Djaména et alentours",
     "prov": ["N'Djaména"],
-    "d": "Étude diagnostique et prospective des marchés de produits maraîchers frais et agroalimentaires transformés localement : six à huit sites, prix ramenés au kilogramme par pesée, pertes mesurées sur les étals, trois scénarios comparés à trois à cinq ans.",
+    "d": "Étude diagnostique et prospective des marchés de produits maraîchers frais et agroalimentaires transformés localement : six à huit sites, prix ramenés au kilogramme par pesée, pertes mesurées sur les étals, trois scénarios comparés sur un horizon de trois à cinq ans.",
     "re": "Mission en cours : 253 personnes interrogées et 56 lots pesés du 2 au 5 décembre 2026, collecte sur Zottle, trois experts pour 65 jours-experts",
     "u": ["Lire le récit", "/impact/marches-ndjamena/"]
   },
@@ -16,9 +16,9 @@
     "an": "2026",
     "cl": "Produit de Synergie Sahel · données du CRASH",
     "produit": true,
-    "zo": "Logone Oriental, Mandoul, Moyen-Chari, puis 23 provinces à partir de 2027",
+    "zo": "Logone Oriental, Mandoul, Moyen-Chari, puis les 23 provinces à partir de 2027",
     "prov": ["Logone Oriental", "Mandoul", "Moyen-Chari"],
-    "d": "Plateforme conçue et développée par Synergie Sahel. Les incidents recensés par le CRASH sont géolocalisés au village et qualifiés par leurs acteurs ; les relais de terrain saisissent les nouveaux cas, publiés après validation. Les violences basées sur le genre sont suivies au même rang que les autres conflits, avec la cartographie des services de prise en charge.",
+    "d": "Plateforme conçue et développée par Synergie Sahel. Les incidents recensés par le CRASH sont géolocalisés au village et caractérisés selon les acteurs impliqués ; les relais de terrain saisissent les nouveaux cas, publiés après validation. Les violences basées sur le genre sont suivies au même titre que les autres conflits, avec la cartographie des services de prise en charge.",
     "recit": "/impact/veille-conflits-c-vit/",
     "re": "400 événements recensés depuis mai 2021, 134 localités géolocalisées, 3 provinces sous veille continue",
     "u": ["Ouvrir la plateforme", "https://www.cvit.synergiesahel.org/"]
@@ -31,7 +31,7 @@
     "produit": true,
     "zo": "N'Djaména, étude des marchés de produits locaux",
     "prov": ["N'Djaména"],
-    "d": "Plateforme conçue et développée par Synergie Sahel : formulaires utilisables sans réseau, contrôles de cohérence à la saisie, check-in géolocalisé des agents, tableaux de bord hebdomadaires pour les décideurs. Compatible ODK et KoboCollect, interopérable avec DHIS2. Elle reprend les fonctions de l'ancienne Console.",
+    "d": "Plateforme conçue et développée par Synergie Sahel : formulaires utilisables sans réseau, contrôles de cohérence à la saisie, check-in géolocalisé des agents, tableaux de bord hebdomadaires pour les décideurs. Compatible avec ODK et KoboCollect, interopérable avec DHIS2. Elle reprend les fonctions de l'ancienne Console.",
     "re": "Outil de collecte de l'étude des marchés de N'Djaména pour la Coopération suisse",
     "u": ["Ouvrir zottle.org", "https://zottle.org/"]
   },
@@ -76,7 +76,7 @@
     "cl": "AICS · ACRA · Tanalah",
     "zo": "N'Djaména, Moundou, Sarh",
     "prov": ["N'Djaména", "Logone Occidental", "Moyen-Chari"],
-    "d": "Étude de référence et accompagnement de 20 entreprises sur 24 mois vers des pratiques de responsabilité sociale. Mandataire, avec BECK SARL en co-traitance.",
+    "d": "Étude de référence et accompagnement de 20 entreprises sur 24 mois vers des pratiques de responsabilité sociale. Synergie Sahel est mandataire, avec BECK SARL en cotraitance.",
     "re": "160 employés interrogés, 18 diagnostics RSE, 17 séances en entreprise avec 107 participants",
     "feat": true,
     "u": ["Lire le récit", "/impact/qualite-emploi-entreprises/"]
@@ -99,7 +99,7 @@
       "Salamat",
       "Tandjilé"
     ],
-    "d": "Enquête de référence dans dix provinces sur les mécanismes locaux et nationaux de prévention des conflits et la place des femmes. Échantillonnage stratifié, 2 405 répondantes consentantes.",
+    "d": "Enquête de référence dans dix provinces sur les mécanismes locaux et nationaux de prévention des conflits et la place des femmes. Échantillonnage stratifié, 2 405 répondantes ayant donné leur consentement.",
     "recit": "/impact/femmes-et-paix/",
     "re": "Rapport final d'août 2026 et cartographie des acteurs"
   },
@@ -178,7 +178,7 @@
     "zo": "Nationale",
     "nat": true,
     "d": "Document de projet de renforcement des capacités de transparence climatique, avec analyse genre.",
-    "re": "Prodoc validé, théorie du changement, budget"
+    "re": "Prodoc validé, théorie du changement et budget"
   },
   {
     "t": "Transparence du secteur extractif",

@@ -52,7 +52,7 @@ const rond = (n, r) => `<circle class="hi-f-rond" cx="${MAP.cent[n][0]}" cy="${M
 /** Carte fixe d'une étape : les provinces concernées en trame de points. */
 const carteFixe = h => {
   const noms = Object.keys(MAP.paths);
-  return `<svg class="hi-fixe" viewBox="0 0 ${MAP.w} ${MAP.h}" role="img" aria-label="${esc((h.nat ? "Carte du Tchad : " : "Carte du Tchad, provinces concernées : ") + (h.nat ? h.lieu : h.prov.join(", ")))}"><use class="hi-f-pays" href="#hi-pays"/>${h.nat ? (h.reunies ? noms.map(n => rond(n, 24)).join("") : `<use class="hi-f-nat" href="#hi-pays"/>${rond("N'Djaména", 20)}`) : noms.map((n, k) => (h.prov.includes(n) ? `<use href="#hi-p${k}"/>` : "")).join("") + (h.prov.length === 1 ? rond(h.prov[0], 26) : "")}</svg>`;
+  return `<svg class="hi-fixe" viewBox="0 0 ${MAP.w} ${MAP.h}" role="img" aria-label="${esc(h.nat ? "Carte du Tchad : " + h.lieu.replace(/^Les /, "les ") : `Carte du Tchad, ${h.prov.length > 1 ? "provinces concernées" : "province concernée"} : ${h.prov.join(", ")}`)}"><use class="hi-f-pays" href="#hi-pays"/>${h.nat ? (h.reunies ? noms.map(n => rond(n, 24)).join("") : `<use class="hi-f-nat" href="#hi-pays"/>${rond("N'Djaména", 20)}`) : noms.map((n, k) => (h.prov.includes(n) ? `<use href="#hi-p${k}"/>` : "")).join("") + (h.prov.length === 1 ? rond(h.prov[0], 26) : "")}</svg>`;
 };
 const contours = () =>
   `<svg class="hi-contours" width="0" height="0" aria-hidden="true" focusable="false"><defs>${["pays", "zone"].map(t => `<pattern id="hi-t-${t}" class="hi-t-${t}" width="30" height="52" patternUnits="userSpaceOnUse"><circle cx="7.5" cy="13" r="${t === "zone" ? 8.5 : 5.5}"/><circle cx="22.5" cy="39" r="${t === "zone" ? 8.5 : 5.5}"/></pattern>`).join("")}${Object.values(
@@ -81,7 +81,7 @@ ${h.photo ? figure(h.photo, "hi-photo", "(max-width: 899px) calc(100vw - 40px), 
 /* ===== Fin de page ===== */
 const engagements = () => `<section class="ac hg"><div class="ac-in hg-grille">
 <div>${titre("La donnée revient à ceux qui décident")}
-<p class="ac-p">${esc(typo("La donnée est collectée sur place, contrôlée, puis remise à ceux qui décident. Les références de la page Projets suivent cette règle, de la note de politique nationale au relevé de prix sur un étal."))}</p>
+<p class="ac-p">${esc(typo("La donnée est collectée sur place, contrôlée, puis remise aux décideurs. Les références de la page Projets suivent cette règle, de la note de politique nationale au relevé de prix sur un étal."))}</p>
 <p class="hg-liens">${lienFleche("Lire nos références", "/projets/")} ${lienFleche("Lire les récits d'impact", "/impact/")}</p></div>
 ${figure("ceremonie-cloture-groupe-1000.jpg", "hg-photo", "(max-width: 899px) calc(100vw - 40px), 640px")}
 </div></section>`;
@@ -90,7 +90,7 @@ const SUITES = [
   ["Impact", "Les chiffres relevés à la fin de nos missions, avec leur méthode.", "/impact/"],
   ["Équipe", "Direction, board consultatif, équipe et consultants associés.", "/equipe/"]
 ];
-const fin = () => finDePage("Un mandat à confier au Tchad", SUITES);
+const fin = () => finDePage("Un mandat à nous confier au Tchad ?", SUITES);
 
 export function pageHistoire() {
   return [tete, parcours, engagements, fin].map(f => f()).join("\n");

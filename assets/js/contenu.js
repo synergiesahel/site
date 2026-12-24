@@ -57,7 +57,7 @@ export default {
    {
     "b": "J+7",
     "t": "Des données en une semaine",
-    "d": "Collecte numérique, contrôle qualité et tableau de bord hebdomadaire livré aux décideurs, même depuis les zones reculées."
+    "d": "Collecte numérique, contrôle qualité et tableau de bord hebdomadaire livré aux décideurs, même pour les zones reculées."
    },
    {
     "b": "1:1",
@@ -159,9 +159,9 @@ export default {
    "th": "Numérique",
    "h1": "E-learning et contenus de formation au Tchad",
    "st": "E-learning et contenus de formation au Tchad · Synergie Sahel",
-   "sd": "Plateformes e-learning, modules multimédias et séries de sensibilisation conçus pour les zones à faible connectivité du Tchad, dont HUB JEUNE et la série Karima.",
+   "sd": "Plateformes d'e-learning, modules multimédias et séries de sensibilisation conçus pour les zones à faible connectivité du Tchad, dont HUB JEUNE et la série Karima.",
    "t": "Apprendre à grande échelle",
-   "d": "Plateformes e-learning, contenus pédagogiques multimédias et séries de sensibilisation. Des dispositifs conçus pour les zones à faible connectivité.",
+   "d": "Plateformes d'e-learning, contenus pédagogiques multimédias et séries de sensibilisation. Des dispositifs conçus pour les zones à faible connectivité.",
    "tags": [
     "E-learning",
     "Contenus",
@@ -196,7 +196,7 @@ export default {
    "prov": [
     "N'Djaména"
    ],
-   "d": "Étude diagnostique et prospective des marchés de produits maraîchers frais et agroalimentaires transformés localement : six à huit sites, prix ramenés au kilogramme par pesée, pertes mesurées sur les étals, trois scénarios comparés à trois à cinq ans.",
+   "d": "Étude diagnostique et prospective des marchés de produits maraîchers frais et agroalimentaires transformés localement : six à huit sites, prix ramenés au kilogramme par pesée, pertes mesurées sur les étals, trois scénarios comparés sur un horizon de trois à cinq ans.",
    "re": "Mission en cours : 253 personnes interrogées et 56 lots pesés du 2 au 5 décembre 2026, collecte sur Zottle, trois experts pour 65 jours-experts",
    "u": [
     "Lire le récit",
@@ -209,13 +209,13 @@ export default {
    "an": "2026",
    "cl": "Produit de Synergie Sahel · données du CRASH",
    "produit": true,
-   "zo": "Logone Oriental, Mandoul, Moyen-Chari, puis 23 provinces à partir de 2027",
+   "zo": "Logone Oriental, Mandoul, Moyen-Chari, puis les 23 provinces à partir de 2027",
    "prov": [
     "Logone Oriental",
     "Mandoul",
     "Moyen-Chari"
    ],
-   "d": "Plateforme conçue et développée par Synergie Sahel. Les incidents recensés par le CRASH sont géolocalisés au village et qualifiés par leurs acteurs ; les relais de terrain saisissent les nouveaux cas, publiés après validation. Les violences basées sur le genre sont suivies au même rang que les autres conflits, avec la cartographie des services de prise en charge.",
+   "d": "Plateforme conçue et développée par Synergie Sahel. Les incidents recensés par le CRASH sont géolocalisés au village et caractérisés selon les acteurs impliqués ; les relais de terrain saisissent les nouveaux cas, publiés après validation. Les violences basées sur le genre sont suivies au même titre que les autres conflits, avec la cartographie des services de prise en charge.",
    "recit": "/impact/veille-conflits-c-vit/",
    "re": "400 événements recensés depuis mai 2021, 134 localités géolocalisées, 3 provinces sous veille continue",
    "u": [
@@ -233,7 +233,7 @@ export default {
    "prov": [
     "N'Djaména"
    ],
-   "d": "Plateforme conçue et développée par Synergie Sahel : formulaires utilisables sans réseau, contrôles de cohérence à la saisie, check-in géolocalisé des agents, tableaux de bord hebdomadaires pour les décideurs. Compatible ODK et KoboCollect, interopérable avec DHIS2. Elle reprend les fonctions de l'ancienne Console.",
+   "d": "Plateforme conçue et développée par Synergie Sahel : formulaires utilisables sans réseau, contrôles de cohérence à la saisie, check-in géolocalisé des agents, tableaux de bord hebdomadaires pour les décideurs. Compatible avec ODK et KoboCollect, interopérable avec DHIS2. Elle reprend les fonctions de l'ancienne Console.",
    "re": "Outil de collecte de l'étude des marchés de N'Djaména pour la Coopération suisse",
    "u": [
     "Ouvrir zottle.org",
@@ -306,7 +306,7 @@ export default {
     "Logone Occidental",
     "Moyen-Chari"
    ],
-   "d": "Étude de référence et accompagnement de 20 entreprises sur 24 mois vers des pratiques de responsabilité sociale. Mandataire, avec BECK SARL en co-traitance.",
+   "d": "Étude de référence et accompagnement de 20 entreprises sur 24 mois vers des pratiques de responsabilité sociale. Synergie Sahel est mandataire, avec BECK SARL en cotraitance.",
    "re": "160 employés interrogés, 18 diagnostics RSE, 17 séances en entreprise avec 107 participants",
    "feat": true,
    "u": [
@@ -332,7 +332,7 @@ export default {
     "Salamat",
     "Tandjilé"
    ],
-   "d": "Enquête de référence dans dix provinces sur les mécanismes locaux et nationaux de prévention des conflits et la place des femmes. Échantillonnage stratifié, 2 405 répondantes consentantes.",
+   "d": "Enquête de référence dans dix provinces sur les mécanismes locaux et nationaux de prévention des conflits et la place des femmes. Échantillonnage stratifié, 2 405 répondantes ayant donné leur consentement.",
    "recit": "/impact/femmes-et-paix/",
    "re": "Rapport final d'août 2026 et cartographie des acteurs"
   },
@@ -433,7 +433,7 @@ export default {
    "zo": "Nationale",
    "nat": true,
    "d": "Document de projet de renforcement des capacités de transparence climatique, avec analyse genre.",
-   "re": "Prodoc validé, théorie du changement, budget"
+   "re": "Prodoc validé, théorie du changement et budget"
   },
   {
    "t": "Transparence du secteur extractif",
@@ -516,11 +516,11 @@ export default {
    "ic": "target",
    "k": "Chad Conflict and Violence Tracker · veille des conflits",
    "t": "Veille des conflits et des violences au Tchad.",
-   "d": "Le Chad Conflict and Violence Tracker cartographie les incidents du Tchad méridional recensés par le Centre de recherches en anthropologie et sciences humaines (CRASH), géolocalisés au village et qualifiés par leurs acteurs. Synergie Sahel a conçu la plateforme, où les relais de terrain saisissent les nouveaux incidents, publiés après validation. Les violences basées sur le genre y sont suivies au même rang que les autres conflits, avec la cartographie des services de prise en charge.",
+   "d": "Le Chad Conflict and Violence Tracker cartographie les incidents du Tchad méridional recensés par le Centre de recherches en anthropologie et sciences humaines (CRASH), géolocalisés au village et caractérisés selon les acteurs impliqués. Synergie Sahel a conçu la plateforme, où les relais de terrain saisissent les nouveaux incidents, publiés après validation. Les violences basées sur le genre y sont suivies au même titre que les autres conflits, avec la cartographie des services de prise en charge.",
    "pts": [
     "Logone Oriental, Mandoul et Moyen-Chari sous veille continue",
     "Neuf modules : tendances, thématiques, carte, foyers de conflit, saisonnalité, escalade, provinces, dyades d'acteurs, journal",
-    "Saisie continue par les relais de terrain, publiée après validation",
+    "Saisie continue par les relais de terrain, publication après validation",
     "Export CSV du journal des événements"
    ],
    "ctx": "Veille du Tchad méridional",
@@ -531,7 +531,7 @@ export default {
     ],
     [
      "134",
-     "localités géolocalisées au village"
+     "localités géolocalisées"
     ],
     [
      "3",
@@ -548,9 +548,9 @@ export default {
    "ic": "phone",
    "k": "Zottle · collecte, validation et tableaux de bord",
    "t": "Collecte hors ligne et suivi hebdomadaire du terrain.",
-   "d": "Zottle réunit la collecte et le suivi : les formulaires fonctionnent sans réseau, les soumissions sont validées, et les tableaux de bord hebdomadaires arrivent aux décideurs. La plateforme est compatible ODK et interopérable avec DHIS2. Elle reprend les fonctions de l'ancienne Console.",
+   "d": "Zottle réunit la collecte et le suivi : les formulaires fonctionnent sans réseau, les soumissions sont validées, et les tableaux de bord hebdomadaires parviennent aux décideurs. La plateforme est compatible avec ODK et interopérable avec DHIS2. Elle reprend les fonctions de l'ancienne Console.",
    "pts": [
-    "Compatible ODK et KoboCollect, interopérable DHIS2",
+    "Compatible avec ODK et KoboCollect, interopérable avec DHIS2",
     "Contrôles de cohérence à la saisie et alertes sur les anomalies",
     "Check-in et check-out géolocalisés des agents de terrain",
     "Tableaux de bord et rapports livrés aux comités de pilotage"
@@ -580,7 +580,7 @@ export default {
    "ic": "book",
    "k": "HUB JEUNE · apprentissage sur téléphone",
    "t": "Dix modules à suivre sur un téléphone simple, même hors connexion.",
-   "d": "Plateforme réalisée pour le projet SWEDD+, financé par la Banque mondiale, par le Consortium Hub Jeune dont Synergie Sahel est membre. Ses modules portent sur l'alphabétisation, la prévention des violences basées sur le genre, la formation professionnelle, l'éducation financière et les compétences numériques.",
+   "d": "Plateforme réalisée par le Consortium Hub Jeune, dont Synergie Sahel est membre, pour le projet SWEDD+, financé par la Banque mondiale. Ses modules portent sur l'alphabétisation, la prévention des violences basées sur le genre, la formation professionnelle, l'éducation financière et les compétences numériques.",
    "pts": [
     "Pédagogie active et apprentissage par les pairs",
     "Leçons à télécharger, puis à suivre hors connexion",
@@ -625,7 +625,7 @@ export default {
      "FEM"
     ],
     "op": "Ministère de la Production et de la Transformation agricole",
-    "m": "115,74 millions USD, dont 59,7 millions du FIDA",
+    "m": "115,74 millions de dollars US, dont 59,7 millions du FIDA",
     "an": "2021-2029",
     "st": "En cours",
     "ty": "Agropastoral",
@@ -674,7 +674,7 @@ export default {
      "Banque mondiale (IDA)"
     ],
     "op": "",
-    "m": "100 millions USD (don)",
+    "m": "100 millions de dollars US (don)",
     "an": "Approuvé le 31 octobre 2025",
     "st": "En cours",
     "ty": "Financement et microfinance",
@@ -709,7 +709,7 @@ export default {
      "ADFI"
     ],
     "op": "",
-    "m": "13,6 millions USD (don de la Facilité d'appui à la transition)",
+    "m": "13,6 millions de dollars US (don de la Facilité d'appui à la transition)",
     "an": "2021-2026",
     "st": "En cours",
     "ty": "Financement et microfinance",
@@ -749,7 +749,7 @@ export default {
      "BAD"
     ],
     "op": "Secrétariat exécutif du G5 Sahel",
-    "m": "4 millions USD pour cinq pays (fonds YEI MDTF)",
+    "m": "4 millions de dollars US pour cinq pays (fonds YEI MDTF)",
     "an": "Lancé le 18 janvier 2022",
     "st": "Statut non publié",
     "ty": "Incubation et accompagnement",
@@ -825,7 +825,7 @@ export default {
     ],
     "zo": "N'Djaména et principales villes secondaires",
     "c": "17 000 jeunes à accompagner, 8 OSC appuyées",
-    "d": "Formation et insertion dans cinq villes, chèques services et prêts d'honneur de Bet Al Nadjah pour l'auto-emploi et la création d'entreprise.",
+    "d": "Formation et insertion dans cinq villes, chèques-services et prêts d'honneur de Bet Al Nadjah pour l'auto-emploi et la création d'entreprise.",
     "src": [
      [
       "Fiche projet de l'AFD",
@@ -878,7 +878,7 @@ export default {
      "Union européenne",
      "AFD"
     ],
-    "op": "AFDI, ESSOR et partenaires en consortium",
+    "op": "Afdi, ESSOR et partenaires en consortium",
     "m": "16 500 000 EUR (fonds délégués de l'UE)",
     "an": "2025-2030",
     "st": "En cours",
@@ -1038,7 +1038,7 @@ export default {
      "PNUD"
     ],
     "op": "PNUD, avec des universités, le secteur privé et des incubateurs",
-    "m": "Près de 500 millions FCFA mobilisés en 2022",
+    "m": "Près de 500 millions de FCFA mobilisés en 2022",
     "an": "2022",
     "st": "Statut non publié",
     "ty": "Entrepreneuriat féminin",
@@ -1068,7 +1068,7 @@ export default {
      "FONAP"
     ],
     "op": "Fonds national d'appui à la formation professionnelle",
-    "m": "46,7 milliards FCFA (coût global révisé)",
+    "m": "46,7 milliards de FCFA (coût global révisé)",
     "an": "Validé le 13 octobre 2025",
     "st": "En préparation",
     "ty": "Formation et insertion",
@@ -1098,13 +1098,13 @@ export default {
      "État tchadien"
     ],
     "op": "Ministère des Finances, avec des banques de la place",
-    "m": "30 milliards FCFA annoncés",
+    "m": "30 milliards de FCFA annoncés",
     "an": "",
     "st": "Statut non publié",
     "ty": "Financement et microfinance",
     "nat": true,
     "zo": "Ensemble du pays",
-    "c": "819 projets présélectionnés pour 1,4 milliard FCFA lors d'une première vague",
+    "c": "819 projets présélectionnés pour 1,4 milliard de FCFA lors d'une première vague",
     "d": "Financement bancaire de projets de jeunes et de femmes. Une remise de chèques à de nouveaux emprunteurs a eu lieu le 3 octobre 2023.",
     "src": [
      [
@@ -1227,7 +1227,7 @@ export default {
      "UPSSA (Maroc)"
     ],
     "op": "Agadir Private School of Business and Management",
-    "m": "Contribution de l'UPSSA évaluée à 1 milliard FCFA",
+    "m": "Contribution de l'UPSSA évaluée à 1 milliard de FCFA",
     "an": "Annoncé en août 2026, sur 3 ans",
     "st": "En préparation",
     "ty": "Formation et insertion",
@@ -1472,7 +1472,7 @@ export default {
     ],
     "ss": true,
     "ct": [
-     "Bureau de la Coopération suisse au Tchad, +235 22 51 73 14, ndjamena@eda.admin.ch",
+     "Bureau de la coopération suisse au Tchad, +235 22 51 73 14, ndjamena@eda.admin.ch",
      "https://www.dfae.admin.ch/dam/countries/countries-content/chad/fr/Fiches_de_projets.pdf"
     ]
    },
@@ -1488,7 +1488,7 @@ export default {
      "Banque mondiale (IDA)"
     ],
     "op": "Gouvernement du Tchad, avec le PAM et l'UNOPS pour certains volets",
-    "m": "150 millions USD",
+    "m": "150 millions de dollars US",
     "an": "Approuvé le 25 avril 2024, durée de 6 ans",
     "st": "En cours",
     "ty": "Agropastoral",
@@ -1501,7 +1501,7 @@ export default {
     ],
     "zo": "11 provinces ; le volet confié au PAM couvre le Lac, le Logone Oriental, le Wadi Fira, le Ouaddaï et le Sila",
     "c": "1 120 000 personnes, dont 192 000 réfugiés et membres des communautés d'accueil ; au moins 30 % de femmes",
-    "d": "Compétitivité et inclusion des chaînes de valeur agricoles : appui aux agro-entrepreneurs, aux MPME et aux coopératives de production, de transformation et de commercialisation, renforcement de la chambre de commerce. Un volet de 24,6 millions USD est confié au PAM dans cinq provinces.",
+    "d": "Compétitivité et inclusion des chaînes de valeur agricoles : appui aux agro-entrepreneurs, aux MPME et aux coopératives de production, de transformation et de commercialisation, et renforcement de la chambre de commerce. Un volet de 24,6 millions de dollars US est confié au PAM dans cinq provinces.",
     "src": [
      [
       "Communiqué de la Banque mondiale, 25 avril 2024",
@@ -1531,8 +1531,8 @@ export default {
     "b": [
      "Banque mondiale (IDA)"
     ],
-    "op": "Ministère chargé de l'agriculture, avec l'UNOPS",
-    "m": "315 millions USD pour trois pays (Tchad, Ghana, Sierra Leone)",
+    "op": "Ministère chargé de l'Agriculture, avec l'UNOPS",
+    "m": "315 millions de dollars US pour trois pays (Tchad, Ghana, Sierra Leone)",
     "an": "Approuvé le 29 juillet 2022",
     "st": "En cours",
     "ty": "Agropastoral",
@@ -1553,9 +1553,9 @@ export default {
      "Tibesti",
      "Wadi Fira"
     ],
-    "zo": "Deux blocs : le premier couvre Kanem, Barh El Gazel, Batha, Borkou, Ennedi-Est, Ennedi-Ouest, Tibesti et Wadi Fira ; le second Sila, Ouaddaï, Hadjer-Lamis, Chari-Baguirmi, Lac, Mayo-Kebbi Ouest et Logone Oriental",
+    "zo": "Deux blocs : le premier couvre le Kanem, le Barh El Gazel, le Batha, le Borkou, l'Ennedi-Est, l'Ennedi-Ouest, le Tibesti et le Wadi Fira ; le second, le Sila, le Ouaddaï, le Hadjer-Lamis, le Chari-Baguirmi, le Lac, le Mayo-Kebbi Ouest et le Logone Oriental",
     "c": "",
-    "d": "Prévention de l'insécurité alimentaire et résilience des acteurs du système alimentaire. Les sources consultées ne détaillent pas le volet entreprises ; l'UNOPS gère 21,6 millions USD d'équipements et d'assistance technique.",
+    "d": "Prévention de l'insécurité alimentaire et résilience des acteurs du système alimentaire. Les sources consultées ne détaillent pas le volet entreprises ; l'UNOPS gère 21,6 millions de dollars US d'équipements et d'assistance technique.",
     "src": [
      [
       "Communiqué de la Banque mondiale, 29 juillet 2022",
@@ -1582,7 +1582,7 @@ export default {
      "Banque mondiale (IDA)"
     ],
     "op": "Ministère de l'Élevage et des Productions animales",
-    "m": "100 millions USD pour le Tchad, sur 375 millions pour six pays",
+    "m": "100 millions de dollars US pour le Tchad, sur 375 millions pour six pays",
     "an": "Lancé le 10 janvier 2023, durée de 6 ans",
     "st": "En cours",
     "ty": "Agropastoral",
@@ -1634,7 +1634,7 @@ export default {
      "BAD"
     ],
     "op": "Ministère de l'Élevage et des Productions animales",
-    "m": "21,5 millions USD de la BAD, pour un coût total de 24,3 millions",
+    "m": "21,5 millions de dollars US de la BAD, pour un coût total de 24,3 millions",
     "an": "2021-2027",
     "st": "En cours",
     "ty": "Agropastoral",
@@ -1667,7 +1667,7 @@ export default {
      "BAD"
     ],
     "op": "",
-    "m": "11,53 millions USD (don du Fonds africain de développement)",
+    "m": "11,53 millions de dollars US (don du Fonds africain de développement)",
     "an": "De février 2025 à décembre 2029",
     "st": "En cours",
     "ty": "Agropastoral",
@@ -1698,8 +1698,8 @@ export default {
     "b": [
      "FIDA"
     ],
-    "op": "Ministère chargé de l'agriculture",
-    "m": "80,84 millions USD, dont 62,9 millions du FIDA",
+    "op": "Ministère chargé de l'Agriculture",
+    "m": "80,84 millions de dollars US, dont 62,9 millions du FIDA",
     "an": "",
     "st": "Achevé",
     "ty": "Agropastoral",
@@ -1733,8 +1733,8 @@ export default {
     "b": [
      "Banque mondiale (IDA)"
     ],
-    "op": "Ministère chargé de l'agriculture",
-    "m": "41 millions USD (don)",
+    "op": "Ministère chargé de l'Agriculture",
+    "m": "41 millions de dollars US (don)",
     "an": "2018-2023, clôture opérationnelle en décembre 2023",
     "st": "Achevé",
     "ty": "Agropastoral",
@@ -1813,7 +1813,7 @@ export default {
     "prov": [],
     "zo": "Régions sahélo-sahariennes, dont l'Ennedi-Ouest",
     "c": "",
-    "d": "Élevage pastoral et perspectives économiques pour les jeunes dans leur terroir ; groupements de femmes dans la transformation, par exemple la viande séchée.",
+    "d": "Élevage pastoral et perspectives économiques pour les jeunes dans leur terroir ; groupements de femmes dans la transformation (viande séchée, par exemple).",
     "src": [
      [
       "Fiche de projet de la DDC, janvier 2024",
@@ -1836,14 +1836,14 @@ export default {
      "BMZ"
     ],
     "op": "GIZ et agences européennes, sous la coordination du CILSS",
-    "m": "21,5 millions EUR, soit 14 milliards FCFA",
+    "m": "21,5 millions d'euros, soit 14 milliards de FCFA",
     "an": "Actif depuis 2025, durée de 5 ans",
     "st": "En cours",
     "ty": "Agropastoral",
     "prov": [
      "Lac"
     ],
-    "zo": "Zone du lac Tchad, aux frontières du Cameroun, du Nigéria et du Niger",
+    "zo": "Zone du lac Tchad, aux frontières du Cameroun, du Nigeria et du Niger",
     "c": "",
     "d": "Développement de la filière pastorale (viande, lait et autres produits) et cohésion sociale pour les communautés pastorales du lac Tchad.",
     "src": [
@@ -1896,7 +1896,7 @@ export default {
     "+15 %",
     "de chiffre d'affaires pour 450 producteurs"
    ],
-   "tx": "Pendant quatre ans, 450 producteurs de maraîchage et d'aviculture sont suivis pour Job Booster (Woord en Daad). À la fin du mandat, leur chiffre d'affaires a progressé de 15 %. Sur la même période, 225 jeunes sont formés ou accompagnés vers l'emploi."
+   "tx": "Pendant quatre ans, 450 producteurs maraîchers et avicoles sont suivis pour Job Booster (Woord en Daad). À la fin du mandat, leur chiffre d'affaires a progressé de 15 %. Sur la même période, 225 jeunes sont formés ou accompagnés vers l'emploi."
   },
   {
    "an": "2024-2025",
@@ -1912,7 +1912,7 @@ export default {
     "23",
     "provinces réunies en atelier national"
    ],
-   "tx": "La Politique nationale d'entrepreneuriat des jeunes est validée avec son plan d'action et sa note de plaidoyer. L'année suivante, l'atelier national sur l'entrepreneuriat féminin réunit les 23 provinces. Il en sort une note conceptuelle validée et une feuille de route pour 2026-2030."
+   "tx": "La Politique nationale d'entrepreneuriat des jeunes est validée avec son plan d'action et sa note de plaidoyer. En 2025, l'atelier national sur l'entrepreneuriat féminin réunit les 23 provinces. Il en sort une note conceptuelle validée et une feuille de route pour 2026-2030."
   },
   {
    "an": "2024-2026",
@@ -1945,7 +1945,7 @@ export default {
     "25",
     "épisodes de Karima en deux saisons"
    ],
-   "tx": "La saison 2 de la série animée Karima s'achève en juillet 2026 et porte la série à 25 épisodes. La plateforme HUB JEUNE, réalisée par le Consortium Hub Jeune dont nous sommes membre, ouvre en août avec dix modules. En octobre, son pilote au Salamat forme 48 femmes.",
+   "tx": "La saison 2 de la série animée Karima s'achève en juillet 2026 et porte la série à 25 épisodes. La plateforme HUB JEUNE, réalisée par le Consortium Hub Jeune, dont nous sommes membre, ouvre en août avec dix modules. En octobre, son pilote au Salamat forme 48 femmes.",
    "u": [
     "Lire l'article du bureau régional du SWEDD",
     "https://www.sweddafrica.org/en/karima-new-animated-series-sparks-dialogue-girls-rights-chad"
@@ -2000,7 +2000,7 @@ export default {
     "2 405",
     "femmes interrogées dans dix provinces"
    ],
-   "tx": "L'enquête de référence du SWEDD+ mesure la participation des femmes à la prévention et au règlement des conflits. Elles gèrent les tensions au quotidien, mais seules 18,0 % des femmes interrogées y participent activement. Le rapport est remis avec une cartographie des acteurs.",
+   "tx": "L'enquête de référence du SWEDD+ mesure la participation des femmes aux mécanismes de prévention et de règlement des conflits. Elles gèrent les tensions au quotidien, mais seules 18,0 % des femmes interrogées participent activement à ces mécanismes. Le rapport est remis avec une cartographie des acteurs.",
    "photo": "femmes-espace-sur-swedd.jpg"
   },
   {
@@ -2136,7 +2136,7 @@ export default {
    {
     "f": "formation-salle-entrepreneuriat-1000.jpg",
     "alt": "Un formateur debout dans une salle de classe, devant des participantes et des participants assis",
-    "l": "Session de formation en entrepreneuriat agro-pastoral.",
+    "l": "Session de formation en entrepreneuriat agropastoral.",
     "c": "Photo Synergie Sahel",
     "w": 1000,
     "h": 750
@@ -2277,14 +2277,14 @@ export default {
      {
       "fonction": "Directeur des programmes",
       "nom": "Ibrahim Kabo Gari Togbao",
-      "parcours": "Ibrahim Kabo Gari Togbao dirige les programmes de Synergie Sahel. Il apporte une expérience des politiques publiques, des projets numériques et du développement du secteur privé au Sahel et en Afrique centrale.\n\nÀ la Delivery Unit du ministère de la Santé publique du Tchad, il a appuyé des programmes d'amélioration du système de santé. Avant cela, il a coordonné pour le gouvernement le développement des zones économiques, élaboré la Politique nationale de l'entrepreneuriat des jeunes et mis à jour la Stratégie nationale de l'entrepreneuriat.\n\nÉconomiste-statisticien, il est diplômé de l'Université Cheikh Anta Diop de Dakar en économétrie et en banque et finance.",
+      "parcours": "Ibrahim Kabo Gari Togbao dirige les programmes de Synergie Sahel. Il apporte une expérience des politiques publiques, des projets numériques et du développement du secteur privé au Sahel et en Afrique centrale.\n\nÀ la Delivery Unit du ministère de la Santé publique du Tchad, il a appuyé des programmes d'amélioration du système de santé. Avant cela, il a coordonné pour le gouvernement le développement des zones économiques, élaboré la Politique nationale d'entrepreneuriat des jeunes et mis à jour la Stratégie nationale de l'entrepreneuriat.\n\nÉconomiste-statisticien, il est diplômé de l'Université Cheikh Anta Diop de Dakar en économétrie et en banque et finance.",
       "linkedin": "https://www.linkedin.com/in/ibrahim-kabo-b36235108/",
       "photo": "ibrahim-kabo-gari.jpg"
      },
      {
       "fonction": "Directrice des programmes numériques",
       "nom": "Nadia Traoré",
-      "parcours": "Nadia Traoré dirige les programmes numériques de Synergie Sahel. Elle a conduit les deux saisons de la série animée Karima (25 épisodes) et la plateforme d'apprentissage Hub Jeune (10 modules), de la production jusqu'à l'évaluation des résultats. Elle a coordonné les plateformes Zottle (pour la collecte et la visualisation des données) et C-VIT (Chad Conflict and Violence Tracker).\n\nAvant de rejoindre Synergie Sahel, elle a été responsable de la communication de projets agricoles en Afrique de l'Est et de l'Ouest.\n\nNadia Traoré est titulaire d'une licence en communication numérique de l'Institut supérieur de la communication et du multimédia et d'un DEUG en lettres modernes de l'Université Norbert Zongo."
+      "parcours": "Nadia Traoré dirige les programmes numériques de Synergie Sahel. Elle a piloté les deux saisons de la série animée Karima (25 épisodes) et la plateforme d'apprentissage HUB JEUNE (10 modules), de la production jusqu'à l'évaluation des résultats. Elle a coordonné les plateformes Zottle (pour la collecte et la visualisation des données) et C-VIT (Chad Conflict and Violence Tracker).\n\nAvant de rejoindre Synergie Sahel, elle a été responsable de la communication de projets agricoles en Afrique de l'Est et de l'Ouest.\n\nNadia Traoré est titulaire d'une licence en communication numérique de l'Institut supérieur de la communication et du multimédia et d'un DEUG en lettres modernes de l'Université Norbert Zongo."
      }
     ]
    },
@@ -2299,7 +2299,7 @@ export default {
      {
       "fonction": "Membre du board consultatif",
       "nom": "Walendom Koulamnodji Abel",
-      "parcours": "Architecte-urbaniste, plus de trente ans en planification urbaine et en infrastructures. Ancien secrétaire général du ministère chargé de l'urbanisme, ancien directeur de programme-pays d'ONU-Habitat en RDC. Expert en aménagement urbain de l'étude des marchés de N'Djaména pour la Coopération suisse."
+      "parcours": "Architecte-urbaniste, plus de trente ans d'expérience en planification urbaine et en infrastructures. Ancien secrétaire général du ministère chargé de l'Urbanisme, ancien directeur de programme-pays d'ONU-Habitat en RDC. Expert en aménagement urbain de l'étude des marchés de N'Djaména pour la Coopération suisse."
      },
      {
       "fonction": "Membre du board consultatif",
@@ -2632,14 +2632,14 @@ export default {
      {
       "h": "Quels aménagements seraient viables",
       "p": [
-       "Le Bureau de la coopération suisse veut savoir comment fonctionnent les marchés où se vendent les légumes frais et les produits transformés localement, ce que perdent les vendeurs faute de stockage, et quels aménagements seraient viables. L'étude compare trois scénarios d'évolution à trois à cinq ans."
+       "Le Bureau de la coopération suisse veut savoir comment fonctionnent les marchés où se vendent les légumes frais et les produits transformés localement, ce que perdent les vendeurs faute de stockage, et quels aménagements seraient viables. L'étude compare trois scénarios d'évolution sur un horizon de trois à cinq ans."
       ]
      },
      {
       "h": "Comment nous mesurons",
       "p": [
        "Les assistants de collecte, formés le 23 novembre 2026, saisissent les questionnaires sur Zottle, la plateforme de collecte de Synergie Sahel. Chaque lot est pesé et son prix ramené au kilogramme ou au litre. Les pertes sont relevées sur les étals, produit par produit.",
-       "Aux points d'arrivée des marchandises, les équipes relèvent à l'aube l'origine, l'emballage, l'état et le coût de transport des chargements. Les données remises au Bureau ne contiennent ni nom ni téléphone, et la position des personnes interrogées est arrondie à environ 100 m."
+       "Aux points d'arrivée des marchandises, les équipes relèvent à l'aube l'origine, l'emballage, l'état et le coût de transport des chargements. Les données remises au Bureau ne contiennent ni nom ni téléphone, et la position des personnes interrogées est arrondie à environ 100 m près."
       ],
       "table": {
        "head": [
@@ -2681,9 +2681,9 @@ export default {
      {
       "h": "Premiers constats",
       "p": [
-       "Ces constats portent sur les données recueillies du 2 au 5 décembre 2026, remises au Bureau le 7 décembre. Ils seront complétés et vérifiés par la suite de la collecte.",
-       "Sur les trois jours précédant l'entretien, 80 % des vendeurs n'ont pas pu vendre toute leur marchandise au prix normal, et 30 % ont perdu au moins un cinquième de leur stock. Un vendeur type perd 8 % de sa marchandise en trois jours : 12,5 % pour les racines et tubercules comme le taro ou la patate douce, 3 % pour les légumes-feuilles comme l'oseille. La chaleur et le manque de clients sont cités chacun par 60 % des vendeurs. Un local où laisser les produits la nuit, à 100 m de l'étal, intéresse 83 % d'entre eux, et plus de la moitié de ces vendeurs paieraient au moins 300 FCFA par caisse et par nuit.",
-       "Parmi les vendeurs, 87 % paient un droit de place, le plus souvent 100 FCFA par jour, versé surtout au percepteur de la commune ou de la mairie centrale. Avec le nettoyage, le gardiennage et l'eau, la moitié d'entre eux paient au moins 150 FCFA par jour. Pourtant 83 % n'ont aucun document qui leur garantit leur place, 48 % disent ne rien recevoir en échange de ce qu'ils paient et 36 % ont été déplacés ou chassés d'un lieu de vente depuis deux ans. Hors des marchés, 72 % des vendeurs disent s'être installés faute de place à l'intérieur.",
+       "Ces constats portent sur les données recueillies du 2 au 5 décembre 2026, remises au Bureau le 7 décembre. Ils seront complétés et vérifiés dans la suite de la collecte.",
+       "Au cours des trois jours précédant l'entretien, 80 % des vendeurs n'ont pas pu vendre toute leur marchandise au prix normal, et 30 % ont perdu au moins un cinquième de leur stock. Un vendeur type perd 8 % de sa marchandise en trois jours : 12,5 % pour les racines et tubercules comme le taro ou la patate douce, 3 % pour les légumes-feuilles comme l'oseille. La chaleur et le manque de clients sont cités chacun par 60 % des vendeurs. Un local où laisser les produits la nuit, à 100 m de l'étal, intéresse 83 % d'entre eux, et plus de la moitié de ces vendeurs paieraient au moins 300 FCFA par caisse et par nuit.",
+       "Parmi les vendeurs, 87 % paient un droit de place, le plus souvent 100 FCFA par jour, versé surtout au percepteur de la commune ou de la mairie centrale. Avec le nettoyage, le gardiennage et l'eau, la moitié d'entre eux paient au moins 150 FCFA par jour. Pourtant, 83 % n'ont aucun document qui leur garantisse leur place, 48 % disent ne rien recevoir en échange de ce qu'ils paient et 36 % ont été déplacés ou chassés d'un lieu de vente depuis deux ans. Hors des marchés, 72 % des vendeurs disent s'être installés là faute de place à l'intérieur.",
        "Les prix au kilogramme viennent des 56 achats pesés du 2 au 4 décembre 2026. La tomate se vend couramment 664 FCFA le kilo, l'oignon 775 FCFA et l'oseille 281 FCFA."
       ],
       "table": {
@@ -2734,7 +2734,7 @@ export default {
      {
       "h": "La collecte se poursuit",
       "p": [
-       "Les relevés en supérette, au dépôt de gros de Dombolo et chez les producteurs des alentours complètent la collecte de décembre. Les résultats nourriront le calcul des trois scénarios, dont un service de stockage payé à la caisse dans les marchés existants."
+       "Les relevés en supérette, au dépôt de gros de Dombolo et chez les producteurs des alentours complètent la collecte de décembre. Les résultats nourriront le calcul des trois scénarios, dont un service de stockage payé par caisse dans les marchés existants."
       ]
      }
     ],
@@ -2792,7 +2792,7 @@ export default {
      {
       "h": "Des événements validés avant publication",
       "p": [
-       "Le C-VIT reprend la série historique du Centre de recherches en anthropologie et sciences humaines (CRASH) et la présente sous forme de carte, de tableau de bord et de fiches d'événements. Les violences basées sur le genre y sont suivies au même rang que les autres conflits, avec la cartographie des services de prise en charge.",
+       "Le C-VIT reprend la série historique du Centre de recherches en anthropologie et sciences humaines (CRASH) et la présente sous forme de carte, de tableau de bord et de fiches d'événements. Les violences basées sur le genre y sont suivies au même titre que les autres conflits, avec la cartographie des services de prise en charge.",
        "Des relais de terrain saisissent les nouveaux cas, y compris sans connexion : la fiche part au retour du réseau. Aucun cas n'est publié avant sa validation par l'administrateur de la plateforme."
       ]
      },
@@ -2870,11 +2870,11 @@ export default {
      {
       "n": "160",
       "l": "employés interrogés sur la qualité de leur emploi.",
-      "d": "Revenu, conditions matérielles, temps de travail, protections sociales, voix et représentation, satisfaction : chaque dimension est notée sur 10."
+      "d": "Revenu, conditions matérielles, temps de travail, protection sociale, voix et représentation, satisfaction : chaque dimension est notée sur 10."
      },
      {
       "n": "0,8 sur 10",
-      "l": "note moyenne des protections sociales dans les entreprises du projet.",
+      "l": "note moyenne de la protection sociale dans les entreprises du projet.",
       "d": "C'est la dimension la plus basse de l'enquête et un chantier commun à toutes les entreprises accompagnées."
      },
      {
@@ -2976,13 +2976,13 @@ export default {
       "h": "Où et comment se règlent les conflits",
       "p": [
        "Le règlement des conflits reste informel dans 66,1 % des cas. Il passe par les chefferies traditionnelles et les leaders religieux, dont l'ouverture aux femmes varie d'une localité à l'autre et repose rarement sur une règle écrite.",
-       "Les écarts entre provinces sont considérables : 66,2 % de participation active au Lac, aucune déclarée au Batha et au Mayo-Kebbi Est. La participation progresse là où l'urgence sécuritaire a redistribué les rôles, où des autorités locales l'ont légitimée et où un appui organisationnel existe."
+       "Les écarts entre provinces sont considérables : 66,2 % de participation active au Lac, aucune déclarée au Batha ni au Mayo-Kebbi Est. La participation progresse là où l'urgence sécuritaire a redistribué les rôles, où des autorités locales l'ont légitimée et où un appui organisationnel existe."
       ]
      },
      {
       "h": "Les freins cités par les femmes",
       "p": [
-       "Les obstacles relèvent de registres différents, culturels, institutionnels et politiques, qui appellent des réponses distinctes."
+       "Les obstacles relèvent de registres différents (culturels, institutionnels et politiques), qui appellent des réponses distinctes."
       ],
       "table": {
        "head": [
@@ -3031,14 +3031,14 @@ export default {
     "slug": "renfort-salamat",
     "publie": true,
     "titre": "Au Salamat, le coaching des agri-preneurs se fait sur leur exploitation",
-    "chapo": "Le projet RENFORT, financé par le FIDA, le FEM et l'Union européenne, vise à accroître les revenus en milieu rural en accompagnant des jeunes et des femmes qui produisent et transforment. Depuis Am Timan, notre centre d'incubation accompagne 480 agri-preneurs du Salamat. Une première cohorte de 58 entrepreneurs a d'abord été diagnostiquée, puis suivie par un coaching au plus près de leurs activités.",
+    "chapo": "Le projet RENFORT, financé par le FIDA, le FEM et l'Union européenne, vise à accroître les revenus en milieu rural en accompagnant des jeunes et des femmes qui produisent et transforment. Depuis Am-Timan, notre centre d'incubation accompagne 480 agri-preneurs du Salamat. Une première cohorte de 58 entrepreneurs a d'abord été diagnostiquée, puis a bénéficié d'un coaching au plus près de ses activités.",
     "programme": "RENFORT",
     "partenaires": "FIDA, FEM, Union européenne",
     "zone": "Province du Salamat",
     "periode": "Depuis janvier 2026",
     "une": {
      "n": "480",
-     "l": "agri-preneurs accompagnés au Salamat par notre centre d'incubation d'Am Timan"
+     "l": "agri-preneurs accompagnés au Salamat par notre centre d'incubation d'Am-Timan"
     },
     "points": {
      "n": "480",
@@ -3067,7 +3067,7 @@ export default {
      },
      {
       "n": "8 binômes",
-      "l": "de coachs, en technique et en agribusiness, encadrés par 2 superviseurs basés à Am Timan.",
+      "l": "de coachs, en technique et en agribusiness, encadrés par 2 superviseurs basés à Am-Timan.",
       "d": "Méthode « voir, faire, analyser » et suivi des visites par GPS."
      }
     ],
@@ -3083,14 +3083,14 @@ export default {
       "h": "Des modules communs et un appui par filière",
       "p": [
        "Le coaching se tient sur l'exploitation, ce qui permet aux femmes qui ne peuvent pas s'absenter du foyer d'en bénéficier.",
-       "Un module suivi par tous porte sur la formalisation, avec le montage du dossier et l'accompagnement au guichet, sur la gestion, avec un cahier de caisse en images conçu pour les personnes peu lettrées, et sur le numérique, avec la configuration de WhatsApp Business.",
-       "Les maraîchers travaillent l'irrigation, le stockage des oignons en cases aérées et la vente groupée vers Am Timan. Les éleveurs travaillent la vaccination, les rations et le calendrier de vente autour de la Tabaski et du Ramadan."
+       "Un module suivi par tous porte sur la formalisation, avec le montage du dossier et l'accompagnement au guichet ; sur la gestion, avec un cahier de caisse en images conçu pour les personnes peu lettrées ; et sur le numérique, avec la configuration de WhatsApp Business.",
+       "Les maraîchers travaillent l'irrigation, le stockage des oignons en cases aérées et la vente groupée vers Am-Timan. Les éleveurs travaillent la vaccination, les rations et le calendrier de vente autour de la Tabaski et du ramadan."
       ]
      },
      {
       "h": "Un suivi mensuel jusqu'à la fin de chaque cohorte",
       "p": [
-       "La deuxième cohorte, à Am Timan et dans le département d'Aboudeïa, suit le même parcours. Les indicateurs suivis chaque mois, ventilés par sexe et par âge, comptent les entrepreneurs accompagnés, les plans d'appui validés, les séances de coaching et les plans d'affaires produits. Ils diront, à la fin de chaque cohorte, ce que le coaching a produit."
+       "La deuxième cohorte, à Am-Timan et dans le département d'Aboudeïa, suit le même parcours. Les indicateurs suivis chaque mois, ventilés par sexe et par âge, comptent les entrepreneurs accompagnés, les plans d'appui validés, les séances de coaching et les plans d'affaires produits. Ils diront, à la fin de chaque cohorte, ce que le coaching a produit."
       ]
      }
     ],
@@ -3100,7 +3100,7 @@ export default {
     "slug": "swedd-communication",
     "publie": true,
     "titre": "536 394 personnes touchées en cinq mois par les messages du SWEDD+ sur Facebook",
-    "chapo": "Nous animons la communication digitale du projet SWEDD+ Tchad. De janvier à mai 2026, sans aucun budget publicitaire, la page Facebook du projet a enregistré près de 1,2 million de vues sur la scolarisation des filles, l'autonomisation économique des femmes et la santé de la reproduction.",
+    "chapo": "Nous animons la communication digitale du projet SWEDD+ Tchad. De janvier à mai 2026, sans aucun budget publicitaire, la page Facebook du projet a enregistré près de 1,2 million de vues pour des contenus sur la scolarisation des filles, l'autonomisation économique des femmes et la santé de la reproduction.",
     "programme": "SWEDD+",
     "partenaires": "Banque mondiale, Gouvernement du Tchad",
     "zone": "Tchad",
@@ -3143,7 +3143,7 @@ export default {
       "h": "Une ligne éditoriale ancrée dans les provinces",
       "p": [
        "Les publications montrent les activités des ONG partenaires dans les provinces et rendent compte des actions menées. Janvier 2026 reste le mois de référence, avec 426 647 vues et 8 086 interactions portées par des contenus de terrain.",
-       "La fréquence de publication, 81 contenus sur 28 jours, est jugée au-dessus de la moyenne des pages comparables par Meta."
+       "Meta juge la fréquence de publication, 81 contenus sur 28 jours, supérieure à la moyenne des pages comparables."
       ]
      },
      {
@@ -3155,8 +3155,8 @@ export default {
      {
       "h": "Une audience à féminiser",
       "p": [
-       "L'audience Facebook reste majoritairement masculine, et les liens vers les ressources externes n'ont été cliqués que cinq fois entre janvier et mai.",
-       "Depuis le 24 mai 2026, trois campagnes de publications sponsorisées ont été lancées pour la première fois, pour un budget total de 66,10 dollars US. La féminisation de l'audience fait partie des axes retenus pour la suite."
+       "L'audience Facebook reste majoritairement masculine, et les liens vers les ressources externes n'ont reçu que cinq clics entre janvier et mai.",
+       "Depuis le 24 mai 2026, trois campagnes de publications sponsorisées ont été lancées, les premières du projet, pour un budget total de 66,10 dollars US. La féminisation de l'audience fait partie des axes retenus pour la suite."
       ]
      }
     ],
@@ -3211,28 +3211,28 @@ export default {
       "h": "Illalsalam, un village pour parler de sujets difficiles",
       "p": [
        "La campagne de communication du projet SWEDD+ s'adresse d'abord aux jeunes de 12 à 18 ans. La série leur donne des personnages à suivre : Karima, ses amis et les adultes qui les entourent, dans un village du Sahel tchadien.",
-       "La première saison aborde la scolarisation des filles, le mariage précoce et les violences basées sur le genre autour d'une héroïne de 12 ans. La seconde la retrouve quatre ans plus tard, avec un Espace Sûr que les jeunes veulent rénover et une émission de radio, « Illalsalam Debout », où ils prennent la parole."
+       "La première saison aborde la scolarisation des filles, le mariage précoce et les violences basées sur le genre autour d'une héroïne de 12 ans. La seconde la retrouve quatre ans plus tard, avec un espace sûr que les jeunes veulent rénover et une émission de radio, « Illalsalam Debout », où ils prennent la parole."
       ]
      },
      {
       "h": "Des personnages face à leurs choix",
       "p": [
        "Aïcha affronte les manœuvres d'un notable autour de son mariage. Kadji, piégée par un photomontage diffusé en ligne, trouve de l'aide auprès de son groupe. Adjiné, vendeuse de beignets mariée à quatorze ans, rompt vingt années de silence.",
-       "Les hommes ont leur part dans le récit : Idriss est un allié constant, Ousmane change peu à peu d'avis et l'imam Hassan joue les médiateurs. Chaque épisode de la saison 2 se termine par la confidence d'un personnage, à la première personne."
+       "Les hommes ont leur part dans le récit : Idriss est un allié constant, Ousmane change peu à peu d'avis et l'imam Hassan joue le rôle de médiateur. Chaque épisode de la saison 2 se termine par la confidence d'un personnage, à la première personne."
       ]
      },
      {
       "h": "Une écriture discutée avec le projet et l'administration",
       "p": [
        "Nous avons conduit la saison 2 en consortium avec Green Concept, de janvier à juillet 2026. Les scénarios, les personnages, les dessins, les voix puis les épisodes ont été soumis étape par étape à un comité qui réunit l'unité de gestion du SWEDD+ et des cadres du ministère chargé du Plan.",
-       "Ces séances ont pesé sur l'histoire. En juin 2026, le comité a recommandé que Karima consulte un notable du village avant de rénover l'Espace Sûr, afin que l'initiative des jeunes respecte les usages de la communauté."
+       "Ces échanges ont pesé sur l'histoire. En juin 2026, le comité a recommandé que Karima consulte un notable du village avant de rénover l'espace sûr, afin que l'initiative des jeunes respecte les usages de la communauté."
       ]
      },
      {
       "h": "La diffusion a commencé, l'effet reste à mesurer",
       "p": [
        "Les épisodes de la saison 2 sont mis en ligne depuis août 2026 sur la chaîne YouTube du projet. Nous avons aussi recommandé une diffusion à la télévision, sur les radios communautaires et lors de projections dans les villages.",
-       "Nous ne savons pas encore si la série fait évoluer les opinions. Notre rapport de clôture propose de suivre son audience, puis les connaissances et les attitudes déclarées par le public. La série appartient au projet SWEDD+ Tchad, qui peut continuer à la diffuser après la fin de nos travaux."
+       "Nous ne savons pas encore si la série fait évoluer les opinions. Notre rapport de clôture propose de suivre l'audience de la série, puis les connaissances et les attitudes déclarées par le public. La série appartient au projet SWEDD+ Tchad, qui peut continuer à la diffuser après la fin de nos travaux."
       ]
      }
     ],
@@ -3242,14 +3242,14 @@ export default {
     "slug": "hub-jeune-salamat",
     "publie": true,
     "titre": "Au Salamat, toutes les femmes équipées d'un téléphone ont su utiliser seules HUB JEUNE",
-    "chapo": "En octobre 2026, 48 femmes d'Am Timan ont découvert HUB JEUNE, la plateforme d'apprentissage du projet SWEDD+. En quinze jours, 17 d'entre elles ont terminé une formation et réussi le test final. Dix-neuf autres n'ont pas pu s'inscrire, faute de téléphone Android.",
+    "chapo": "En octobre 2026, 48 femmes d'Am-Timan ont découvert HUB JEUNE, la plateforme d'apprentissage du projet SWEDD+. En quinze jours, 17 d'entre elles ont terminé une formation et réussi le test final. Dix-neuf autres n'ont pas pu s'inscrire, faute de téléphone Android.",
     "programme": "SWEDD+",
     "partenaires": "Banque mondiale, Gouvernement du Tchad, Consortium Hub Jeune, AJRPS-BADIA",
     "zone": "Province du Salamat",
     "periode": "Octobre 2026",
     "une": {
      "n": "48",
-     "l": "femmes formées à la plateforme HUB JEUNE à Am Timan en octobre 2026"
+     "l": "femmes formées à la plateforme HUB JEUNE à Am-Timan en octobre 2026"
     },
     "points": {
      "n": "48",
@@ -3272,7 +3272,7 @@ export default {
     "chiffres": [
      {
       "n": "48",
-      "l": "femmes formées, sur les 50 membres de deux groupements d'Am Timan.",
+      "l": "femmes formées, sur les 50 membres de deux groupements d'Am-Timan.",
       "d": "Quatre groupes, deux journées chacun, du 12 au 22 octobre 2026."
      },
      {

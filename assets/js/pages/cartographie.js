@@ -48,7 +48,7 @@ function ficheProvince(n) {
     .map(k => [k, cLocal(k).length])
     .sort((a, b) => b[1] - a[1]);
   const pos = rang.findIndex(r => r[0] === n) + 1;
-  return `<div class="pv-card"><div class="pv-head"><h3 class="h3">${esc(n)}</h3><p>${typo(l.length ? `${l.length} projet${l.length > 1 ? "s" : ""} nomme${l.length > 1 ? "nt" : ""} cette province, ${pos}e rang sur 23. ${cNat} programmes nationaux s'y ajoutent.` : `Aucun projet du registre ne nomme cette province. ${cNat} programmes nationaux la couvrent en principe.`)}</p></div>
+  return `<div class="pv-card"><div class="pv-head"><h3 class="h3">${esc(n)}</h3><p>${typo(l.length ? `${l.length} projet${l.length > 1 ? "s" : ""} nomme${l.length > 1 ? "nt" : ""} cette province, ${pos}${pos === 1 ? "er" : "e"} rang sur 23. ${cNat} programmes nationaux s'y ajoutent.` : `Aucun projet du registre ne nomme cette province. ${cNat} programmes nationaux la couvrent en principe.`)}</p></div>
 ${
   l.length
     ? `<div class="pv-cols"><div><h4>Domaines</h4>${cBarres(dom, l.length)}</div><div><h4>Bailleurs</h4>${cBarres(ba.slice(0, 7), l.length)}</div></div>
@@ -111,7 +111,7 @@ ${pubZottle()}
 <div><h3 class="h3">Par domaine</h3>${cBarres(dom, CORDIS.length)}<p class="note">${typo("Un projet peut relever de plusieurs domaines.")}</p></div>
 <div><h3 class="h3">Par bailleur</h3>${cBarres(ba.slice(0, 8), ba[0][1])}<p class="note">${typo(`Les huit premiers sur ${ba.length}. Un projet cofinancé compte pour chacun de ses bailleurs.`)}</p></div>
 <div><h3 class="h3">Par province</h3>${cBarres(rang.filter(r => r[1]).slice(0, 8), rang[0][1])}<p class="note">${typo(`Provinces les plus souvent nommées. ${vides.length ? "Aucune source ne nomme : " + vides.join(", ") + "." : "Toutes les provinces sont nommées au moins une fois."}`)}</p></div>
-<div><h3 class="h3">Par statut</h3>${cBarres(st, CORDIS.length)}<p class="note">${typo(`${cNat} programmes ont une couverture nationale ou régionale. ${flou} projets annoncent des provinces sans les nommer : ils n'apparaissent pas sur la carte.`)}</p></div>
+<div><h3 class="h3">Par statut</h3>${cBarres(st, CORDIS.length)}<p class="note">${typo(`Le registre compte ${cNat} programmes à couverture nationale ou régionale, ainsi que ${flou} projets qui annoncent des provinces sans les nommer : ces derniers n'apparaissent pas sur la carte.`)}</p></div>
 </div></section>
 <section class="sec pb-xl">${enteteSection("Comment le registre est établi")}
 <div class="cx-met">

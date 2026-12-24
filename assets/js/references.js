@@ -76,12 +76,12 @@ export function lancerReferences(q) {
     else if (!touchees.length)
       ecrire(
         m.length ? "Tout le pays" : "",
-        m.length ? `${debut}${pluriel(m.length, "mandat")} à portée nationale` : ""
+        m.length ? `${debut}${pluriel(m.length, "mandat")} de portée nationale` : ""
       );
     else
       ecrire(
         pluriel(touchees.length, "province"),
-        `${debut}${pluriel(m.length, "mandat")}${nat ? `, dont ${nat} à portée nationale` : ""}`
+        `${debut}${pluriel(m.length, "mandat")}${nat ? `, dont ${nat} de portée nationale` : ""}`
       );
     cle.classList.toggle("est-muette", !touchees.length);
     carte.montrer({

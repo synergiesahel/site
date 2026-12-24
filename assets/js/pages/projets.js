@@ -104,7 +104,7 @@ ${groupe("Numérique", "Nos plateformes, conçues pour le terrain", "Produits de
 /* ===== Fin de page ===== */
 const preuve = () => `<section class="ac hg"><div class="ac-in hg-grille">
 <div>${titre("La preuve se relève sur place")}
-<p class="ac-p">${esc(typo("Nos équipes pèsent, comptent et interrogent là où le mandat s'exécute. Les récits d'impact donnent la méthode et les chiffres de plusieurs de ces missions."))}</p>
+<p class="ac-p">${esc(typo("Nos équipes pèsent, comptent et interrogent là où le mandat s'exécute. Les récits d'impact donnent la méthode et les chiffres de plusieurs de nos missions."))}</p>
 <p class="hg-liens">${lienFleche("Lire les récits d'impact", "/impact/")} ${lienFleche("Voir les projets d'appui à l'entrepreneuriat, tous bailleurs confondus", "/cartographie/")}</p></div>
 ${figure("marches-pesee-marche-couvert-1000.jpg", "hg-photo", "(max-width: 899px) calc(100vw - 40px), 640px")}
 </div></section>`;
@@ -115,5 +115,5 @@ const SUITES = [
 ];
 
 export function pageProjets() {
-  return [tete(), references(), preuve(), finDePage("Confier un mandat comparable au Tchad", SUITES)].join("\n");
+  return [tete(), references(), preuve(), finDePage("Nous confier un mandat du même type au Tchad", SUITES)].join("\n");
 }
