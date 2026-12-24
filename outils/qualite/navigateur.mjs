@@ -129,6 +129,20 @@ async function parcourir(racine, port, format) {
     );
     await route.fulfill({ response: r, body: corps });
   });
+  /* Une photo peinte une première fois avec decoding="async" peut manquer sur la capture, même décodée ensuite :
+     changer l'attribut ne la fait pas repeindre. Les photos sont donc servies sans différé, dès le HTML et de la
+     même façon sur les deux copies. */
+  await contexte.route(
+    u => u.origin === new URL(base).origin && !/\.\w+$/.test(u.pathname),
+    async route => {
+      if (route.request().resourceType() !== "document") return route.fallback();
+      const r = await route.fetch();
+      const corps = (await r.text())
+        .replaceAll('decoding="async"', 'decoding="sync"')
+        .replaceAll('loading="lazy"', 'loading="eager"');
+      await route.fulfill({ response: r, body: corps });
+    }
+  );
   const resultats = {};
   const liste = adresses(racine);
   /* Trois pages à la fois. */
