@@ -67,3 +67,6 @@ export function sourceWebp(dossier, f, w, sizes, largeurs = [480, 800, 1600]) {
   const ws = [...new Set(largeurs.map(x => Math.min(x, w)))];
   return `<source type="image/webp" srcset="${ws.map(x => `/assets/${dossier}/webp/${base}-${x}.webp ${x}w`).join(", ")}" sizes="${sizes}">`;
 }
+
+/** Vrai si le visiteur demande moins d'animations. */
+export const calme = () => !!window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;

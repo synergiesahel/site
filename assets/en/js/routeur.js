@@ -2,7 +2,7 @@
 // Au premier affichage, le HTML écrit par outils/generer.mjs est conservé tel quel s'il correspond au script
 // (même empreinte data-h) : seuls les comportements sont branchés. Navigateur seulement.
 import { PAGES, P404 } from "./pages.js";
-import { $, SITE, empreinte } from "./outils.js";
+import { $, SITE, calme, empreinte } from "./outils.js";
 import { autreLangue } from "./langue.js";
 import { lancerCarrousel, animer } from "./animations.js";
 import { quitterAccueil } from "./mouvement.js";
@@ -53,7 +53,7 @@ function afficher() {
 /** Changement de page : l'ancienne s'efface, la nouvelle monte légèrement (API View Transitions, styles « Changement
  * de page » de site.css). Sans cette API, ou si le visiteur demande moins d'animations, la page change aussitôt. */
 function route() {
-  if (premier || !document.startViewTransition || matchMedia("(prefers-reduced-motion: reduce)").matches) afficher();
+  if (premier || !document.startViewTransition || calme()) afficher();
   else document.startViewTransition(afficher);
 }
 /** Convertit les anciennes adresses en #/, intercepte les clics sur les liens internes, affiche la page. */

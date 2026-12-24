@@ -18,6 +18,17 @@ const titre = (t, cls = "") => `<h2 class="ac-t${cls ? " " + cls : ""}" data-mot
 const photo = (f, w, h, alt, sizes, o = {}) =>
   `<picture>${sourceWebp("photos", f, w, sizes)}<img src="/assets/photos/${f}" alt="${esc(alt)}" width="${w}" height="${h}"${o.tot ? "" : ' loading="lazy"'} decoding="async"${o.pos ? ` style="object-position:${o.pos}"` : ""}></picture>`;
 
+/* Photos décrites dans src/data/photos.json : taille, texte de remplacement et légende y sont lus. */
+const FICHES = Object.fromEntries(
+  Object.values(PHOTOS)
+    .flat()
+    .map(p => [p.f, p])
+);
+
+/** Bouton pause des animations qui tournent seules ; mouvement.js change son libellé. */
+const boutonPause = (cls = "") =>
+  `<button type="button" class="sc-pause${cls}" aria-label="Pause the animation"><span aria-hidden="true"></span></button>`;
+
 /* ===== Ouverture : la carte, les voisins et les photos, puis quatre étapes ===== */
 
 /* Photos ouvertes l'une après l'autre depuis le lieu où elles ont été prises. */
@@ -114,7 +125,7 @@ const ouverture = () => `<section class="ac ouv">
 <p class="oz-lede">Synergie Sahel designs, delivers and evaluates development programmes across Chad: studies and surveys, incubation, technical assistance and data platforms.</p>
 <a class="ac-bouton" href="/en/contact/">Work with us ${ARR}</a>
 </div>
-<div class="oz-photos">${RELEVES.map((r, i) => `<figure class="oz-photo${i ? "" : " est-la"}" data-ville="${esc(r.v)}"><div class="oz-cache">${photo(r.f, r.w, r.h, r.alt, "(max-width: 899px) 46vw, 26vw", { tot: !i, pos: r.pos })}</div><figcaption><b>${esc(r.v === "Am-Timan" ? "Salamat" : r.v)}</b> ${esc(typo(r.c))}</figcaption></figure>`).join("")}</div></div>
+<div class="oz-photos">${RELEVES.map((r, i) => `<figure class="oz-photo${i ? "" : " est-la"}" data-ville="${esc(r.v)}"><div class="oz-cache">${photo(r.f, r.w, r.h, r.alt, "(max-width: 899px) 37vw, 20vw", { tot: !i, pos: r.pos })}</div><figcaption><b>${esc(r.v === "Am-Timan" ? "Salamat" : r.v)}</b> ${esc(typo(r.c))}</figcaption></figure>`).join("")}</div>${boutonPause(" oz-pause")}</div>
 <div class="oz-pas">${ETAPES.map(e => `<article class="oz-etape"><div>${titre(esc(e.t))}<p class="ac-p">${esc(typo(e.d))}</p>${lienFleche(esc(e.l[0]), e.l[1])}</div></article>`).join("")}</div>
 </section>`;
 
@@ -202,19 +213,13 @@ const defile =
 
 /* ===== Expertises : grands titres, une photo qui suit la lecture ===== */
 const PHOTOS_EXP = {
-  "etudes-et-enquetes": ["marches-pertes-oranges-1000.jpg", 1000, 750],
-  "entrepreneuriat-et-incubation": ["suivi-maraicher.jpg", 750, 1000],
-  "assistance-technique": ["rencontre-partenaires-autorites-1000.jpg", 1000, 749],
-  "suivi-evaluation": ["marches-pesee-marche-couvert-1000.jpg", 1000, 750],
-  "numerique-et-formation": ["formation-salle-entrepreneuriat-1000.jpg", 1000, 750],
-  "genre-et-cohesion-sociale": ["femme-eleveuse-ovins-1000.jpg", 1000, 750]
+  "etudes-et-enquetes": "marches-pertes-oranges-1000.jpg",
+  "entrepreneuriat-et-incubation": "suivi-maraicher.jpg",
+  "assistance-technique": "rencontre-partenaires-autorites-1000.jpg",
+  "suivi-evaluation": "marches-pesee-marche-couvert-1000.jpg",
+  "numerique-et-formation": "formation-salle-entrepreneuriat-1000.jpg",
+  "genre-et-cohesion-sociale": "femme-eleveuse-ovins-1000.jpg"
 };
-/* Texte de remplacement et légende repris de src/data/photos.json. */
-const legendes = Object.fromEntries(
-  Object.values(PHOTOS)
-    .flat()
-    .map(p => [p.f, p])
-);
 const expertises = () => `<section class="ac expert"><div class="ac-in">
 <div class="ac-tete">${titre("Our expertise")}${lienFleche("Our expertise in detail", "/en/expertise/")}</div>
 <div class="ex-grille"><ul class="ex-liste">${DATA.expertises
@@ -225,9 +230,9 @@ const expertises = () => `<section class="ac expert"><div class="ac-in">
   .join("")}</ul>
 <div class="ex-photos" aria-hidden="true">${DATA.expertises
   .map((e, i) => {
-    const [f, w, h] = PHOTOS_EXP[e.s] || [];
-    return f
-      ? `<figure class="ex-photo${i ? "" : " est-la"}">${photo(f, w, h, "", "(max-width: 899px) 1px, 40vw")}<figcaption>${esc(typo((legendes[f] || {}).l || ""))}</figcaption></figure>`
+    const p = FICHES[PHOTOS_EXP[e.s]];
+    return p
+      ? `<figure class="ex-photo${i ? "" : " est-la"}">${photo(p.f, p.w, p.h, "", "(max-width: 899px) 1px, 40vw")}<figcaption>${esc(typo(p.l))}</figcaption></figure>`
       : "";
   })
   .join("")}</div></div>
@@ -288,7 +293,7 @@ ${l
 const nomPlat = p => esc(p.k.split(" · ")[0]);
 const plateformes = () => {
   const [, zottle, hub] = PLATS,
-    cap = legendes["cvit-tableau-de-bord-1000.jpg"];
+    cap = FICHES["cvit-tableau-de-bord-1000.jpg"];
   return `<section class="ac plats"><div class="ac-in"><div class="ac-tete">${titre("Our platforms")}${lienFleche("All platforms", "/en/platforms/")}</div></div>
 <div class="pl-grille">
 <a class="pl pl--cvit" href="${SYNEX}"><span class="pl-txt"><span class="pl-t">Chad Conflict and Violence Tracker, monitoring conflict</span><span class="pl-d">Logone Oriental, Mandoul and Moyen-Chari under continuous monitoring: events recorded by CRASH since 2021, geolocated to village level, with a map of services for GBV survivors.</span><span class="ac-lien">Open the platform ${ARR}</span></span><span class="pl-ecran">${photo(cap.f, cap.w, cap.h, "", "(max-width: 899px) 90vw, 50vw")}</span></a>
@@ -320,15 +325,13 @@ const fin = () => `<section class="ac fin"><div class="ac-in">
 </div></section>`;
 
 /* ===== Scènes dessinées (assets/motions/) ===== */
-const BOUTON_PAUSE =
-  '<button type="button" class="sc-pause" aria-label="Pause the animation"><span aria-hidden="true"></span></button>';
 /** Le marché : la page contient l'image fixe ; mouvement.js pose la version animée à l'entrée dans l'écran. */
 const marche = () =>
-  `<div class="ac sc sc--marche"><picture><source media="(max-width: 640px)" srcset="/assets/motions/marche-mobile-fixe.svg" width="800" height="1400"><img src="/assets/motions/marche-fixe.svg" alt="${esc("At a market, an enumerator records a trader's answers on a tablet; the answers become a chart, which a meeting then uses to tick off a list of decisions.")}" width="1600" height="580" loading="lazy" decoding="async"></picture>${BOUTON_PAUSE}</div>`;
+  `<div class="ac sc sc--marche"><picture><source media="(max-width: 640px)" srcset="/assets/motions/marche-mobile-fixe.svg" width="800" height="1400"><img src="/assets/motions/marche-fixe.svg" alt="${esc("At a market, an enumerator records a trader's answers on a tablet; the answers become a chart, which a meeting then uses to tick off a list of decisions.")}" width="1600" height="580" loading="lazy" decoding="async"></picture>${boutonPause()}</div>`;
 /** La piste : le ciel, les collines, les villages et les points relevés sont des plans séparés que la feuille de style
     fait glisser à des vitesses différentes. Seule la moto est une image animée. */
 const piste = () =>
-  `<div class="ac sc sc--piste"><div class="pi" aria-hidden="true"><i class="pi-ciel"></i><i class="pi-loin"></i><i class="pi-villages"></i><span class="pi-avant"><i></i></span><span class="pi-releves"><i></i></span><img class="pi-moto" src="/assets/motions/piste-moto-fixe.svg" alt="" width="210" height="148" loading="lazy" decoding="async"></div>${BOUTON_PAUSE}</div>`;
+  `<div class="ac sc sc--piste"><div class="pi" aria-hidden="true"><i class="pi-ciel"></i><i class="pi-loin"></i><i class="pi-villages"></i><span class="pi-avant"><i></i></span><span class="pi-releves"><i></i></span><img class="pi-moto" src="/assets/motions/piste-moto-fixe.svg" alt="" width="210" height="148" loading="lazy" decoding="async"></div>${boutonPause()}</div>`;
 
 export function pageHome() {
   return [ouverture, marche, defile, expertises, resultats, recits, mandats, plateformes, partenaires, fin, piste]

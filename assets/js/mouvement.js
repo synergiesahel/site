@@ -1,10 +1,9 @@
 // Mouvements de l'accueil, branchés après l'affichage : titres dont les mots montent, défilé de photos, liste des
 // expertises, compteurs, rail des récits, échelle des mandats. Navigateur seulement. Rien n'est masqué sans
 // JavaScript, ni quand le visiteur demande moins d'animations.
-import { $ } from "./outils.js";
+import { $, calme } from "./outils.js";
 import { lancerScene } from "./scene.js";
 
-const calme = () => window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
 let nettoyer = [];
 
 /* Ajoute la classe « vu » à l'entrée dans l'écran, une seule fois. */
@@ -109,13 +108,15 @@ function lancerDefile() {
   r.addEventListener("focusin", e => tenir(e.target.matches(":focus-visible")));
   r.addEventListener("focusout", () => tenir(false));
   /* Glisser du doigt vers la gauche ou la droite. */
-  let x0 = null;
-  r.addEventListener("touchstart", e => (x0 = e.touches[0].clientX), { passive: true });
+  let doigt = null;
+  r.addEventListener("touchstart", e => (doigt = e.touches[0]), { passive: true });
   r.addEventListener(
     "touchend",
     e => {
-      const d = e.changedTouches[0].clientX - x0;
-      if (Math.abs(d) < 48) return;
+      const d = e.changedTouches[0].clientX - doigt.clientX,
+        v = e.changedTouches[0].clientY - doigt.clientY;
+      /* Un défilement de la page, même un peu en biais, ne change pas la photo. */
+      if (Math.abs(d) < 48 || Math.abs(d) < 1.5 * Math.abs(v)) return;
       arret = true;
       montrer(i + (d < 0 ? 1 : -1));
     },
@@ -181,8 +182,7 @@ function lancerScenes() {
     bouton.onclick = () => {
       arret = anime;
       poser(!arret);
-      s.classList.toggle("est-arrete", arret);
-      bouton.setAttribute("aria-label", arret ? "Relancer l'animation" : "Mettre en pause l'animation");
+      etatPause(bouton, s, arret);
     };
     nettoyer.push(() => {
       clearTimeout(minuteur);
@@ -263,6 +263,8 @@ function lierRail() {
   const lacher = () => {
     tire = false;
     r.classList.remove("tire");
+    /* Le clic qui suit le glissement est ignoré, pas les suivants. */
+    setTimeout(() => (bouge = false));
   };
   addEventListener("pointermove", suivre);
   addEventListener("pointerup", lacher);
@@ -296,13 +298,33 @@ function marquerJour() {
   m.classList.add("a-jour");
 }
 
+/* Bouton pause d'une animation : deux états, deux libellés. */
+function etatPause(bouton, zone, arret) {
+  zone.classList.toggle("est-arrete", arret);
+  bouton.setAttribute("aria-label", arret ? "Relancer l'animation" : "Mettre en pause l'animation");
+}
+
+/* Ouverture : la scène, et le bouton qui fige l'onde, les repères des villes et la suite des photos. */
+function lancerOuverture() {
+  const scene = lancerScene(),
+    bouton = $(".oz-pause");
+  nettoyer.push(scene.arreter);
+  if (!bouton) return;
+  let arret = false;
+  bouton.onclick = () => {
+    arret = !arret;
+    scene.figer(arret);
+    etatPause(bouton, bouton, arret);
+  };
+}
+
 /** Débranche les mouvements de l'accueil ; appelé par routeur.js avant chaque changement de page. */
 export function quitterAccueil() {
   nettoyer.forEach(f => f());
   nettoyer = [];
 }
 export function lieAccueil() {
-  nettoyer.push(lancerScene());
+  lancerOuverture();
   lancerDefile();
   lierExpertises();
   lierRail();
