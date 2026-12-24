@@ -143,8 +143,10 @@ Après l'ajout d'une photo (page, récit ou carrousel) ou d'un portrait, `npm ru
 
 Rubrique Équipe. Le champ `_aide` du fichier rappelle ces règles.
 
-- `sections` : blocs Direction, Board consultatif, Équipe. Chaque profil : `fonction`, `nom`, `parcours` (texte ; une ligne vide, `\n\n` dans le JSON, sépare les paragraphes), `linkedin` (adresse, facultatif), `photo` (fichier dans `assets/equipe/`, facultatif ; à défaut, les initiales s'affichent).
+- `sections` : blocs Direction, Board consultatif, Équipe. Chaque profil : `fonction`, `nom`, `parcours` (texte ; une ligne vide, `\n\n` dans le JSON, sépare les paragraphes), `linkedin` (adresse, facultatif), `photo` (fichier dans `assets/equipe/`, facultatif ; à défaut, les initiales s'affichent). L'entrée « Équipe provinciale » n'est pas une personne : elle remplit la section sur les équipes de terrain, avec les villes dans `fonction`.
 - `consultants` : consultants associés par `domaine`. Chaque profil : `nom`, `specialite`, `mission` (facultatif).
+
+À l'ouverture de la page, un point est dessiné par personne, et la recherche porte sur la fonction, la spécialité et le parcours : une compétence absente de la fiche ne sera pas trouvée.
 
 ## impact.json
 

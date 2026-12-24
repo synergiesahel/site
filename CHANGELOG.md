@@ -4,6 +4,9 @@ Une ligne par changement visible sur le site, la plus récente en haut.
 
 ## 24 décembre 2026
 
+- Équipe : nouvelle page, dans le langage de l'accueil. À l'ouverture, un point par personne ; une recherche allume celles qui portent une compétence et mène à leur présentation. Ensuite, chaque personne est présentée sans onglet ni défilement automatique.
+- Équipe et Team : composition du board consultatif mise à jour.
+- Technique : onglets, barres de profils et styles de l'ancienne page Équipe retirés ; un lien vers une ancre ne recharge plus la page.
 - Plateformes : nouvelle page, dans le langage de l'accueil. À l'ouverture, un réseau que le visiteur coupe et rétablit montre la collecte hors ligne ; ensuite, un chapitre par plateforme avec son écran, ses fonctions et ses chiffres.
 - Plateformes : chaque plateforme mène à son récit d'impact ou à son mandat ; les événements du C-VIT sont dessinés par province, un point par événement.
 - HUB JEUNE : l'accueil, Plateformes et le récit du pilote parlent d'un téléphone Android, comme les résultats du pilote, et non plus d'un téléphone simple.
