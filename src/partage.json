@@ -1,7 +1,7 @@
 {
   "": {
     "fichier": "accueil.jpg",
-    "alt": "Des données de terrain aux décisions : le Tchad dessiné en points au milieu des pays voisins"
+    "alt": "Au Sahel, décider sur des faits : la bande du Sahel en points, de l'Atlantique à la mer Rouge, et le Tchad éclairé en son centre"
   },
   "expertises": {
     "fichier": "expertises.jpg",
@@ -134,5 +134,21 @@
   "en/contact": {
     "fichier": "en-contact.jpg",
     "alt": "Contact Synergie Sahel: N'Djaména, the head office, highlighted on the map of Chad"
+  },
+  "impact/serie-karima": {
+    "fichier": "impact-serie-karima.jpg",
+    "alt": "Dans la série Karima, une adolescente tchadienne défend son droit de choisir : dessin de Karima, foulard bleu et sac d'école sur le dos"
+  },
+  "impact/hub-jeune-salamat": {
+    "fichier": "impact-hub-jeune-salamat.jpg",
+    "alt": "Au Salamat, toutes les femmes équipées d'un téléphone ont su utiliser seules HUB JEUNE : assis sur un tapis, un formateur tient un téléphone devant une participante vue de dos"
+  },
+  "en/impact/karima-series": {
+    "fichier": "en-impact-karima-series.jpg",
+    "alt": "In the Karima series, a Chadian teenager stands up for her right to choose: drawing of Karima, in a blue headscarf, a school bag on her back"
+  },
+  "en/impact/hub-jeune-salamat": {
+    "fichier": "en-impact-hub-jeune-salamat.jpg",
+    "alt": "In Salamat, every woman with a phone was able to use HUB JEUNE on her own: seated on a rug, a trainer holds a phone in front of a participant seen from behind"
   }
 }
