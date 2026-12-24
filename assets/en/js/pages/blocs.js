@@ -53,7 +53,7 @@ export const pageFormulaire = ({ h1, lede, direct, champs, bouton, note, panneau
 <form class="fo-form">${champs}
 <div><button class="ac-bouton" type="submit" aria-label="${esc(typo(bouton))}">Prepare email ${ARR}</button></div>
 <p class="fo-note">${esc(typo(note))}</p>
-<p class="fo-suite" hidden>Your email application does not open? Send the message to salamat@synergiesahel.org. <button type="button" aria-label="Copy message">Copy</button> <span role="status"></span></p></form></div>
+<p class="fo-suite" hidden>If your email application does not open, send the message to salamat@synergiesahel.org. <button type="button" aria-label="Copy message">Copy</button> <span role="status"></span></p></form></div>
 <div class="hi-panneau"><div class="hi-scene"><canvas aria-hidden="true"></canvas>
 <div aria-live="polite"><p class="hi-p-an">${esc(typo(panneau[0]))}</p><p class="hi-p-lieu">${esc(typo(panneau[1]))}</p><ul class="fo-liens">${lignesLiens(liensMandats(PHARES))}</ul></div></div></div>
 </section>`;
