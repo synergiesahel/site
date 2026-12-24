@@ -53,8 +53,8 @@
       "Our history · Our path since 2019"
     ],
     [
-      "Depuis 2019, les mandats de Synergie Sahel racontés par leurs lieux : N'Djaména, Tandjilé, Am-Timan, Salamat, Sila.",
-      "Since 2019, the assignments of Synergie Sahel told through the places where they happened: N'Djaména, Tandjilé, Am-Timan, Salamat, Sila."
+      "Depuis 2019, les mandats de Synergie Sahel racontés par leurs lieux : N'Djaména, Tandjilé, Am-Timan, provinces du SWEDD+.",
+      "Since 2019, the assignments of Synergie Sahel told through the places where they happened: N'Djaména, Tandjilé, Am-Timan, SWEDD+ provinces."
     ],
     [
       "Équipe · Économistes, data scientists et enquêteurs au Tchad",
@@ -1251,16 +1251,36 @@
   ],
   "assets/js/pages/histoire.js": [
     [
-      "Notre parcours depuis 2019.",
-      "Our path since 2019."
+      "De la table des ministères aux\\u00a0étals des\\u00a0marchés",
+      "From ministry tables to\\u00a0market\\u00a0stalls"
     ],
     [
-      "Depuis 2019, nos mandats vus depuis les endroits où ils se sont joués : une table de ministère, des jardins maraîchers, un bureau de province, des marchés.",
-      "Since 2019, our assignments seen from the places where they happened: a table in a ministry, market gardens, a provincial office, markets."
+      "Depuis 2019, nos mandats suivis dans les lieux où ils ont été conduits, des ministères de N'Djaména aux provinces.",
+      "Since 2019, our assignments followed in the places where they were carried out, from the ministries of N'Djaména to the provinces."
     ],
     [
-      "Nos engagements",
-      "Our commitments"
+      "Nos mandats, année par année",
+      "Our assignments, year by year"
+    ],
+    [
+      "Une ligne par mandat, un point par année.",
+      "One line per assignment, one dot per year."
+    ],
+    [
+      "Mandats racontés plus bas. Source : références de Synergie Sahel",
+      "Assignments described below. Source: Synergie Sahel references"
+    ],
+    [
+      "Carte du Tchad : ",
+      "Map of Chad: "
+    ],
+    [
+      "Carte du Tchad, provinces concernées : ",
+      "Map of Chad, provinces covered: "
+    ],
+    [
+      "La donnée revient à ceux qui décident",
+      "Data goes back to those who decide"
     ],
     [
       "La donnée est collectée sur place, contrôlée, puis remise à ceux qui décident. Les références de la page Projets suivent cette règle, de la note de politique nationale au relevé de prix sur un étal.",
@@ -1273,6 +1293,30 @@
     [
       "Lire les récits d'impact",
       "Read the impact stories"
+    ],
+    [
+      "[\"Projets\"",
+      "[\"Projects\""
+    ],
+    [
+      "Nos mandats au Tchad, province par province.",
+      "Our assignments in Chad, province by province."
+    ],
+    [
+      "Les chiffres relevés à la fin de nos missions, avec leur méthode.",
+      "Figures recorded at the end of our assignments, with the method used."
+    ],
+    [
+      "[\"Équipe\"",
+      "[\"Team\""
+    ],
+    [
+      "Direction, board consultatif, équipe et consultants associés.",
+      "Management, advisory board, team and associate consultants."
+    ],
+    [
+      "Voir aussi<",
+      "See also<"
     ],
     [
       "Un mandat à confier au Tchad",
@@ -1799,14 +1843,6 @@
     [
       "Tous les projets",
       "All projects"
-    ],
-    [
-      "Carte du Tchad, mandat de portée nationale",
-      "Map of Chad, assignment of national scope"
-    ],
-    [
-      "Carte du Tchad, provinces concernées : ",
-      "Map of Chad, provinces covered: "
     ],
     [
       "mandat${l.length > 1 ? \"s\" : \"\"} de terrain",

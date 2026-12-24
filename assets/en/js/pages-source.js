@@ -17,7 +17,7 @@ import { blocPhotos } from "./composants.js";
 import { resume } from "./outils.js";
 import { avecTransitions, avecSuite, avecMotion, MOTIONS_PAGES } from "./habillage.js";
 import { pageHome } from "./pages/accueil.js";
-import { lieAccueil } from "./mouvement.js";
+import { lieAccueil, lieHistoire } from "./mouvement.js";
 import { pageExpertises, pageExpertise } from "./pages/expertises.js";
 import { pageProjets, lieProjets } from "./pages/projets.js";
 import { IMPACT, pageImpact, pageArticle } from "./pages/impact.js";
@@ -78,10 +78,11 @@ export const PAGES = {
   },
   histoire: {
     r: pageHistoire,
+    b: lieHistoire,
     nav: "histoire",
     nom: "Our history",
     t: "Our history · Our path since 2019",
-    d: "Since 2019, the assignments of Synergie Sahel told through the places where they happened: N'Djaména, Tandjilé, Am-Timan, Salamat, Sila."
+    d: "Since 2019, the assignments of Synergie Sahel told through the places where they happened: N'Djaména, Tandjilé, Am-Timan, SWEDD+ provinces."
   },
   equipe: {
     r: pageEquipe,
@@ -123,9 +124,12 @@ DATA.expertises.forEach(e => {
   };
 });
 
+/* Pages composées en entier par leur module : pas de photos, de bloc « Voir aussi » ni de transitions ajoutés. */
+const COMPOSEES = new Set(["", "histoire"]);
+
 /* Photos d'action (src/data/photos.json) : insérées après la première section des pages concernées. */
 const avecPhotos = (k, r0) =>
-  !PHOTOS[k]
+  !PHOTOS[k] || COMPOSEES.has(k)
     ? r0
     : q => {
         const h = r0(q),
@@ -138,7 +142,7 @@ Object.keys(PAGES).forEach(k => {
 
 /* Bloc « Voir aussi » avant le bandeau final de chaque page. */
 Object.keys(PAGES).forEach(k => {
-  PAGES[k].r = avecSuite(k, PAGES[k].r);
+  if (!COMPOSEES.has(k)) PAGES[k].r = avecSuite(k, PAGES[k].r);
 });
 
 /** Une page par récit Impact publié : /impact/<slug>/. À relancer quand la liste des récits change. */
@@ -161,8 +165,7 @@ majPagesImpact();
 
 /* En-têtes animés des pages intérieures, puis transitions entre sections sur toutes les pages. */
 Object.keys(PAGES).forEach(k => {
-  /* L'accueil a ses propres passages d'une section à l'autre (site.css, « Accueil »). */
-  if (k === "") return;
+  if (COMPOSEES.has(k)) return;
   if (MOTIONS_PAGES[k]) PAGES[k].r = avecMotion(MOTIONS_PAGES[k], PAGES[k].r, k);
   PAGES[k].r = avecTransitions(PAGES[k].r);
 });

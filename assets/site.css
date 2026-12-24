@@ -1797,126 +1797,6 @@ a.news-row:hover .news-arrow {
   fill: var(--brun-2);
 }
 
-/* Notre histoire : un parcours par lieux, avec la carte de chaque étape */
-.hi {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  position: relative;
-}
-.hi::before {
-  content: "";
-  position: absolute;
-  left: 5.2em;
-  top: 14px;
-  bottom: 40px;
-  width: 1px;
-  background: var(--border-strong);
-}
-.hi-step {
-  display: grid;
-  grid-template-columns: 5.2em minmax(0, 1fr) clamp(120px, 16vw, 190px);
-  gap: 0 clamp(24px, 4vw, 56px);
-  padding: 0 0 clamp(48px, 7vw, 88px);
-  position: relative;
-}
-.hi-an {
-  font-size: var(--t-15);
-  font-weight: 600;
-  color: var(--accent);
-  font-variant-numeric: tabular-nums;
-  padding-top: 8px;
-}
-.hi-step::before {
-  content: "";
-  position: absolute;
-  left: calc(5.2em - 5px);
-  top: 13px;
-  width: 11px;
-  height: 11px;
-  border-radius: 50%;
-  background: var(--accent);
-  box-shadow: 0 0 0 5px #fff;
-}
-.hi-body {
-  padding-left: clamp(20px, 3vw, 40px);
-}
-.hi-body p {
-  font-size: var(--t-17);
-  line-height: 1.7;
-  color: var(--text-muted);
-  margin-top: 14px;
-  max-width: var(--mesure);
-}
-.hi-ch {
-  display: flex;
-  align-items: baseline;
-  gap: 14px;
-  flex-wrap: wrap;
-  margin-top: 22px !important;
-}
-.hi-ch b {
-  font-size: var(--t-chiffre);
-  font-weight: 300;
-  letter-spacing: -0.03em;
-  line-height: 1;
-  color: var(--accent);
-}
-.hi-ch span {
-  font-size: var(--t-14);
-  color: var(--text);
-}
-.hi-map {
-  width: 100%;
-  height: auto;
-  display: block;
-}
-.hi-map path {
-  fill: var(--creme);
-  stroke: #fff;
-  stroke-width: 1.2;
-}
-.hi-map path.in {
-  fill: var(--orange);
-}
-.hi-map path.nat {
-  fill: var(--orange-clair);
-}
-.hi-fin {
-  max-width: var(--mesure);
-}
-.hi-fin p {
-  font-size: var(--t-17);
-  line-height: 1.7;
-  color: var(--text-muted);
-  margin-top: 14px;
-}
-.hi-fin .link-arrow {
-  margin-right: 28px;
-}
-@media (max-width: 760px) {
-  .hi::before {
-    left: 5px;
-  }
-  .hi-step {
-    grid-template-columns: minmax(0, 1fr);
-    padding-left: 28px;
-  }
-  .hi-step::before {
-    left: 0;
-  }
-  .hi-body {
-    padding-left: 0;
-  }
-  .hi-fig {
-    max-width: 150px;
-    margin-top: 22px;
-  }
-  .hi-an {
-    padding-top: 6px;
-    margin-bottom: 6px;
-  }
-}
 /* Menu à huit entrées : le sous-titre de la marque cède la place sous 1 360 px */
 @media (min-width: 900px) and (max-width: 1560px) {
   .nav-link {
@@ -7390,6 +7270,478 @@ a.row:focus-visible .row-arrow {
 @media (scripting: none) {
   .df-ctrl {
     display: none;
+  }
+}
+
+/* ===== Notre histoire : pages/histoire.js, parcours.js =====
+   Même langage que l'accueil : un tableau de points à l'ouverture, puis une carte de points qui suit la lecture. */
+.hh {
+  background: var(--noir);
+  color: #fff;
+  padding-block: clamp(36px, 7svh, 72px) clamp(48px, 6vw, 88px);
+}
+.hh-titre {
+  max-width: 13.5em;
+  font-size: clamp(40px, 5.4vw, 80px);
+  line-height: 1.02;
+}
+.hh .oz-lede {
+  max-width: 34em;
+  margin-bottom: 0;
+}
+.hh-champ {
+  --l-rang: 17px;
+  margin: clamp(32px, 5svh, 56px) 0 0;
+}
+.hh-champ figcaption {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 24px;
+  align-items: baseline;
+  margin-bottom: 16px;
+  font-size: var(--t-14);
+  color: var(--on-dark-muted);
+}
+.hh-champ figcaption b {
+  font-size: var(--t-17);
+  color: #fff;
+}
+.hh-cle {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  margin: 0 5px 0 4px;
+  border-radius: 50%;
+  background: var(--orange-clair);
+}
+.hh-lignes {
+  list-style: none;
+  margin: 0;
+  padding: 0 0 10px;
+  /* Filets des années */
+  background: linear-gradient(90deg, rgba(233, 214, 199, 0.13) 1px, transparent 1px) 0 0 / calc(100% / var(--n)) 100%;
+}
+.hh-lignes li {
+  position: relative;
+  height: var(--l-rang);
+  --pas: calc(100% / var(--n));
+}
+.hh-trait {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: calc(var(--d) * var(--pas));
+  width: calc(var(--l) * var(--pas));
+  display: flex;
+  align-items: center;
+}
+.hh-trait::before {
+  content: "";
+  position: absolute;
+  left: 13px;
+  right: calc(100% / var(--l) - 13px);
+  height: 1px;
+  background: var(--sable-ombre);
+  transform-origin: left;
+}
+.hh-trait i {
+  position: relative;
+  flex: 1;
+}
+.hh-trait i::before {
+  content: "";
+  display: block;
+  width: 9px;
+  height: 9px;
+  margin-left: 9px;
+  border-radius: 50%;
+  background: var(--sable-ombre);
+}
+.est-dit .hh-trait::before,
+.est-dit .hh-trait i::before {
+  background: var(--orange-clair);
+}
+.hh-nom {
+  position: absolute;
+  top: 0;
+  left: calc((var(--d) + var(--l) - 1) * var(--pas) + 28px);
+  font-size: var(--t-12);
+  line-height: var(--l-rang);
+  max-width: calc((var(--n) - var(--d) - var(--l) + 1) * var(--pas) - 28px);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: var(--on-dark-muted);
+}
+.a-gauche .hh-nom {
+  left: auto;
+  right: calc((var(--n) - var(--d)) * var(--pas) + 2px);
+  max-width: calc(var(--d) * var(--pas) - 4px);
+}
+.est-dit .hh-nom {
+  color: #fff;
+  font-weight: 600;
+}
+.hh-ans,
+.hi-axe {
+  display: grid;
+  grid-template-columns: repeat(var(--n), minmax(0, 1fr));
+  font-size: var(--t-13);
+  font-variant-numeric: tabular-nums;
+  color: var(--on-dark-muted);
+}
+.hh-ans {
+  padding-top: 10px;
+  border-top: 1px solid var(--sable-ombre);
+}
+.hh-ans span {
+  padding-left: 8px;
+}
+.hors-vue {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .hh-trait i::before {
+    animation: hh-point 0.5s var(--ease) calc(0.35s + (var(--d) + var(--i)) * 0.13s) backwards;
+  }
+  .hh-trait::before {
+    animation: hh-trait calc(var(--l) * 0.13s) linear calc(0.45s + var(--d) * 0.13s) backwards;
+  }
+  .hh-nom {
+    animation: hh-nom 0.6s var(--ease) calc(0.6s + (var(--d) + var(--l)) * 0.13s) backwards;
+  }
+}
+@keyframes hh-point {
+  from {
+    transform: scale(0);
+  }
+}
+@keyframes hh-trait {
+  from {
+    transform: scaleX(0);
+  }
+}
+@keyframes hh-nom {
+  from {
+    opacity: 0;
+  }
+}
+
+/* Parcours : le texte à gauche, la carte fixe à droite */
+.hi {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 44%;
+}
+.hi-etapes {
+  list-style: none;
+  margin: 0;
+  padding: 0 clamp(32px, 5vw, 88px) 0 var(--retrait);
+}
+.hi-etape {
+  min-height: 92vh;
+  display: grid;
+  align-content: center;
+  padding-block: clamp(64px, 9vh, 120px);
+}
+.hi-etape + .hi-etape {
+  border-top: 1px solid var(--border);
+}
+.hi .ac-t {
+  font-size: clamp(29px, 3.1vw, 46px);
+  line-height: 1.1;
+  max-width: 17ch;
+  margin-bottom: 20px;
+}
+.hi .ac-p {
+  font-size: var(--t-17);
+  line-height: 1.65;
+}
+.hi-txt .link-arrow {
+  margin-top: 14px;
+}
+.hi-lieu,
+.hi-fig,
+.hi-contours {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+.hi-n {
+  margin-top: 30px;
+  font-weight: 300;
+  font-size: clamp(48px, 5.4vw, 76px);
+  line-height: 1;
+  letter-spacing: -0.04em;
+  font-variant-numeric: tabular-nums;
+  color: var(--orange);
+}
+.hi-l {
+  margin-top: 10px;
+  font-size: var(--t-17);
+  font-weight: 600;
+}
+.hi-s {
+  margin-top: 6px;
+  font-size: var(--t-14);
+  line-height: 1.6;
+  color: var(--text-muted);
+}
+.hi-s span {
+  display: block;
+}
+.hi-photo,
+.hg-photo {
+  margin: 34px 0 0;
+}
+.hi-photo picture,
+.hg-photo picture {
+  display: block;
+  overflow: hidden;
+  transition: clip-path 1s var(--ease);
+}
+.hi-photo img,
+.hg-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.hi-photo img {
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+}
+.hi-photo figcaption,
+.hg-photo figcaption {
+  margin-top: 10px;
+  font-size: var(--t-14);
+  line-height: 1.5;
+  color: var(--text-muted);
+}
+.mvt .hi-photo:not(.vu) picture,
+.mvt .hg-photo:not(.vu) picture {
+  clip-path: inset(0 0 100% 0);
+}
+.hi-panneau {
+  background: var(--noir);
+  color: #fff;
+}
+.hi-scene {
+  position: sticky;
+  top: var(--tete);
+  height: calc(100vh - var(--tete));
+  height: calc(100svh - var(--tete));
+  padding: clamp(24px, 4.5vh, 48px) clamp(24px, 3vw, 48px);
+  overflow: hidden;
+}
+.hi-scene canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.hi-p-an {
+  position: relative;
+  min-height: 1em;
+  font-size: clamp(34px, 3.8vw, 56px);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.03em;
+  font-variant-numeric: tabular-nums;
+}
+.hi-p-lieu {
+  position: relative;
+  min-height: 1.5em;
+  margin-top: 10px;
+  font-size: var(--t-16);
+  line-height: 1.5;
+  color: var(--on-dark);
+}
+.hi-axe {
+  position: absolute;
+  left: clamp(24px, 3vw, 48px);
+  right: clamp(24px, 3vw, 48px);
+  bottom: clamp(20px, 4vh, 40px);
+  padding-top: 14px;
+}
+.hi-axe-l {
+  position: absolute;
+  inset: 0 0 auto;
+  height: 1px;
+  background: var(--sable-ombre);
+}
+.hi-axe-l i {
+  position: absolute;
+  inset: -1px 0 auto;
+  height: 3px;
+  background: var(--orange-clair);
+  transform-origin: left;
+  transform: translateX(calc(var(--d, 0) / var(--n) * 100%)) scaleX(calc(var(--l, 0) / var(--n)));
+  transition: transform 0.9s var(--ease);
+}
+
+/* Carte fixe de chaque étape */
+.hi-fixe {
+  display: block;
+  width: auto;
+  height: 300px;
+  margin-inline: auto;
+  fill: url("#hi-t-zone");
+}
+.hi-f-pays {
+  fill: url("#hi-t-pays");
+}
+.hi-f-nat {
+  opacity: 0.6;
+}
+.hi-f-rond {
+  fill: var(--orange-clair);
+  stroke: var(--noir);
+  stroke-width: 12;
+}
+.hi-t-pays {
+  fill: var(--sable-ombre);
+}
+.hi-t-zone {
+  fill: var(--orange-clair);
+}
+
+.hg {
+  background: var(--creme);
+  padding-block: clamp(72px, 9vw, 140px);
+}
+.hg-grille {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: 40px clamp(40px, 6vw, 96px);
+  align-items: center;
+}
+.hg .ac-t {
+  margin-bottom: 22px;
+}
+.hg-photo {
+  margin: 0;
+}
+.hg-liens {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 28px;
+  margin-top: 22px;
+}
+.fi-suites--3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+/* Écran étroit : la carte de chaque étape au-dessus de son texte, plus de panneau fixe */
+@media (max-width: 899px) {
+  .hh-champ {
+    --l-rang: 13px;
+  }
+  .hh-champ figcaption {
+    display: block;
+    line-height: 1.55;
+  }
+  .hh-champ figcaption b {
+    display: block;
+    margin-bottom: 4px;
+  }
+  .hh-trait::before {
+    left: 6px;
+    right: calc(100% / var(--l) - 6px);
+  }
+  .hh-trait i::before {
+    width: 7px;
+    height: 7px;
+    margin-left: 3px;
+  }
+  .hh-nom {
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+  .hh-ans {
+    font-size: 11px;
+  }
+  .hh-ans span {
+    padding-left: 2px;
+  }
+  .hi {
+    display: block;
+  }
+  .hi-panneau {
+    display: none;
+  }
+  .hi-etapes {
+    padding: 0;
+  }
+  .hi-etape,
+  .hi-etape + .hi-etape {
+    display: block;
+    min-height: 0;
+    padding: 0;
+    border: 0;
+  }
+  .hi-lieu,
+  .hi-fig {
+    position: static;
+    width: auto;
+    height: auto;
+    overflow: visible;
+    clip-path: none;
+    background: var(--noir);
+    color: var(--on-dark);
+    padding-inline: var(--gutter);
+  }
+  .hi-lieu {
+    padding-top: 28px;
+    font-size: var(--t-15);
+    line-height: 1.5;
+  }
+  .hi-lieu b {
+    display: block;
+    margin-bottom: 4px;
+    font-size: 34px;
+    line-height: 1.1;
+    letter-spacing: -0.03em;
+    color: #fff;
+  }
+  .hi-fig {
+    padding-block: 22px 30px;
+  }
+  .hi-txt {
+    padding: 36px var(--gutter) 64px;
+  }
+  .hg-grille {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .fi-suites--3 {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+/* Sans JavaScript, le panneau reste vide : les cartes fixes le remplacent */
+@media (scripting: none) and (min-width: 900px) {
+  .hi {
+    display: block;
+  }
+  .hi-panneau {
+    display: none;
+  }
+  .hi-lieu,
+  .hi-fig {
+    position: static;
+    width: auto;
+    height: auto;
+    clip-path: none;
+  }
+  .hi-fig {
+    background: var(--noir);
+    padding: 24px;
+    margin-block: 12px 28px;
   }
 }
 

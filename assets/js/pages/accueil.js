@@ -239,7 +239,7 @@ const recits = () => {
 <div class="rc-rail" tabindex="0" role="group" aria-label="Récits de mission, à faire défiler">${l
     .map(a => {
       const p = (PHOTOS["impact/" + a.slug] || [])[0];
-      return `<a class="rc-carte" href="/impact/${a.slug}/">${p ? `<span class="rc-photo">${photo(p.f, p.w, p.h, "", "(max-width: 899px) 80vw, 420px")}</span>` : '<span class="rc-photo rc-photo--vide"></span>'}<span class="rc-n">${esc(a.une.n)}</span><span class="rc-l">${esc(a.une.l)}</span><span class="rc-s">${esc(typo(a.partenaires + " · " + a.periode))}</span><span class="rc-f">Lire le récit ${ARR}</span></a>`;
+      return `<a class="rc-carte" href="/impact/${a.slug}/">${p ? `<span class="rc-photo">${photo(p.f, p.w, p.h, "", "(max-width: 899px) 80vw, 420px")}</span>` : '<span class="rc-photo rc-photo--vide"></span>'}<span class="rc-n">${esc(a.une.n)}</span><span class="rc-l">${esc(a.une.l)}</span><span class="rc-s">${esc(typo(a.partenaires + " · " + (a.une.p || a.periode)))}</span><span class="rc-f">Lire le récit ${ARR}</span></a>`;
     })
     .join("")}</div></section>`;
 };

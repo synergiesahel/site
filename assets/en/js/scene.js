@@ -32,7 +32,7 @@ const TAU = Math.PI * 2;
 const SAHEL_OUEST = Math.min(...SAHEL.map(p => p[0]));
 
 /** Points de la carte, sur une grille en quinconce de pas p : [x, y, indice de province]. */
-function semis(p) {
+export function semis(p) {
   const c = document.createElement("canvas").getContext("2d"),
     formes = Object.values(MAP.paths).map(d => new Path2D(d)),
     out = [];
@@ -161,7 +161,7 @@ function etatRapport(n, b) {
 
 /* Un disque par teinte, dessiné une fois puis recopié : tracer les 1 600 points un par un à chaque image bloque
    l'affichage plusieurs secondes sur les machines sans carte graphique rapide. */
-function pastilles(couleurs) {
+export function pastilles(couleurs) {
   return couleurs.map(l =>
     l.map(c => {
       const t = document.createElement("canvas"),
@@ -244,6 +244,18 @@ export function lancerScene() {
       rc = cadre.getBoundingClientRect();
     L = r.width;
     H = r.height;
+    /* Un nom de pays qui tomberait sous le titre, le chapô ou le bouton n'est pas affiché. */
+    const textes = [...sec.querySelectorAll(".oz-titre, .oz-lede, .oz-hero .ac-bouton")].map(e =>
+      e.getBoundingClientRect()
+    );
+    svg.querySelectorAll(".oz-voisins text").forEach(e => {
+      const n = e.getBoundingClientRect();
+      e.style.visibility = textes.some(
+        b => n.right > b.left - 12 && n.left < b.right + 12 && n.bottom > b.top - 8 && n.top < b.bottom + 8
+      )
+        ? "hidden"
+        : "";
+    });
     etroit = colonne.matches;
     dpr = Math.min(2, window.devicePixelRatio || 1);
     toile.width = Math.round(L * dpr);

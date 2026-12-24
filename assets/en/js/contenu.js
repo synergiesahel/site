@@ -208,6 +208,7 @@ export default {
    "th": "Digital",
    "an": "2026",
    "cl": "A Synergie Sahel product · CRASH data",
+   "produit": true,
    "zo": "Logone Oriental, Mandoul and Moyen-Chari, then all 23 provinces from 2027",
    "prov": [
     "Logone Oriental",
@@ -226,6 +227,7 @@ export default {
    "th": "Digital",
    "an": "2026",
    "cl": "A Synergie Sahel product",
+   "produit": true,
    "zo": "N'Djaména, study of local produce markets",
    "prov": [
     "N'Djaména"
@@ -1868,32 +1870,47 @@ export default {
  },
  "histoire": [
   {
-   "an": "2019",
-   "lieu": "N'Djaména, around a table",
+   "an": "2019-2021",
+   "t": "Getting the State and businesses to talk",
+   "lieu": "N'Djaména, nationwide assignments",
    "nat": true,
+   "refs": [
+    "Technical assistance for public-private dialogue",
+    "50,000 Jobs Initiative ProDoc"
+   ],
    "ch": [
     "2",
-    "commissioning ministries"
+    "ministries behind the 50,000 Jobs Initiative"
    ],
-   "tx": "The first assignment is about how the State and businesses talk to each other. In 2019 and 2020, technical assistance funded by the European Union supports public-private dialogue. The Ministries of Planning and of Youth then commission the project document for the 50,000 Jobs Initiative, with its logical framework and budget."
+   "tx": "The first assignment is about how the State and businesses talk to each other. In 2019 and 2020, technical assistance funded by the European Union supports public-private dialogue. In 2020 and 2021, the Ministries of Planning and of Youth commission the project document for the 50,000 Jobs Initiative, with its logical framework and budget."
   },
   {
-   "an": "2021",
-   "lieu": "Tandjilé and Logone Occidental, in the market gardens",
+   "an": "2021-2025",
+   "t": "In market gardens and poultry farms, turnover on the rise",
+   "lieu": "Tandjilé and Logone Occidental",
    "prov": [
     "Tandjilé",
     "Logone Occidental"
+   ],
+   "refs": [
+    "Support for 450 producers in vegetable and poultry farming"
    ],
    "ch": [
     "+15%",
     "in turnover for 450 producers"
    ],
-   "tx": "For four years, 450 vegetable and poultry producers receive support for Job Booster (Woord en Daad). By the end of the assignment, their turnover has grown by 15%. Over the same period, 225 young people are trained and placed in work."
+   "tx": "For four years, 450 vegetable and poultry producers receive support for Job Booster (Woord en Daad). By the end of the assignment, their turnover has grown by 15%. Over the same period, 225 young people are trained or supported into employment."
   },
   {
-   "an": "2024",
-   "lieu": "Policies that commit",
+   "an": "2024-2025",
+   "t": "Young people and women enter national policy",
+   "lieu": "The 23 provinces, gathered at a national workshop",
    "nat": true,
+   "reunies": true,
+   "refs": [
+    "National policy on youth entrepreneurship",
+    "Putting the national women's entrepreneurship strategy (SNEF) and the CNEF into operation"
+   ],
    "ch": [
     "23",
     "provinces gathered at a national workshop"
@@ -1901,22 +1918,9 @@ export default {
    "tx": "The National Policy on Youth Entrepreneurship is validated with its action plan and advocacy brief. The following year, the national workshop on women's entrepreneurship brings the 23 provinces together. It produces a validated concept note and a roadmap for 2026-2030."
   },
   {
-   "an": "2025",
-   "lieu": "Am-Timan, at the Salamat office",
-   "prov": [
-    "Salamat",
-    "Chari-Baguirmi",
-    "N'Djaména"
-   ],
-   "ch": [
-    "240",
-    "agropastoral businesses formally registered"
-   ],
-   "tx": "With RENFORT, advisory work moves onto the plots themselves. Coaches follow young people and women setting up agropastoral businesses in Salamat, Chari-Baguirmi, N'Djaména and six other provinces. The assignment has led to 240 formally registered businesses and 480 agripreneurs eligible for funding."
-  },
-  {
-   "an": "2025",
-   "lieu": "In the SWEDD+ provinces, women's voices",
+   "an": "2024-2026",
+   "t": "Girls' rights reach screens and phones",
+   "lieu": "The 17 SWEDD+ provinces",
    "prov": [
     "Barh El Gazel",
     "Batha",
@@ -1936,33 +1940,9 @@ export default {
     "Tandjilé",
     "Wadi Fira"
    ],
-   "ch": [
-    "2,701",
-    "women interviewed"
-   ],
-   "tx": "The survey on women's participation in conflict prevention mechanisms interviews 2,701 women for SWEDD+, whose projects cover 17 provinces. The 60-page report is delivered with a stakeholder mapping. In three southern provinces, 99 community organisations are recorded and rated on a maturity index."
-  },
-  {
-   "an": "2026",
-   "lieu": "On screens and phones",
-   "prov": [
-    "Barh El Gazel",
-    "Batha",
-    "Borkou",
-    "Chari-Baguirmi",
-    "Ennedi-Est",
-    "Ennedi-Ouest",
-    "Guéra",
-    "Hadjer-Lamis",
-    "Kanem",
-    "Lac",
-    "Mandoul",
-    "Mayo-Kebbi Est",
-    "Mayo-Kebbi Ouest",
-    "Ouaddaï",
-    "Salamat",
-    "Tandjilé",
-    "Wadi Fira"
+   "refs": [
+    "Karima animated series",
+    "HUB JEUNE: thematic learning platform"
    ],
    "ch": [
     "25",
@@ -1972,19 +1952,94 @@ export default {
    "u": [
     "Read the article by the SWEDD regional office",
     "https://www.sweddafrica.org/en/karima-new-animated-series-sparks-dialogue-girls-rights-chad"
-   ]
+   ],
+   "photo": "hub-jeune-telephone-1000.jpg"
+  },
+  {
+   "an": "2025-2026",
+   "t": "In Salamat, agropastoral projects become businesses",
+   "lieu": "Nine provinces, with an office in Am-Timan",
+   "prov": [
+    "Salamat",
+    "Chari-Baguirmi",
+    "N'Djaména",
+    "Lac",
+    "Hadjer-Lamis",
+    "Mayo-Kebbi Est",
+    "Moyen-Chari",
+    "Mandoul",
+    "Tandjilé"
+   ],
+   "refs": [
+    "RENFORT: agropastoral entrepreneurship for young people and women"
+   ],
+   "ch": [
+    "240",
+    "agropastoral businesses formally registered"
+   ],
+   "tx": "With RENFORT, advisory work moves onto the plots themselves. Coaches follow young people and women setting up agropastoral businesses in Salamat, Chari-Baguirmi, N'Djaména and six other provinces. The assignment has led to 240 formally registered businesses and 480 agripreneurs eligible for funding.",
+   "photo": "renfort-rhizome-1000.jpg"
+  },
+  {
+   "an": "2025-2026",
+   "t": "Women remain excluded from peace decisions",
+   "lieu": "The ten provinces surveyed",
+   "prov": [
+    "Batha",
+    "Borkou",
+    "Chari-Baguirmi",
+    "Guéra",
+    "Hadjer-Lamis",
+    "Lac",
+    "Mandoul",
+    "Mayo-Kebbi Est",
+    "Salamat",
+    "Tandjilé"
+   ],
+   "refs": [
+    "Women's participation in conflict prevention mechanisms"
+   ],
+   "ch": [
+    "2,405",
+    "women interviewed in ten provinces"
+   ],
+   "tx": "The SWEDD+ baseline survey measures women's participation in preventing and settling conflicts. They manage tensions day to day, but only 18.0% of the women interviewed take an active part. The report is delivered with a stakeholder mapping.",
+   "photo": "femmes-espace-sur-swedd.jpg"
+  },
+  {
+   "an": "2025-2026",
+   "t": "In the South, social cohesion organisations located and assessed",
+   "lieu": "Logone Oriental, Mandoul and Moyen-Chari",
+   "prov": [
+    "Logone Oriental",
+    "Mandoul",
+    "Moyen-Chari"
+   ],
+   "refs": [
+    "Mapping of 99 CBOs and CSOs, LAPIA project"
+   ],
+   "ch": [
+    "99",
+    "community organisations mapped"
+   ],
+   "tx": "In three southern provinces, 99 community organisations working on social cohesion are recorded, placed on a map and rated on a maturity index."
   },
   {
    "an": "2026",
-   "lieu": "The markets of N'Djaména",
+   "t": "N'Djaména market prices converted to the kilogram",
+   "lieu": "N'Djaména and surrounding area",
    "prov": [
     "N'Djaména"
+   ],
+   "refs": [
+    "Study of local produce markets in N'Djaména"
    ],
    "ch": [
     "65",
     "expert days for the markets study"
    ],
-   "tx": "In N'Djaména, the study of local produce markets begins for Swiss cooperation. Prices are converted to a per-kilogram basis by weighing and losses are measured at the stalls, with data collected on Zottle."
+   "tx": "In N'Djaména, the study of local produce markets begins for Swiss cooperation. Prices are converted to a per-kilogram basis by weighing and losses are measured at the stalls, with data collected on Zottle.",
+   "photo": "marches-enqueteur-tablette-1000.jpg"
   }
  ],
  "photos": {
@@ -2954,7 +3009,8 @@ export default {
     "periode": "January to October 2026",
     "une": {
      "n": "536,394",
-     "l": "people reached in five months by SWEDD+ messages on Facebook, with no paid advertising"
+     "l": "people reached in five months by SWEDD+ messages on Facebook, with no paid advertising",
+     "p": "January to May 2026"
     },
     "chiffres": [
      {

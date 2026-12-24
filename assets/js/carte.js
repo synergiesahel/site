@@ -1,4 +1,4 @@
-// Cartes du Tchad : carte des mandats (accueil, projets), carte générique (cartographie), mini-cartes (histoire).
+// Cartes du Tchad : carte des mandats (accueil, projets), carte générique (cartographie).
 // Les fonctions carte*() renvoient du HTML ; les fonctions lie*() et peindreProjet() agissent sur la page affichée.
 import { MAP } from "./carte-tchad.js";
 import { DATA } from "./donnees.js";
@@ -111,11 +111,3 @@ export function peindreProjet(id, p, noteId) {
 /** Liste déroulante « Projet affiché sur la carte ». */
 export const choixProjet = (id, liste, nom) =>
   `<label class="fld"><span>Projet affiché sur la carte</span><select id="${id}"><option value="">Tous les projets</option>${liste.map((p, i) => `<option value="${i}">${esc(nom(p))}</option>`).join("")}</select></label>`;
-
-/** Mini-carte d'une étape de la page « Notre histoire ». */
-export const miniCarte = h =>
-  `<svg class="hi-map" viewBox="-10 -10 ${MAP.w + 20} ${MAP.h + 20}" role="img" aria-label="${esc(h.nat ? "Carte du Tchad, mandat de portée nationale" : "Carte du Tchad, provinces concernées : " + h.prov.join(", "))}">${Object.entries(
-    MAP.paths
-  )
-    .map(([n, d]) => `<path class="${h.nat ? "nat" : (h.prov || []).includes(n) ? "in" : ""}" d="${d}"/>`)
-    .join("")}</svg>`;

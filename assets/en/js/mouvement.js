@@ -3,6 +3,7 @@
 // JavaScript, ni quand le visiteur demande moins d'animations.
 import { $, calme } from "./outils.js";
 import { lancerScene } from "./scene.js";
+import { lancerParcours } from "./parcours.js";
 
 let nettoyer = [];
 
@@ -318,7 +319,7 @@ function lancerOuverture() {
   };
 }
 
-/** Débranche les mouvements de l'accueil ; appelé par routeur.js avant chaque changement de page. */
+/** Débranche les mouvements de l'accueil ou de Notre histoire ; appelé par routeur.js avant chaque changement de page. */
 export function quitterAccueil() {
   nettoyer.forEach(f => f());
   nettoyer = [];
@@ -336,4 +337,12 @@ export function lieAccueil() {
   guetter("[data-mots]", "0px 0px -6% 0px");
   guetter(".rs-bloc", "0px 0px -18% 0px", e => compter(e.querySelector("[data-compte]")));
   guetter(".md-ligne, .pl, .rc-carte, .pt", "0px 0px -10% 0px");
+}
+export function lieHistoire() {
+  nettoyer.push(lancerParcours());
+  if (calme() || !("IntersectionObserver" in window)) return;
+  document.documentElement.classList.add("mvt");
+  guetter("[data-mots]", "0px 0px -6% 0px");
+  guetter(".hi-photo, .hg-photo", "0px 0px -10% 0px");
+  guetter(".hi-n", "0px 0px -12% 0px", compter);
 }
