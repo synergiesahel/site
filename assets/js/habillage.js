@@ -9,10 +9,8 @@ import { tuile } from "./composants.js";
    avant que la jointure n'entre dans l'écran (engrener() dans animations.js), rien du tout si le visiteur demande
    moins d'animations. */
 const TONS = [
-  [/blocs--chaine/, "chaine"],
-  /* Autres grilles de blocs de couleur (Impact) : jointives avec une section sombre, comme sur Expertises. */
-  [/^blocs\b/, "chaine"],
-  [/band--rouille/, "rouille"],
+  /* Blocs de couleur (Cartographie) : jointifs avec l'en-tête sombre qui les précède. */
+  [/^blocs\b/, "blocs"],
   [/hero--sombre|band--sombre|cta-band|tete-motion--sombre/, "sombre"],
   [/band--sable/, "sable"],
   [/band--tint|tete-motion--clair/, "creme"]
@@ -47,17 +45,8 @@ const joint = (a, b) =>
       ? `<div class="joint joint--meca joint--de-${a}" aria-hidden="true"><span class="joint-cremaillere"></span>${ROUES}</div>`
       : ""
     : `<div class="joint joint--de-${a} joint--vers-${b}" aria-hidden="true"><span class="joint-dents">${dents(DENTS)}</span></div>`;
-const JOINTS = {
-  /* Blocs de couleur enchaînés (Expertises) : jointifs entre eux et avec le bandeau rouille qui suit. */
-  "sombre>chaine": "",
-  "chaine>chaine": "",
-  "chaine>rouille": ""
-};
-const SANS_J = t => (t === "chaine" ? "blanc" : t);
-function liaison(a, b) {
-  if (a + ">" + b in JOINTS) return JOINTS[a + ">" + b];
-  return joint(SANS_J(a), SANS_J(b));
-}
+const SANS_J = t => (t === "blocs" ? "blanc" : t);
+const liaison = (a, b) => (a === "sombre" && b === "blocs" ? "" : joint(SANS_J(a), SANS_J(b)));
 function decouper(h) {
   const blocs = [],
     re = /<(\/?)(section|article|div)\b[^>]*>/g;
@@ -120,13 +109,11 @@ const VERS = {
   candidature: ["Rejoindre le vivier", "Enquêteurs, superviseurs, coachs et consultants dans tout le Tchad."]
 };
 const SUITES = {
-  expertises: ["projets", "impact", "cartographie"],
   cartographie: ["projets", "plateformes", "impact"],
   plateformes: ["cartographie", "projets", "impact"],
   equipe: ["candidature", "histoire", "projets"],
   candidature: ["equipe", "histoire", "projets"],
-  contact: ["projets", "impact", "expertises"],
-  "expertises/*": ["projets", "impact", "equipe"]
+  contact: ["projets", "impact", "expertises"]
 };
 const blocSuite = k => {
   const l = SUITES[k] || SUITES[k.split("/")[0] + "/*"];
@@ -145,18 +132,11 @@ export const avecSuite = (k, r) => q => {
    après l'autre au chargement, comme les pistons d'une mécanique (CSS seul, figé si le visiteur demande moins
    d'animations). La valeur donne le ton de l'en-tête ; le motif des colonnes change d'une rubrique à l'autre. */
 export const MOTIONS_PAGES = {
-  expertises: "sombre",
   cartographie: "sombre",
   plateformes: "sombre",
   equipe: "clair",
   candidature: "sombre",
   contact: "sombre",
-  "expertises/etudes-et-enquetes": "clair",
-  "expertises/entrepreneuriat-et-incubation": "clair",
-  "expertises/assistance-technique": "sombre",
-  "expertises/suivi-evaluation": "clair",
-  "expertises/numerique-et-formation": "sombre",
-  "expertises/genre-et-cohesion-sociale": "clair",
   404: "clair"
 };
 const TETE = '<section class="sec pt-page pb-md">';

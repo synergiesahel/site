@@ -33,7 +33,7 @@ Références de Synergie Sahel : page Projets, cartes, pages des expertises, ac
 
 ## expertises.json
 
-Les six expertises : rubrique Expertises, une page par expertise (`/expertises/<s>/`), menu du pied de page.
+Les six expertises : rubrique Expertises, une page par expertise (`/expertises/<s>/`), menu du pied de page. Le titre de chaque expertise sur la page Expertises est dans `assets/js/pages/expertises.js`, son dessin en points dans `assets/js/formes.js`.
 
 | Champ | Contenu |
 | --- | --- |

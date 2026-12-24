@@ -2,17 +2,6 @@
 import { PHOTOS } from "./donnees.js";
 import { esc, typo, ARR, sourceWebp } from "./outils.js";
 
-/** Ligne d'une référence de Synergie Sahel. lien : version courte cliquable (accueil) ; i : index, pour le bouton « Voir sur la carte ». */
-export function ligneProjet(p, lien, i) {
-  const tag = lien ? "a" : "article";
-  return `<${tag} class="news-row${lien ? "" : " pr"}"${lien ? ' href="/projets/"' : ""}>
-<div class="news-date">${esc(p.an)}</div>
-<div><h3 class="news-title">${esc(p.t)}</h3>${lien ? "" : `<p class="news-desc">${esc(p.d)}</p>`}
-<p class="news-res">${esc(p.re)}</p>${!lien && p.u ? `<p class="news-ext">${lienFleche(esc(p.u[0]), p.u[1], { externe: !p.u[1].startsWith("/") })}</p>` : ""}
-<div class="news-meta"><b>${esc(p.th)}</b> · ${esc(p.cl)} · ${esc(p.zo === "Nationale" ? "Couverture nationale" : p.zo)}</div>${i === undefined ? "" : `<button class="row-map" type="button" data-i="${i}">Voir sur la carte</button>`}</div>
-${lien ? '<span class="news-arrow" aria-hidden="true">&#8594;</span>' : "<span></span>"}</${tag}>`;
-}
-
 /** Lien suivi d'une flèche : libellé l (HTML), adresse h ; o.cls ajoute une classe, o.externe ouvre un nouvel onglet. */
 export const lienFleche = (l, h, o = {}) =>
   `<a class="link-arrow${o.cls ? " " + o.cls : ""}" href="${h}"${o.externe ? ' target="_blank" rel="noopener"' : ""}>${l} ${ARR}</a>`;

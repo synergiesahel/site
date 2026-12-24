@@ -1,4 +1,4 @@
-// Cartes du Tchad en SVG : carte décorative (expertises) et carte générique (cartographie).
+// Cartes du Tchad en SVG : carte générique de la cartographie et mise en évidence d'un projet.
 // Les fonctions carte*() renvoient du HTML ; les fonctions lie*() et peindreProjet() agissent sur la page affichée.
 import { MAP } from "./carte-tchad.js";
 import { DATA } from "./donnees.js";
@@ -6,21 +6,6 @@ import { esc, typo } from "./outils.js";
 
 /** Projets propres à la province n, hors programmes nationaux. */
 export const local = n => DATA.projets.filter(p => !p.nat && (p.prov || []).includes(n));
-
-/** Carte décorative (sans interaction) : contours des 23 provinces et bureaux, pour les panneaux sombres. */
-export function carteMuette() {
-  const g = Object.values(MAP.paths)
-    .map((d, k) => `<path class="mt-pv" style="--k:${k}" d="${d}"/>`)
-    .join("");
-  const o = DATA.offices
-    .filter(of => MAP.cent[of.prov])
-    .map(of => {
-      const c = MAP.cent[of.prov];
-      return `<circle class="mt-bureau" cx="${c[0]}" cy="${c[1]}" r="9"/><text class="mt-lbl" x="${c[0] + 16}" y="${c[1] + 7}">${esc(of.c)}</text>`;
-    })
-    .join("");
-  return `<svg class="mt-svg" viewBox="-10 -10 ${MAP.w + 20} ${MAP.h + 20}" aria-hidden="true" focusable="false"><g>${g}</g><g>${o}</g></svg>`;
-}
 
 /** Provinces d'une carte affichée : info-bulle au survol (info(n), HTML) et choix au clic (clic(n)). */
 export function lieCarte(id, clic, info) {
