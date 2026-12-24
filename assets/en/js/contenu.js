@@ -2190,12 +2190,12 @@ export default {
   ],
   "impact/serie-karima": [
    {
-    "f": "karima-personnage-1000.jpg",
-    "alt": "Character sheet for Karima: her portrait, then three full-length views in a blue skirt and red shirt, with a blue veil and school bag",
+    "f": "karima-heroine-1000.jpg",
+    "alt": "Character sheet for Karima: her portrait, then two full-length views in a blue skirt and red shirt, with a blue veil and school bag",
     "l": "Karima, heroine of the animated series, as drawn for season 2.",
     "c": "SWEDD+ Chad",
     "w": 1000,
-    "h": 563
+    "h": 750
    }
   ],
   "impact/hub-jeune-salamat": [
