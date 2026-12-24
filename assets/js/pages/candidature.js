@@ -38,7 +38,7 @@ export function pageCandidature() {
     }) +
     `<section class="ac hg"><div class="ac-in hg-grille"><div>${titre("Votre profil attend le mandat qui lui correspond")}
 ${infos([
-  ["Pièce à joindre", "Votre CV, à ajouter en pièce jointe au courriel avant l'envoi."],
+  ["Pièce à joindre", "Votre CV, à ajouter au courriel avant l'envoi."],
   [
     "Suite donnée",
     "Votre profil est enregistré dans la base des consultants et des enquêteurs. Nous vous contactons à l'ouverture d'un mandat dans votre province ou votre domaine."

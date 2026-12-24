@@ -42,7 +42,7 @@ export const lignesLiens = l =>
 
 /** Titre et texte du panneau tant que rien n'est choisi. */
 export const DEPART = {
-  contact: ["Nos mandats au Tchad", "Choisissez un type de besoin, la carte montre nos mandats dans ce domaine."],
+  contact: ["Nos mandats au Tchad", "Choisissez un type de besoin : la carte montre nos mandats dans ce domaine."],
   candidature: ["Votre province", "Choisissez-la sur la carte ou dans le formulaire."]
 };
 
