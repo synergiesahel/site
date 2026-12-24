@@ -7,6 +7,8 @@ Une ligne par changement visible sur le site, la plus récente en haut.
 - Impact, récit HUB JEUNE : nouveau titre, « Au Salamat, 23 femmes ont su utiliser seules HUB JEUNE ».
 - Expertises : à l'ouverture, six photos de terrain se relaient avec les six dessins. La colonne de gauche montre de grandes photos au bord de l'écran, trois compositions et trois fonds. Le panneau de droite ne change pas.
 - Expertises : quatre expertises montrent un chiffre tiré d'un récit d'impact, dessiné en points et relié à son mandat ; Assistance technique et Suivi-évaluation n'en ont pas.
+- Expertises : sur ordinateur, le petit dessin de chaque expertise ne double plus celui du panneau.
+- Expertises : sur l'échelle des mandats, le repère « Aujourd'hui » ne couvre plus les années.
 - Expertises : le dessin de droite ne disparaît plus quand la page défile vite.
 - Expertises : tous les mandats se lisent sur une seule échelle des années, avec leur bailleur ; un défilé mène à cinq récits ; les quatre engagements de la méthode sont dessinés en points.
 - Impact, récit Karima : la diffusion à la télévision est mentionnée, comme sur Projets.
