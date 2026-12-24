@@ -5984,7 +5984,7 @@ a.row:focus-visible .row-arrow {
    Une seule courbe (--ease), jamais de rebond. Seuls transform, opacity et clip-path sont animés. */
 .ac {
   --tete: 73px;
-  --page: min(1184px, 100vw - 2 * var(--gutter));
+  --page: min(1184px, 100% - 2 * var(--gutter));
   --bord: calc((100% - var(--page)) / 2);
   position: relative;
 }
@@ -7430,11 +7430,11 @@ a.row:focus-visible .row-arrow {
     left: 0;
     right: auto;
     bottom: 0;
-    width: min(40vw, 230px);
+    width: min(37vw, 230px);
   }
   .oz-photo figcaption {
     min-height: 6.4em;
-    padding: 8px 0 0 var(--gutter);
+    padding: 8px 6px 0 var(--gutter);
     font-size: var(--t-12);
   }
   .oz-ville {
