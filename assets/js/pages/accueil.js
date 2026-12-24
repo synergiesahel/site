@@ -56,7 +56,7 @@ const RELEVES = [
     w: 1000,
     h: 750,
     alt: "Des coachs de dos, gilets marqués « Leader dans l'incubation et l'accélération au Salamat », face à une table de participants",
-    c: "Séance d'accompagnement des coachs du centre d'incubation du Salamat."
+    c: "Séance d'accompagnement animée par les coachs du centre d'incubation du Salamat."
   },
   {
     v: "Pala",
@@ -87,7 +87,7 @@ const ETAPES = [
   {
     n: "Collecte",
     t: "Chaque relevé est contrôlé avant l'analyse",
-    d: "Les formulaires fonctionnent sans réseau, chaque soumission est contrôlée et les anomalies sont signalées avant l'analyse.",
+    d: "Les formulaires fonctionnent sans réseau, chaque soumission est contrôlée et les anomalies sont signalées.",
     l: ["Les études et enquêtes", "/expertises/etudes-et-enquetes/"]
   },
   {
@@ -99,7 +99,7 @@ const ETAPES = [
   {
     n: "Décision",
     t: "Des textes construits avec les ministères",
-    d: "Stratégies nationales, documents de projet, cadres logiques et notes de plaidoyer, construits avec les ministères et les partenaires.",
+    d: "Stratégies nationales, documents de projet, cadres logiques et notes de plaidoyer, élaborés avec les ministères et les partenaires.",
     l: ["L'assistance technique", "/expertises/assistance-technique/"]
   }
 ];
@@ -290,7 +290,7 @@ const SUITES = [
     "Les projets d'appui à l'entrepreneuriat au Tchad, filtrables par domaine et par province.",
     "/cartographie/"
   ],
-  ["Lire les résultats mesurés", "Résultats mesurés à la clôture de nos missions.", "/impact/"],
+  ["Lire les résultats mesurés", "Les chiffres relevés à la fin de nos missions, avec leur méthode.", "/impact/"],
   ["Rejoindre le vivier", "Enquêteurs, superviseurs, coachs et consultants dans tout le Tchad.", "/candidature/"]
 ];
 const fin = () => `<section class="ac fin"><div class="ac-in">
@@ -302,7 +302,7 @@ const fin = () => `<section class="ac fin"><div class="ac-in">
 /* ===== Scènes dessinées (assets/motions/) ===== */
 /** Le marché : la page contient l'image fixe ; mouvement.js pose la version animée à l'entrée dans l'écran. */
 const marche = () =>
-  `<div class="ac sc sc--marche"><picture><source media="(max-width: 640px)" srcset="/assets/motions/marche-mobile-fixe.svg" width="800" height="1400"><img src="/assets/motions/marche-fixe.svg" alt="${esc("Sur un marché, sous un hangar de seko, un enquêteur accroupi note les réponses d'une vendeuse sur sa tablette ; les réponses deviennent un graphique, puis une réunion s'en sert pour cocher des décisions.")}" width="1600" height="580" loading="lazy" decoding="async"></picture>${boutonPause()}</div>`;
+  `<div class="ac sc sc--marche"><picture><source media="(max-width: 640px)" srcset="/assets/motions/marche-mobile-fixe.svg" width="800" height="1400"><img src="/assets/motions/marche-fixe.svg" alt="${esc("Sur un marché, sous un hangar de seko, un enquêteur accroupi note les réponses d'une vendeuse sur sa tablette ; les réponses deviennent un graphique, puis les participants d'une réunion s'en servent pour cocher leurs décisions.")}" width="1600" height="580" loading="lazy" decoding="async"></picture>${boutonPause()}</div>`;
 /** La piste : le ciel, les collines, les villages et les points relevés sont des plans séparés que la feuille de style
     fait glisser à des vitesses différentes. Seule la moto est une image animée. */
 const piste = () =>

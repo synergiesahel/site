@@ -53,7 +53,7 @@ function panneauProfils(g, k) {
                   .map(x => `<p class="eq-bio">${esc(typo(x.trim()))}</p>`)
                   .join("")
               : ""
-          }${m.li ? `<a class="eq-li" href="${esc(m.li)}" target="_blank" rel="noopener" aria-label="Profil LinkedIn de ${esc(m.n)}">LinkedIn <span aria-hidden="true">&#8599;</span></a>` : ""}</div>`
+          }${m.li ? `<a class="eq-li" href="${esc(m.li)}" target="_blank" rel="noopener" aria-label="Profil LinkedIn ${/^[AEIOUYÀÂÉÈÊÎÔ]/.test(m.n) ? "d'" : "de "}${esc(m.n)}">LinkedIn <span aria-hidden="true">&#8599;</span></a>` : ""}</div>`
         )
       )
       .join("")}</div></div>`

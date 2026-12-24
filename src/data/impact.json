@@ -64,14 +64,14 @@
         {
           "h": "Quels aménagements seraient viables",
           "p": [
-            "Le Bureau de la coopération suisse veut savoir comment fonctionnent les marchés où se vendent les légumes frais et les produits transformés localement, ce que perdent les vendeurs faute de stockage, et quels aménagements seraient viables. L'étude compare trois scénarios d'évolution à trois à cinq ans."
+            "Le Bureau de la coopération suisse veut savoir comment fonctionnent les marchés où se vendent les légumes frais et les produits transformés localement, ce que perdent les vendeurs faute de stockage, et quels aménagements seraient viables. L'étude compare trois scénarios d'évolution sur un horizon de trois à cinq ans."
           ]
         },
         {
           "h": "Comment nous mesurons",
           "p": [
             "Les assistants de collecte, formés le 23 novembre 2026, saisissent les questionnaires sur Zottle, la plateforme de collecte de Synergie Sahel. Chaque lot est pesé et son prix ramené au kilogramme ou au litre. Les pertes sont relevées sur les étals, produit par produit.",
-            "Aux points d'arrivée des marchandises, les équipes relèvent à l'aube l'origine, l'emballage, l'état et le coût de transport des chargements. Les données remises au Bureau ne contiennent ni nom ni téléphone, et la position des personnes interrogées est arrondie à environ 100 m."
+            "Aux points d'arrivée des marchandises, les équipes relèvent à l'aube l'origine, l'emballage, l'état et le coût de transport des chargements. Les données remises au Bureau ne contiennent ni nom ni téléphone, et la position des personnes interrogées est arrondie à environ 100 m près."
           ],
           "table": {
             "head": [
@@ -113,9 +113,9 @@
         {
           "h": "Premiers constats",
           "p": [
-            "Ces constats portent sur les données recueillies du 2 au 5 décembre 2026, remises au Bureau le 7 décembre. Ils seront complétés et vérifiés par la suite de la collecte.",
-            "Sur les trois jours précédant l'entretien, 80 % des vendeurs n'ont pas pu vendre toute leur marchandise au prix normal, et 30 % ont perdu au moins un cinquième de leur stock. Un vendeur type perd 8 % de sa marchandise en trois jours : 12,5 % pour les racines et tubercules comme le taro ou la patate douce, 3 % pour les légumes-feuilles comme l'oseille. La chaleur et le manque de clients sont cités chacun par 60 % des vendeurs. Un local où laisser les produits la nuit, à 100 m de l'étal, intéresse 83 % d'entre eux, et plus de la moitié de ces vendeurs paieraient au moins 300 FCFA par caisse et par nuit.",
-            "Parmi les vendeurs, 87 % paient un droit de place, le plus souvent 100 FCFA par jour, versé surtout au percepteur de la commune ou de la mairie centrale. Avec le nettoyage, le gardiennage et l'eau, la moitié d'entre eux paient au moins 150 FCFA par jour. Pourtant 83 % n'ont aucun document qui leur garantit leur place, 48 % disent ne rien recevoir en échange de ce qu'ils paient et 36 % ont été déplacés ou chassés d'un lieu de vente depuis deux ans. Hors des marchés, 72 % des vendeurs disent s'être installés faute de place à l'intérieur.",
+            "Ces constats portent sur les données recueillies du 2 au 5 décembre 2026, remises au Bureau le 7 décembre. Ils seront complétés et vérifiés dans la suite de la collecte.",
+            "Au cours des trois jours précédant l'entretien, 80 % des vendeurs n'ont pas pu vendre toute leur marchandise au prix normal, et 30 % ont perdu au moins un cinquième de leur stock. Un vendeur type perd 8 % de sa marchandise en trois jours : 12,5 % pour les racines et tubercules comme le taro ou la patate douce, 3 % pour les légumes-feuilles comme l'oseille. La chaleur et le manque de clients sont cités chacun par 60 % des vendeurs. Un local où laisser les produits la nuit, à 100 m de l'étal, intéresse 83 % d'entre eux, et plus de la moitié de ces vendeurs paieraient au moins 300 FCFA par caisse et par nuit.",
+            "Parmi les vendeurs, 87 % paient un droit de place, le plus souvent 100 FCFA par jour, versé surtout au percepteur de la commune ou de la mairie centrale. Avec le nettoyage, le gardiennage et l'eau, la moitié d'entre eux paient au moins 150 FCFA par jour. Pourtant, 83 % n'ont aucun document qui leur garantisse leur place, 48 % disent ne rien recevoir en échange de ce qu'ils paient et 36 % ont été déplacés ou chassés d'un lieu de vente depuis deux ans. Hors des marchés, 72 % des vendeurs disent s'être installés là faute de place à l'intérieur.",
             "Les prix au kilogramme viennent des 56 achats pesés du 2 au 4 décembre 2026. La tomate se vend couramment 664 FCFA le kilo, l'oignon 775 FCFA et l'oseille 281 FCFA."
           ],
           "table": {
@@ -166,7 +166,7 @@
         {
           "h": "La collecte se poursuit",
           "p": [
-            "Les relevés en supérette, au dépôt de gros de Dombolo et chez les producteurs des alentours complètent la collecte de décembre. Les résultats nourriront le calcul des trois scénarios, dont un service de stockage payé à la caisse dans les marchés existants."
+            "Les relevés en supérette, au dépôt de gros de Dombolo et chez les producteurs des alentours complètent la collecte de décembre. Les résultats nourriront le calcul des trois scénarios, dont un service de stockage payé par caisse dans les marchés existants."
           ]
         }
       ],
@@ -224,7 +224,7 @@
         {
           "h": "Des événements validés avant publication",
           "p": [
-            "Le C-VIT reprend la série historique du Centre de recherches en anthropologie et sciences humaines (CRASH) et la présente sous forme de carte, de tableau de bord et de fiches d'événements. Les violences basées sur le genre y sont suivies au même rang que les autres conflits, avec la cartographie des services de prise en charge.",
+            "Le C-VIT reprend la série historique du Centre de recherches en anthropologie et sciences humaines (CRASH) et la présente sous forme de carte, de tableau de bord et de fiches d'événements. Les violences basées sur le genre y sont suivies au même titre que les autres conflits, avec la cartographie des services de prise en charge.",
             "Des relais de terrain saisissent les nouveaux cas, y compris sans connexion : la fiche part au retour du réseau. Aucun cas n'est publié avant sa validation par l'administrateur de la plateforme."
           ]
         },
@@ -302,11 +302,11 @@
         {
           "n": "160",
           "l": "employés interrogés sur la qualité de leur emploi.",
-          "d": "Revenu, conditions matérielles, temps de travail, protections sociales, voix et représentation, satisfaction : chaque dimension est notée sur 10."
+          "d": "Revenu, conditions matérielles, temps de travail, protection sociale, voix et représentation, satisfaction : chaque dimension est notée sur 10."
         },
         {
           "n": "0,8 sur 10",
-          "l": "note moyenne des protections sociales dans les entreprises du projet.",
+          "l": "note moyenne de la protection sociale dans les entreprises du projet.",
           "d": "C'est la dimension la plus basse de l'enquête et un chantier commun à toutes les entreprises accompagnées."
         },
         {
@@ -408,13 +408,13 @@
           "h": "Où et comment se règlent les conflits",
           "p": [
             "Le règlement des conflits reste informel dans 66,1 % des cas. Il passe par les chefferies traditionnelles et les leaders religieux, dont l'ouverture aux femmes varie d'une localité à l'autre et repose rarement sur une règle écrite.",
-            "Les écarts entre provinces sont considérables : 66,2 % de participation active au Lac, aucune déclarée au Batha et au Mayo-Kebbi Est. La participation progresse là où l'urgence sécuritaire a redistribué les rôles, où des autorités locales l'ont légitimée et où un appui organisationnel existe."
+            "Les écarts entre provinces sont considérables : 66,2 % de participation active au Lac, aucune déclarée au Batha ni au Mayo-Kebbi Est. La participation progresse là où l'urgence sécuritaire a redistribué les rôles, où des autorités locales l'ont légitimée et où un appui organisationnel existe."
           ]
         },
         {
           "h": "Les freins cités par les femmes",
           "p": [
-            "Les obstacles relèvent de registres différents, culturels, institutionnels et politiques, qui appellent des réponses distinctes."
+            "Les obstacles relèvent de registres différents (culturels, institutionnels et politiques), qui appellent des réponses distinctes."
           ],
           "table": {
             "head": [
@@ -463,14 +463,14 @@
       "slug": "renfort-salamat",
       "publie": true,
       "titre": "Au Salamat, le coaching des agri-preneurs se fait sur leur exploitation",
-      "chapo": "Le projet RENFORT, financé par le FIDA, le FEM et l'Union européenne, vise à accroître les revenus en milieu rural en accompagnant des jeunes et des femmes qui produisent et transforment. Depuis Am Timan, notre centre d'incubation accompagne 480 agri-preneurs du Salamat. Une première cohorte de 58 entrepreneurs a d'abord été diagnostiquée, puis suivie par un coaching au plus près de leurs activités.",
+      "chapo": "Le projet RENFORT, financé par le FIDA, le FEM et l'Union européenne, vise à accroître les revenus en milieu rural en accompagnant des jeunes et des femmes qui produisent et transforment. Depuis Am-Timan, notre centre d'incubation accompagne 480 agri-preneurs du Salamat. Une première cohorte de 58 entrepreneurs a d'abord été diagnostiquée, puis a bénéficié d'un coaching au plus près de ses activités.",
       "programme": "RENFORT",
       "partenaires": "FIDA, FEM, Union européenne",
       "zone": "Province du Salamat",
       "periode": "Depuis janvier 2026",
       "une": {
         "n": "480",
-        "l": "agri-preneurs accompagnés au Salamat par notre centre d'incubation d'Am Timan"
+        "l": "agri-preneurs accompagnés au Salamat par notre centre d'incubation d'Am-Timan"
       },
       "points": {
         "n": "480",
@@ -499,7 +499,7 @@
         },
         {
           "n": "8 binômes",
-          "l": "de coachs, en technique et en agribusiness, encadrés par 2 superviseurs basés à Am Timan.",
+          "l": "de coachs, en technique et en agribusiness, encadrés par 2 superviseurs basés à Am-Timan.",
           "d": "Méthode « voir, faire, analyser » et suivi des visites par GPS."
         }
       ],
@@ -515,14 +515,14 @@
           "h": "Des modules communs et un appui par filière",
           "p": [
             "Le coaching se tient sur l'exploitation, ce qui permet aux femmes qui ne peuvent pas s'absenter du foyer d'en bénéficier.",
-            "Un module suivi par tous porte sur la formalisation, avec le montage du dossier et l'accompagnement au guichet, sur la gestion, avec un cahier de caisse en images conçu pour les personnes peu lettrées, et sur le numérique, avec la configuration de WhatsApp Business.",
-            "Les maraîchers travaillent l'irrigation, le stockage des oignons en cases aérées et la vente groupée vers Am Timan. Les éleveurs travaillent la vaccination, les rations et le calendrier de vente autour de la Tabaski et du Ramadan."
+            "Un module suivi par tous porte sur la formalisation, avec le montage du dossier et l'accompagnement au guichet ; sur la gestion, avec un cahier de caisse en images conçu pour les personnes peu lettrées ; et sur le numérique, avec la configuration de WhatsApp Business.",
+            "Les maraîchers travaillent l'irrigation, le stockage des oignons en cases aérées et la vente groupée vers Am-Timan. Les éleveurs travaillent la vaccination, les rations et le calendrier de vente autour de la Tabaski et du ramadan."
           ]
         },
         {
           "h": "Un suivi mensuel jusqu'à la fin de chaque cohorte",
           "p": [
-            "La deuxième cohorte, à Am Timan et dans le département d'Aboudeïa, suit le même parcours. Les indicateurs suivis chaque mois, ventilés par sexe et par âge, comptent les entrepreneurs accompagnés, les plans d'appui validés, les séances de coaching et les plans d'affaires produits. Ils diront, à la fin de chaque cohorte, ce que le coaching a produit."
+            "La deuxième cohorte, à Am-Timan et dans le département d'Aboudeïa, suit le même parcours. Les indicateurs suivis chaque mois, ventilés par sexe et par âge, comptent les entrepreneurs accompagnés, les plans d'appui validés, les séances de coaching et les plans d'affaires produits. Ils diront, à la fin de chaque cohorte, ce que le coaching a produit."
           ]
         }
       ],
@@ -532,7 +532,7 @@
       "slug": "swedd-communication",
       "publie": true,
       "titre": "536 394 personnes touchées en cinq mois par les messages du SWEDD+ sur Facebook",
-      "chapo": "Nous animons la communication digitale du projet SWEDD+ Tchad. De janvier à mai 2026, sans aucun budget publicitaire, la page Facebook du projet a enregistré près de 1,2 million de vues sur la scolarisation des filles, l'autonomisation économique des femmes et la santé de la reproduction.",
+      "chapo": "Nous animons la communication digitale du projet SWEDD+ Tchad. De janvier à mai 2026, sans aucun budget publicitaire, la page Facebook du projet a enregistré près de 1,2 million de vues pour des contenus sur la scolarisation des filles, l'autonomisation économique des femmes et la santé de la reproduction.",
       "programme": "SWEDD+",
       "partenaires": "Banque mondiale, Gouvernement du Tchad",
       "zone": "Tchad",
@@ -575,7 +575,7 @@
           "h": "Une ligne éditoriale ancrée dans les provinces",
           "p": [
             "Les publications montrent les activités des ONG partenaires dans les provinces et rendent compte des actions menées. Janvier 2026 reste le mois de référence, avec 426 647 vues et 8 086 interactions portées par des contenus de terrain.",
-            "La fréquence de publication, 81 contenus sur 28 jours, est jugée au-dessus de la moyenne des pages comparables par Meta."
+            "Meta juge la fréquence de publication, 81 contenus sur 28 jours, supérieure à la moyenne des pages comparables."
           ]
         },
         {
@@ -587,8 +587,8 @@
         {
           "h": "Une audience à féminiser",
           "p": [
-            "L'audience Facebook reste majoritairement masculine, et les liens vers les ressources externes n'ont été cliqués que cinq fois entre janvier et mai.",
-            "Depuis le 24 mai 2026, trois campagnes de publications sponsorisées ont été lancées pour la première fois, pour un budget total de 66,10 dollars US. La féminisation de l'audience fait partie des axes retenus pour la suite."
+            "L'audience Facebook reste majoritairement masculine, et les liens vers les ressources externes n'ont reçu que cinq clics entre janvier et mai.",
+            "Depuis le 24 mai 2026, trois campagnes de publications sponsorisées ont été lancées, les premières du projet, pour un budget total de 66,10 dollars US. La féminisation de l'audience fait partie des axes retenus pour la suite."
           ]
         }
       ],
@@ -643,28 +643,28 @@
           "h": "Illalsalam, un village pour parler de sujets difficiles",
           "p": [
             "La campagne de communication du projet SWEDD+ s'adresse d'abord aux jeunes de 12 à 18 ans. La série leur donne des personnages à suivre : Karima, ses amis et les adultes qui les entourent, dans un village du Sahel tchadien.",
-            "La première saison aborde la scolarisation des filles, le mariage précoce et les violences basées sur le genre autour d'une héroïne de 12 ans. La seconde la retrouve quatre ans plus tard, avec un Espace Sûr que les jeunes veulent rénover et une émission de radio, « Illalsalam Debout », où ils prennent la parole."
+            "La première saison aborde la scolarisation des filles, le mariage précoce et les violences basées sur le genre autour d'une héroïne de 12 ans. La seconde la retrouve quatre ans plus tard, avec un espace sûr que les jeunes veulent rénover et une émission de radio, « Illalsalam Debout », où ils prennent la parole."
           ]
         },
         {
           "h": "Des personnages face à leurs choix",
           "p": [
             "Aïcha affronte les manœuvres d'un notable autour de son mariage. Kadji, piégée par un photomontage diffusé en ligne, trouve de l'aide auprès de son groupe. Adjiné, vendeuse de beignets mariée à quatorze ans, rompt vingt années de silence.",
-            "Les hommes ont leur part dans le récit : Idriss est un allié constant, Ousmane change peu à peu d'avis et l'imam Hassan joue les médiateurs. Chaque épisode de la saison 2 se termine par la confidence d'un personnage, à la première personne."
+            "Les hommes ont leur part dans le récit : Idriss est un allié constant, Ousmane change peu à peu d'avis et l'imam Hassan joue le rôle de médiateur. Chaque épisode de la saison 2 se termine par la confidence d'un personnage, à la première personne."
           ]
         },
         {
           "h": "Une écriture discutée avec le projet et l'administration",
           "p": [
             "Nous avons conduit la saison 2 en consortium avec Green Concept, de janvier à juillet 2026. Les scénarios, les personnages, les dessins, les voix puis les épisodes ont été soumis étape par étape à un comité qui réunit l'unité de gestion du SWEDD+ et des cadres du ministère chargé du Plan.",
-            "Ces séances ont pesé sur l'histoire. En juin 2026, le comité a recommandé que Karima consulte un notable du village avant de rénover l'Espace Sûr, afin que l'initiative des jeunes respecte les usages de la communauté."
+            "Ces échanges ont pesé sur l'histoire. En juin 2026, le comité a recommandé que Karima consulte un notable du village avant de rénover l'espace sûr, afin que l'initiative des jeunes respecte les usages de la communauté."
           ]
         },
         {
           "h": "La diffusion a commencé, l'effet reste à mesurer",
           "p": [
             "Les épisodes de la saison 2 sont mis en ligne depuis août 2026 sur la chaîne YouTube du projet. Nous avons aussi recommandé une diffusion à la télévision, sur les radios communautaires et lors de projections dans les villages.",
-            "Nous ne savons pas encore si la série fait évoluer les opinions. Notre rapport de clôture propose de suivre son audience, puis les connaissances et les attitudes déclarées par le public. La série appartient au projet SWEDD+ Tchad, qui peut continuer à la diffuser après la fin de nos travaux."
+            "Nous ne savons pas encore si la série fait évoluer les opinions. Notre rapport de clôture propose de suivre l'audience de la série, puis les connaissances et les attitudes déclarées par le public. La série appartient au projet SWEDD+ Tchad, qui peut continuer à la diffuser après la fin de nos travaux."
           ]
         }
       ],
@@ -674,14 +674,14 @@
       "slug": "hub-jeune-salamat",
       "publie": true,
       "titre": "Au Salamat, toutes les femmes équipées d'un téléphone ont su utiliser seules HUB JEUNE",
-      "chapo": "En octobre 2026, 48 femmes d'Am Timan ont découvert HUB JEUNE, la plateforme d'apprentissage du projet SWEDD+. En quinze jours, 17 d'entre elles ont terminé une formation et réussi le test final. Dix-neuf autres n'ont pas pu s'inscrire, faute de téléphone Android.",
+      "chapo": "En octobre 2026, 48 femmes d'Am-Timan ont découvert HUB JEUNE, la plateforme d'apprentissage du projet SWEDD+. En quinze jours, 17 d'entre elles ont terminé une formation et réussi le test final. Dix-neuf autres n'ont pas pu s'inscrire, faute de téléphone Android.",
       "programme": "SWEDD+",
       "partenaires": "Banque mondiale, Gouvernement du Tchad, Consortium Hub Jeune, AJRPS-BADIA",
       "zone": "Province du Salamat",
       "periode": "Octobre 2026",
       "une": {
         "n": "48",
-        "l": "femmes formées à la plateforme HUB JEUNE à Am Timan en octobre 2026"
+        "l": "femmes formées à la plateforme HUB JEUNE à Am-Timan en octobre 2026"
       },
       "points": {
         "n": "48",
@@ -704,7 +704,7 @@
       "chiffres": [
         {
           "n": "48",
-          "l": "femmes formées, sur les 50 membres de deux groupements d'Am Timan.",
+          "l": "femmes formées, sur les 50 membres de deux groupements d'Am-Timan.",
           "d": "Quatre groupes, deux journées chacun, du 12 au 22 octobre 2026."
         },
         {

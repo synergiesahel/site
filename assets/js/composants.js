@@ -9,7 +9,7 @@ export function ligneProjet(p, lien, i) {
 <div class="news-date">${esc(p.an)}</div>
 <div><h3 class="news-title">${esc(p.t)}</h3>${lien ? "" : `<p class="news-desc">${esc(p.d)}</p>`}
 <p class="news-res">${esc(p.re)}</p>${!lien && p.u ? `<p class="news-ext">${lienFleche(esc(p.u[0]), p.u[1], { externe: !p.u[1].startsWith("/") })}</p>` : ""}
-<div class="news-meta"><b>${esc(p.th)}</b> · ${esc(p.cl)} · ${esc(p.zo)}</div>${i === undefined ? "" : `<button class="row-map" type="button" data-i="${i}">Voir sur la carte</button>`}</div>
+<div class="news-meta"><b>${esc(p.th)}</b> · ${esc(p.cl)} · ${esc(p.zo === "Nationale" ? "Couverture nationale" : p.zo)}</div>${i === undefined ? "" : `<button class="row-map" type="button" data-i="${i}">Voir sur la carte</button>`}</div>
 ${lien ? '<span class="news-arrow" aria-hidden="true">&#8594;</span>' : "<span></span>"}</${tag}>`;
 }
 
@@ -59,7 +59,7 @@ export function pubZottle() {
 <span class="zottle-by">Une plateforme de Synergie Sahel</span>
 <span class="zottle-name">zottle</span>
 <span class="zottle-t">${typo("Collectez sur le terrain, en ligne ou hors ligne.")}</span>
-<span class="zottle-d">${typo("Formulaires XLSForm compatibles KoboCollect et ODK, validation des soumissions, tableaux de bord, cartes et export vers DHIS2.")}</span>
+<span class="zottle-d">${typo("Formulaires XLSForm compatibles avec KoboCollect et ODK, validation des soumissions, tableaux de bord, cartes et export vers DHIS2.")}</span>
 <span class="zottle-cta">Découvrir zottle.org <span aria-hidden="true">&#8599;</span></span></a>`;
 }
 
