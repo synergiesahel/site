@@ -30,7 +30,7 @@ Une ligne par changement visible sur le site, la plus récente en haut.
 - Impact : les récits ont une nouvelle mise en page, avec le chiffre, sa figure et la fiche de la mission en tête ; les intertitres nomment leur sujet.
 - Technique : carrousel et styles de l'ancienne page Impact retirés.
 - RENFORT : les mêmes bailleurs sur toutes les pages, FIDA, FEM et Union européenne, comme sur la Cartographie.
-- Partage : les images d'aperçu de Projets et d'Impact portent le nouveau titre de leur page.
+- Partage : les images d'aperçu de Projets, d'Impact, d'Expertises et de Plateformes portent le nouveau titre de leur page.
 - Partage : les pages Impact, Femmes et paix et Qualité de l'emploi ont leur propre image d'aperçu.
 - Menu : un onglet « Accueil » ouvre la liste, sur ordinateur et sur téléphone, en plus du logo.
 - Notre histoire : nouvelle page, dans le langage de l'accueil. En haut, une ligne par mandat et un point par année ; ensuite, une carte du Tchad en points suit la lecture et allume les provinces de chaque étape. Les titres disent l'idée à retenir et chaque chiffre porte ses partenaires et ses années.
