@@ -2646,6 +2646,10 @@ body {
     font-size: 4.9vw;
     margin-bottom: 18px;
   }
+  /* Titre anglais, plus long : réduit pour rester à gauche de la photo */
+  :lang(en) .oz-hero .oz-titre {
+    font-size: min(4.5vw, 66px);
+  }
   .oz-lede {
     font-size: var(--t-17);
     line-height: 1.5;
