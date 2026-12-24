@@ -30,7 +30,7 @@ function compter(e) {
     t0 = performance.now(),
     ecrire = v => fin.replace(/[\d\s  ]*\d/, v.toLocaleString("fr-FR"));
   const pas = t => {
-    const k = Math.min(1, (t - t0) / 1800);
+    const k = Math.min(1, Math.max(0, (t - t0) / 1800)); // la première image peut dater d'avant t0
     e.textContent = k < 1 ? ecrire(Math.round(n * (1 - (1 - k) ** 3))) : fin;
     if (k < 1) requestAnimationFrame(pas);
   };
