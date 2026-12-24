@@ -202,7 +202,7 @@ export function lancerRegistre(q) {
       g.querySelector(".rf-gd").textContent = pluriel(n, "projet");
     });
     const n = visibles().length;
-    $("#cx-count").textContent = pluriel(n, "projet") + (prov && n ? `, ${prov}` : "");
+    $("#cx-count").textContent = majuscule(pluriel(n, "projet")) + (prov && n ? `, ${prov}` : "");
     $("#cx-vide").hidden = n > 0;
     $("#cx-exp").hidden = !n;
     puces.forEach(b => b.setAttribute("aria-pressed", String(b.dataset.t === domaine)));

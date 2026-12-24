@@ -80,7 +80,7 @@ ${choix(
 <div class="rf-puces" id="cx-d" role="group" aria-label="Domaine">${["", ...DOMS].map(d => `<button type="button" data-t="${esc(d)}" aria-pressed="${!d}">${esc(d || "Tous les domaines")}</button>`).join("")}</div>
 </div>
 <div class="rg-barre"><p class="rf-compte" id="cx-count" aria-live="polite">${CORDIS.length} projets</p>
-<div class="rg-exp" id="cx-exp" role="group" aria-label="Télécharger la sélection"><button type="button" id="cx-png">Carte PNG</button><button type="button" id="cx-svg">Carte SVG</button><button type="button" id="cx-csv">Données CSV</button></div></div>
+<div class="rg-exp" id="cx-exp" role="group" aria-label="Télécharger la sélection"><button type="button" id="cx-png" aria-label="Carte PNG, télécharger">Carte PNG</button><button type="button" id="cx-svg" aria-label="Carte SVG, télécharger">Carte SVG</button><button type="button" id="cx-csv" aria-label="Données CSV, télécharger">Données CSV</button></div></div>
 <div class="rg-prov" id="cx-prov" aria-live="polite" hidden></div>
 ${TYPES.map(t => {
   const l = REG.filter(({ p }) => p.ty === t);
