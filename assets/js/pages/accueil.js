@@ -257,7 +257,7 @@ const recits = () => {
   const l = IMPACT.filter(a => a.une.n).slice(0, 6);
   if (!l.length) return "";
   return `<section class="ac recits"><div class="ac-in"><div class="ac-tete">${titre("Résultats de nos dernières missions")}${lienFleche("Tous les récits", "/impact/")}</div></div>
-<div class="rc-rail" tabindex="0" role="region" aria-label="Récits de mission, à faire défiler">${l
+<div class="rc-rail" tabindex="0" role="group" aria-label="Récits de mission, à faire défiler">${l
     .map(a => {
       const p = (PHOTOS["impact/" + a.slug] || [])[0];
       return `<a class="rc-carte" href="/impact/${a.slug}/">${p ? `<span class="rc-photo">${photo(p.f, p.w, p.h, "", "(max-width: 899px) 80vw, 420px")}</span>` : '<span class="rc-photo rc-photo--vide"></span>'}<span class="rc-n">${esc(a.une.n)}</span><span class="rc-l">${esc(a.une.l)}</span><span class="rc-f">Lire le récit ${ARR}</span></a>`;

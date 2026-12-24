@@ -7,6 +7,9 @@ package-lock.json
 sitemap.xml
 robots.txt
 assets/js/contenu.js
+assets/en/
+# Traductions anglaises : tables de textes, mises en forme par outils/anglais.mjs
+src/anglais/
 # Gabarit et composants HTML : leur mise en forme est reprise telle quelle dans les pages ;
 # un reformatage changerait les pages générées.
 src/gabarit/

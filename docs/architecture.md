@@ -54,6 +54,19 @@ Les modules s'importent entre eux par des chemins relatifs (`import { esc } from
 
 Les commentaires écrits `<!--# … -->` dans ces fichiers sont des notes pour les développeurs : le générateur les retire. Le lien du menu qui correspond à la page reçoit `aria-current="page"` d'après l'attribut `data-nav`.
 
+## Version anglaise (`/en/`)
+
+Le français est la seule source. `outils/anglais.mjs`, appelé par `npm run generer`, copie le site dans un dossier temporaire, y remplace les textes français par leur traduction, lance le même générateur, puis rapporte les pages (`en/`) et les modules traduits (`assets/en/`). Ces deux dossiers sont générés : ne pas les modifier.
+
+| Fichier | Rôle |
+| --- | --- |
+| `src/anglais/contenus.json` | Traduction des textes de `src/data/` : `{ "texte français": "texte anglais" }`. |
+| `src/anglais/code.json` | Traduction des textes écrits dans `assets/js/` et `src/composants/`, fichier par fichier. |
+| `src/anglais/pages.js` | Table des pages anglaises. |
+| `assets/js/langue.js` | Correspondance entre les adresses françaises et anglaises, utilisée par le lien de langue. |
+
+Quand un texte français change, sa traduction ne correspond plus : la page anglaise affiche alors le nouveau texte en français et `npm run generer` signale « texte(s) sans traduction ». La génération n'est pas bloquée. Pour corriger, ajouter la traduction du nouveau texte dans le fichier concerné, puis relancer `npm run generer` ; `npm run anglais` génère la seule version anglaise et donne la même liste.
+
 ## Premier affichage et navigation
 
 Le générateur écrit sur `<main id="app">` deux attributs : `data-route`, l'adresse de la page, et `data-h`, l'empreinte du HTML produit. Au chargement, le routeur calcule à nouveau le HTML de la page ; si l'empreinte est la même, il garde le HTML déjà affiché et se contente de brancher les comportements. Sinon (contenu modifié depuis la dernière génération, par exemple un récit publié depuis `/admin/`), il remplace le contenu.

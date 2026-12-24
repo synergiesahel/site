@@ -5,7 +5,7 @@ import js from "@eslint/js";
 import globals from "globals";
 
 export default [
-  { ignores: ["node_modules/", "assets/js/contenu.js"] },
+  { ignores: ["node_modules/", "assets/js/contenu.js", "assets/en/"] },
   js.configs.recommended,
   {
     rules: {

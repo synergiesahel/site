@@ -8,6 +8,7 @@
   },
   "scripts": {
     "generer": "node outils/generer.mjs",
+    "anglais": "node outils/anglais.mjs",
     "verifier": "node outils/verifier.mjs",
     "images": "node outils/images.mjs",
     "serveur": "node outils/serveur.mjs",
