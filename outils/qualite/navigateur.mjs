@@ -44,7 +44,9 @@ async function examiner(contexte, base, adresse) {
     if (adresse === "/adresse-introuvable/" && /status of 404/.test(t)) return;
     erreurs.push(t.split("\n")[0]);
   });
-  await page.goto(base + adresse, { waitUntil: "load", timeout: 60000 });
+  /* « networkidle » et non « load » : le script relit src/data/impact.json après le chargement, puis réécrit les
+     récits d'impact. Une capture prise pendant cette réécriture montrait des photos vides. */
+  await page.goto(base + adresse, { waitUntil: "networkidle", timeout: 60000 });
   await page.evaluate(async () => {
     /* decoding="async" laisse la capture partir avant le décodage d'une photo : la zone reste vide et la page
        semble changée. Le décodage est donc attendu, de la même façon sur les deux copies. */
