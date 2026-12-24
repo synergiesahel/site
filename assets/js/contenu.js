@@ -423,7 +423,7 @@ export default {
    "zo": "Nationale",
    "nat": true,
    "d": "Coordination de l'équipe d'experts et rédaction du document de politique nationale visant 500 000 entreprises.",
-   "re": "Politique validée, plan d'action et note de plaidoyer"
+   "re": "Politique validée en atelier en 2024 ; plan d'action et note de plaidoyer rédigés"
   },
   {
    "t": "Prodoc transparence climatique, Accord de Paris",
@@ -1912,7 +1912,7 @@ export default {
     "23",
     "provinces réunies en atelier national"
    ],
-   "tx": "La Politique nationale d'entrepreneuriat des jeunes est validée avec son plan d'action et sa note de plaidoyer. En 2025, l'atelier national sur l'entrepreneuriat féminin réunit les 23 provinces. Il en sort une note conceptuelle validée et une feuille de route pour 2026-2030."
+   "tx": "La Politique nationale d'entrepreneuriat des jeunes est validée en atelier en 2024 ; nous rédigeons aussi son plan d'action et une note de plaidoyer. En 2025, l'atelier national sur l'entrepreneuriat féminin réunit les 23 provinces. Il en sort une note conceptuelle validée et une feuille de route pour 2026-2030."
   },
   {
    "an": "2024-2026",

@@ -12,7 +12,7 @@ import { titre, figure, finDePage } from "./blocs.js";
 const DOMAINES = [
   ["Études et enquêtes", "Mesurer avant de décider"],
   ["Entrepreneuriat", "De la formation à l'entreprise formalisée"],
-  ["Assistance technique", "Des politiques nationales écrites et validées"],
+  ["Assistance technique", "Des textes nationaux écrits avec les ministères"],
   ["Genre et cohésion sociale", "La place des femmes, mesurée et soutenue"],
   ["Numérique", "Apprendre par l'écran et le téléphone"]
 ];
