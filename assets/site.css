@@ -7603,3 +7603,14 @@ a.row:focus-visible .row-arrow {
     grid-template-columns: minmax(0, 1fr);
   }
 }
+
+/* Lien vers la même page dans l'autre langue (barre du haut) */
+.topbar-droite {
+  display: flex;
+  gap: 2px 20px;
+}
+@media (max-width: 520px) {
+  .topbar-droite .topbar-mail {
+    display: none;
+  }
+}

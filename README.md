@@ -24,6 +24,7 @@ Le site s'ouvre par le serveur local et non en double-cliquant sur un fichier : 
 | Commande | Rôle |
 | --- | --- |
 | `npm run generer` | Écrit toutes les pages, `404.html`, `sitemap.xml` et `robots.txt`. Deux générations successives donnent les mêmes fichiers. |
+| `npm run anglais` | Génère la seule version anglaise (`/en/`) et liste les textes français sans traduction. `npm run generer` le fait aussi. |
 | `npm run verifier` | Contrôle les fichiers de `src/data/` (champs obligatoires, valeurs autorisées, provinces, images) et les pages générées. |
 | `npm run serveur` | Sert le site en local, comme GitHub Pages (port 8000, ou celui donné après `--`). |
 | `npm run lint` | ESLint sur `assets/js/` et `outils/`. |
@@ -39,6 +40,7 @@ Pour fixer la date écrite dans `sitemap.xml` (par exemple pour comparer deux g�
 ```
 src/
   data/               contenus, en JSON (voir docs/contenu.md)
+  anglais/            traductions de la version anglaise (voir docs/architecture.md)
   gabarit/page.html   squelette commun à toutes les pages (balises <head>, repères de génération)
   composants/         en-tête (entete.html) et pied de page (pied-de-page.html) de toutes les pages
 assets/

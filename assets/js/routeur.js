@@ -3,6 +3,7 @@
 // (même empreinte data-h) : seuls les comportements sont branchés. Navigateur seulement.
 import { PAGES, P404 } from "./pages.js";
 import { $, SITE, empreinte } from "./outils.js";
+import { autreLangue } from "./langue.js";
 import { lancerCarrousel, animer } from "./animations.js";
 import { quitterAccueil } from "./mouvement.js";
 
@@ -37,6 +38,8 @@ function afficher() {
   if (md && page.d) md.setAttribute("content", page.d);
   const lc = $('link[rel="canonical"]');
   if (lc && k !== null) lc.setAttribute("href", SITE + "/" + (k ? k + "/" : ""));
+  const al = $("a[data-langue]");
+  if (al) al.setAttribute("href", autreLangue(k));
   if (page.b) page.b(q);
   lancerCarrousel();
   if (!premier) {

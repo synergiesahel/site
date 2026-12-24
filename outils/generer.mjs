@@ -18,6 +18,7 @@ import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync, rmSync
 import { createHash } from "node:crypto";
 import { dirname, join, relative } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
+import { genererAnglais } from "./anglais.mjs";
 
 const RACINE = join(dirname(fileURLToPath(import.meta.url)), "..");
 const lire = f => readFileSync(join(RACINE, f), "utf8");
@@ -59,6 +60,7 @@ writeFileSync(
 // 2. Pages : exécution des modules du site
 const { PAGES, P404 } = await import(pathToFileURL(join(RACINE, "assets/js/pages.js")).href);
 const { DATA } = await import(pathToFileURL(join(RACINE, "assets/js/donnees.js")).href);
+const { autreLangue, estAnglaise } = await import(pathToFileURL(join(RACINE, "assets/js/langue.js")).href);
 const { SITE, empreinte } = await import(pathToFileURL(join(RACINE, "assets/js/outils.js")).href);
 
 // 3. Gabarit : squelette de page, en-tête et pied de page communs (les commentaires <!--# … --> sont retirés)
@@ -177,6 +179,18 @@ function donneesStructurees(k, page) {
   return json({ "@context": "https://schema.org", "@graph": graphe });
 }
 
+/* Même page dans l'autre langue, pour les moteurs de recherche. Le français est la langue par défaut. */
+function alternes(k) {
+  const ici = url(k),
+    autre = SITE + autreLangue(k),
+    [fr, en] = estAnglaise(k) ? [autre, ici] : [ici, autre];
+  return [
+    `<link rel="alternate" hreflang="fr" href="${fr}">`,
+    `<link rel="alternate" hreflang="en" href="${en}">`,
+    `<link rel="alternate" hreflang="x-default" href="${fr}">`
+  ];
+}
+
 function blocSeo(k, page) {
   if (k === null) return `<title>${attr(page.t)}</title>\n<meta name="robots" content="noindex">`;
   const u = url(k);
@@ -184,6 +198,7 @@ function blocSeo(k, page) {
     `<title>${attr(page.t)}</title>`,
     `<meta name="description" content="${attr(page.d)}">`,
     `<link rel="canonical" href="${u}">`,
+    ...alternes(k),
     `<meta property="og:site_name" content="Synergie Sahel">`,
     `<meta property="og:title" content="${attr(page.t)}">`,
     `<meta property="og:description" content="${attr(page.d)}">`,
@@ -231,6 +246,7 @@ function construire(k, page) {
       /<!-- modules:debut -->[\s\S]*?<!-- modules:fin -->/,
       () => `<!-- modules:debut -->\n${blocModules}\n<!-- modules:fin -->`
     )
+    .replace(/(<a data-langue href=)"[^"]*"/, `$1"${autreLangue(k)}"`)
     .replace(/ aria-current="page"/g, "");
   if (page.nav !== null) h = h.replace(new RegExp(`(data-nav="${page.nav}")`, "g"), '$1 aria-current="page"');
   return h;
@@ -259,6 +275,9 @@ for (const [k, page] of Object.entries(PAGES)) {
 }
 writeFileSync(join(RACINE, "404.html"), construire(null, P404));
 
+/* Version anglaise (/en/) : voir outils/anglais.mjs. Ne fait rien quand ce script tourne déjà pour l'anglais. */
+entrees.push(...(await genererAnglais(RACINE)));
+
 // Récits retirés ou masqués : supprimer leurs anciennes pages
 const dossierImpact = join(RACINE, "impact");
 if (existsSync(dossierImpact))
@@ -280,7 +299,10 @@ for (const [ancienne, nouvelle] of Object.entries(REDIRECTIONS)) {
   );
 }
 
-const priorite = k => (k === "" ? "1.0" : k.includes("/") ? "0.8" : "0.9");
+const priorite = c => {
+  const k = c.replace(/^en(\/|$)/, "");
+  return k === "" ? "1.0" : k.includes("/") ? "0.8" : "0.9";
+};
 writeFileSync(
   join(RACINE, "sitemap.xml"),
   `<?xml version="1.0" encoding="UTF-8"?>
@@ -291,5 +313,5 @@ ${entrees.map(e => `<url>\n<loc>${e.loc}</loc>\n<lastmod>${e.lastmod}</lastmod>\
 );
 writeFileSync(join(RACINE, "robots.txt"), `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);
 console.log(
-  `${entrees.length} pages, 404.html, ${Object.keys(REDIRECTIONS).length} redirection(s), sitemap.xml et robots.txt générés.`
+  `${entrees.length} pages (français et anglais), 404.html, ${Object.keys(REDIRECTIONS).length} redirection(s), sitemap.xml et robots.txt générés.`
 );

@@ -205,7 +205,12 @@ const existe = chemin => {
   return statSync(p).isDirectory() ? existsSync(join(p, "index.html")) : true;
 };
 const titres = new Map();
-const fichiersHtml = [...Object.keys(PAGES).map(k => (k ? k + "/index.html" : "index.html")), "404.html"];
+/* Pages anglaises : une par page française, à l'adresse donnée par assets/js/langue.js. */
+const { enAnglais } = await import(pathToFileURL(join(RACINE, "assets/js/langue.js")).href);
+for (const k of Object.keys(PAGES))
+  if (enAnglais(k) === null) erreur("assets/js/langue.js", `adresse anglaise manquante pour « /${k}/ »`);
+const adressesHtml = Object.keys(PAGES).flatMap(k => [k, enAnglais(k)].filter(x => x !== null));
+const fichiersHtml = [...adressesHtml.map(k => (k ? k + "/index.html" : "index.html")), "404.html"];
 for (const f of fichiersHtml) {
   if (!existsSync(join(RACINE, f))) {
     erreur(f, "page absente : lancer npm run generer");
