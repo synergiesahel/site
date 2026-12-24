@@ -110,7 +110,6 @@ const VERS = {
 };
 const SUITES = {
   cartographie: ["projets", "plateformes", "impact"],
-  equipe: ["candidature", "histoire", "projets"],
   candidature: ["equipe", "histoire", "projets"],
   contact: ["projets", "impact", "expertises"]
 };
@@ -132,7 +131,6 @@ export const avecSuite = (k, r) => q => {
    d'animations). La valeur donne le ton de l'en-tête ; le motif des colonnes change d'une rubrique à l'autre. */
 export const MOTIONS_PAGES = {
   cartographie: "sombre",
-  equipe: "clair",
   candidature: "sombre",
   contact: "sombre",
   404: "clair"

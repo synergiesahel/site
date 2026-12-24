@@ -14,10 +14,12 @@ const cle = (chemin = location.pathname) => {
     .replace(/^\/+|\/+$/g, "");
   return p in PAGES ? p : null;
 };
-let premier = true;
+let premier = true,
+  affichee = ""; // chemin et paramètres de la page affichée
 
 /** Affiche la page de l'adresse courante, met à jour le titre, la description, l'adresse canonique et le menu. */
 function afficher() {
+  affichee = location.pathname + location.search;
   const k = cle(),
     page = k === null ? P404 : PAGES[k],
     q = location.search.slice(1),
@@ -80,6 +82,9 @@ export function demarrer() {
       history.pushState(null, "", u.pathname + u.search);
     route();
   });
-  window.addEventListener("popstate", route);
+  /* Un lien vers une ancre de la page (#...) déclenche aussi « popstate » : la page reste alors en place. */
+  window.addEventListener("popstate", () => {
+    if (location.pathname + location.search !== affichee) route();
+  });
   route();
 }
