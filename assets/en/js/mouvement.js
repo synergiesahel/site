@@ -8,6 +8,7 @@ import { lancerReferences } from "./references.js";
 import { lancerRecits } from "./recits.js";
 import { lancerSavoirs } from "./savoirs.js";
 import { lancerRelais } from "./relais.js";
+import { lancerTraits } from "./trait.js";
 import { lancerReseau } from "./reseau.js";
 import { lancerAnnuaire } from "./annuaire.js";
 import { lancerRegistre } from "./registre.js";
@@ -369,7 +370,7 @@ export function lieImpact() {
   guetter(".hi-photo, .hi-fig .tr", "0px 0px -10% 0px");
 }
 export function lieExpertises() {
-  nettoyer.push(lancerRelais(), lancerSavoirs());
+  nettoyer.push(lancerRelais(), lancerTraits(), lancerSavoirs());
   lancerDefile();
   marquerJour();
   if (calme() || !("IntersectionObserver" in window)) return;
