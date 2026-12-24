@@ -37,7 +37,7 @@ const champ = () => `<figure class="hh-champ" style="--n:${NB}">
 
 const tete = () => `<section class="ac hh"><div class="ac-in">
 <h1 class="oz-titre hh-titre page-title-anchor" tabindex="-1">${mots("De la table des ministères aux\u00a0étals des\u00a0marchés")}</h1>
-<p class="oz-lede">Depuis 2019, nos mandats suivis dans les lieux où ils ont été conduits, des ministères de N'Djaména aux provinces.</p>
+<p class="oz-lede">Depuis 2019, nos mandats suivis dans les lieux où ils ont été conduits, des ministères aux provinces du Tchad.</p>
 ${champ()}
 </div></section>`;
 

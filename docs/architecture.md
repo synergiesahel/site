@@ -37,17 +37,18 @@ Navigateur : <adresse>/index.html ──► assets/js/main.js ──► chargerI
 | `formes.js` | Les six dessins en points des expertises, calculés une fois : figure fixe dans les pages générées, points de départ de `savoirs.js`. |
 | `reseau.js` | « Plateformes » : des fiches attendent dans quatre téléphones, puis rejoignent la base au retour du réseau. |
 | `annuaire.js` | « Équipe » : un point par personne, rangé par groupe, et une recherche dans les fonctions, spécialités et parcours. |
+| `registre.js` | « Cartographie » : trame de l'ouverture, filtres du registre et carte de points. |
+| `exports-registre.js` | « Cartographie » : carte en PNG ou en SVG, fiches en CSV. |
 | `recits.js` | « Impact » : le chiffre du récit lu se décompose en points, qui se redistribuent d'un récit à l'autre. |
 | `lecture.js` | Suivi de la lecture, commun à « Notre histoire », à « Expertises » et à « Impact » : dit quelle étape est sous les yeux. |
 | `carte-voisins.js` | Frontières du Tchad avec ses voisins, noms des pays et position des villes, pour `scene.js` et `carte-points.js`. |
-| `carte.js` | Cartes SVG du Tchad : carte générique de la cartographie, mise en évidence d'un projet. |
 | `carte-tchad.js` | Contours des 23 provinces et position des étiquettes. Données géographiques, à ne modifier que pour corriger un tracé. |
 | `donnees.js` | Accès au contenu (`DATA`, `PLATS`, `CORDIS`, `HISTOIRE`, `PHOTOS`, `RECITS`), sous la forme qu'attendent les pages. |
 | `contenu.js` | Généré par `outils/generer.mjs` à partir de `src/data/`. Ne pas le modifier. |
 | `outils.js` | Échappement HTML (`esc`), typographie française (`typo`), raccourci de description (`resume`), empreinte, navigation (`aller`), constantes (`SITE`, `SYNEX`, `ARR`). |
 | `icones.js` | Pictogrammes au trait, une entrée par pictogramme. |
 
-Les modules s'importent entre eux par des chemins relatifs (`import { esc } from "./outils.js"`). Aucun module ne touche au navigateur au moment de son chargement : c'est ce qui permet à `outils/generer.mjs` de les exécuter dans Node. Les accès à `document`, `window`, `location` ou `history` se trouvent seulement dans les fonctions `lie*()`, dans `carte.js` (survol et clic), dans `animations.js`, `scene.js`, `carte-points.js`, `parcours.js`, `references.js`, `mouvement.js` et dans `routeur.js`.
+Les modules s'importent entre eux par des chemins relatifs (`import { esc } from "./outils.js"`). Aucun module ne touche au navigateur au moment de son chargement : c'est ce qui permet à `outils/generer.mjs` de les exécuter dans Node. Les accès à `document`, `window`, `location` ou `history` se trouvent seulement dans les fonctions `lie*()`, dans `animations.js`, `scene.js`, `carte-points.js`, `parcours.js`, `references.js`, `registre.js`, `exports-registre.js`, `mouvement.js` et dans `routeur.js`.
 
 ## Gabarit et composants des pages
 

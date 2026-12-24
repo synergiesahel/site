@@ -7,8 +7,10 @@
 import { MAP } from "./carte-tchad.js";
 import { SAHEL, VILLES } from "./carte-voisins.js";
 import { DATA } from "./donnees.js";
-import { local } from "./carte.js";
 import { $, calme } from "./outils.js";
+
+/* Mandats propres à la province n, hors programmes nationaux. */
+const local = n => DATA.projets.filter(p => !p.nat && (p.prov || []).includes(n));
 
 const borne = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
 const doux = x => x * x * (3 - 2 * x);

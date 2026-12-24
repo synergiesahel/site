@@ -9,8 +9,6 @@ import { tuile } from "./composants.js";
    avant que la jointure n'entre dans l'écran (engrener() dans animations.js), rien du tout si le visiteur demande
    moins d'animations. */
 const TONS = [
-  /* Blocs de couleur (Cartographie) : jointifs avec l'en-tête sombre qui les précède. */
-  [/^blocs\b/, "blocs"],
   [/hero--sombre|band--sombre|cta-band|tete-motion--sombre/, "sombre"],
   [/band--sable/, "sable"],
   [/band--tint|tete-motion--clair/, "creme"]
@@ -45,8 +43,6 @@ const joint = (a, b) =>
       ? `<div class="joint joint--meca joint--de-${a}" aria-hidden="true"><span class="joint-cremaillere"></span>${ROUES}</div>`
       : ""
     : `<div class="joint joint--de-${a} joint--vers-${b}" aria-hidden="true"><span class="joint-dents">${dents(DENTS)}</span></div>`;
-const SANS_J = t => (t === "blocs" ? "blanc" : t);
-const liaison = (a, b) => (a === "sombre" && b === "blocs" ? "" : joint(SANS_J(a), SANS_J(b)));
 function decouper(h) {
   const blocs = [],
     re = /<(\/?)(section|article|div)\b[^>]*>/g;
@@ -84,11 +80,11 @@ function transitions(h) {
       return;
     }
     const t = tonDe(m[2]);
-    if (prec) out += liaison(prec, t);
+    if (prec) out += joint(prec, t);
     out += b;
     prec = t;
   });
-  return out + (prec ? liaison(prec, "brun") : "");
+  return out + (prec ? joint(prec, "brun") : "");
 }
 export const avecTransitions = r => {
   if (r.__t) return r;
@@ -109,7 +105,6 @@ const VERS = {
   candidature: ["Nous rejoindre", "Enquêteurs, superviseurs, coachs et consultants dans tout le Tchad."]
 };
 const SUITES = {
-  cartographie: ["projets", "plateformes", "impact"],
   candidature: ["equipe", "histoire", "projets"],
   contact: ["projets", "impact", "expertises"]
 };
@@ -130,7 +125,6 @@ export const avecSuite = (k, r) => q => {
    après l'autre au chargement, comme les pistons d'une mécanique (CSS seul, figé si le visiteur demande moins
    d'animations). La valeur donne le ton de l'en-tête ; le motif des colonnes change d'une rubrique à l'autre. */
 export const MOTIONS_PAGES = {
-  cartographie: "sombre",
   candidature: "sombre",
   contact: "sombre",
   404: "clair"

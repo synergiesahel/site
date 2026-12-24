@@ -52,7 +52,7 @@ export default {
    {
     "b": "23",
     "t": "Un réseau provincial",
-    "d": "Des enquêteurs, coachs et relais communautaires mobilisables dans chacune des 23 provinces, sans passer par N'Djaména."
+    "d": "Des enquêteurs, coachs et relais communautaires mobilisables dans chacune des 23 provinces."
    },
    {
     "b": "J+7",
@@ -1470,7 +1470,6 @@ export default {
       "https://www.eda.admin.ch/dezaprojects/SDC/en/2013/7F08691/phase2.html"
      ]
     ],
-    "ss": true,
     "ct": [
      "Bureau de la coopération suisse au Tchad, +235 22 51 73 14, ndjamena@eda.admin.ch",
      "https://www.dfae.admin.ch/dam/countries/countries-content/chad/fr/Fiches_de_projets.pdf"

@@ -4,6 +4,10 @@ Une ligne par changement visible sur le site, la plus récente en haut.
 
 ## 24 décembre 2026
 
+- Accueil, Expertises, Équipe, Notre histoire, Plateformes et descriptions pour les moteurs de recherche : Synergie Sahel est présentée par le Tchad et le Sahel ; N'Djaména reste citée pour les faits (siège, études, photos).
+- Accueil : la section des expertises s'intitule « Nous accompagnons vos programmes, du diagnostic à l'évaluation ».
+- Cartographie : nouvelle page, dans le langage de l'accueil. À l'ouverture, une trame croise les provinces et les projets, domaine par domaine ; ensuite, le registre se lit fiche par fiche à côté d'une carte de points, avec les mêmes fichiers à télécharger. La carte en PNG se télécharge de nouveau. PROFISEM, absent des références, n'est plus signalé comme un mandat.
+- Technique : carte SVG, blocs de couleur, encart Zottle et styles de l'ancienne page Cartographie retirés.
 - Impact, récit RENFORT : le bloc des chiffres par sexe est retiré.
 - Accueil : la série Karima a sa section, après les plateformes, avec l'article de SWEDD Africa et le récit de la mission.
 - Karima : le récit présente l'article de SWEDD Africa ; depuis Projets et Notre histoire, le lien ouvre sa version française.
