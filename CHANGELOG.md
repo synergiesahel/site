@@ -5,6 +5,7 @@ Une ligne par changement visible sur le site, la plus récente en haut.
 ## 24 décembre 2026
 
 - Contact et Rejoindre le vivier : deux phrases relues.
+- Version anglaise : à l'ouverture de l'accueil, sur les écrans peu hauts, le titre ne passe plus sous la photo. Contact : « Digital solutions and training », comme sur Expertise.
 - Partage : chaque page anglaise a son image d'aperçu, au titre actuel de la page.
 - Contact et Rejoindre le vivier : nouvelles pages, dans le langage de l'accueil. À côté du formulaire, une carte de points montre nos mandats dans le domaine choisi, ou dans la province choisie, qui se sélectionne aussi sur la carte. Si la messagerie ne s'ouvre pas, le message se copie.
 - Contact : le numéro et l'adresse sont en tête de page ; aucun délai de réponse n'est annoncé, ni sur la page ni pour les moteurs de recherche ; deux types de besoin s'ajoutent, numérique et formation, genre et cohésion sociale.

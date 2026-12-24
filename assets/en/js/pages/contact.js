@@ -8,7 +8,7 @@ const BESOINS = [
   ["Incubation and entrepreneurship", 'data-th="Entrepreneurship"'],
   ["Technical assistance", 'data-th="Technical assistance"'],
   ["Monitoring and evaluation", 'data-xp="suivi-evaluation"'],
-  ["Digital and training", 'data-th="Digital"'],
+  ["Digital solutions and training", 'data-th="Digital"'],
   ["Gender and social cohesion", 'data-th="Gender and social cohesion"'],
   ["Data platform", 'data-pf="1"'],
   ["Other", ""]
