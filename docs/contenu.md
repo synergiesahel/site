@@ -102,7 +102,7 @@ Cartographie de l'appui à l'entrepreneuriat et au secteur privé (`/cartographi
 | `d` | Objet du projet |
 | `src` | Sources : liste de paires `[titre, adresse]` |
 | `ct` | Facultatif : contact publié, `[texte, adresse de la page qui le donne]` |
-| `ss` | Facultatif : `true` si Synergie Sahel conduit un mandat dans ce projet |
+| `ss` | Facultatif : `true` si Synergie Sahel a, ou a eu, un mandat dans ce projet, présent dans `projets.json` |
 
 ## histoire.json
 

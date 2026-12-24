@@ -10,9 +10,6 @@ export const nomLu = nom => (nom ? ` aria-label="${esc(typo(nom))}"` : "");
 export const lienFleche = (l, h, o = {}) =>
   `<a class="link-arrow${o.cls ? " " + o.cls : ""}" href="${h}"${o.externe ? ' target="_blank" rel="noopener"' : ""}${nomLu(o.nom)}>${l} ${ARR}</a>`;
 
-/** En-tête de section : titre t (h2, HTML), lien facultatif l (HTML, en général lienFleche) aligné à droite. */
-export const enteteSection = (t, l) => `<div class="head"><div><h2 class="h2">${t}</h2></div>${l || ""}</div>`;
-
 /** Tuile cliquable (accueil, bloc « Voir aussi ») : titre t et description d (HTML déjà échappé), adresse h. */
 export const tuile = (t, d, h) =>
   `<a class="tile" href="${h}"><span class="tile-t">${t}</span><span class="tile-d">${d}</span><span class="tile-l" aria-hidden="true">&#8594;</span></a>`;
@@ -32,28 +29,6 @@ export function bande(t, l, h) {
 export function tete(t, l, mw) {
   t = String(t).replace(/\.$/, "");
   return `<section class="sec pt-page pb-md"><h1 class="page-title page-title-anchor mw" style="--mw:${mw || 17}ch" tabindex="-1">${t}</h1></section>`;
-}
-
-/* Encart Zottle : plateforme de collecte de Synergie Sahel, présentée sur zottle.org */
-export function pubZottle() {
-  let w = "";
-  for (let k = 0; k < 7; k++) {
-    let d = "";
-    for (let x = 0; x <= 320; x += 8)
-      d +=
-        (x ? " L" : "M") +
-        x +
-        " " +
-        (46 + k * 5 + Math.sin(x / 34 + k * 0.55) * (15 - k * 1.4) * Math.sin(x / 102 + 0.6)).toFixed(1);
-    w += `<path d="${d}" opacity="${(0.2 + k * 0.11).toFixed(2)}"/>`;
-  }
-  return `<a class="zottle" href="https://zottle.org/" target="_blank" rel="noopener">
-<svg class="zottle-art" viewBox="0 0 320 110" preserveAspectRatio="none" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1">${w}</g><circle cx="204" cy="46" r="3.2" fill="currentColor"/><circle cx="204" cy="46" r="9" fill="none" stroke="currentColor" opacity=".35"/></svg>
-<span class="zottle-by">Une plateforme de Synergie Sahel</span>
-<span class="zottle-name">zottle</span>
-<span class="zottle-t">${typo("Collectez sur le terrain, en ligne ou hors ligne.")}</span>
-<span class="zottle-d">${typo("Formulaires XLSForm compatibles avec KoboCollect et ODK, validation des soumissions, tableaux de bord, cartes et export vers DHIS2.")}</span>
-<span class="zottle-cta">Découvrir zottle.org <span aria-hidden="true">&#8599;</span></span></a>`;
 }
 
 /** Photos d'action de la page k (deux au plus), insérées après la première section par pages.js. */

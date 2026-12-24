@@ -22,7 +22,7 @@ const tete = () => {
   ).join("");
   return `<section class="ac hh an-ouv"><div class="ac-in">
 <h1 class="oz-titre hh-titre an-titre page-title-anchor" tabindex="-1">${mots("Nous allons chercher l'information là\u00a0où elle se\u00a0trouve")}</h1>
-<p class="oz-lede">${esc(typo("Une direction, un board consultatif et une équipe permanente à N'Djaména et dans nos bureaux provinciaux, avec des consultants associés mobilisés selon les mandats."))}</p>
+<p class="oz-lede">${esc(typo("Une direction, un board consultatif et une équipe permanente au Tchad, avec des consultants associés mobilisés selon les mandats."))}</p>
 <div class="an"><div class="an-cherche" role="search"><label for="an-q">Chercher une compétence, un secteur ou un nom</label>
 <input id="an-q" type="search" autocomplete="off" spellcheck="false">
 <div class="an-puces">${EXEMPLES.map(m => `<button type="button" class="an-puce" aria-pressed="false">${m}</button>`).join("")}</div>
@@ -66,7 +66,7 @@ ${titre("Un board consultatif rompu à l'administration publique")}
 </div></section>`;
 
 const equipe = () => `<section class="ac pe pe--equipe" id="${GROUPES[2].id}"><div class="ac-in">
-<div class="pe-grille"><div>${titre("Une équipe permanente à N'Djaména et en province")}</div>
+<div class="pe-grille"><div>${titre("Une équipe permanente au Tchad, présente en province")}</div>
 ${EQUIPE.p
   .filter(m => m !== PROVINCE)
   .map(

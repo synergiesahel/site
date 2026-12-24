@@ -1,10 +1,4 @@
 // Comportements animés, branchés par routeur.js après chaque affichage de page. Navigateur seulement.
-/* Filtres latéraux : repliés par défaut sur petit écran */
-export function replierFiltres() {
-  if (window.matchMedia && matchMedia("(max-width: 899px)").matches)
-    document.querySelectorAll(".filtres-box").forEach(d => d.removeAttribute("open"));
-}
-
 /* Apparition des blocs au défilement : seuls les blocs encore sous l'écran sont animés, rien ne clignote à l'ouverture. */
 let veille = null;
 export function animer() {
@@ -30,7 +24,6 @@ export function animer() {
       veille.observe(sec);
     }
   });
-  defilerBlocs();
   engrener();
 }
 
@@ -68,38 +61,5 @@ function engrener() {
   };
   addEventListener("scroll", mecaDefil, { passive: true });
   addEventListener("resize", mecaDefil);
-  maj();
-}
-
-/* Blocs de couleur de la Cartographie : chaque bloc monte et prend sa couleur au rythme du défilement, colonne après colonne. */
-let blocsDefil = null;
-function defilerBlocs() {
-  if (blocsDefil) {
-    removeEventListener("scroll", blocsDefil);
-    removeEventListener("resize", blocsDefil);
-    blocsDefil = null;
-  }
-  const blocs = [...document.querySelectorAll(".bloc")];
-  if (!blocs.length) return;
-  let attente = false;
-  const maj = () => {
-    attente = false;
-    const h = innerHeight;
-    blocs.forEach(b => {
-      const col = Math.round(b.offsetLeft / Math.max(1, b.offsetWidth));
-      const top = b.getBoundingClientRect().top + col * h * 0.06;
-      const p = Math.min(1, Math.max(0, (h - top) / (h * 0.5)));
-      b.style.setProperty("--p", p.toFixed(3));
-    });
-  };
-  blocsDefil = () => {
-    if (!attente) {
-      attente = true;
-      requestAnimationFrame(maj);
-    }
-  };
-  document.documentElement.classList.add("blocs-defil");
-  addEventListener("scroll", blocsDefil, { passive: true });
-  addEventListener("resize", blocsDefil);
   maj();
 }
