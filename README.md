@@ -49,10 +49,8 @@ assets/
     routeur.js        navigation sans rechargement
     pages.js          table des pages : adresse, titre, description, rendu
     pages/            un fichier par rubrique (accueil.js, projets.js, cartographie.js…)
-    composants.js     blocs HTML partagés : en-tête de page et de section, tuile, ligne de liste,
-                      ligne de référence, lien fléché, bandeau, photos
-    habillage.js      jointures entre sections, en-têtes à colonnes de couleur, bloc « Voir aussi »
-    animations.js     apparitions au défilement, filtres repliés sur mobile
+    composants.js     lien fléché, nom lu par un lecteur d'écran ; pages/blocs.js réunit les blocs des pages
+    formulaires.js    carte et courriel préparé des pages Contact et Rejoindre le vivier
     scene.js          ouverture animée de l'accueil (points, carte, tableau, graphique, rapport)
     carte-points.js   carte de points de « Notre histoire » (parcours.js), de Projets (references.js) et de la
                       Cartographie (registre.js) ; carte-tchad.js contient les contours des provinces
@@ -95,11 +93,9 @@ index.html, <rubrique>/index.html, 404.html, sitemap.xml, robots.txt
 | Liens rapides, logo et menu principal | `src/composants/entete.html` |
 | Pied de page | `src/composants/pied-de-page.html` (la liste des expertises et des bureaux est remplie à la génération) |
 | Balises communes du `<head>` (police, icônes, feuille de style) | `src/gabarit/page.html` |
-| Blocs répétés (tuile, ligne de liste, en-tête de section, lien fléché) | `assets/js/composants.js` |
+| Blocs répétés (titre animé, photo légendée, lignes d'information, fin de page et « Voir aussi ») | `assets/js/pages/blocs.js` ; lien fléché dans `assets/js/composants.js` |
 | Photos plein écran de l'accueil | liste `DIAPOS` de `assets/js/pages/accueil.js`, photos dans `assets/photos/` |
-| Jointures entre sections, en-têtes à colonnes de couleur, bloc « Voir aussi » | `assets/js/habillage.js`, styles « Transitions mécaniques » à la fin de `assets/site.css` |
-| Animations de l'accueil | `assets/js/scene.js` (ouverture) et `assets/js/mouvement.js` (autres sections) |
-| Animations au défilement des autres pages, filtres repliés sur mobile | `assets/js/animations.js` |
+| Animations | `assets/js/scene.js` (ouverture de l'accueil), `assets/js/mouvement.js` (titres, photos et mise en route des autres pages) |
 | Mise en forme | `assets/site.css` |
 
 Après chaque modification, lancer `npm run generer` puis `npm run verifier`, et regarder le résultat avec `npm run serveur`.
@@ -139,22 +135,15 @@ La Cartographie (`/cartographie/`) lit le fichier `src/data/cartographie.json`. 
 
 ## Animations et habillage
 
-- L'accueil et les autres pages n'ont pas le même mouvement. L'accueil suit le défilement, sans jointure entre les sections ; les autres pages gardent la famille dite mécanique décrite plus bas. La règle `prefers-reduced-motion` coupe toutes les animations et rien n'est caché dans ce cas.
+- Toutes les pages partagent le même langage : un point représente un relevé de terrain, un mandat ou une personne. Les titres montent mot à mot et les photos se découvrent à l'entrée dans l'écran, une seule fois. La règle `prefers-reduced-motion` coupe toutes les animations et rien n'est caché dans ce cas.
 - Ouverture de l'accueil (`assets/js/scene.js`) : un point représente un relevé de terrain. Les mêmes points, dessinés sur un canevas fixe pendant que la page défile, forment la carte du Tchad parmi ses voisins, puis un tableau de données, les mandats de terrain par province et enfin un rapport. Sous 600 px, ou sous 900 px en portrait, le texte passe sous la carte : la condition est écrite dans `scene.js` (`ETROIT`) et dans `site.css`, à changer ensemble. Les nombres du graphique sont comptés dans `src/data/projets.json` ; les textes et les photos sont dans `assets/js/pages/accueil.js` ; les villes et les frontières dans `assets/js/carte-voisins.js` (Natural Earth, domaine public).
 - Autres sections de l'accueil (`assets/js/mouvement.js` et la partie « Accueil » de `assets/site.css`) : titres qui montent mot à mot, photo qui suit la ligne d'expertise survolée, récits à faire glisser, frise des mandats par année. Pour les résultats, le nombre de points dessinés est exact : modifier `RESULTATS` dans `accueil.js` change le chiffre et la trame.
 - Scènes dessinées de l'accueil, dans `assets/motions/`. Le marché (`marche.svg`, version téléphone `-mobile`, version sans mouvement `-fixe`) se joue une fois à l'entrée dans l'écran. La piste, au-dessus du pied de page, est découpée en plans (`piste-ciel`, `piste-loin`, `piste-villages`, `piste-points`) que la feuille de style fait glisser, pour rester fluide sur un petit téléphone ; seule la moto est une image animée. Les deux ont un bouton pause et s'arrêtent hors écran.
-- Autres pages : des aplats de couleur montent, descendent ou glissent une seule fois, à l'entrée dans l'écran (`--meca` dans `assets/site.css`), sans jamais tourner en boucle.
-- En-têtes des pages intérieures : table `MOTIONS_PAGES` de `assets/js/habillage.js` (« sombre » ou « clair ») ; six colonnes de couleur descendent du haut au chargement, selon un des trois motifs de hauteur choisis d'après le nom de la page.
-- Jointures entre sections : insérées par `transitions()` dans `assets/js/habillage.js`. Entre deux fonds différents, huit dents de la couleur suivante montent l'une après l'autre ; entre deux sections blanches ou crème, un pignon et sa roue tournent d'un tiers de tour sur une crémaillère ; deux sections sombres restent jointives. Les jointures s'animent quand elles entrent dans l'écran (`engrener()` dans `assets/js/animations.js`).
-- Apparition au défilement : les blocs d'une section située sous l'écran se découvrent de haut en bas, l'un après l'autre, puis les éléments des tuiles, listes et chiffres glissent en piston.
-- Survols : un aplat orange glisse sous les tuiles, une barre orange descend le long des lignes de liste, les flèches avancent par crans.
 - Changement de page : fondu court de l'ancienne page vers la nouvelle (`document.startViewTransition` dans `assets/js/routeur.js`, « Changement de page » dans `assets/site.css`) ; l'en-tête reste en place. Un navigateur qui ne connaît pas cette fonction affiche la page directement.
-- Bloc « Voir aussi » : tables `VERS` et `SUITES` de `assets/js/habillage.js`, trois pages proposées avant le bandeau final.
 - Photos plein écran de l'accueil : liste `DIAPOS` de `assets/js/pages/accueil.js` (photo, lien, titre, légende), photos en deux tailles (`-800.jpg`, `-1600.jpg`) dans `assets/photos/`. Une photo toutes les sept secondes ; le défilement s'arrête au survol, au focus clavier, hors écran, avec le bouton pause et dès que le visiteur choisit une photo ; il ne démarre pas si le visiteur a demandé moins d'animations.
-- Carrousel de la page Impact : une photo toutes les deux secondes, avec les mêmes arrêts au survol, au focus et au bouton pause.
 - Expertises (`assets/js/savoirs.js`, dessins dans `assets/js/formes.js`) : à côté du texte, les mêmes points se déplacent d'un dessin à l'autre, un par expertise. Pour une nouvelle expertise, ajouter son dessin dans `formes.js` et son entrée dans `ETAPES` (`assets/js/pages/expertises.js`) : titre, photos, composition et, s'il existe, le récit d'impact dont vient son chiffre. Le chiffre, ses points et son mandat sont lus dans `src/data/` ; une expertise sans chiffre sourcé n'en montre pas.
 - Plateformes (`assets/js/reseau.js`) : une démonstration de cinq secondes au premier affichage, puis le bouton coupe et rétablit le réseau. Un point représente une fiche ; la scène est un schéma, sans donnée réelle.
-- Blocs de couleur de la page Cartographie : ils montent et prennent leur teinte au fil du défilement (`defilerBlocs` dans `assets/js/animations.js`).
+- Contact et Rejoindre le vivier (`assets/js/formulaires.js`) : la carte de points montre nos mandats dans le domaine ou dans la province choisis. Le lien entre un type de besoin et un domaine de `src/data/projets.json` est écrit dans `BESOINS` (`assets/js/pages/contact.js`).
 
 ## Charte graphique
 
