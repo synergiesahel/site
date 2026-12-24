@@ -214,7 +214,7 @@ const expertises = () => `<section class="ac expert"><div class="ac-in">
 
 /* ===== Résultats : un point par personne ou par entreprise ===== */
 /** Trame de n points sur c colonnes : le nombre de points dessinés est exact. */
-function trame(id, n, c, cls) {
+export function trame(id, n, c, cls) {
   const l = Math.floor(n / c),
     r = n % c,
     h = (l + (r ? 1 : 0)) * 10;

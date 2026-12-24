@@ -4,6 +4,9 @@ Une ligne par changement visible sur le site, la plus récente en haut.
 
 ## 24 décembre 2026
 
+- Impact : nouvelle page, dans le langage de l'accueil. Les huit chiffres ouvrent la page ; ensuite, chaque récit montre son chiffre décomposé en points, une personne, un événement, une entreprise ou un épisode par point.
+- Impact : les récits ont une nouvelle mise en page, avec le chiffre, sa figure et la fiche de la mission en tête ; les intertitres nomment leur sujet.
+- Technique : carrousel et styles de l'ancienne page Impact retirés.
 - RENFORT : les mêmes bailleurs sur toutes les pages, FIDA, FEM et Union européenne, comme sur la Cartographie.
 - Partage : les pages Impact, Femmes et paix et Qualité de l'emploi ont leur propre image d'aperçu.
 - Menu : un onglet « Accueil » ouvre la liste, sur ordinateur et sur téléphone, en plus du logo.

@@ -186,6 +186,14 @@ if (impact) {
     if (vus.has(a.slug)) erreur(ou, "« slug » en double");
     vus.add(a.slug);
     if (a.publie !== false) requis(ou, a, ["titre", "chapo", "source"]);
+    if (a.points) {
+      const { n, u, g } = a.points,
+        total = Array.isArray(g) ? g.reduce((s, x) => s + x[0], 0) : 0;
+      if (!texte(u) || !total || !g.every(x => Number.isInteger(x[0]) && x[0] > 0 && texte(x[1])))
+        erreur(ou, "« points » : unité « u » et groupes « g » [nombre, libellé] attendus");
+      if (n !== a.une?.n) erreur(ou, `« points » décompose ${n}, le chiffre à la une est ${a.une?.n}`);
+      if (/^\d+$/.test(n) && +n !== total) erreur(ou, `« points » : les groupes font ${total}, pas ${n}`);
+    }
   });
 }
 

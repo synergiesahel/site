@@ -50,11 +50,12 @@ assets/
     pages.js          table des pages : adresse, titre, description, rendu
     pages/            un fichier par rubrique (accueil.js, projets.js, cartographie.js…)
     composants.js     blocs HTML partagés : en-tête de page et de section, tuile, ligne de liste,
-                      ligne de référence, lien fléché, bandeau, photos, carrousel
+                      ligne de référence, lien fléché, bandeau, photos
     habillage.js      jointures entre sections, en-têtes à colonnes de couleur, bloc « Voir aussi »
-    animations.js     carrousel de la page Impact, apparitions au défilement
+    animations.js     apparitions au défilement, filtres repliés sur mobile
     scene.js          ouverture animée de l'accueil (points, carte, tableau, graphique, rapport)
     carte-points.js   carte de points de « Notre histoire » (parcours.js) et de Projets (references.js)
+    recits.js         figure en points de la page Impact ; lecture.js suit l'étape lue
     mouvement.js      animations des autres sections de l'accueil
     carte-voisins.js  bande du Sahel et pays voisins du Tchad, pour l'ouverture de l'accueil
     carte.js          cartes du Tchad ; carte-tchad.js contient les contours des provinces
@@ -95,7 +96,7 @@ index.html, <rubrique>/index.html, 404.html, sitemap.xml, robots.txt
 | Photos plein écran de l'accueil | liste `DIAPOS` de `assets/js/pages/accueil.js`, photos dans `assets/photos/` |
 | Jointures entre sections, en-têtes à colonnes de couleur, bloc « Voir aussi » | `assets/js/habillage.js`, styles « Transitions mécaniques » à la fin de `assets/site.css` |
 | Animations de l'accueil | `assets/js/scene.js` (ouverture) et `assets/js/mouvement.js` (autres sections) |
-| Animations au défilement des autres pages, carrousel de la page Impact, filtres repliés sur mobile | `assets/js/animations.js` |
+| Animations au défilement des autres pages, filtres repliés sur mobile | `assets/js/animations.js` |
 | Mise en forme | `assets/site.css` |
 
 Après chaque modification, lancer `npm run generer` puis `npm run verifier`, et regarder le résultat avec `npm run serveur`.

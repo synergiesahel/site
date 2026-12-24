@@ -4,7 +4,7 @@
 import { PAGES, P404 } from "./pages.js";
 import { $, SITE, calme, empreinte } from "./outils.js";
 import { autreLangue } from "./langue.js";
-import { lancerCarrousel, animer } from "./animations.js";
+import { animer } from "./animations.js";
 import { quitterAccueil } from "./mouvement.js";
 
 /** Clé de PAGES correspondant à une adresse (« projets », « expertises/suivi-evaluation »), ou null. */
@@ -41,7 +41,6 @@ function afficher() {
   const al = $("a[data-langue]");
   if (al) al.setAttribute("href", autreLangue(k));
   if (page.b) page.b(q);
-  lancerCarrousel();
   if (!premier) {
     window.scrollTo(0, 0);
     const t = $(".page-title-anchor");

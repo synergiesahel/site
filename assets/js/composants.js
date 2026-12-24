@@ -70,32 +70,3 @@ export const blocPhotos = k => {
     ? `<section class="sec pb-lg"><div class="shots shots--${l.length}">${l.map(x => `<figure class="shot"><picture>${sourceWebp("photos", x.f, x.w, `${l.length > 1 ? "(max-width: 760px) calc(100vw - 40px), 600px" : "(max-width: 760px) calc(100vw - 40px), 1000px"}`)}<img src="/assets/photos/${esc(x.f)}" alt="${esc(x.alt)}" width="${x.w}" height="${x.h}" loading="lazy" decoding="async"></picture><figcaption>${esc(typo(x.l))} <span>${esc(x.c)}</span></figcaption></figure>`).join("")}</div></section>`
     : "";
 };
-
-/* Photos des diapositives suivantes : adresses mises de côté (data-src, data-srcset) pour ne pas concurrencer le
-   chargement de la page ; lancerCarrousel() (animations.js) les rétablit une fois la page chargée. */
-const differer = h => h.replace(/ srcset="/g, ' data-srcset="').replace('<img src="', '<img src="data:," data-src="');
-
-/** Carrousel de photos plein écran (accueil, Impact) : une photo toutes les deux secondes, chacune ouvre une page.
- * d : [{ f (fichiers assets/photos/<f>-800.jpg et -1600.jpg), w, k, t, l, h, alt, c }]. Comportement : lancerCarrousel() (animations.js). */
-export function diaporama(d, label) {
-  const n = d.length;
-  if (!n) return "";
-  return `<section class="diapo" aria-roledescription="carrousel" aria-label="${esc(label)}">
-<div class="diapo-vues">${d
-    .map(
-      (
-        x,
-        i
-      ) => `<article class="diapo-vue${i ? "" : " est-active"}" aria-roledescription="diapositive" aria-label="${i + 1} sur ${n}"${i ? ' aria-hidden="true" inert' : ""}>
-${(i ? differer : y => y)(`<picture>${sourceWebp("photos", x.f + "-1600.jpg", x.w, "100vw")}<img src="/assets/photos/${x.f}-1600.jpg" srcset="/assets/photos/${x.f}-800.jpg 800w, /assets/photos/${x.f}-1600.jpg ${x.w}w" sizes="100vw" alt="${esc(x.alt)}" width="1600" height="900"${i ? "" : ' fetchpriority="high"'} decoding="async"></picture>`)}
-<div class="diapo-carte"><p class="diapo-k">${x.k}</p><h2 class="diapo-t">${esc(typo(x.t))}</h2><a class="lien-souligne" href="${x.h}">${x.l} ${ARR}</a></div>
-<p class="diapo-legende">${esc(typo(x.c))}</p></article>`
-    )
-    .join("")}</div>
-<div class="diapo-barre" aria-hidden="true"><span></span></div>
-<div class="diapo-ctrl"><p class="diapo-num" aria-live="polite"><b>1</b> / ${n}</p>
-<button type="button" class="diapo-btn" data-diapo="prec" aria-label="Photo précédente"><span aria-hidden="true">&#8592;</span></button>
-<button type="button" class="diapo-btn" data-diapo="pause" aria-label="Mettre en pause le défilement" aria-pressed="false"><span class="ico-pause" aria-hidden="true"></span></button>
-<button type="button" class="diapo-btn" data-diapo="suiv" aria-label="Photo suivante"><span aria-hidden="true">&#8594;</span></button></div>
-</section>`;
-}

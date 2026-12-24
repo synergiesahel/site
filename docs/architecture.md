@@ -27,12 +27,14 @@ Navigateur : <adresse>/index.html ──► assets/js/main.js ──► chargerI
 | `routeur.js` | Associe l'adresse à une entrée de `PAGES`, affiche la page, met à jour le titre, la description, l'adresse canonique et le menu, intercepte les clics sur les liens internes, convertit les anciennes adresses en `#/`. |
 | `pages.js` | Table des pages : pour chaque adresse, fonction de rendu, comportements, titre et description. Ajoute une page par expertise et par récit Impact, et les photos d'action. |
 | `pages/*.js` | Une rubrique par fichier. `pageX()` renvoie le HTML de la page ; `lieX()` branche ses comportements une fois la page affichée. |
-| `composants.js` | Blocs HTML partagés : en-tête de page (`tete`), bandeau d'appel (`bande`), ligne de référence (`ligneProjet`), encart Zottle, photos d'action, carrousel de photos plein écran (`diaporama`, Impact). |
+| `composants.js` | Blocs HTML partagés : en-tête de page (`tete`), bandeau d'appel (`bande`), ligne de référence (`ligneProjet`), encart Zottle, photos d'action. |
 | `scene.js` | Ouverture animée de l'accueil : points dessinés sur un canevas, pilotés par le défilement. |
 | `mouvement.js` | Animations des autres sections de l'accueil : titres, photos, expertises, récits, compteurs. |
 | `carte-points.js` | Carte du Tchad en points, sur canevas, commune à « Notre histoire » et à « Projets ». |
 | `parcours.js` | « Notre histoire » : la carte de points suit la lecture. |
 | `references.js` | « Projets » : filtres des références, et carte de points de la référence ou du domaine lu. |
+| `recits.js` | « Impact » : le chiffre du récit lu se décompose en points, qui se redistribuent d'un récit à l'autre. |
+| `lecture.js` | Suivi de la lecture, commun à « Notre histoire » et à « Impact » : dit quelle étape est sous les yeux. |
 | `carte-voisins.js` | Frontières du Tchad avec ses voisins, noms des pays et position des villes, pour `scene.js` et `carte-points.js`. |
 | `carte.js` | Cartes SVG du Tchad : carte décorative des expertises, carte générique de la cartographie, mise en évidence d'un projet. |
 | `carte-tchad.js` | Contours des 23 provinces et position des étiquettes. Données géographiques, à ne modifier que pour corriger un tracé. |

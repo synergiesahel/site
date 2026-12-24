@@ -164,15 +164,15 @@ function etatRapport(n, b) {
 
 /* Un disque par teinte, dessiné une fois puis recopié : tracer les 1 600 points un par un à chaque image bloque
    l'affichage plusieurs secondes sur les machines sans carte graphique rapide. */
-export function pastilles(couleurs) {
+export function pastilles(couleurs, cote = 32) {
   return couleurs.map(l =>
     l.map(c => {
       const t = document.createElement("canvas"),
         x = t.getContext("2d");
-      t.width = t.height = 32;
+      t.width = t.height = cote;
       x.fillStyle = c;
       x.beginPath();
-      x.arc(16, 16, 15, 0, TAU);
+      x.arc(cote / 2, cote / 2, cote / 2 - 1, 0, TAU);
       x.fill();
       return t;
     })
