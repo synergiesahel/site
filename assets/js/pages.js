@@ -17,9 +17,9 @@ import { blocPhotos } from "./composants.js";
 import { resume } from "./outils.js";
 import { avecTransitions, avecSuite, avecMotion, MOTIONS_PAGES } from "./habillage.js";
 import { pageHome } from "./pages/accueil.js";
-import { lieAccueil, lieHistoire } from "./mouvement.js";
+import { lieAccueil, lieHistoire, lieProjets } from "./mouvement.js";
 import { pageExpertises, pageExpertise } from "./pages/expertises.js";
-import { pageProjets, lieProjets } from "./pages/projets.js";
+import { pageProjets } from "./pages/projets.js";
 import { IMPACT, pageImpact, pageArticle } from "./pages/impact.js";
 import { pagePlateformes, liePlateformes } from "./pages/plateformes.js";
 import { pageCordis, lieCordis } from "./pages/cartographie.js";
@@ -125,7 +125,7 @@ DATA.expertises.forEach(e => {
 });
 
 /* Pages composées en entier par leur module : pas de photos, de bloc « Voir aussi » ni de transitions ajoutés. */
-const COMPOSEES = new Set(["", "histoire"]);
+const COMPOSEES = new Set(["", "histoire", "projets"]);
 
 /* Photos d'action (src/data/photos.json) : insérées après la première section des pages concernées. */
 const avecPhotos = (k, r0) =>

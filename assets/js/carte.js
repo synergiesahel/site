@@ -1,12 +1,11 @@
-// Cartes du Tchad : carte des mandats (accueil, projets), carte générique (cartographie).
+// Cartes du Tchad en SVG : carte décorative (expertises) et carte générique (cartographie).
 // Les fonctions carte*() renvoient du HTML ; les fonctions lie*() et peindreProjet() agissent sur la page affichée.
 import { MAP } from "./carte-tchad.js";
 import { DATA } from "./donnees.js";
-import { esc, typo, aller } from "./outils.js";
+import { esc, typo } from "./outils.js";
 
-/** Projets propres à la province n (hors programmes nationaux), et nombre de programmes nationaux. */
+/** Projets propres à la province n, hors programmes nationaux. */
 export const local = n => DATA.projets.filter(p => !p.nat && (p.prov || []).includes(n));
-export const natN = DATA.projets.filter(p => p.nat).length;
 
 /** Carte décorative (sans interaction) : contours des 23 provinces et bureaux, pour les panneaux sombres. */
 export function carteMuette() {
@@ -23,24 +22,7 @@ export function carteMuette() {
   return `<svg class="mt-svg" viewBox="-10 -10 ${MAP.w + 20} ${MAP.h + 20}" aria-hidden="true" focusable="false"><g>${g}</g><g>${o}</g></svg>`;
 }
 
-/** Carte des mandats : provinces où Synergie Sahel a conduit un projet, et ses bureaux. */
-export function carte(id) {
-  let o = "";
-  DATA.offices.forEach(of => {
-    const c = MAP.cent[of.prov];
-    if (!c) return;
-    o += `<circle class="office" cx="${c[0]}" cy="${c[1]}" r="7"/><text class="olbl" x="${c[0] + 13}" y="${c[1] + 6}">${esc(of.c)}</text>`;
-  });
-  let g = "";
-  Object.entries(MAP.paths).forEach(([n, d]) => {
-    g += `<path class="pv hot${local(n).length ? " on" : ""}" data-p="${esc(n)}" d="${d}"><title>${esc(n)}</title></path>`;
-  });
-  return `<div class="map-fig nat" id="${id}">
-<svg viewBox="-10 -10 ${MAP.w + 20} ${MAP.h + 20}" role="img" aria-label="Carte des 23 provinces du Tchad avec les zones d'intervention et les bureaux de Synergie Sahel"><g>${g}</g><g>${o}</g></svg>
-<div class="tip" id="${id}-tip" role="status"></div></div>
-<div class="map-legend"><span><span class="ld ld--mandat"></span>Mandats provinciaux</span><span><span class="ld ld--national"></span>Programmes nationaux</span><span><span class="ld ld--bureau"></span>Bureaux</span></div>`;
-}
-/** Info-bulle au survol et clic sur les provinces d'une carte affichée (par défaut : liste des projets de la province). */
+/** Provinces d'une carte affichée : info-bulle au survol (info(n), HTML) et choix au clic (clic(n)). */
 export function lieCarte(id, clic, info) {
   const box = document.getElementById(id);
   if (!box) return;
@@ -48,17 +30,7 @@ export function lieCarte(id, clic, info) {
   box.querySelectorAll(".pv").forEach(p => {
     const n = p.dataset.p;
     p.addEventListener("mouseenter", () => {
-      /* Seuls les mandats conduits dans la province comptent : les programmes nationaux (ateliers, stratégies) n'y ont pas eu de terrain. */
-      const l = local(n);
-      tip.innerHTML = info
-        ? info(n)
-        : `<b>${esc(n)}</b><span class="n">${l.length ? `${l.length} mandat${l.length > 1 ? "s" : ""} de terrain` : "Pas de mandat de terrain"}</span>` +
-          (l.length
-            ? `<ul>${l
-                .slice(0, 4)
-                .map(x => `<li>${esc(x.t)}</li>`)
-                .join("")}${l.length > 4 ? `<li>et ${l.length - 4} autre${l.length > 5 ? "s" : ""}</li>` : ""}</ul>`
-            : "");
+      tip.innerHTML = info(n);
       tip.classList.add("on");
     });
     p.addEventListener("mousemove", e => {
@@ -70,7 +42,7 @@ export function lieCarte(id, clic, info) {
       tip.style.top = y + "px";
     });
     p.addEventListener("mouseleave", () => tip.classList.remove("on"));
-    p.addEventListener("click", () => (clic ? clic(n) : aller("/projets/?p=" + encodeURIComponent(n))));
+    p.addEventListener("click", () => clic(n));
   });
 }
 

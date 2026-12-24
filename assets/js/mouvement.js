@@ -4,6 +4,7 @@
 import { $, calme } from "./outils.js";
 import { lancerScene } from "./scene.js";
 import { lancerParcours } from "./parcours.js";
+import { lancerReferences } from "./references.js";
 
 let nettoyer = [];
 
@@ -319,7 +320,7 @@ function lancerOuverture() {
   };
 }
 
-/** Débranche les mouvements de l'accueil ou de Notre histoire ; appelé par routeur.js avant chaque changement de page. */
+/** Débranche les mouvements de l'accueil, de Notre histoire ou de Projets ; appelé par routeur.js avant chaque changement de page. */
 export function quitterAccueil() {
   nettoyer.forEach(f => f());
   nettoyer = [];
@@ -345,4 +346,11 @@ export function lieHistoire() {
   guetter("[data-mots]", "0px 0px -6% 0px");
   guetter(".hi-photo, .hg-photo", "0px 0px -10% 0px");
   guetter(".hi-n", "0px 0px -12% 0px", compter);
+}
+export function lieProjets(q) {
+  nettoyer.push(lancerReferences(q));
+  if (calme() || !("IntersectionObserver" in window)) return;
+  document.documentElement.classList.add("mvt");
+  guetter("[data-mots]", "0px 0px -6% 0px");
+  guetter(".hg-photo", "0px 0px -10% 0px");
 }
