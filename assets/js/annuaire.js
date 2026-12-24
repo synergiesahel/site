@@ -74,7 +74,8 @@ export function lancerAnnuaire() {
     liste = scene.querySelector(".an-liste"),
     points = [...scene.querySelectorAll(".an-l i")];
   let demo = 0,
-    dire = 0;
+    dire = 0,
+    propose = false; // le mot du champ vient de la page (exemple, bouton), pas du visiteur
 
   function montrer(texte) {
     const l = chercher(texte),
@@ -102,11 +103,19 @@ export function lancerAnnuaire() {
   }
   const choisir = texte => {
     clearTimeout(demo);
+    propose = texte !== "";
     champ.value = texte;
     montrer(texte);
   };
+  /* Le visiteur entre dans le champ : le mot proposé s'efface à la souris ou au doigt, et se remplace au clavier. */
+  champ.addEventListener("pointerdown", () => propose && choisir(""));
+  champ.addEventListener("focus", () => {
+    clearTimeout(demo);
+    if (propose) champ.select();
+  });
   champ.addEventListener("input", () => {
     clearTimeout(demo);
+    propose = false;
     montrer(champ.value);
   });
   puces.forEach(b =>
