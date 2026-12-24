@@ -4,6 +4,7 @@ Une ligne par changement visible sur le site, la plus récente en haut.
 
 ## 24 décembre 2026
 
+- Partage : chaque page partagée sur une messagerie ou un réseau social montre sa propre image, avec son titre et une photo ou un dessin en points. Les pages sans image validée montrent celle de l'accueil ; les pages anglaises gardent l'image commune.
 - Version anglaise : toutes les pages existent en anglais sous `/en/`. Un lien « English » ou « Français », dans la barre du haut, ouvre la même page dans l'autre langue.
 - Accueil en anglais : le repère de la date du jour, sur la frise des mandats, dit « Today ».
 - Accueil : nouvelle page. À l'ouverture, des points dessinent le Tchad parmi ses voisins, avec des photos de terrain rattachées à leur ville ; au défilement, les mêmes points deviennent un tableau de données, les mandats de terrain par province, puis un rapport. Les photos plein écran, les expertises, les résultats, les récits, les mandats sur une frise d'années, les plateformes et les partenaires suivent, sans engrenages ni vagues entre les sections.
