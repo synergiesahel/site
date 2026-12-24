@@ -102,7 +102,7 @@ export function pageCordis() {
 <div class="map-card">${choixProjet("cx-p", CORDIS, cNom)}
 ${carteGen("carte-cordis", n => cLocal(n).length, `<span><span class="ld ld-1"></span>1 projet</span><span><span class="ld ld-2"></span>2 ou 3</span><span><span class="ld ld-3"></span>4 et plus</span>`, "Carte des 23 provinces du Tchad avec le nombre de projets du registre qui les nomment, selon les filtres choisis")}
 <p class="map-note" id="cx-note" aria-live="polite"></p>
-<div class="map-dl"><button type="button" class="btn btn-ghost" id="cx-png" aria-label="Télécharger la carte (PNG)">Carte (PNG)</button><button type="button" class="btn btn-ghost" id="cx-svg" aria-label="Télécharger la carte (SVG)">SVG</button><button type="button" class="btn btn-ghost" id="cx-csv" aria-label="Télécharger les données (CSV) de la sélection">Données (CSV)</button></div></div>
+<div class="map-dl"><button type="button" class="btn btn-ghost" id="cx-png" aria-label="Télécharger la carte (PNG)">Carte (PNG)</button><button type="button" class="btn btn-ghost" id="cx-svg" aria-label="Télécharger la carte au format SVG">SVG</button><button type="button" class="btn btn-ghost" id="cx-csv" aria-label="Télécharger les données (CSV) de la sélection">Données (CSV)</button></div></div>
 ${pubZottle()}
 </div>
 </div></section>
