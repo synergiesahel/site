@@ -282,6 +282,18 @@ ${formulaire()}</a>
 </div></section>`;
 };
 
+/* ===== Karima : la série animée, et l'article que lui consacre le site régional de l'initiative SWEDD+ ===== */
+const karima = () => {
+  const p = FICHES["karima-heroine-1000.jpg"],
+    u = DATA.projets.map(x => x.u || []).find(x => /sweddafrica\.org/.test(x[1]));
+  return `<section class="ac hg"><div class="ac-in hg-grille">
+<div>${titre("Karima, une\u00a0série sur l'école et le\u00a0mariage précoce")}
+<p class="ac-p">Nous avons produit les 25 épisodes de cette série animée pour le projet SWEDD+. Karima y grandit, de 12 à 16 ans, dans le village d'Illalsalam. SWEDD Africa, le site régional de l'initiative SWEDD+, lui a consacré un article en mai 2025.</p>
+<p class="hg-liens">${lienFleche(u[0], u[1], { externe: true, nom: `${u[0]} de SWEDD Africa sur la série Karima, nouvel onglet` })}${lienFleche("Le récit", "/impact/serie-karima/", { nom: "Le récit de la série Karima" })}</p></div>
+<figure class="hg-photo">${photo(p.f, p.w, p.h, p.alt, "(max-width: 899px) calc(100vw - 40px), 640px")}<figcaption>${esc(typo(p.l))} ${esc(p.c)}</figcaption></figure>
+</div></section>`;
+};
+
 /* ===== Partenaires et fin de page ===== */
 const partenaires =
   () => `<section class="ac parten"><div class="ac-in"><div class="ac-tete">${titre("Ils nous font confiance")}</div>
@@ -312,7 +324,20 @@ const piste = () =>
   `<div class="ac sc sc--piste"><div class="pi" aria-hidden="true"><i class="pi-ciel"></i><i class="pi-loin"></i><i class="pi-villages"></i><span class="pi-avant"><i></i></span><span class="pi-releves"><i></i></span><img class="pi-moto" src="/assets/motions/piste-moto-fixe.svg" alt="" width="210" height="148" loading="lazy" decoding="async"></div>${boutonPause()}</div>`;
 
 export function pageHome() {
-  return [ouverture, marche, defile, expertises, resultats, recits, mandats, plateformes, partenaires, fin, piste]
+  return [
+    ouverture,
+    marche,
+    defile,
+    expertises,
+    resultats,
+    recits,
+    mandats,
+    plateformes,
+    karima,
+    partenaires,
+    fin,
+    piste
+  ]
     .map(f => f())
     .join("\n");
 }

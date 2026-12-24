@@ -85,7 +85,7 @@ const champ = (nom, etiquette, valeur, aide) => `<label>${etiquette}${aide ? ` <
 const zone = (nom, etiquette, valeur, lignes, aide) => `<label>${etiquette}${aide ? ` <span class="aide">${aide}</span>` : ""}<textarea name="${nom}" rows="${lignes}">${esc(valeur)}</textarea></label>`;
 const blocChiffre = c => `<div class="ligne chiffre"><div class="trois">${champ("n", "Valeur", c.n)}${champ("l", "Ce que mesure le chiffre", c.l)}</div>${zone("d", "Précision", c.d, 2)}<div class="actions"><button type="button" class="petit" data-retirer>Retirer ce chiffre</button></div></div>`;
 const tableTexte = t => t ? [t.head].concat(t.rows).map(l => l.join(" | ")).join("\n") : "";
-const blocSection = s => `<div class="ligne section">${champ("h", "Titre de la section", s.h)}${zone("p", "Texte", (s.p || []).join("\n\n"), 6, "Séparez les paragraphes par une ligne vide.")}${zone("table", "Tableau, facultatif", tableTexte(s.table), 3, "Une ligne par rangée, colonnes séparées par « | » ; la première ligne donne les titres.")}<div class="actions"><button type="button" class="petit" data-haut>Monter</button><button type="button" class="petit" data-bas>Descendre</button><button type="button" class="petit" data-retirer>Retirer cette section</button></div></div>`;
+const blocSection = s => `<div class="ligne section">${champ("h", "Titre de la section", s.h)}${zone("p", "Texte", (s.p || []).join("\n\n"), 6, "Séparez les paragraphes par une ligne vide.")}${zone("table", "Tableau, facultatif", tableTexte(s.table), 3, "Une ligne par rangée, colonnes séparées par « | » ; la première ligne donne les titres.")}${champ("lien", "Lien vers un autre site, facultatif", (s.lien || []).join(" | "), "Libellé de deux mots | adresse | nom lu par un lecteur d'écran.")}<div class="actions"><button type="button" class="petit" data-haut>Monter</button><button type="button" class="petit" data-bas>Descendre</button><button type="button" class="petit" data-retirer>Retirer cette section</button></div></div>`;
 
 function ouvrir(i) {
   courant = i; const a = donnees.recits[i];
@@ -135,6 +135,8 @@ function lire() {
       const s = { h: v(el, "h"), p: v(el, "p").split(/\n\s*\n/).map(t => t.replace(/\s*\n\s*/g, " ").trim()).filter(Boolean) };
       const lignes = v(el, "table").split("\n").map(l => l.split("|").map(c => c.trim())).filter(l => l.some(Boolean));
       if (lignes.length > 1) s.table = { head: lignes[0], rows: lignes.slice(1) };
+      const lien = v(el, "lien").split("|").map(c => c.trim());
+      if (lien[0] && lien[1]) s.lien = lien;
       return s;
     }).filter(s => s.h || s.p.length),
     ...(ancien.points ? { points: ancien.points } : {}),

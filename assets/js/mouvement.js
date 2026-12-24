@@ -341,7 +341,7 @@ export function lieAccueil() {
   guetter(".ouv .oz-titre", "0px");
   guetter("[data-mots]", "0px 0px -6% 0px");
   guetter(".rs-bloc", "0px 0px -18% 0px", e => compter(e.querySelector("[data-compte]")));
-  guetter(".md-ligne, .pl, .rc-carte, .pt", "0px 0px -10% 0px");
+  guetter(".md-ligne, .pl, .rc-carte, .pt, .hg-photo", "0px 0px -10% 0px");
 }
 export function lieHistoire() {
   nettoyer.push(lancerParcours());
