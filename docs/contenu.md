@@ -29,6 +29,7 @@ Références de Synergie Sahel : page Projets, cartes, pages des expertises, ac
 | `feat` | `true` pour figurer parmi les quatre références de l'accueil (les quatre premières fiches marquées) |
 | `produit` | `true` pour une plateforme de Synergie Sahel : rangée et comptée à part des mandats |
 | `u` | Facultatif : lien vers une source externe, `[libellé, adresse]`, affiché sous le résultat sur la page Projets |
+| `recit` | Facultatif : adresse du récit d'impact de ce mandat, `/impact/.../`, quand `u` sert déjà ou manque ; lien « Lire le récit » sur la page Projets |
 
 ## expertises.json
 

@@ -10,6 +10,8 @@ Une ligne par changement visible sur le site, la plus récente en haut.
 - Version anglaise : pages laissées telles quelles le temps de traduire la nouvelle page Notre histoire (`src/anglais/gel.md`).
 - Projets : nouvelle page, dans le langage de l'accueil. En haut, un point par mandat, rangé par partenaire et par domaine ; ensuite, chaque référence montre son partenaire et son résultat sans clic, à côté d'une carte de points qui suit la lecture.
 - Projets : 19 mandats et 2 plateformes, comptés à part, au lieu de 21 mandats.
+- Projets : les fiches RENFORT, C-VIT, Karima et participation des femmes mènent à leur récit d'impact.
+- Cartes en points : un point manquait entre deux provinces du Nord ; il est rétabli.
 - Plateformes : le C-VIT affiche 400 événements depuis mai 2021 et 134 localités, comme l'accueil, Projets et Impact.
 - Chiffres animés : plus de valeur négative au premier instant du décompte.
 - Équipe : le nom de Coginta est corrigé dans une biographie.

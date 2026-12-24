@@ -99,6 +99,8 @@ projets.forEach((p, i) => {
   if (texte(p.th) && !themes.has(p.th)) erreur(ou, `domaine « ${p.th} » absent de expertises.json (champ th)`);
   provinces(ou, p, groupes);
   lienExterne(ou, p);
+  if (p.recit !== undefined && !/^\/impact\/[a-z0-9-]+\/$/.test(p.recit))
+    erreur(ou, "« recit » : /impact/.../ attendu");
   if (!p.nat && p.prov === undefined) avert(ou, "ni « prov » ni « nat » : le projet n'apparaît sur aucune carte");
 });
 

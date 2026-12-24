@@ -59,9 +59,15 @@ ${tableau()}
 
 /* ===== Les références, par domaine ===== */
 const lieu = p => (p.zo === "Nationale" ? "Couverture nationale" : p.zo);
+/** Le récit d'impact d'abord, puis la source ou la plateforme. */
+const liens = p =>
+  [p.recit && ["Lire le récit", p.recit], p.u]
+    .filter(Boolean)
+    .map(([t, u]) => `<p>${lienFleche(esc(t), u, { externe: !u.startsWith("/") })}</p>`)
+    .join("");
 const reference = ({ p, i }) => `<li><details class="rf" id="ref-${i}" data-i="${i}" name="reference">
 <summary><span class="rf-an">${esc(p.an)}</span><span class="rf-tx"><span class="rf-t">${esc(typo(p.t))}</span><span class="rf-p">${esc(typo(p.cl))}</span><span class="rf-r">${esc(typo(p.re))}</span></span><span class="rf-s" aria-hidden="true"></span></summary>
-<div class="rf-d"><p>${esc(typo(p.d))}</p><p class="rf-l">${esc(typo(lieu(p)))}</p>${p.u ? `<p>${lienFleche(esc(p.u[0]), p.u[1], { externe: !p.u[1].startsWith("/") })}</p>` : ""}</div></details></li>`;
+<div class="rf-d"><p>${esc(typo(p.d))}</p><p class="rf-l">${esc(typo(lieu(p)))}</p>${liens(p)}</div></details></li>`;
 const groupe = (domaine, t, sous, l) => `<section class="rf-g" data-th="${esc(domaine)}">
 <h3 class="rf-gt">${esc(typo(t))}</h3><p class="rf-gd">${esc(typo(sous))}</p>
 <ul class="rf-liste">${l.map(reference).join("")}</ul></section>`;

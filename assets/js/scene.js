@@ -35,10 +35,13 @@ const SAHEL_OUEST = Math.min(...SAHEL.map(p => p[0]));
 export function semis(p) {
   const c = document.createElement("canvas").getContext("2d"),
     formes = Object.values(MAP.paths).map(d => new Path2D(d)),
+    dans = (x, y) => formes.findIndex(f => c.isPointInPath(f, x, y)),
     out = [];
   for (let l = 0, y = p / 2; y < MAP.h; l++, y += p * 0.866)
     for (let x = l % 2 ? p : p / 2; x < MAP.w; x += p) {
-      const k = formes.findIndex(f => c.isPointInPath(f, x, y));
+      let k = dans(x, y);
+      /* Fente entre deux contours de provinces : le point revient à la province de gauche. */
+      if (k < 0 && dans(x + 4, y) >= 0) k = dans(x - 4, y);
       if (k >= 0) out.push([x, y, k]);
     }
   return out;
