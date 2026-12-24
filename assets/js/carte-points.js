@@ -1,5 +1,5 @@
 // Carte du Tchad en points, sur <canvas> : les points des provinces choisies s'allument en onde depuis leur centre.
-// Commune à Notre histoire (parcours.js) et à Projets (references.js). Navigateur seulement. Le dessin ne tourne que
+// Commune à Notre histoire (parcours.js), à Projets (references.js) et à la Cartographie (registre.js). Navigateur seulement. Le dessin ne tourne que
 // pendant une transition ; le Sahel et les frontières voisines sont peints une fois par taille d'écran, puis recopiés.
 import { MAP } from "./carte-tchad.js";
 import { FRONTIERES, SAHEL } from "./carte-voisins.js";

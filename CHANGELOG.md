@@ -4,6 +4,8 @@ Une ligne par changement visible sur le site, la plus récente en haut.
 
 ## 24 décembre 2026
 
+- Cartographie : nouvelle page, dans le langage de l'accueil. À l'ouverture, une trame croise les provinces et les projets, domaine par domaine ; ensuite, le registre se lit fiche par fiche à côté d'une carte de points, avec les mêmes fichiers à télécharger. La carte en PNG se télécharge de nouveau. PROFISEM, absent des références, n'est plus signalé comme un mandat.
+- Technique : carte SVG, blocs de couleur, encart Zottle et styles de l'ancienne page Cartographie retirés.
 - Boutons et liens d'action : deux mots au plus sur les pages françaises, sauf « Confier un mandat » à l'ouverture de l'accueil, avec le même libellé pour la même action ; un lecteur d'écran lit un nom complet quand plusieurs boutons se ressemblent.
 - Impact : la durée de lecture de chaque récit passe du lien à la ligne qui décrit la mission.
 - Textes : second contrôle des pages françaises, avec les pages Expertises, Plateformes et Équipe publiées depuis ; une trentaine de corrections de construction et de vocabulaire.

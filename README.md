@@ -54,12 +54,12 @@ assets/
     habillage.js      jointures entre sections, en-têtes à colonnes de couleur, bloc « Voir aussi »
     animations.js     apparitions au défilement, filtres repliés sur mobile
     scene.js          ouverture animée de l'accueil (points, carte, tableau, graphique, rapport)
-    carte-points.js   carte de points de « Notre histoire » (parcours.js) et de Projets (references.js)
+    carte-points.js   carte de points de « Notre histoire » (parcours.js), de Projets (references.js) et de la
+                      Cartographie (registre.js) ; carte-tchad.js contient les contours des provinces
     recits.js         figure en points de la page Impact ; lecture.js suit l'étape lue
     reseau.js         réseau que l'on coupe et rétablit, à l'ouverture de la page Plateformes
     mouvement.js      animations des autres sections de l'accueil
     carte-voisins.js  bande du Sahel et pays voisins du Tchad, pour l'ouverture de l'accueil
-    carte.js          cartes du Tchad ; carte-tchad.js contient les contours des provinces
     donnees.js        accès aux contenus ; contenu.js est généré, à ne pas modifier
     outils.js         échappement HTML, typographie française, constantes
     icones.js         pictogrammes au trait
