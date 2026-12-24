@@ -125,7 +125,8 @@ const ouverture = () => `<section class="ac ouv">
 <p class="oz-lede">Synergie Sahel designs, delivers and evaluates development programmes across Chad: studies and surveys, incubation, technical assistance and data platforms.</p>
 <a class="ac-bouton" href="/en/contact/">Work with us ${ARR}</a>
 </div>
-<div class="oz-photos">${RELEVES.map((r, i) => `<figure class="oz-photo${i ? "" : " est-la"}" data-ville="${esc(r.v)}"><div class="oz-cache">${photo(r.f, r.w, r.h, r.alt, "(max-width: 899px) 37vw, 20vw", { tot: !i, pos: r.pos })}</div><figcaption><b>${esc(r.v === "Am-Timan" ? "Salamat" : r.v)}</b> ${esc(typo(r.c))}</figcaption></figure>`).join("")}</div>${boutonPause(" oz-pause")}</div>
+<div class="oz-photos">${RELEVES.map((r, i) => `<figure class="oz-photo${i ? "" : " est-la"}" data-ville="${esc(r.v)}"><div class="oz-cache">${photo(r.f, r.w, r.h, r.alt, "(max-width: 899px) 33vw, 20vw", { tot: !i, pos: r.pos })}</div><figcaption><b>${esc(r.v === "Am-Timan" ? "Salamat" : r.v)}</b> ${esc(typo(r.c))}</figcaption></figure>`).join("")}</div>
+<p class="oz-cle"><span class="oz-cle-s">The Sahel, from the Atlantic to the Red Sea</span><span class="oz-cle-t">Chad, where we work</span><small>Ecological zones: Ecoregions 2017, RESOLVE, CC BY 4.0</small></p>${boutonPause(" oz-pause")}</div>
 <div class="oz-pas">${ETAPES.map(e => `<article class="oz-etape"><div>${titre(esc(e.t))}<p class="ac-p">${esc(typo(e.d))}</p>${lienFleche(esc(e.l[0]), e.l[1])}</div></article>`).join("")}</div>
 </section>`;
 
@@ -157,33 +158,6 @@ const DIAPOS = [
     h: "/en/expertise/entrepreneurship-and-incubation/",
     alt: "Beneficiaries sitting on mats under a tree attend a poultry farming course, an incubator and drinkers in front of them",
     c: "Poultry farming training in the field, supervised by Synergie Sahel."
-  },
-  {
-    f: "semaine-swedd-salle",
-    w: 1600,
-    t: "Figures recorded at the end of our assignments",
-    l: "Results",
-    h: "/en/impact/",
-    alt: "Participants seated in a conference room, wearing sashes from the SWEDD project information week",
-    c: "Information week on the results of the SWEDD project."
-  },
-  {
-    f: "swedd-entretien-chantier",
-    w: 1600,
-    t: "Gender in every indicator",
-    l: "Our work on gender",
-    h: "/en/expertise/gender-and-social-cohesion/",
-    alt: "A SWEDD Chad beneficiary in a white helmet and work overalls speaks during an outdoor interview",
-    c: "SWEDD Chad beneficiary during an interview."
-  },
-  {
-    f: "swedd-couture",
-    w: 1600,
-    t: "Our references across Chad",
-    l: "References",
-    h: "/en/projects/",
-    alt: "A young seamstress sitting behind her sewing machine",
-    c: "Seamstress at work, information week on the results of the SWEDD project."
   },
   {
     f: "semaine-swedd-panel",
@@ -265,7 +239,7 @@ const recits = () => {
 <div class="rc-rail" tabindex="0" role="group" aria-label="Stories from our assignments, scroll to browse">${l
     .map(a => {
       const p = (PHOTOS["impact/" + a.slug] || [])[0];
-      return `<a class="rc-carte" href="/impact/${a.slug}/">${p ? `<span class="rc-photo">${photo(p.f, p.w, p.h, "", "(max-width: 899px) 80vw, 420px")}</span>` : '<span class="rc-photo rc-photo--vide"></span>'}<span class="rc-n">${esc(a.une.n)}</span><span class="rc-l">${esc(a.une.l)}</span><span class="rc-f">Read the story ${ARR}</span></a>`;
+      return `<a class="rc-carte" href="/impact/${a.slug}/">${p ? `<span class="rc-photo">${photo(p.f, p.w, p.h, "", "(max-width: 899px) 80vw, 420px")}</span>` : '<span class="rc-photo rc-photo--vide"></span>'}<span class="rc-n">${esc(a.une.n)}</span><span class="rc-l">${esc(a.une.l)}</span><span class="rc-s">${esc(typo(a.partenaires + " · " + a.periode))}</span><span class="rc-f">Read the story ${ARR}</span></a>`;
     })
     .join("")}</div></section>`;
 };
@@ -327,7 +301,7 @@ const fin = () => `<section class="ac fin"><div class="ac-in">
 /* ===== Scènes dessinées (assets/motions/) ===== */
 /** Le marché : la page contient l'image fixe ; mouvement.js pose la version animée à l'entrée dans l'écran. */
 const marche = () =>
-  `<div class="ac sc sc--marche"><picture><source media="(max-width: 640px)" srcset="/assets/motions/marche-mobile-fixe.svg" width="800" height="1400"><img src="/assets/motions/marche-fixe.svg" alt="${esc("At a market, an enumerator records a trader's answers on a tablet; the answers become a chart, which a meeting then uses to tick off a list of decisions.")}" width="1600" height="580" loading="lazy" decoding="async"></picture>${boutonPause()}</div>`;
+  `<div class="ac sc sc--marche"><picture><source media="(max-width: 640px)" srcset="/assets/motions/marche-mobile-fixe.svg" width="800" height="1400"><img src="/assets/motions/marche-fixe.svg" alt="${esc("At a market, under a shelter of woven straw, an enumerator crouches to record a trader's answers on a tablet; the answers become a chart, which a meeting then uses to tick off decisions.")}" width="1600" height="580" loading="lazy" decoding="async"></picture>${boutonPause()}</div>`;
 /** La piste : le ciel, les collines, les villages et les points relevés sont des plans séparés que la feuille de style
     fait glisser à des vitesses différentes. Seule la moto est une image animée. */
 const piste = () =>

@@ -55,7 +55,7 @@ assets/
     animations.js     carrousel de la page Impact, apparitions au défilement
     scene.js          ouverture animée de l'accueil (points, carte, tableau, graphique, rapport)
     mouvement.js      animations des autres sections de l'accueil
-    carte-voisins.js  frontières du Tchad avec ses voisins, pour l'ouverture de l'accueil
+    carte-voisins.js  bande du Sahel et pays voisins du Tchad, pour l'ouverture de l'accueil
     carte.js          cartes du Tchad ; carte-tchad.js contient les contours des provinces
     donnees.js        accès aux contenus ; contenu.js est généré, à ne pas modifier
     outils.js         échappement HTML, typographie française, constantes

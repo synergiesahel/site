@@ -86,19 +86,19 @@ const ETAPES = [
   },
   {
     n: "Collecte",
-    t: "Des données de terrain fiables",
+    t: "Chaque relevé est contrôlé avant l'analyse",
     d: "Les formulaires fonctionnent sans réseau, chaque soumission est contrôlée et les anomalies sont signalées avant l'analyse.",
     l: ["Les études et enquêtes", "/expertises/etudes-et-enquetes/"]
   },
   {
     n: "Analyse",
-    t: "Des données en une semaine",
+    t: "Un tableau de bord chaque semaine",
     d: DATA.how[2].d,
     l: ["Le suivi-évaluation", "/expertises/suivi-evaluation/"]
   },
   {
     n: "Décision",
-    t: "Des textes qui engagent",
+    t: "Des textes construits avec les ministères",
     d: "Stratégies nationales, documents de projet, cadres logiques et notes de plaidoyer, construits avec les ministères et les partenaires.",
     l: ["L'assistance technique", "/expertises/assistance-technique/"]
   }
@@ -121,11 +121,12 @@ const ouverture = () => `<section class="ac ouv">
 <div class="oz-rail" aria-hidden="true"><div class="oz-scene">${carteOuverture()}<canvas class="oz-points"></canvas><div class="oz-cadre"></div><div class="oz-etiq"></div>
 <ol class="oz-regle">${ETAPES.map(e => `<li>${e.n}</li>`).join("")}</ol></div></div>
 <div class="oz-hero"><div class="oz-hero-in">
-<h1 class="oz-titre page-title-anchor" tabindex="-1">${mots("Des données de\u00a0terrain aux\u00a0décisions")}</h1>
-<p class="oz-lede">Synergie Sahel conçoit, déploie et évalue des programmes de développement dans tout le Tchad : études et enquêtes, incubation, assistance technique et plateformes de données.</p>
+<h1 class="oz-titre page-title-anchor" tabindex="-1">${mots("Au\u00a0Sahel, décider sur\u00a0des\u00a0faits")}</h1>
+<p class="oz-lede">Depuis N'Djaména, Synergie Sahel porte les données de terrain jusqu'aux décisions : études et enquêtes, incubation, assistance technique et plateformes de données, dans tout le Tchad.</p>
 <a class="ac-bouton" href="/contact/">Confier un mandat ${ARR}</a>
 </div>
-<div class="oz-photos">${RELEVES.map((r, i) => `<figure class="oz-photo${i ? "" : " est-la"}" data-ville="${esc(r.v)}"><div class="oz-cache">${photo(r.f, r.w, r.h, r.alt, "(max-width: 899px) 37vw, 20vw", { tot: !i, pos: r.pos })}</div><figcaption><b>${esc(r.v === "Am-Timan" ? "Salamat" : r.v)}</b> ${esc(typo(r.c))}</figcaption></figure>`).join("")}</div>${boutonPause(" oz-pause")}</div>
+<div class="oz-photos">${RELEVES.map((r, i) => `<figure class="oz-photo${i ? "" : " est-la"}" data-ville="${esc(r.v)}"><div class="oz-cache">${photo(r.f, r.w, r.h, r.alt, "(max-width: 899px) 33vw, 20vw", { tot: !i, pos: r.pos })}</div><figcaption><b>${esc(r.v === "Am-Timan" ? "Salamat" : r.v)}</b> ${esc(typo(r.c))}</figcaption></figure>`).join("")}</div>
+<p class="oz-cle"><span class="oz-cle-s">Le Sahel, de l'Atlantique à la mer Rouge</span><span class="oz-cle-t">Le Tchad, où nous intervenons</span><small>Zones écologiques : Ecoregions 2017, RESOLVE, CC BY 4.0</small></p>${boutonPause(" oz-pause")}</div>
 <div class="oz-pas">${ETAPES.map(e => `<article class="oz-etape"><div>${titre(esc(e.t))}<p class="ac-p">${esc(typo(e.d))}</p>${lienFleche(esc(e.l[0]), e.l[1])}</div></article>`).join("")}</div>
 </section>`;
 
@@ -157,33 +158,6 @@ const DIAPOS = [
     h: "/expertises/entrepreneuriat-et-incubation/",
     alt: "Des bénéficiaires assis sur des nattes sous un arbre suivent une formation en aviculture, couveuse et abreuvoirs devant eux",
     c: "Formation en aviculture sur le terrain, encadrée par Synergie Sahel."
-  },
-  {
-    f: "semaine-swedd-salle",
-    w: 1600,
-    t: "Les chiffres relevés à la fin de nos missions",
-    l: "Les résultats",
-    h: "/impact/",
-    alt: "Participants assis dans une salle de conférence, écharpes de la Semaine d'informations du projet SWEDD",
-    c: "Semaine d'informations sur les résultats du projet SWEDD."
-  },
-  {
-    f: "swedd-entretien-chantier",
-    w: 1600,
-    t: "Le genre dans chaque indicateur",
-    l: "Genre et cohésion sociale",
-    h: "/expertises/genre-et-cohesion-sociale/",
-    alt: "Une bénéficiaire du SWEDD Tchad, casque blanc et combinaison de chantier, parle pendant un entretien en plein air",
-    c: "Bénéficiaire du SWEDD Tchad pendant un entretien."
-  },
-  {
-    f: "swedd-couture",
-    w: 1600,
-    t: "Nos références dans tout le Tchad",
-    l: "Les références",
-    h: "/projets/",
-    alt: "Une jeune couturière assise derrière sa machine à coudre",
-    c: "Couturière à son poste, Semaine d'informations sur les résultats du projet SWEDD."
   },
   {
     f: "semaine-swedd-panel",
@@ -221,7 +195,7 @@ const PHOTOS_EXP = {
   "genre-et-cohesion-sociale": "femme-eleveuse-ovins-1000.jpg"
 };
 const expertises = () => `<section class="ac expert"><div class="ac-in">
-<div class="ac-tete">${titre("Nos expertises")}${lienFleche("Le détail des expertises", "/expertises/")}</div>
+<div class="ac-tete">${titre("Un programme suivi de l'enquête à l'évaluation")}${lienFleche("Le détail des expertises", "/expertises/")}</div>
 <div class="ex-grille"><ul class="ex-liste">${DATA.expertises
   .map(
     (e, i) =>
@@ -252,7 +226,7 @@ const RESULTATS = [
   [500, "500+", "entreprises créées ou formalisées", 36]
 ];
 const resultats = () => `<section class="ac result"><div class="ac-in">
-<div class="ac-tete">${titre("Résultats depuis 2018")}<p class="ac-p">Un point représente une personne accompagnée ou une entreprise.</p></div>
+<div class="ac-tete">${titre("Femmes et jeunes au premier plan depuis 2018")}<p class="ac-p">Un point représente une personne accompagnée ou une entreprise.</p></div>
 <div class="rs-grille">${RESULTATS.map(([n, a, l, c], i) => `<div class="rs-bloc rs-bloc--${i + 1}"><p class="rs-n" data-compte="${a}">${a}</p><p class="rs-l">${l}</p>${trame("rs" + i, n, c, "tr--large")}${trame("rm" + i, n, 80, "tr--etroit")}</div>`).join("")}</div>
 <p class="rs-note">Chiffres tirés de nos rapports de fin de mission. ${lienFleche("Les récits de mission", "/impact/")}</p>
 </div></section>`;
@@ -261,11 +235,11 @@ const resultats = () => `<section class="ac result"><div class="ac-in">
 const recits = () => {
   const l = IMPACT.filter(a => a.une.n).slice(0, 6);
   if (!l.length) return "";
-  return `<section class="ac recits"><div class="ac-in"><div class="ac-tete">${titre("Résultats de nos dernières missions")}${lienFleche("Tous les récits", "/impact/")}</div></div>
+  return `<section class="ac recits"><div class="ac-in"><div class="ac-tete">${titre("Des résultats chiffrés, mission par mission")}${lienFleche("Tous les récits", "/impact/")}</div></div>
 <div class="rc-rail" tabindex="0" role="group" aria-label="Récits de mission, à faire défiler">${l
     .map(a => {
       const p = (PHOTOS["impact/" + a.slug] || [])[0];
-      return `<a class="rc-carte" href="/impact/${a.slug}/">${p ? `<span class="rc-photo">${photo(p.f, p.w, p.h, "", "(max-width: 899px) 80vw, 420px")}</span>` : '<span class="rc-photo rc-photo--vide"></span>'}<span class="rc-n">${esc(a.une.n)}</span><span class="rc-l">${esc(a.une.l)}</span><span class="rc-f">Lire le récit ${ARR}</span></a>`;
+      return `<a class="rc-carte" href="/impact/${a.slug}/">${p ? `<span class="rc-photo">${photo(p.f, p.w, p.h, "", "(max-width: 899px) 80vw, 420px")}</span>` : '<span class="rc-photo rc-photo--vide"></span>'}<span class="rc-n">${esc(a.une.n)}</span><span class="rc-l">${esc(a.une.l)}</span><span class="rc-s">${esc(typo(a.partenaires + " · " + a.periode))}</span><span class="rc-f">Lire le récit ${ARR}</span></a>`;
     })
     .join("")}</div></section>`;
 };
@@ -278,7 +252,7 @@ const mandats = () => {
     a1 = Math.max(...ans.map(a => a[a.length - 1])),
     n = a1 - a0 + 1;
   return `<section class="ac mandats"><div class="ac-in">
-<div class="ac-tete">${titre("Mandats en cours ou récents")}${lienFleche("Toutes les références", "/projets/")}</div>
+<div class="ac-tete">${titre("Des mandats pluriannuels pour les bailleurs internationaux")}${lienFleche("Toutes les références", "/projets/")}</div>
 <div class="md" style="--n:${n}" data-debut="${a0}"><div class="md-ans" aria-hidden="true">${Array.from({ length: n }, (_, i) => `<span style="grid-column:${i + 1}">${a0 + i}</span>`).join("")}</div>
 ${l
   .map((p, i) => {
@@ -294,7 +268,7 @@ const nomPlat = p => esc(p.k.split(" · ")[0]);
 const plateformes = () => {
   const [, zottle, hub] = PLATS,
     cap = FICHES["cvit-tableau-de-bord-1000.jpg"];
-  return `<section class="ac plats"><div class="ac-in"><div class="ac-tete">${titre("Nos plateformes")}${lienFleche("Les plateformes", "/plateformes/")}</div></div>
+  return `<section class="ac plats"><div class="ac-in"><div class="ac-tete">${titre("Des plateformes conçues pour le terrain tchadien")}${lienFleche("Les plateformes", "/plateformes/")}</div></div>
 <div class="pl-grille">
 <a class="pl pl--cvit" href="${SYNEX}"><span class="pl-txt"><span class="pl-t">Chad Conflict and Violence Tracker, la veille des conflits</span><span class="pl-d">Logone Oriental, Mandoul et Moyen-Chari sous veille continue : événements recensés par le CRASH depuis 2021, géolocalisés au village, avec la cartographie des services de prise en charge des VBG.</span><span class="ac-lien">Ouvrir la plateforme ${ARR}</span></span><span class="pl-ecran">${photo(cap.f, cap.w, cap.h, "", "(max-width: 899px) 90vw, 50vw")}</span></a>
 <a class="pl pl--zottle" href="${zottle.l[1]}"><span class="pl-txt"><span class="pl-t">${nomPlat(zottle)}</span><span class="pl-d">${esc(typo(zottle.t))}</span><span class="ac-lien">${esc(zottle.l[0])} ${ARR}</span></span>
@@ -327,7 +301,7 @@ const fin = () => `<section class="ac fin"><div class="ac-in">
 /* ===== Scènes dessinées (assets/motions/) ===== */
 /** Le marché : la page contient l'image fixe ; mouvement.js pose la version animée à l'entrée dans l'écran. */
 const marche = () =>
-  `<div class="ac sc sc--marche"><picture><source media="(max-width: 640px)" srcset="/assets/motions/marche-mobile-fixe.svg" width="800" height="1400"><img src="/assets/motions/marche-fixe.svg" alt="${esc("Sur un marché, un enquêteur note les réponses d'une vendeuse sur sa tablette ; les réponses deviennent un graphique, puis une réunion s'en sert pour cocher une liste de décisions.")}" width="1600" height="580" loading="lazy" decoding="async"></picture>${boutonPause()}</div>`;
+  `<div class="ac sc sc--marche"><picture><source media="(max-width: 640px)" srcset="/assets/motions/marche-mobile-fixe.svg" width="800" height="1400"><img src="/assets/motions/marche-fixe.svg" alt="${esc("Sur un marché, sous un hangar de seko, un enquêteur accroupi note les réponses d'une vendeuse sur sa tablette ; les réponses deviennent un graphique, puis une réunion s'en sert pour cocher des décisions.")}" width="1600" height="580" loading="lazy" decoding="async"></picture>${boutonPause()}</div>`;
 /** La piste : le ciel, les collines, les villages et les points relevés sont des plans séparés que la feuille de style
     fait glisser à des vitesses différentes. Seule la moto est une image animée. */
 const piste = () =>

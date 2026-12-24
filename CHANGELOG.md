@@ -4,6 +4,10 @@ Une ligne par changement visible sur le site, la plus récente en haut.
 
 ## 24 décembre 2026
 
+- Accueil : l'ouverture situe le Tchad dans la bande du Sahel, de l'Atlantique à la mer Rouge, puis se resserre sur le pays au défilement. Titre et chapô réécrits en français ; la page anglaise garde ses titres. Zones écologiques : Ecoregions 2017 (RESOLVE, CC BY 4.0), citées sous la carte.
+- Accueil : les titres des sections disent l'idée à retenir. Chaque chiffre de mission porte son partenaire et sa période, et le graphique des mandats sa source.
+- Accueil : cinq photos plein écran au lieu de huit ; titres un peu moins gras.
+- Accueil : scènes du marché et de la piste redessinées d'après les photos de terrain et l'architecture des provinces traversées.
 - Accueil : défilement plus fluide sur les ordinateurs et téléphones modestes ; les points de l'ouverture sont recopiés au lieu d'être retracés à chaque image.
 - Accueil : l'ouverture s'adapte aux petits téléphones, aux téléphones tenus à l'horizontale et aux petits ordinateurs, où la photo couvrait le bouton ou des noms de ville. Un bouton met en pause la carte et la suite de photos.
 - Accueil : un défilement en biais ne change plus la photo plein écran ; la page s'imprime en entier ; marges alignées sur l'en-tête quand la barre de défilement est visible.
