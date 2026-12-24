@@ -13,7 +13,7 @@ export function pagePlateformes() {
   return (
     tete(
       "Nos plateformes numériques.",
-      "Des plateformes conçues à N'Djaména. Zottle et HUB JEUNE ont été développées par notre équipe Données et IA et testées sur nos propres mandats avant d'être proposées à nos partenaires. Le Chad Conflict and Violence Tracker met en forme les données du CRASH sur les conflits et les services de prise en charge des VBG dans le Tchad méridional.",
+      "Des plateformes conçues à N'Djaména. Zottle a été développée par notre équipe Données et IA et testée sur nos propres mandats avant d'être proposée à nos partenaires. HUB JEUNE a été réalisée par le Consortium Hub Jeune, dont nous sommes membre. Le Chad Conflict and Violence Tracker met en forme les données du CRASH sur les conflits et les services de prise en charge des VBG dans le Tchad méridional.",
       18
     ) +
     `<section class="pf" style="--n:${PLATS.length}" aria-label="Gamme de plateformes"><div class="pf-colle">

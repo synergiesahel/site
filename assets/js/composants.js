@@ -1,5 +1,5 @@
 // Blocs HTML réutilisés par plusieurs pages.
-import { PHOTOS, DATA } from "./donnees.js";
+import { PHOTOS } from "./donnees.js";
 import { esc, typo, ARR, sourceWebp } from "./outils.js";
 
 /** Ligne d'une référence de Synergie Sahel. lien : version courte cliquable (accueil) ; i : index, pour le bouton « Voir sur la carte ». */
@@ -70,18 +70,6 @@ export const blocPhotos = k => {
     ? `<section class="sec pb-lg"><div class="shots shots--${l.length}">${l.map(x => `<figure class="shot"><picture>${sourceWebp("photos", x.f, x.w, `${l.length > 1 ? "(max-width: 760px) calc(100vw - 40px), 600px" : "(max-width: 760px) calc(100vw - 40px), 1000px"}`)}<img src="/assets/photos/${esc(x.f)}" alt="${esc(x.alt)}" width="${x.w}" height="${x.h}" loading="lazy" decoding="async"></picture><figcaption>${esc(typo(x.l))} <span>${esc(x.c)}</span></figcaption></figure>`).join("")}</div></section>`
     : "";
 };
-
-/** Animation de fond : fichier SVG de assets/motions/, sans texte, figé si le visiteur a demandé moins d'animations. */
-export const MOTION = (f, cls, eager) =>
-  `<div class="motion ${cls || ""}" aria-hidden="true"><img src="/assets/motions/${f}.svg" alt="" width="1600" height="${f[0] === "t" ? 160 : 700}"${eager ? "" : ' loading="lazy"'} decoding="async"></div>`;
-
-/* Bande des bailleurs : les logos défilent en continu ; toutes les dix secondes, les noms apparaissent sous chaque logo pendant deux secondes.
-   Un bailleur sans fichier dans assets/logos/ est écrit en toutes lettres. */
-export function bandeLogos() {
-  const un = (x, cache) =>
-    `<li class="logo"${cache ? ' aria-hidden="true"' : ""}><span class="logo-marque">${x[2] ? `<img src="/assets/logos/${x[2]}" alt="${cache ? "" : esc(x[0])}" height="48" loading="lazy" decoding="async">` : `<span class="logo-texte">${esc(x[0])}</span>`}</span><span class="logo-nom">${x[2] ? `<b>${esc(x[0])}</b>` : ""}${x[1] ? `<span>${esc(x[1])}</span>` : ""}</span></li>`;
-  return `<div class="logos" role="region" aria-label="Bailleurs et partenaires"><ul class="logos-piste">${DATA.funders.map(x => un(x)).join("")}${DATA.funders.map(x => un(x, 1)).join("")}</ul></div>`;
-}
 
 /* Photos des diapositives suivantes : adresses mises de côté (data-src, data-srcset) pour ne pas concurrencer le
    chargement de la page ; lancerCarrousel() (animations.js) les rétablit une fois la page chargée. */

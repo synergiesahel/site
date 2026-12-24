@@ -2,6 +2,15 @@
 
 Une ligne par changement visible sur le site, la plus récente en haut.
 
+## 24 décembre 2026
+
+- Accueil : nouvelle page. À l'ouverture, des points dessinent le Tchad parmi ses voisins, avec des photos de terrain rattachées à leur ville ; au défilement, les mêmes points deviennent un tableau de données, les mandats de terrain par province, puis un rapport. Les photos plein écran, les expertises, les résultats, les récits, les mandats sur une frise d'années, les plateformes et les partenaires suivent, sans engrenages ni vagues entre les sections.
+- Accueil : la phrase « Des missions conduites depuis 2019 » et les trois chiffres de couverture sont retirés ; la page ne donne plus qu'une année de départ, 2018. La carte des mandats par province reste accessible par un lien vers les références.
+- Accueil : deux scènes dessinées, un relevé de marché qui devient une décision après l'ouverture, et un enquêteur à moto sur la piste au-dessus du pied de page. Elles ne chargent qu'à l'approche, s'arrêtent hors écran et ont un bouton pause.
+- HUB JEUNE (Accueil, Projets, Plateformes, Expertises, Histoire, Équipe) : 10 modules en ligne et 48 femmes formées lors du pilote du Salamat d'octobre 2026 remplacent les 40 000 apprenantes, les 23 modules et les 50 relais ; la plateforme est présentée comme une réalisation du Consortium Hub Jeune, dont Synergie Sahel est membre.
+- Karima (Accueil, Projets, Plateformes, Expertises, Histoire, Équipe) : 25 épisodes en deux saisons remplacent les vues et les quatre saisons.
+- Toutes les pages : le passage d'une page à l'autre se fait par un fondu court, à la place des volets de couleur.
+
 ## 20 décembre 2026
 
 - Impact, Projets : l'étude des marchés de N'Djaména parle de « 56 lots pesés » et non plus d'achats ; le récit ne dit plus que les lots ont été achetés.
