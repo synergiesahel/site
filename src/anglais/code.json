@@ -57,8 +57,8 @@
       "Application form for the Synergie Sahel roster: enumerators, supervisors, coaches, analysts and consultants across Chad."
     ],
     [
-      "Écrivez à Synergie Sahel pour une étude, une enquête, un suivi-évaluation ou un programme d'incubation au Tchad. Réponse sous 48 heures, siège à N'Djaména.",
-      "Write to Synergie Sahel for a study, a survey, monitoring and evaluation or an incubation programme in Chad. Reply within 48 hours, head office in N'Djaména."
+      "Écrivez à Synergie Sahel pour une étude, une enquête, un suivi-évaluation ou un programme d'incubation au Tchad. Siège à N'Djaména.",
+      "Write to Synergie Sahel for a study, a survey, monitoring and evaluation or an incubation programme in Chad. Head office in N'Djaména."
     ],
     [
       "Page introuvable · Synergie Sahel",
@@ -1551,28 +1551,8 @@
   ],
   "assets/js/pages/contact.js": [
     [
-      "Contacter Synergie Sahel.",
-      "Contact Synergie Sahel."
-    ],
-    [
-      "Décrivez votre besoin en quelques lignes. Nous revenons vers vous sous 48 heures avec une première lecture et une proposition de cadrage.",
-      "Describe what you need in a few lines. We will reply within 48 hours with an initial assessment and a proposed scope of work."
-    ],
-    [
-      ">Courriel<",
-      ">Email<"
-    ],
-    [
-      ">Siège<",
-      ">Head office<"
-    ],
-    [
       "Chari Mongo, km 1, EET14, N'Djaména, Tchad",
       "Chari Mongo, km 1, EET14, N'Djaména, Chad"
-    ],
-    [
-      ">Téléphone<",
-      ">Telephone<"
     ],
     [
       "Salles de formation",
@@ -1583,40 +1563,12 @@
       "Four rooms at head office for training courses and workshops"
     ],
     [
-      ">Statut<",
-      ">Legal status<"
-    ],
-    [
       "Organisation tchadienne · RCCM TC-MOU-2024/A-0282 · NIF 9052382V",
       "Chadian organisation · Trade register (RCCM) TC-MOU-2024/A-0282 · Tax ID (NIF) 9052382V"
     ],
     [
       "Type de besoin",
       "Type of need"
-    ],
-    [
-      "Étude ou enquête",
-      "Study or survey"
-    ],
-    [
-      "Incubation et entrepreneuriat",
-      "Incubation and entrepreneurship"
-    ],
-    [
-      "Assistance technique",
-      "Technical assistance"
-    ],
-    [
-      "Suivi-évaluation",
-      "Monitoring and evaluation"
-    ],
-    [
-      "Plateforme de données",
-      "Data platform"
-    ],
-    [
-      ">Autre<",
-      ">Other<"
     ],
     [
       "Votre message",
@@ -1635,22 +1587,6 @@
       "Apply as an enumerator, supervisor or consultant"
     ],
     [
-      "Nom : ${",
-      "Name: ${"
-    ],
-    [
-      "Organisation : ${",
-      "Organisation: ${"
-    ],
-    [
-      "Courriel : ${",
-      "Email: ${"
-    ],
-    [
-      "Besoin : ${",
-      "Need: ${"
-    ],
-    [
       "<label>Courriel",
       "<label>Email"
     ],
@@ -1659,20 +1595,104 @@
       "<label>Name"
     ],
     [
-      "aria-label=\"Préparer l'envoi du message par courriel\">Préparer l'envoi",
-      "aria-label=\"Prepare email with my message\">Prepare email"
-    ],
-    [
       "\"Nous rejoindre\"",
       "\"Join us\""
     ],
     [
-      "Demande de mission : ",
-      "Assignment request: "
-    ],
-    [
       "Choisir un type de besoin",
       "Choose a type of need"
+    ],
+    [
+      "Parlons de votre programme au\\u00a0Tchad",
+      "Let's talk about your programme in\\u00a0Chad"
+    ],
+    [
+      "Décrivez votre besoin en quelques lignes. Nous revenons vers vous avec une première lecture et une proposition de cadrage.",
+      "Describe what you need in a few lines. We will come back to you with an initial assessment and a proposed scope of work."
+    ],
+    [
+      "[\"Étude ou enquête\", 'data-th=\"Études et enquêtes\"']",
+      "[\"Study or survey\", 'data-th=\"Studies and surveys\"']"
+    ],
+    [
+      "[\"Incubation et entrepreneuriat\", 'data-th=\"Entrepreneuriat\"']",
+      "[\"Incubation and entrepreneurship\", 'data-th=\"Entrepreneurship\"']"
+    ],
+    [
+      "[\"Assistance technique\", 'data-th=\"Assistance technique\"']",
+      "[\"Technical assistance\", 'data-th=\"Technical assistance\"']"
+    ],
+    [
+      "[\"Suivi-évaluation\"",
+      "[\"Monitoring and evaluation\""
+    ],
+    [
+      "[\"Numérique et formation\", 'data-th=\"Numérique\"']",
+      "[\"Digital and training\", 'data-th=\"Digital\"']"
+    ],
+    [
+      "[\"Genre et cohésion sociale\", 'data-th=\"Genre et cohésion sociale\"']",
+      "[\"Gender and social cohesion\", 'data-th=\"Gender and social cohesion\"']"
+    ],
+    [
+      "[\"Plateforme de données\"",
+      "[\"Data platform\""
+    ],
+    [
+      "[\"Autre\"",
+      "[\"Other\""
+    ],
+    [
+      "<legend>Votre besoin",
+      "<legend>What you need"
+    ],
+    [
+      "<legend>Vos coordonnées",
+      "<legend>Your contact details"
+    ],
+    [
+      "Préparer l'envoi du message par courriel",
+      "Prepare email with my message"
+    ],
+    [
+      "Un siège à N'Djaména, des bureaux en province",
+      "A head office in N'Djaména, offices in the provinces"
+    ],
+    [
+      "\"Siège\"",
+      "\"Head office\""
+    ],
+    [
+      "\"Bureaux provinciaux\"",
+      "\"Provincial offices\""
+    ],
+    [
+      "Sarh, Abéché et Am-Timan",
+      "Sarh, Abéché and Am-Timan"
+    ],
+    [
+      "\"Statut\"",
+      "\"Legal status\""
+    ],
+    [
+      "[\"Projets\"",
+      "[\"Projects\""
+    ],
+    [
+      "Nos mandats au Tchad, province par province.",
+      "Our assignments in Chad, province by province."
+    ],
+    [
+      "Les chiffres relevés en mission, avec leur méthode.",
+      "Figures recorded on our assignments, with the method used."
+    ],
+    [
+      "[\"Expertises\"",
+      "[\"Expertise\""
+    ],
+    [
+      "Nos métiers, de l'enquête de terrain à l'incubation d'entreprises.",
+      "Our work, from field surveys to business incubation."
     ]
   ],
   "assets/js/pages/candidature.js": [
@@ -1703,14 +1723,6 @@
     [
       "\"Anglais\"",
       "\"English\""
-    ],
-    [
-      "Rejoindre le vivier.",
-      "Join our roster."
-    ],
-    [
-      "Qui peut candidater",
-      "Who can apply"
     ],
     [
       "Pièce à joindre",
@@ -1781,44 +1793,12 @@
       "Commission an assignment from Synergie Sahel"
     ],
     [
-      "Nous contacter",
-      "Contact us"
-    ],
-    [
-      "Profil : $",
-      "Profile: $"
-    ],
-    [
-      "Diplôme : $",
-      "Qualification: $"
-    ],
-    [
-      "Langues : $",
-      "Languages: $"
-    ],
-    [
-      "Outils : $",
-      "Tools: $"
-    ],
-    [
-      "CV en pièce jointe.",
-      "CV attached."
-    ],
-    [
-      "Candidature au vivier : ",
-      "Roster application: "
-    ],
-    [
       "Consultant ou consultante thématique",
       "Thematic consultant"
     ],
     [
       "Ngambaye",
       "Ngambay"
-    ],
-    [
-      "Toute personne qui réside au Tchad, quelle que soit sa province, et qui a une expérience de collecte, de supervision, de coaching ou d'analyse.",
-      "Anyone living in Chad, in any province, with experience in data collection, supervision, coaching or analysis."
     ],
     [
       "Enquêteurs, superviseurs, coachs, analystes et consultants : indiquez votre profil et votre province. Nous vous contactons quand un mandat correspond à votre profil.",
@@ -1829,26 +1809,74 @@
       "Your profile is added to our database of consultants and enumerators. We will contact you when an assignment opens in your province or your field."
     ],
     [
-      "aria-label=\"Préparer l'envoi de ma candidature par courriel\">Préparer l'envoi",
-      "aria-label=\"Prepare email with my application\">Prepare email"
-    ],
-    [
       "Choisir une province",
       "Choose a province"
     ],
     [
       "Choisir un profil",
       "Choose a profile"
+    ],
+    [
+      "Travailler avec\\u00a0nous, depuis votre\\u00a0province",
+      "Work with\\u00a0us from your\\u00a0province"
+    ],
+    [
+      "Le vivier est ouvert à toute personne qui réside au Tchad, quelle que soit sa province, et qui a une expérience de collecte, de supervision, de coaching ou d'analyse.",
+      "The roster is open to anyone living in Chad, in any province, with experience in data collection, supervision, coaching or analysis."
+    ],
+    [
+      "<legend>Votre profil",
+      "<legend>Your profile"
+    ],
+    [
+      "<legend>Votre expérience",
+      "<legend>Your experience"
+    ],
+    [
+      "<legend>Vos coordonnées",
+      "<legend>Your contact details"
+    ],
+    [
+      "Préparer l'envoi de ma candidature par courriel",
+      "Prepare email with my application"
+    ],
+    [
+      "Votre profil attend le mandat qui lui correspond",
+      "Your profile, ready for the right assignment"
+    ],
+    [
+      "[\"Équipe\"",
+      "[\"Team\""
+    ],
+    [
+      "Direction, board consultatif, équipe et consultants associés.",
+      "Management, advisory board, team and associate consultants."
+    ],
+    [
+      "[\"Notre histoire\"",
+      "[\"Our history\""
+    ],
+    [
+      "Nos mandats depuis 2019, lieu par lieu.",
+      "Our assignments since 2019, place by place."
+    ],
+    [
+      "[\"Projets\"",
+      "[\"Projects\""
+    ],
+    [
+      "Nos mandats au Tchad, province par province.",
+      "Our assignments in Chad, province by province."
     ]
   ],
   "assets/js/pages/introuvable.js": [
     [
-      "Page introuvable.",
-      "Page not found."
+      "Cette page n'existe pas",
+      "This page does not exist"
     ],
     [
-      "Cette adresse ne correspond à aucune page du site. Les rubriques restent accessibles depuis le menu.",
-      "This address does not match any page on the site. You can still reach every section from the menu."
+      "L'adresse a peut-être changé. Les rubriques du site restent accessibles.",
+      "The address may have changed. You can still reach every section of the site."
     ],
     [
       "\"Accueil\"",
@@ -1863,86 +1891,16 @@
       "\"Projects\""
     ],
     [
+      "\"Cartographie\"",
+      "\"Project map\""
+    ],
+    [
       "\"Plateformes\"",
       "\"Platforms\""
     ],
     [
       "\"Équipe\"",
       "\"Team\""
-    ],
-    [
-      "Une question sur nos missions ?",
-      "A question about our work?"
-    ],
-    [
-      "Nous contacter",
-      "Contact us"
-    ]
-  ],
-  "assets/js/habillage.js": [
-    [
-      "Voir aussi<",
-      "See also<"
-    ],
-    [
-      "[\"Expertises\"",
-      "[\"Expertise\""
-    ],
-    [
-      "Nos métiers, de l'enquête de terrain à l'incubation d'entreprises.",
-      "What we do, from field surveys to business incubation."
-    ],
-    [
-      "[\"Projets\"",
-      "[\"Projects\""
-    ],
-    [
-      "Nos mandats au Tchad, province par province.",
-      "Our assignments in Chad, province by province."
-    ],
-    [
-      "[\"Cartographie\"",
-      "[\"Project map\""
-    ],
-    [
-      "[\"Plateformes\"",
-      "[\"Platforms\""
-    ],
-    [
-      "Zottle, HUB JEUNE et le Chad Conflict and Violence Tracker.",
-      "Zottle, HUB JEUNE and the Chad Conflict and Violence Tracker."
-    ],
-    [
-      "[\"Notre histoire\"",
-      "[\"Our history\""
-    ],
-    [
-      "Nos mandats depuis 2019, lieu par lieu.",
-      "Our assignments since 2019, place by place."
-    ],
-    [
-      "[\"Équipe\"",
-      "[\"Team\""
-    ],
-    [
-      "Direction, board consultatif, équipe et consultants associés.",
-      "Management, advisory board, team and associate consultants."
-    ],
-    [
-      "Enquêteurs, superviseurs, coachs et consultants dans tout le Tchad.",
-      "Enumerators, supervisors, coaches and consultants across Chad."
-    ],
-    [
-      "Le registre des projets d'appui à l'entrepreneuriat, filtrable et téléchargeable.",
-      "The register of entrepreneurship support projects, to filter and download."
-    ],
-    [
-      "Les chiffres relevés en mission, avec leur méthode.",
-      "Figures recorded on our assignments, with the method used."
-    ],
-    [
-      "[\"Nous rejoindre\"",
-      "[\"Join us\""
     ]
   ],
   "src/composants/entete.html": [
@@ -2187,6 +2145,34 @@
     [
       "Voir aussi<",
       "See also<"
+    ],
+    [
+      "Préparer l'envoi ${ARR}",
+      "Prepare email ${ARR}"
+    ],
+    [
+      "Votre messagerie ne s'ouvre pas\\u00a0? Envoyez le message à salamat@synergiesahel.org.",
+      "Your email application does not open? Send the message to salamat@synergiesahel.org."
+    ],
+    [
+      "aria-label=\"Copier le message\">Copier<",
+      "aria-label=\"Copy message\">Copy<"
+    ],
+    [
+      "Nos mandats au Tchad",
+      "Our assignments in Chad"
+    ],
+    [
+      "Choisissez un type de besoin, la carte montre nos mandats dans ce domaine.",
+      "Choose a type of need and the map shows our assignments in that field."
+    ],
+    [
+      "\"Votre province\"",
+      "\"Your province\""
+    ],
+    [
+      "Choisissez-la sur la carte ou dans le formulaire.",
+      "Choose it on the map or in the form."
     ]
   ],
   "assets/js/references.js": [
@@ -2475,6 +2461,120 @@
     [
       "Mettre en pause l'animation",
       "Pause the animation"
+    ]
+  ],
+  "assets/js/formulaires.js": [
+    [
+      "Message copié.",
+      "Message copied."
+    ],
+    [
+      "La copie n'est pas possible dans ce navigateur.",
+      "This browser does not allow copying."
+    ],
+    [
+      "${nom}\\u00a0: ${v(id)}",
+      "${nom}: ${v(id)}"
+    ],
+    [
+      "Nos plateformes, conçues pour le terrain tchadien.",
+      "Our platforms, designed for fieldwork in Chad."
+    ],
+    [
+      "Notre expertise",
+      "Our expertise"
+    ],
+    [
+      "`/expertises/${e.s}/`",
+      "`/en/expertise/monitoring-and-evaluation/`"
+    ],
+    [
+      "Des mandats conduits dans ces provinces.",
+      "Assignments carried out in these provinces."
+    ],
+    [
+      "Des mandats de portée nationale.",
+      "Assignments of national scope."
+    ],
+    [
+      "Demande de mission : ",
+      "Assignment request: "
+    ],
+    [
+      "[\"Nom\", ",
+      "[\"Name\", "
+    ],
+    [
+      "[\"Courriel\", ",
+      "[\"Email\", "
+    ],
+    [
+      "[\"Besoin\", ",
+      "[\"Need\", "
+    ],
+    [
+      "\"Siège\"",
+      "\"Head office\""
+    ],
+    [
+      "Notre siège s'y trouve. ",
+      "Our head office is here. "
+    ],
+    [
+      "Nous avons un bureau à ${b.c}. ",
+      "We have an office in ${b.c}. "
+    ],
+    [
+      "Nous y avons déjà travaillé.",
+      "We have already worked here."
+    ],
+    [
+      "Nos mandats nationaux couvrent cette province.",
+      "Our national assignments cover this province."
+    ],
+    [
+      "Candidature au vivier : ",
+      "Roster application: "
+    ],
+    [
+      "\"Nom et prénom\"",
+      "\"Full name\""
+    ],
+    [
+      "\"Téléphone\"",
+      "\"Telephone\""
+    ],
+    [
+      "\"Province de résidence\"",
+      "\"Province of residence\""
+    ],
+    [
+      "\"Profil\"",
+      "\"Profile\""
+    ],
+    [
+      "\"Années d'expérience\"",
+      "\"Years of experience\""
+    ],
+    [
+      "\"Diplôme\"",
+      "\"Qualification\""
+    ],
+    [
+      "Langues : $",
+      "Languages: $"
+    ],
+    [
+      "Outils : $",
+      "Tools: $"
+    ],
+    [
+      "Expériences récentes :",
+      "Recent experience:"
+    ],
+    [
+      "CV en pièce jointe.",
+      "CV attached."
     ]
   ]
 }

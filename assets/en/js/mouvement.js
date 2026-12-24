@@ -11,6 +11,7 @@ import { lancerRelais } from "./relais.js";
 import { lancerReseau } from "./reseau.js";
 import { lancerAnnuaire } from "./annuaire.js";
 import { lancerRegistre } from "./registre.js";
+import { lancerContact, lancerCandidature } from "./formulaires.js";
 
 let nettoyer = [];
 
@@ -409,3 +410,12 @@ export function lieRecit() {
   guetter("[data-mots]", "0px 0px -6% 0px");
   guetter(".hg-photo, .ra-une .tr, .ra-table--barres", "0px 0px -10% 0px");
 }
+const lieFormulaire = lancer => () => {
+  nettoyer.push(lancer());
+  if (calme() || !("IntersectionObserver" in window)) return;
+  document.documentElement.classList.add("mvt");
+  guetter("[data-mots]", "0px 0px -6% 0px");
+  guetter(".hg-photo", "0px 0px -10% 0px");
+};
+export const lieContact = lieFormulaire(lancerContact);
+export const lieCandidature = lieFormulaire(lancerCandidature);

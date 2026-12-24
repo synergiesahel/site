@@ -5,6 +5,11 @@ Une ligne par changement visible sur le site, la plus récente en haut.
 ## 24 décembre 2026
 
 - Partage : chaque page anglaise a son image d'aperçu, au titre actuel de la page.
+- Contact et Rejoindre le vivier : nouvelles pages, dans le langage de l'accueil. À côté du formulaire, une carte de points montre nos mandats dans le domaine choisi, ou dans la province choisie, qui se sélectionne aussi sur la carte. Si la messagerie ne s'ouvre pas, le message se copie.
+- Contact : le numéro et l'adresse sont en tête de page ; aucun délai de réponse n'est annoncé, ni sur la page ni pour les moteurs de recherche ; deux types de besoin s'ajoutent, numérique et formation, genre et cohésion sociale.
+- Page introuvable : redessinée, avec toutes les rubriques.
+- Récits d'Impact : la page n'est plus réécrite à l'ouverture, ses photos ne se chargent qu'une fois.
+- Technique : jointures dentées, en-têtes à colonnes, bandeaux, tuiles et styles des anciennes pages retirés.
 - Impact, récit RENFORT : la première cohorte compte 60 entrepreneurs, dont 58 ont répondu au diagnostic (français et anglais).
 - Impact, récit HUB JEUNE : nouveau titre, « Au Salamat, 23 femmes ont su utiliser seules HUB JEUNE ».
 - Expertises : à l'ouverture, six photos de terrain se relaient avec les six dessins. La colonne de gauche montre de grandes photos au bord de l'écran, trois compositions et trois fonds. Le panneau de droite ne change pas.

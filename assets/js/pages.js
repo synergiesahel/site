@@ -12,10 +12,8 @@
 //
 // Pour ajouter une page : créer pages/<nom>.js qui exporte sa fonction de rendu, l'importer ici et ajouter
 // son entrée ci-dessous, ajouter le lien dans le menu de index.html si besoin, puis lancer npm run generer.
-import { DATA, PHOTOS } from "./donnees.js";
-import { blocPhotos } from "./composants.js";
+import { DATA } from "./donnees.js";
 import { resume, typoPage } from "./outils.js";
-import { avecTransitions, avecSuite, avecMotion, MOTIONS_PAGES } from "./habillage.js";
 import { pageHome } from "./pages/accueil.js";
 import {
   lieAccueil,
@@ -26,7 +24,9 @@ import {
   lieExpertises,
   liePlateformes,
   lieEquipe,
-  lieCordis
+  lieCordis,
+  lieContact,
+  lieCandidature
 } from "./mouvement.js";
 import { pageExpertises, pageExpertise } from "./pages/expertises.js";
 import { pageProjets } from "./pages/projets.js";
@@ -35,8 +35,8 @@ import { pagePlateformes } from "./pages/plateformes.js";
 import { pageCordis } from "./pages/cartographie.js";
 import { pageHistoire } from "./pages/histoire.js";
 import { pageEquipe } from "./pages/equipe.js";
-import { pageCandidature, lieCandidature } from "./pages/candidature.js";
-import { pageContact, lieContact } from "./pages/contact.js";
+import { pageCandidature } from "./pages/candidature.js";
+import { pageContact } from "./pages/contact.js";
 import { page404 } from "./pages/introuvable.js";
 
 export const PAGES = {
@@ -119,7 +119,7 @@ export const PAGES = {
     nav: "contact",
     nom: "Contact",
     t: "Contact · Synergie Sahel, organisation de conseil au Tchad",
-    d: "Écrivez à Synergie Sahel pour une étude, une enquête, un suivi-évaluation ou un programme d'incubation au Tchad. Réponse sous 48 heures, siège à N'Djaména."
+    d: "Écrivez à Synergie Sahel pour une étude, une enquête, un suivi-évaluation ou un programme d'incubation au Tchad. Siège à N'Djaména."
   }
 };
 
@@ -135,37 +135,6 @@ DATA.expertises.forEach(e => {
     d: e.sd,
     expertise: e
   };
-});
-
-/* Pages composées en entier par leur module : pas de photos, de bloc « Voir aussi » ni de transitions ajoutés. */
-const COMPOSEES = new Set([
-  "",
-  "histoire",
-  "projets",
-  "impact",
-  "plateformes",
-  "equipe",
-  "cartographie",
-  "expertises",
-  ...DATA.expertises.map(e => "expertises/" + e.s)
-]);
-
-/* Photos d'action (src/data/photos.json) : insérées après la première section des pages concernées. */
-const avecPhotos = (k, r0) =>
-  !PHOTOS[k] || COMPOSEES.has(k)
-    ? r0
-    : q => {
-        const h = r0(q),
-          n = h.indexOf("</section>") + 10;
-        return h.slice(0, n) + blocPhotos(k) + h.slice(n);
-      };
-Object.keys(PAGES).forEach(k => {
-  PAGES[k].r = avecPhotos(k, PAGES[k].r);
-});
-
-/* Bloc « Voir aussi » avant le bandeau final de chaque page. */
-Object.keys(PAGES).forEach(k => {
-  if (!COMPOSEES.has(k)) PAGES[k].r = avecSuite(k, PAGES[k].r);
 });
 
 /** Une page par récit Impact publié : /impact/<slug>/. À relancer quand la liste des récits change. */
@@ -187,13 +156,6 @@ export function majPagesImpact() {
 }
 majPagesImpact();
 
-/* En-têtes animés des pages intérieures, puis transitions entre sections sur toutes les pages. */
-Object.keys(PAGES).forEach(k => {
-  if (COMPOSEES.has(k)) return;
-  if (MOTIONS_PAGES[k]) PAGES[k].r = avecMotion(MOTIONS_PAGES[k], PAGES[k].r, k);
-  PAGES[k].r = avecTransitions(PAGES[k].r);
-});
-
 /* Espaces insécables du français, sur tout le texte affiché. Les récits Impact les reçoivent déjà (pages/impact.js). */
 const avecTypo = r => q => typoPage(r(q));
 Object.keys(PAGES).forEach(k => {
@@ -202,7 +164,7 @@ Object.keys(PAGES).forEach(k => {
 
 /** Page affichée pour une adresse inconnue. */
 export const P404 = {
-  r: avecTypo(avecTransitions(avecMotion(MOTIONS_PAGES["404"], page404, "404"))),
+  r: avecTypo(page404),
   nav: null,
   nom: "Page introuvable",
   t: "Page introuvable · Synergie Sahel",

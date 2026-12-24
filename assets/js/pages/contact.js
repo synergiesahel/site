@@ -1,43 +1,52 @@
-// Page Contact (/contact/). Le formulaire ne transmet rien : le bouton ouvre la messagerie avec le message prérempli.
-import { DATA } from "../donnees.js";
-import { tete, bande } from "../composants.js";
-import { $, esc, ARR } from "../outils.js";
+// Page Contact (/contact/) : le formulaire à gauche, la carte de nos mandats à droite, qui répond au besoin choisi
+// (formulaires.js). Le formulaire ne transmet rien : il ouvre la messagerie avec le message prêt.
+import { DEPART, titre, figure, finDePage, pageFormulaire, infos } from "./blocs.js";
+
+/* Type de besoin : domaine de src/data/projets.json (th), expertise à montrer faute de mandat (xp), plateformes (pf). */
+const BESOINS = [
+  ["Étude ou enquête", 'data-th="Études et enquêtes"'],
+  ["Incubation et entrepreneuriat", 'data-th="Entrepreneuriat"'],
+  ["Assistance technique", 'data-th="Assistance technique"'],
+  ["Suivi-évaluation", 'data-xp="suivi-evaluation"'],
+  ["Numérique et formation", 'data-th="Numérique"'],
+  ["Genre et cohésion sociale", 'data-th="Genre et cohésion sociale"'],
+  ["Plateforme de données", 'data-pf="1"'],
+  ["Autre", ""]
+];
 
 export function pageContact() {
   return (
-    tete(
-      "Contacter Synergie Sahel.",
-      "Décrivez votre besoin en quelques lignes. Nous revenons vers vous sous 48 heures avec une première lecture et une proposition de cadrage.",
-      15
-    ) +
-    `
-<section class="sec pb-xxl"><div class="split">
-<div><div class="contacts">
-<div class="contact"><div><div class="contact-name">Courriel</div><div class="contact-desc"><a href="mailto:salamat@synergiesahel.org">salamat@synergiesahel.org</a></div></div></div>
-<div class="contact"><div><div class="contact-name">Siège</div><div class="contact-desc">Chari Mongo, km 1, EET14, N'Djaména, Tchad</div></div></div>
-<div class="contact"><div><div class="contact-name">Téléphone</div><div class="contact-desc"><a href="tel:+23562081100">+235 62 08 11 00</a></div></div></div>
-<div class="contact"><div><div class="contact-name">Salles de formation</div><div class="contact-desc">Quatre salles au siège pour les formations et les ateliers</div></div></div>
-<div class="contact"><div><div class="contact-name">Statut</div><div class="contact-desc">Organisation tchadienne · RCCM TC-MOU-2024/A-0282 · NIF 9052382V</div></div></div>
-</div>
-<div class="offices">${DATA.offices.map(o => `<div><b>${esc(o.c)}</b><span>${esc(o.p)}</span></div>`).join("")}</div></div>
-<div class="form" id="cform">
-<div class="two"><label>Nom<input id="c-n" type="text" autocomplete="name"></label><label>Organisation<input id="c-o" type="text" autocomplete="organization"></label></div>
-<label>Courriel<input id="c-e" type="email" autocomplete="email"></label>
-<label>Type de besoin<select id="c-t" required><option value="">Choisir un type de besoin</option><option>Étude ou enquête</option><option>Incubation et entrepreneuriat</option><option>Assistance technique</option><option>Suivi-évaluation</option><option>Plateforme de données</option><option>Autre</option></select></label>
-<label>Votre message<textarea id="c-m" placeholder="Contexte, zone, calendrier, bailleur"></textarea></label>
-<div><button class="btn btn-primary" id="c-send" type="button" aria-label="Préparer l'envoi du message par courriel">Préparer l'envoi ${ARR}</button></div>
-<p class="note">Le bouton ouvre votre messagerie avec le message prérempli. Aucune donnée n'est stockée sur ce site.</p>
-</div>
+    pageFormulaire({
+      h1: "Parlons de votre programme au\u00a0Tchad",
+      lede: "Décrivez votre besoin en quelques lignes. Nous revenons vers vous avec une première lecture et une proposition de cadrage.",
+      direct: `<ul class="fo-direct"><li><a href="mailto:salamat@synergiesahel.org">salamat@synergiesahel.org</a></li><li><a href="tel:+23562081100">+235 62 08 11 00</a></li></ul>`,
+      champs: `<fieldset><legend>Votre besoin</legend>
+<label>Type de besoin<select id="c-t" required><option value="">Choisir un type de besoin</option>${BESOINS.map(([b, d]) => `<option${d && " " + d}>${b}</option>`).join("")}</select></label>
+<label>Votre message<textarea id="c-m" placeholder="Contexte, zone, calendrier, bailleur"></textarea></label></fieldset>
+<fieldset><legend>Vos coordonnées</legend>
+<div class="fo-deux"><label>Nom<input id="c-n" type="text" autocomplete="name"></label><label>Organisation<input id="c-o" type="text" autocomplete="organization"></label></div>
+<label>Courriel<input id="c-e" type="email" autocomplete="email"></label></fieldset>`,
+      bouton: "Préparer l'envoi du message par courriel",
+      note: "Le bouton ouvre votre messagerie avec le message prérempli. Aucune donnée n'est stockée sur ce site.",
+      panneau: DEPART.contact
+    }) +
+    `<section class="ac hg"><div class="ac-in hg-grille"><div>${titre("Un siège à N'Djaména, des bureaux en province")}
+${infos([
+  ["Siège", "Chari Mongo, km 1, EET14, N'Djaména, Tchad"],
+  ["Bureaux provinciaux", "Sarh, Abéché et Am-Timan"],
+  ["Salles de formation", "Quatre salles au siège pour les formations et les ateliers"],
+  ["Statut", "Organisation tchadienne · RCCM TC-MOU-2024/A-0282 · NIF 9052382V"]
+])}</div>
+${figure("rencontre-partenaires-autorites-1000.jpg", "hg-photo", "(max-width: 899px) calc(100vw - 40px), 640px")}
 </div></section>` +
-    `
-${bande("Proposer sa candidature comme enquêteur, superviseur ou consultant", "Nous rejoindre", "/candidature/")}`
+    finDePage(
+      "Proposer sa candidature comme enquêteur, superviseur ou consultant",
+      [
+        ["Projets", "Nos mandats au Tchad, province par province.", "/projets/"],
+        ["Impact", "Les chiffres relevés en mission, avec leur méthode.", "/impact/"],
+        ["Expertises", "Nos métiers, de l'enquête de terrain à l'incubation d'entreprises.", "/expertises/"]
+      ],
+      ["Nous rejoindre", "/candidature/"]
+    )
   );
-}
-export function lieContact() {
-  $("#c-send").addEventListener("click", () => {
-    if (!$("#c-t").reportValidity()) return;
-    const v = id => (document.getElementById(id) || {}).value || "";
-    const body = `Nom : ${v("c-n")}\nOrganisation : ${v("c-o")}\nCourriel : ${v("c-e")}\nBesoin : ${v("c-t")}\n\n${v("c-m")}`;
-    location.href = `mailto:salamat@synergiesahel.org?subject=${encodeURIComponent("Demande de mission : " + v("c-t"))}&body=${encodeURIComponent(body)}`;
-  });
 }

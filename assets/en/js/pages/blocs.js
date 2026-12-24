@@ -1,5 +1,5 @@
 // Blocs communs aux pages composées (Notre histoire, Projets) : titre animé, photo légendée, fin de page.
-import { PHOTOS } from "../donnees.js";
+import { DATA, PHOTOS } from "../donnees.js";
 import { esc, typo, ARR, sourceWebp } from "../outils.js";
 import { mots } from "./accueil.js";
 
@@ -26,3 +26,34 @@ export const finDePage = (
 <h3 class="fi-sous">See also</h3>
 <div class="fi-suites fi-suites--3">${suites.map(([t, d, a]) => `<a href="${a}"><span class="fi-t">${t} ${ARR}</span><span class="fi-d">${esc(typo(d))}</span></a>`).join("")}</div>
 </div></section>`;
+
+/** Lignes « intitulé, texte ». */
+export const infos = l =>
+  `<dl class="fo-infos">${l.map(([t, d]) => `<div><dt>${esc(t)}</dt><dd>${esc(typo(d))}</dd></div>`).join("")}</dl>`;
+
+/** Mandats de src/data/projets.json, sans les plateformes, avec leur rang (adresse /projets/?projet=rang). */
+export const MANDATS = DATA.projets.map((p, i) => ({ p, i })).filter(m => !m.p.produit);
+/** Mandats mis en avant (« feat »), montrés tant que rien n'est choisi. */
+export const PHARES = MANDATS.filter(m => m.p.feat).slice(0, 3);
+/** [[titre, détail, adresse]] pour une liste de mandats, puis leurs lignes. */
+export const liensMandats = l => l.map(({ p, i }) => [p.t, `${p.cl} · ${p.an}`, `/en/projects/?projet=${i}`]);
+export const lignesLiens = l =>
+  l.map(([t, d, h]) => `<li><a href="${h}"><b>${esc(typo(t))}</b><span>${esc(typo(d))}</span></a></li>`).join("");
+
+/** Titre et texte du panneau tant que rien n'est choisi. */
+export const DEPART = {
+  contact: ["Our assignments in Chad", "Choose a type of need and the map shows our assignments in that field."],
+  candidature: ["Your province", "Choose it on the map or in the form."]
+};
+
+/** Ouverture des pages à formulaire (Contact, vivier) : titre et champs à gauche, panneau et carte à droite. */
+export const pageFormulaire = ({ h1, lede, direct, champs, bouton, note, panneau }) => `<section class="ac fo">
+<div class="fo-g"><div class="fo-tete"><h1 class="oz-titre page-title-anchor" tabindex="-1">${mots(typo(h1))}</h1>
+<p class="oz-lede">${esc(typo(lede))}</p>${direct}</div>
+<form class="fo-form">${champs}
+<div><button class="ac-bouton" type="submit" aria-label="${esc(typo(bouton))}">Prepare email ${ARR}</button></div>
+<p class="fo-note">${esc(typo(note))}</p>
+<p class="fo-suite" hidden>Your email application does not open? Send the message to salamat@synergiesahel.org. <button type="button" aria-label="Copy message">Copy</button> <span role="status"></span></p></form></div>
+<div class="hi-panneau"><div class="hi-scene"><canvas aria-hidden="true"></canvas>
+<div aria-live="polite"><p class="hi-p-an">${esc(typo(panneau[0]))}</p><p class="hi-p-lieu">${esc(typo(panneau[1]))}</p><ul class="fo-liens">${lignesLiens(liensMandats(PHARES))}</ul></div></div></div>
+</section>`;
