@@ -579,7 +579,7 @@ export default {
   {
    "ic": "book",
    "k": "HUB JEUNE · apprentissage sur téléphone",
-   "t": "Dix modules à suivre sur un téléphone simple, même hors connexion.",
+   "t": "Dix modules à suivre sur un téléphone Android, même hors connexion.",
    "d": "Plateforme réalisée par le Consortium Hub Jeune, dont Synergie Sahel est membre, pour le projet SWEDD+, financé par la Banque mondiale. Ses modules portent sur l'alphabétisation, la prévention des violences basées sur le genre, la formation professionnelle, l'éducation financière et les compétences numériques.",
    "pts": [
     "Pédagogie active et apprentissage par les pairs",
@@ -3288,7 +3288,7 @@ export default {
     ],
     "sections": [
      {
-      "h": "Une plateforme conçue pour les téléphones simples",
+      "h": "Des leçons à télécharger, puis à suivre hors connexion",
       "p": [
        "En ligne depuis août 2026, HUB JEUNE propose dix modules : alphabétisation, éducation financière, compétences numériques, prévention des violences et quatre filières professionnelles, du maraîchage à l'élevage de petits ruminants. Les leçons peuvent être téléchargées puis suivies hors connexion.",
        "La plateforme a été réalisée pour l'unité de gestion du projet SWEDD+ par le Consortium Hub Jeune, dont Synergie Sahel est membre."

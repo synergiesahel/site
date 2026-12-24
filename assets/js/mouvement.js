@@ -7,6 +7,7 @@ import { lancerParcours } from "./parcours.js";
 import { lancerReferences } from "./references.js";
 import { lancerRecits } from "./recits.js";
 import { lancerSavoirs } from "./savoirs.js";
+import { lancerReseau } from "./reseau.js";
 
 let nettoyer = [];
 
@@ -369,6 +370,13 @@ export function lieExpertises() {
   document.documentElement.classList.add("mvt");
   guetter("[data-mots]", "0px 0px -6% 0px");
   guetter(".hi-photo, .hg-photo", "0px 0px -10% 0px");
+}
+export function liePlateformes() {
+  nettoyer.push(lancerReseau());
+  if (calme() || !("IntersectionObserver" in window)) return;
+  document.documentElement.classList.add("mvt");
+  guetter("[data-mots]", "0px 0px -6% 0px");
+  guetter(".hg-photo, .po-formulaire, .po-points", "0px 0px -10% 0px");
 }
 export function lieRecit() {
   if (calme() || !("IntersectionObserver" in window)) return;

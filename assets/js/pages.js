@@ -17,11 +17,19 @@ import { blocPhotos } from "./composants.js";
 import { resume, typoPage } from "./outils.js";
 import { avecTransitions, avecSuite, avecMotion, MOTIONS_PAGES } from "./habillage.js";
 import { pageHome } from "./pages/accueil.js";
-import { lieAccueil, lieHistoire, lieProjets, lieImpact, lieRecit, lieExpertises } from "./mouvement.js";
+import {
+  lieAccueil,
+  lieHistoire,
+  lieProjets,
+  lieImpact,
+  lieRecit,
+  lieExpertises,
+  liePlateformes
+} from "./mouvement.js";
 import { pageExpertises, pageExpertise } from "./pages/expertises.js";
 import { pageProjets } from "./pages/projets.js";
 import { IMPACT, pageImpact, pageArticle } from "./pages/impact.js";
-import { pagePlateformes, liePlateformes } from "./pages/plateformes.js";
+import { pagePlateformes } from "./pages/plateformes.js";
 import { pageCordis, lieCordis } from "./pages/cartographie.js";
 import { pageHistoire } from "./pages/histoire.js";
 import { pageEquipe, lieEquipe } from "./pages/equipe.js";
@@ -133,6 +141,7 @@ const COMPOSEES = new Set([
   "histoire",
   "projets",
   "impact",
+  "plateformes",
   "expertises",
   ...DATA.expertises.map(e => "expertises/" + e.s)
 ]);

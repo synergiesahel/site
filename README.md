@@ -56,6 +56,7 @@ assets/
     scene.js          ouverture animée de l'accueil (points, carte, tableau, graphique, rapport)
     carte-points.js   carte de points de « Notre histoire » (parcours.js) et de Projets (references.js)
     recits.js         figure en points de la page Impact ; lecture.js suit l'étape lue
+    reseau.js         réseau que l'on coupe et rétablit, à l'ouverture de la page Plateformes
     mouvement.js      animations des autres sections de l'accueil
     carte-voisins.js  bande du Sahel et pays voisins du Tchad, pour l'ouverture de l'accueil
     carte.js          cartes du Tchad ; carte-tchad.js contient les contours des provinces
@@ -150,6 +151,7 @@ La Cartographie (`/cartographie/`) lit le fichier `src/data/cartographie.json`. 
 - Photos plein écran de l'accueil : liste `DIAPOS` de `assets/js/pages/accueil.js` (photo, lien, titre, légende), photos en deux tailles (`-800.jpg`, `-1600.jpg`) dans `assets/photos/`. Une photo toutes les sept secondes ; le défilement s'arrête au survol, au focus clavier, hors écran, avec le bouton pause et dès que le visiteur choisit une photo ; il ne démarre pas si le visiteur a demandé moins d'animations.
 - Carrousel de la page Impact : une photo toutes les deux secondes, avec les mêmes arrêts au survol, au focus et au bouton pause.
 - Expertises (`assets/js/savoirs.js`, dessins dans `assets/js/formes.js`) : à côté du texte, les mêmes points se déplacent d'un dessin à l'autre, un par expertise. Pour une nouvelle expertise, ajouter son dessin dans `formes.js` et son titre dans `RECITS` (`assets/js/pages/expertises.js`).
+- Plateformes (`assets/js/reseau.js`) : une démonstration de cinq secondes au premier affichage, puis le bouton coupe et rétablit le réseau. Un point représente une fiche ; la scène est un schéma, sans donnée réelle.
 - Blocs de couleur de la page Cartographie : ils montent et prennent leur teinte au fil du défilement (`defilerBlocs` dans `assets/js/animations.js`).
 
 ## Charte graphique
