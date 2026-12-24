@@ -522,11 +522,11 @@ export default {
    "ctx": "Veille du Tchad méridional",
    "kpi": [
     [
-     "378",
-     "événements recensés depuis novembre 2021"
+     "400",
+     "événements recensés depuis mai 2021"
     ],
     [
-     "135",
+     "134",
      "localités géolocalisées au village"
     ],
     [
