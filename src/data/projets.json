@@ -62,7 +62,8 @@
     "prov": "SWEDD+",
     "d": "Conception de la plateforme et de ses 10 modules au sein du Consortium Hub Jeune : alphabétisation, prévention des VBG, formation professionnelle, éducation financière et compétences numériques.",
     "re": "10 modules en ligne, 48 femmes formées lors du pilote au Salamat (octobre 2026)",
-    "feat": true
+    "feat": true,
+    "u": ["Lire le récit", "/impact/hub-jeune-salamat/"]
   },
   {
     "t": "Tadrib & Khidmè : accompagnement RSE de 20 entreprises",
