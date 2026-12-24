@@ -4,6 +4,7 @@ Une ligne par changement visible sur le site, la plus récente en haut.
 
 ## 24 décembre 2026
 
+- Impact, récit RENFORT : le bloc des chiffres par sexe est retiré.
 - Boutons et liens d'action : deux mots au plus sur les pages françaises, sauf « Confier un mandat » à l'ouverture de l'accueil, avec le même libellé pour la même action ; un lecteur d'écran lit un nom complet quand plusieurs boutons se ressemblent.
 - Impact : la durée de lecture de chaque récit passe du lien à la ligne qui décrit la mission.
 - Textes : second contrôle des pages françaises, avec les pages Expertises, Plateformes et Équipe publiées depuis ; une trentaine de corrections de construction et de vocabulaire.

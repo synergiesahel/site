@@ -3051,11 +3051,6 @@ export default {
     },
     "chiffres": [
      {
-      "n": "67 %",
-      "l": "de femmes parmi les 58 entrepreneurs de la première cohorte.",
-      "d": "Très présentes dans le maraîchage, elles sont moins souvent formalisées que les hommes : 3,4 % contre 10,3 %."
-     },
-     {
       "n": "72 %",
       "l": "des entrepreneurs n'avaient aucun document administratif au départ.",
       "d": "Le coût de la formalisation, 36 000 FCFA, et l'absence de services de l'État à proximité sont les premiers freins cités."
