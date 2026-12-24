@@ -73,13 +73,11 @@ const attr = s => String(s).replace(/&/g, "&amp;").replace(/"/g, "&quot;").repla
 const url = k => SITE + "/" + (k ? k + "/" : "");
 
 /* Image d'aperçu montrée quand une page est partagée (messagerie, réseau social). src/partage.json donne l'image
-   de chaque page française ; une page sans image prend celle de l'accueil. Le titre écrit dans l'image est celui de
-   la page : le changer oblige à refaire l'image. Les pages anglaises gardent l'image commune. */
+   de chaque page, en français et en anglais ; une page sans image prend celle de l'accueil dans sa langue. Le titre
+   écrit dans l'image est celui de la page : le changer oblige à refaire l'image. */
 const PARTAGES = lireJson("src/partage.json");
 function imagePartage(k) {
-  if (estAnglaise(k))
-    return { u: SITE + "/assets/partage.png", alt: "Synergie Sahel, organisation de conseil et d'études au Tchad" };
-  const p = PARTAGES[k] || PARTAGES[""],
+  const p = PARTAGES[k] || PARTAGES[estAnglaise(k) ? "en" : ""],
     f = "assets/partage/" + p.fichier;
   return { u: `${SITE}/${f}?v=${empreinteFichier(f)}`, alt: p.alt };
 }

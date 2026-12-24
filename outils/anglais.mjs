@@ -80,7 +80,7 @@ export async function genererAnglais(racine) {
   const copie = mkdtempSync(join(tmpdir(), "site-en-"));
   try {
     /* 1. Copie de ce que lit le générateur. Les modules passent dans assets/en/js/. */
-    for (const f of ["src", "outils", "en", "sitemap.xml", "assets/site.css"])
+    for (const f of ["src", "outils", "en", "sitemap.xml", "assets/site.css", "assets/partage"])
       if (existsSync(join(racine, f))) {
         mkdirSync(dirname(join(copie, f)), { recursive: true });
         cpSync(join(racine, f), join(copie, f), { recursive: true });
