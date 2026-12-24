@@ -4,10 +4,12 @@ Une ligne par changement visible sur le site, la plus récente en haut.
 
 ## 24 décembre 2026
 
-- Impact, récit RENFORT : la première cohorte compte 60 entrepreneurs, dont 58 ont répondu au diagnostic.
+- Impact, récit RENFORT : la première cohorte compte 60 entrepreneurs, dont 58 ont répondu au diagnostic (français et anglais).
 - Impact, récit HUB JEUNE : nouveau titre, « Au Salamat, 23 femmes ont su utiliser seules HUB JEUNE ».
 - Expertises : à l'ouverture, six photos de terrain se relaient avec les six dessins. La colonne de gauche montre de grandes photos au bord de l'écran, trois compositions et trois fonds. Le panneau de droite ne change pas.
 - Expertises : quatre expertises montrent un chiffre tiré d'un récit d'impact, dessiné en points et relié à son mandat ; Assistance technique et Suivi-évaluation n'en ont pas.
+- Expertises : sur ordinateur, le petit dessin de chaque expertise ne double plus celui du panneau.
+- Expertises : sur l'échelle des mandats, le repère « Aujourd'hui » ne couvre plus les années.
 - Expertises : le dessin de droite ne disparaît plus quand la page défile vite.
 - Expertises : tous les mandats se lisent sur une seule échelle des années, avec leur bailleur ; un défilé mène à cinq récits ; les quatre engagements de la méthode sont dessinés en points.
 - Impact, récit Karima : la diffusion à la télévision est mentionnée, comme sur Projets.
@@ -47,6 +49,7 @@ Une ligne par changement visible sur le site, la plus récente en haut.
 - Partage : les images d'aperçu de Projets, d'Impact, d'Expertises, de Plateformes, de Cartographie et du récit HUB JEUNE portent le nouveau titre de leur page.
 - Partage : les pages Impact, Femmes et paix et Qualité de l'emploi ont leur propre image d'aperçu.
 - Menu : un onglet « Accueil » ouvre la liste, sur ordinateur et sur téléphone, en plus du logo.
+- Pages anglaises : textes traduits de l'accueil Sahel, « In the Sahel, decisions built on facts », de Notre histoire, « From ministry tables to market stalls », de Projets, « For every assignment, a partner and a result », d'Impact, « Results measured in the field, with their sources », d'Expertises, « From the field to the decision », de Plateformes, « Collecting and learning, even without a network », d'Équipe, « We go and find information where it is », et de Cartographie, « Who supports entrepreneurship in Chad, and where ». Boutons et liens d'action de deux mots au plus. Relecture de tout l'anglais.
 - Notre histoire : nouvelle page, dans le langage de l'accueil. En haut, une ligne par mandat et un point par année ; ensuite, une carte du Tchad en points suit la lecture et allume les provinces de chaque étape. Les titres disent l'idée à retenir et chaque chiffre porte ses partenaires et ses années.
 - Notre histoire : l'enquête auprès des femmes reprend les chiffres du rapport final, 2 405 femmes dans dix provinces ; les « 2 ministères commanditaires » sont rattachés à l'Initiative 50 000 emplois (2020-2021) ; la carte de RENFORT montre ses neuf provinces ; la cartographie de 99 organisations a sa propre étape.
 - Version anglaise : pages laissées telles quelles le temps de traduire la nouvelle page Notre histoire (`src/anglais/gel.md`).

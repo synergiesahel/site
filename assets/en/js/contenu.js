@@ -52,16 +52,16 @@ export default {
    {
     "b": "23",
     "t": "A provincial network",
-    "d": "Enumerators, coaches and community relays who can be deployed in each of the 23 provinces without going through N'Djaména."
+    "d": "Enumerators, coaches and community relays who can be deployed in each of the 23 provinces."
    },
    {
     "b": "D+7",
     "t": "Data within a week",
-    "d": "Digital data collection, quality control and a weekly dashboard delivered to decision-makers, even from remote areas."
+    "d": "Digital data collection, quality control and a weekly dashboard delivered to decision-makers, even for remote areas."
    },
    {
     "b": "1:1",
-    "t": "Close-contact coaching",
+    "t": "Hands-on coaching",
     "d": "One-to-one support, from the business plan to formal registration and the first funding application."
    }
   ],
@@ -113,7 +113,7 @@ export default {
    "st": "Business incubation in Chad · Synergie Sahel",
    "sd": "Incubation and acceleration for young and women entrepreneurs in Chad, including in agropastoral activities: business registration, coaching and access to finance.",
    "t": "From the idea to the first sale",
-   "d": "Incubation and acceleration for young people and women, business registration, access to finance and close-contact coaching, in towns and in rural areas.",
+   "d": "Incubation and acceleration for young people and women, business registration, access to finance and hands-on coaching, in towns and in rural areas.",
    "tags": [
     "Incubation",
     "Acceleration",
@@ -159,7 +159,7 @@ export default {
    "th": "Digital",
    "h1": "E-learning and training content in Chad",
    "st": "E-learning and training content in Chad · Synergie Sahel",
-   "sd": "E-learning platforms, multimedia modules and awareness series designed for low-connectivity areas of Chad, including HUB JEUNE and the Karima series.",
+   "sd": "E-learning platforms, multimedia modules and awareness series, including HUB JEUNE and the Karima series, designed for low-connectivity areas of Chad.",
    "t": "Learning at scale",
    "d": "E-learning platforms, multimedia teaching content and awareness series, designed for areas with low connectivity.",
    "tags": [
@@ -175,14 +175,14 @@ export default {
    "th": "Gender and social cohesion",
    "h1": "Gender, GBV and social cohesion in Chad",
    "st": "Gender, GBV and social cohesion in Chad · Synergie Sahel",
-   "sd": "Gender analysis, conflict prevention, protection and SEA/SH safeguards in Chad, with monitoring of conflicts and of services for GBV survivors.",
+   "sd": "Gender analysis, conflict prevention, protection and SEA/SH safeguards in Chad. Conflict monitoring and mapping of services for GBV survivors.",
    "t": "Gender in every indicator",
-   "d": "Gender analysis, conflict prevention, protection and SEA/SH safeguards. Every assessment and every programme includes a gender-sensitive reading.",
+   "d": "Gender analysis, conflict prevention, protection and SEA/SH safeguards. Every assessment and every programme includes a gender-sensitive analysis.",
    "tags": [
     "Gender analysis",
     "Resolution 1325",
     "Protection",
-    "GM"
+    "Grievance mechanism"
    ]
   }
  ],
@@ -199,7 +199,7 @@ export default {
    "d": "Diagnostic and forward-looking study of markets for fresh vegetables and locally processed food products: six to eight sites, prices converted to a per-kilogram basis by weighing, losses measured at the stalls, three scenarios compared over three to five years.",
    "re": "Assignment under way: 253 people interviewed and 56 lots weighed from 2 to 5 December 2026, data collected on Zottle, three experts for 65 expert days",
    "u": [
-    "Read the story",
+    "The story",
     "/en/impact/ndjamena-markets/"
    ]
   },
@@ -208,16 +208,18 @@ export default {
    "th": "Digital",
    "an": "2026",
    "cl": "A Synergie Sahel product · CRASH data",
+   "produit": true,
    "zo": "Logone Oriental, Mandoul and Moyen-Chari, then all 23 provinces from 2027",
    "prov": [
     "Logone Oriental",
     "Mandoul",
     "Moyen-Chari"
    ],
-   "d": "Platform designed and developed by Synergie Sahel. Incidents recorded by CRASH are geolocated to village level and classified by the actors involved; field relays enter new cases, which are published after validation. Gender-based violence is tracked on the same footing as other conflicts, together with a map of the services available to survivors.",
+   "d": "Platform designed and developed by Synergie Sahel. Incidents recorded by CRASH are geolocated to village level and classified according to the actors involved; field relays enter new cases, which are published after validation. Gender-based violence is tracked on the same footing as other conflicts, together with a map of the services available to survivors.",
+   "recit": "/en/impact/c-vit-conflict-monitoring/",
    "re": "400 events recorded since May 2021, 134 localities geolocated, 3 provinces under continuous monitoring",
    "u": [
-    "Open the platform",
+    "Open C-VIT",
     "https://www.cvit.synergiesahel.org/"
    ]
   },
@@ -226,12 +228,13 @@ export default {
    "th": "Digital",
    "an": "2026",
    "cl": "A Synergie Sahel product",
+   "produit": true,
    "zo": "N'Djaména, study of local produce markets",
    "prov": [
     "N'Djaména"
    ],
    "d": "Platform designed and developed by Synergie Sahel: forms that work without a network, consistency checks at data entry, geolocated check-in for field staff, weekly dashboards for decision-makers. Compatible with ODK and KoboCollect, interoperable with DHIS2. It takes over the functions of the former Console.",
-   "re": "Data collection tool for the N'Djaména markets study for Swiss cooperation",
+   "re": "Data collection tool for the N'Djaména markets study for SDC",
    "u": [
     "Open zottle.org",
     "https://zottle.org/"
@@ -255,6 +258,7 @@ export default {
     "Tandjilé"
    ],
    "d": "Incubation and acceleration of 480 agripreneurs in Salamat, training of 780 beneficiaries around N'Djaména. On-site coaching, business registration and access to finance.",
+   "recit": "/en/impact/renfort-salamat/",
    "re": "240 businesses formally registered, 480 agripreneurs eligible for funding",
    "feat": true
   },
@@ -287,7 +291,7 @@ export default {
    "re": "10 modules online, 48 women trained during the pilot in Salamat (October 2026)",
    "feat": true,
    "u": [
-    "Read the story",
+    "The story",
     "/en/impact/hub-jeune-salamat/"
    ]
   },
@@ -306,7 +310,7 @@ export default {
    "re": "160 employees interviewed, 18 CSR assessments, 17 in-company sessions with 107 participants",
    "feat": true,
    "u": [
-    "Read the story",
+    "The story",
     "/en/impact/job-quality-in-companies/"
    ]
   },
@@ -315,28 +319,22 @@ export default {
    "th": "Gender and social cohesion",
    "an": "2025-2026",
    "cl": "SWEDD+ · World Bank",
-   "zo": "The 17 SWEDD+ provinces",
+   "zo": "Ten provinces",
    "prov": [
-    "Barh El Gazel",
     "Batha",
     "Borkou",
     "Chari-Baguirmi",
-    "Ennedi-Est",
-    "Ennedi-Ouest",
     "Guéra",
     "Hadjer-Lamis",
-    "Kanem",
     "Lac",
     "Mandoul",
     "Mayo-Kebbi Est",
-    "Mayo-Kebbi Ouest",
-    "Ouaddaï",
     "Salamat",
-    "Tandjilé",
-    "Wadi Fira"
+    "Tandjilé"
    ],
-   "d": "National study of local conflict prevention mechanisms and the place of women in them. Stratified sampling, 2,405 consenting respondents.",
-   "re": "60-page report and stakeholder mapping"
+   "d": "Baseline survey in ten provinces on local and national conflict prevention mechanisms and the place of women in them. Stratified sampling, 2,405 consenting respondents.",
+   "recit": "/en/impact/women-and-peace/",
+   "re": "Final report (August 2026) and stakeholder mapping"
   },
   {
    "t": "Karima animated series",
@@ -364,9 +362,10 @@ export default {
     "Wadi Fira"
    ],
    "d": "Two seasons of an animated series on girls' rights, school and early marriage, broadcast on television and online.",
+   "recit": "/en/impact/karima-series/",
    "re": "25 episodes produced over two seasons",
    "u": [
-    "Read the article by the SWEDD regional office",
+    "Read article",
     "https://www.sweddafrica.org/en/karima-new-animated-series-sparks-dialogue-girls-rights-chad"
    ],
    "feat": true
@@ -424,7 +423,7 @@ export default {
    "zo": "National",
    "nat": true,
    "d": "Coordination of the team of experts and drafting of the national policy document, which targets 500,000 businesses.",
-   "re": "Policy validated, action plan and advocacy brief"
+   "re": "Policy validated at a workshop in 2024; action plan and advocacy brief drafted"
   },
   {
    "t": "Climate transparency ProDoc, Paris Agreement",
@@ -459,7 +458,7 @@ export default {
    "re": "20 groups supported"
   },
   {
-   "t": "Support for 450 producers in vegetable and poultry farming",
+   "t": "Support for 450 vegetable and poultry producers",
    "th": "Entrepreneurship",
    "an": "2021-2025",
    "cl": "Job Booster (Woord en Daad)",
@@ -468,7 +467,7 @@ export default {
     "Tandjilé",
     "Logone Occidental"
    ],
-   "d": "Close-contact coaching and technical support for producers.",
+   "d": "Hands-on coaching and technical support for producers.",
    "re": "Turnover up 15%"
   },
   {
@@ -517,7 +516,7 @@ export default {
    "ic": "target",
    "k": "Chad Conflict and Violence Tracker · conflict monitoring",
    "t": "Monitoring conflict and violence in Chad.",
-   "d": "The Chad Conflict and Violence Tracker maps incidents in southern Chad recorded by the Centre for Research in Anthropology and Human Sciences (CRASH), geolocated to village level and classified by the actors involved. Synergie Sahel designed the platform, where field relays enter new incidents, which are published after validation. Gender-based violence is tracked on the same footing as other conflicts, together with a map of the services available to survivors.",
+   "d": "The Chad Conflict and Violence Tracker maps incidents in southern Chad recorded by the Centre for Research in Anthropology and Human Sciences (CRASH), geolocated to village level and classified according to the actors involved. Synergie Sahel designed the platform, where field relays enter new incidents, which are published after validation. Gender-based violence is tracked on the same footing as other conflicts, together with a map of the services available to survivors.",
    "pts": [
     "Logone Oriental, Mandoul and Moyen-Chari under continuous monitoring",
     "Nine modules: trends, themes, map, conflict hotspots, seasonality, escalation, provinces, actor dyads, log",
@@ -527,12 +526,12 @@ export default {
    "ctx": "Monitoring of southern Chad",
    "kpi": [
     [
-     "378",
-     "events recorded since November 2021"
+     "400",
+     "events recorded since May 2021"
     ],
     [
-     "135",
-     "localities geolocated to village level"
+     "134",
+     "geolocated localities"
     ],
     [
      "3",
@@ -540,7 +539,7 @@ export default {
     ]
    ],
    "l": [
-    "Open the platform",
+    "Open C-VIT",
     "https://www.cvit.synergiesahel.org/",
     1
    ]
@@ -580,8 +579,8 @@ export default {
   {
    "ic": "book",
    "k": "HUB JEUNE · learning on a phone",
-   "t": "Ten modules to follow on a basic phone, even offline.",
-   "d": "Platform built for the SWEDD+ project, funded by the World Bank, by the Hub Jeune Consortium, of which Synergie Sahel is a member. Its modules cover literacy, prevention of gender-based violence, vocational training, financial education and digital skills.",
+   "t": "Ten modules to follow on an Android phone, even offline.",
+   "d": "Platform built by the Hub Jeune Consortium, of which Synergie Sahel is a member, for the SWEDD+ project, funded by the World Bank. Its modules cover literacy, prevention of gender-based violence, vocational training, financial education and digital skills.",
    "pts": [
     "Active teaching methods and peer learning",
     "Lessons to download, then follow offline",
@@ -604,7 +603,7 @@ export default {
     ]
    ],
    "l": [
-    "Request a demonstration",
+    "Contact us",
     "/en/contact/",
     0
    ]
@@ -681,8 +680,8 @@ export default {
     "ty": "Finance and microfinance",
     "nat": true,
     "zo": "Whole country",
-    "c": "8,000 MSMEs for access to credit, 2,000 MSMEs supported by the Enterprise Development Center, 200,000 people for financial education",
-    "d": "Business climate, creation of an Enterprise Development Center, guarantee fund and financial education programme.",
+    "c": "8,000 MSMEs for access to credit, 2,000 MSMEs supported by the Enterprise Development Centre, 200,000 people for financial education",
+    "d": "Business climate, creation of an Enterprise Development Centre, guarantee fund and financial education programme.",
     "src": [
      [
       "World Bank press release",
@@ -750,14 +749,14 @@ export default {
      "AfDB"
     ],
     "op": "G5 Sahel Executive Secretariat",
-    "m": "USD 4 million for five countries (YEI MDTF fund)",
+    "m": "USD 4 million for five countries (YEI MDTF)",
     "an": "Launched on 18 January 2022",
     "st": "Status not published",
     "ty": "Incubation and business support",
     "nat": true,
     "zo": "Regional: Burkina Faso, Chad, Mali, Mauritania and Niger",
     "c": "",
-    "d": "Support for young entrepreneurs whose business was affected by the Covid-19 pandemic.",
+    "d": "Support for young entrepreneurs whose businesses were affected by the Covid-19 pandemic.",
     "src": [
      [
       "AfDB press release",
@@ -879,7 +878,7 @@ export default {
      "European Union",
      "AFD"
     ],
-    "op": "AFDI, ESSOR and partners in a consortium",
+    "op": "Afdi, ESSOR and partners in a consortium",
     "m": "EUR 16,500,000 (delegated EU funds)",
     "an": "2025-2030",
     "st": "Ongoing",
@@ -1064,7 +1063,7 @@ export default {
      "Agriculture and food processing"
     ],
     "s": "ProFIEJ",
-    "t": "Training and job placement programme for youth entrepreneurship",
+    "t": "Training and economic integration programme for youth entrepreneurship",
     "b": [
      "FONAP"
     ],
@@ -1076,7 +1075,7 @@ export default {
     "nat": true,
     "zo": "23 provinces",
     "c": "59,000 young people aged 14 to 35 who are out of school or have never attended",
-    "d": "Training and job placement through agropastoral entrepreneurship and solar energy.",
+    "d": "Training and economic integration through agropastoral entrepreneurship and solar energy.",
     "src": [
      [
       "Tchadinfos, 13 October 2025",
@@ -1204,7 +1203,7 @@ export default {
     "nat": true,
     "zo": "Whole country (national programme)",
     "c": "",
-    "d": "Call for projects for young people with ideas in digital, agropastoral activities, textiles and sustainable development.",
+    "d": "Call for projects for young people with ideas in digital technology, agropastoral activities, textiles and sustainable development.",
     "src": [
      [
       "Tchadinfos, 2025 call for projects",
@@ -1471,7 +1470,6 @@ export default {
       "https://www.eda.admin.ch/dezaprojects/SDC/en/2013/7F08691/phase2.html"
      ]
     ],
-    "ss": true,
     "ct": [
      "Swiss Cooperation Office in Chad, +235 22 51 73 14, ndjamena@eda.admin.ch",
      "https://www.dfae.admin.ch/dam/countries/countries-content/chad/fr/Fiches_de_projets.pdf"
@@ -1502,7 +1500,7 @@ export default {
     ],
     "zo": "11 provinces; the component entrusted to WFP covers Lac, Logone Oriental, Wadi Fira, Ouaddaï and Sila",
     "c": "1,120,000 people, including 192,000 refugees and members of host communities; at least 30% women",
-    "d": "Competitiveness and inclusiveness of agricultural value chains: support for agricultural entrepreneurs, MSMEs and cooperatives in production, processing and marketing, strengthening of the chamber of commerce. A USD 24.6 million component is entrusted to WFP in five provinces.",
+    "d": "Competitiveness and inclusiveness of agricultural value chains: support for agricultural entrepreneurs, MSMEs and cooperatives in production, processing and marketing, and strengthening of the chamber of commerce. A USD 24.6 million component is entrusted to WFP in five provinces.",
     "src": [
      [
       "World Bank press release, 25 April 2024",
@@ -1568,7 +1566,7 @@ export default {
      ]
     ],
     "ct": [
-     "Djelassem Bruno, regional coordinator of PRSA-TD; national coordination is currently covered on an interim basis",
+     "Djelassem Bruno, regional coordinator of FSRP Chad (PRSA-TD); national coordination is currently covered on an interim basis",
      "https://tchadinfos.com/2026/05/28/le-prsa-td-a-lecoute-des-refugies-et-communautes-hotes-dans-le-moyen-chari/"
     ]
    },
@@ -1814,7 +1812,7 @@ export default {
     "prov": [],
     "zo": "Sahelo-Saharan regions, including Ennedi-Ouest",
     "c": "",
-    "d": "Pastoral livestock farming and economic prospects for young people in their home areas; women's groups in processing, for example dried meat.",
+    "d": "Pastoral livestock farming and economic prospects for young people in their home areas; women's groups in processing (dried meat, for example).",
     "src": [
      [
       "SDC project sheet, January 2024",
@@ -1868,55 +1866,57 @@ export default {
  },
  "histoire": [
   {
-   "an": "2019",
-   "lieu": "N'Djaména, around a table",
+   "an": "2019-2021",
+   "t": "Bringing government and business into dialogue",
+   "lieu": "N'Djaména, assignments of national scope",
    "nat": true,
+   "refs": [
+    "Technical assistance for public-private dialogue",
+    "50,000 Jobs Initiative ProDoc"
+   ],
    "ch": [
     "2",
-    "commissioning ministries"
+    "ministries commissioning the 50,000 Jobs Initiative"
    ],
-   "tx": "The first assignment is about how the State and businesses talk to each other. In 2019 and 2020, technical assistance funded by the European Union supports public-private dialogue. The Ministries of Planning and of Youth then commission the project document for the 50,000 Jobs Initiative, with its logical framework and budget."
+   "tx": "The first assignment dealt with how government and business talk to each other. In 2019 and 2020, technical assistance funded by the European Union supported public-private dialogue. In 2020 and 2021, the Ministries of Planning and of Youth commissioned the project document for the 50,000 Jobs Initiative, with its logical framework and budget."
   },
   {
-   "an": "2021",
-   "lieu": "Tandjilé and Logone Occidental, in the market gardens",
+   "an": "2021-2025",
+   "t": "Turnover rises in market gardens and poultry farms",
+   "lieu": "Tandjilé and Logone Occidental",
    "prov": [
     "Tandjilé",
     "Logone Occidental"
+   ],
+   "refs": [
+    "Support for 450 vegetable and poultry producers"
    ],
    "ch": [
     "+15%",
     "in turnover for 450 producers"
    ],
-   "tx": "For four years, 450 vegetable and poultry producers receive support for Job Booster (Woord en Daad). By the end of the assignment, their turnover has grown by 15%. Over the same period, 225 young people are trained and placed in work."
+   "tx": "For four years, 450 vegetable and poultry producers received support under Job Booster (Woord en Daad). By the end of the assignment, their turnover had grown by 15%. Over the same period, 225 young people were trained or supported into employment."
   },
   {
-   "an": "2024",
-   "lieu": "Policies that commit",
+   "an": "2024-2025",
+   "t": "Young people and women enter national policy",
+   "lieu": "The 23 provinces, gathered at a national workshop",
    "nat": true,
+   "reunies": true,
+   "refs": [
+    "National policy on youth entrepreneurship",
+    "Putting the national women's entrepreneurship strategy (SNEF) and the CNEF into operation"
+   ],
    "ch": [
     "23",
     "provinces gathered at a national workshop"
    ],
-   "tx": "The National Policy on Youth Entrepreneurship is validated with its action plan and advocacy brief. The following year, the national workshop on women's entrepreneurship brings the 23 provinces together. It produces a validated concept note and a roadmap for 2026-2030."
+   "tx": "The National Policy on Youth Entrepreneurship was validated at a workshop in 2024; we also drafted its action plan and an advocacy brief. In 2025, the national workshop on women's entrepreneurship brought the 23 provinces together. It produced a validated concept note and a roadmap for 2026-2030."
   },
   {
-   "an": "2025",
-   "lieu": "Am-Timan, at the Salamat office",
-   "prov": [
-    "Salamat",
-    "Chari-Baguirmi",
-    "N'Djaména"
-   ],
-   "ch": [
-    "240",
-    "agropastoral businesses formally registered"
-   ],
-   "tx": "With RENFORT, advisory work moves onto the plots themselves. Coaches follow young people and women setting up agropastoral businesses in Salamat, Chari-Baguirmi, N'Djaména and six other provinces. The assignment has led to 240 formally registered businesses and 480 agripreneurs eligible for funding."
-  },
-  {
-   "an": "2025",
-   "lieu": "In the SWEDD+ provinces, women's voices",
+   "an": "2024-2026",
+   "t": "Taking girls' rights to screens and phones",
+   "lieu": "The 17 SWEDD+ provinces",
    "prov": [
     "Barh El Gazel",
     "Batha",
@@ -1936,55 +1936,106 @@ export default {
     "Tandjilé",
     "Wadi Fira"
    ],
-   "ch": [
-    "2,701",
-    "women interviewed"
-   ],
-   "tx": "The survey on women's participation in conflict prevention mechanisms interviews 2,701 women for SWEDD+, whose projects cover 17 provinces. The 60-page report is delivered with a stakeholder mapping. In three southern provinces, 99 community organisations are recorded and rated on a maturity index."
-  },
-  {
-   "an": "2026",
-   "lieu": "On screens and phones",
-   "prov": [
-    "Barh El Gazel",
-    "Batha",
-    "Borkou",
-    "Chari-Baguirmi",
-    "Ennedi-Est",
-    "Ennedi-Ouest",
-    "Guéra",
-    "Hadjer-Lamis",
-    "Kanem",
-    "Lac",
-    "Mandoul",
-    "Mayo-Kebbi Est",
-    "Mayo-Kebbi Ouest",
-    "Ouaddaï",
-    "Salamat",
-    "Tandjilé",
-    "Wadi Fira"
+   "refs": [
+    "Karima animated series",
+    "HUB JEUNE: thematic learning platform"
    ],
    "ch": [
     "25",
     "episodes of Karima over two seasons"
    ],
-   "tx": "Season 2 of the Karima animated series is completed in July 2026 and brings the series to 25 episodes. The HUB JEUNE platform, built by the Hub Jeune Consortium, of which we are a member, opens in August with ten modules. In October, its pilot in Salamat trains 48 women.",
+   "tx": "Season 2 of the Karima animated series was completed in July 2026, bringing the series to 25 episodes. The HUB JEUNE platform, built by the Hub Jeune Consortium, of which we are a member, opened in August with ten modules. In October, its pilot in Salamat trained 48 women.",
    "u": [
-    "Read the article by the SWEDD regional office",
+    "Read article",
     "https://www.sweddafrica.org/en/karima-new-animated-series-sparks-dialogue-girls-rights-chad"
-   ]
+   ],
+   "photo": "hub-jeune-telephone-1000.jpg"
+  },
+  {
+   "an": "2025-2026",
+   "t": "In Salamat, agropastoral projects become businesses",
+   "lieu": "Nine provinces, with an office in Am-Timan",
+   "prov": [
+    "Salamat",
+    "Chari-Baguirmi",
+    "N'Djaména",
+    "Lac",
+    "Hadjer-Lamis",
+    "Mayo-Kebbi Est",
+    "Moyen-Chari",
+    "Mandoul",
+    "Tandjilé"
+   ],
+   "refs": [
+    "RENFORT: agropastoral entrepreneurship for young people and women"
+   ],
+   "ch": [
+    "240",
+    "agropastoral businesses formally registered"
+   ],
+   "tx": "With RENFORT, advisory work moved onto the farm plots. Coaches support young people and women setting up agropastoral businesses in Salamat, Chari-Baguirmi, N'Djaména and six other provinces. The assignment has led to 240 formally registered businesses and 480 agripreneurs eligible for funding.",
+   "photo": "renfort-rhizome-1000.jpg"
+  },
+  {
+   "an": "2025-2026",
+   "t": "Women remain excluded from decisions on peace",
+   "lieu": "The ten provinces surveyed",
+   "prov": [
+    "Batha",
+    "Borkou",
+    "Chari-Baguirmi",
+    "Guéra",
+    "Hadjer-Lamis",
+    "Lac",
+    "Mandoul",
+    "Mayo-Kebbi Est",
+    "Salamat",
+    "Tandjilé"
+   ],
+   "refs": [
+    "Women's participation in conflict prevention mechanisms"
+   ],
+   "ch": [
+    "2,405",
+    "women interviewed in ten provinces"
+   ],
+   "tx": "The SWEDD+ baseline survey measured women's participation in conflict prevention and resolution mechanisms. Women manage tensions every day, but only 18.0% of those interviewed take an active part in these mechanisms. The report was delivered with a stakeholder mapping.",
+   "photo": "femmes-espace-sur-swedd.jpg"
+  },
+  {
+   "an": "2025-2026",
+   "t": "In the South, social cohesion organisations mapped and assessed",
+   "lieu": "Logone Oriental, Mandoul and Moyen-Chari",
+   "prov": [
+    "Logone Oriental",
+    "Mandoul",
+    "Moyen-Chari"
+   ],
+   "refs": [
+    "Mapping of 99 CBOs and CSOs, LAPIA project"
+   ],
+   "ch": [
+    "99",
+    "community organisations mapped"
+   ],
+   "tx": "In three southern provinces, 99 community organisations working on social cohesion were recorded, placed on a map and rated on a maturity index."
   },
   {
    "an": "2026",
-   "lieu": "The markets of N'Djaména",
+   "t": "N'Djaména market prices converted to a per-kilogram basis",
+   "lieu": "N'Djaména and surrounding area",
    "prov": [
     "N'Djaména"
+   ],
+   "refs": [
+    "Study of local produce markets in N'Djaména"
    ],
    "ch": [
     "65",
     "expert days for the markets study"
    ],
-   "tx": "In N'Djaména, the study of local produce markets begins for Swiss cooperation. Prices are converted to a per-kilogram basis by weighing and losses are measured at the stalls, with data collected on Zottle."
+   "tx": "In N'Djaména, the study of local produce markets has begun for the Swiss Agency for Development and Cooperation (SDC). Prices are converted to a per-kilogram basis by weighing and losses are measured at the stalls, with data collected on Zottle.",
+   "photo": "marches-enqueteur-tablette-1000.jpg"
   }
  ],
  "photos": {
@@ -1992,7 +2043,7 @@ export default {
    {
     "f": "suivi-maraicher.jpg",
     "alt": "A Synergie Sahel adviser, notebook in hand, beside a young market gardener bent over his lettuce beds",
-    "l": "Close-contact coaching: the adviser records growing practices on the plot.",
+    "l": "Hands-on coaching: the adviser records growing practices on the plot.",
     "c": "Photo: Synergie Sahel",
     "w": 750,
     "h": 1000
@@ -2010,7 +2061,7 @@ export default {
    {
     "f": "otfip-pala-restitution.jpg",
     "alt": "Participants seated in a room with orange walls, the study report open on their laps",
-    "l": "Presenting the studies back: stakeholders in Pala read the report on gold, natron and oil.",
+    "l": "Presenting the study findings: stakeholders in Pala read the report on gold, natron and oil.",
     "c": "Photo: OTFIP",
     "w": 750,
     "h": 1000
@@ -2028,7 +2079,7 @@ export default {
    {
     "f": "otfip-faya-salle.jpg",
     "alt": "A meeting room filled with participants, men and women, during a workshop",
-    "l": "Dissemination workshop: stakeholders in Faya examine the results on natron.",
+    "l": "Dissemination workshop: stakeholders in Faya examine the findings on natron.",
     "c": "Photo: OTFIP",
     "w": 750,
     "h": 1000
@@ -2036,7 +2087,7 @@ export default {
    {
     "f": "otfip-pala-intervenant.jpg",
     "alt": "A speaker in traditional dress, document in hand, addresses the room",
-    "l": "Leading the discussions: a speaker opens the session of the Pala workshop.",
+    "l": "Leading the discussions: a speaker opens the session at the Pala workshop.",
     "c": "Photo: OTFIP",
     "w": 750,
     "h": 1000
@@ -2054,7 +2105,7 @@ export default {
    {
     "f": "elevage-petits-ruminants-1000.jpg",
     "alt": "A livestock farmer standing in his pen, surrounded by goats and sheep",
-    "l": "Visit to a small ruminant farm supported by the incubation centre.",
+    "l": "Visit to a small-ruminant farm supported by the incubation centre.",
     "c": "Photo: Synergie Sahel",
     "w": 1000,
     "h": 750
@@ -2192,7 +2243,7 @@ export default {
    {
     "f": "karima-heroine-1000.jpg",
     "alt": "Character sheet for Karima: her portrait, then two full-length views in a blue skirt and red shirt, with a blue veil and school bag",
-    "l": "Karima, heroine of the animated series, as drawn for season 2.",
+    "l": "Karima, heroine of the animated series, as drawn in season 2.",
     "c": "SWEDD+ Chad",
     "w": 1000,
     "h": 750
@@ -2218,21 +2269,21 @@ export default {
      {
       "fonction": "Executive Director",
       "nom": "Kadidja Kadi Kriga",
-      "parcours": "A lawyer specialising in risk and crisis management, Kadidja Kadi Kriga has led Synergie Sahel since October 2024 and represents the organisation with its partners. She holds a master's degree in global risk and crisis management from Senghor University in Alexandria and was an instructor at the Alioune Blondin Beye Peacekeeping School in Bamako, after starting her career in telecommunications and real estate. She coordinates the organisation's field surveys and the projects that Synergie Sahel implements with the World Bank (SWEDD+, SWEDD II, FSRP), the European Union (Coginta), AFD (AT EDIFIS) and IFAD (RENFORT).",
+      "parcours": "A legal expert specialising in risk and crisis management, Kadidja Kadi Kriga has led Synergie Sahel since October 2024 and represents the organisation in its dealings with partners. She holds a master's degree in global risk and crisis management from Senghor University in Alexandria and was an instructor at the Alioune Blondin Beye Peacekeeping School in Bamako, after starting her career in telecommunications and real estate. She coordinates the organisation's field surveys and the projects that Synergie Sahel implements with the World Bank (SWEDD+, SWEDD II, FSRP), the European Union (Coginta), AFD (AT EDIFIS) and IFAD (RENFORT).",
       "linkedin": "https://www.linkedin.com/in/kadidja-kadi-kriga-46375b16b/",
       "photo": "kadidja-kadi-kriga.jpg"
      },
      {
       "fonction": "Director of Programmes",
       "nom": "Ibrahim Kabo Gari Togbao",
-      "parcours": "Ibrahim Kabo Gari Togbao directs the programmes of Synergie Sahel. He brings experience of public policy, digital projects and private sector development in the Sahel and Central Africa.\n\nAt the Delivery Unit of Chad's Ministry of Public Health, he supported programmes to improve the health system. Before that, he coordinated the development of economic zones for the government, drew up the National Policy on Youth Entrepreneurship and updated the National Entrepreneurship Strategy.\n\nAn economist and statistician, he graduated from Cheikh Anta Diop University in Dakar in econometrics and in banking and finance.",
+      "parcours": "Ibrahim Kabo Gari Togbao directs the programmes of Synergie Sahel. He brings experience of public policy, digital projects and private sector development in the Sahel and Central Africa.\n\nAt the Delivery Unit of Chad's Ministry of Public Health, he supported programmes to improve the health system. Before that, he coordinated the development of economic zones for the government, drew up the National Policy on Youth Entrepreneurship and updated the National Entrepreneurship Strategy.\n\nAn economist and statistician, he holds degrees in econometrics and in banking and finance from Cheikh Anta Diop University in Dakar.",
       "linkedin": "https://www.linkedin.com/in/ibrahim-kabo-b36235108/",
       "photo": "ibrahim-kabo-gari.jpg"
      },
      {
       "fonction": "Director of Digital Programmes",
       "nom": "Nadia Traoré",
-      "parcours": "Nadia Traoré directs the digital programmes of Synergie Sahel. She led the two seasons of the Karima animated series (25 episodes) and the Hub Jeune learning platform (10 modules), from production to the evaluation of results. She coordinated the Zottle platform (data collection and visualisation) and C-VIT (Chad Conflict and Violence Tracker).\n\nBefore joining Synergie Sahel, she was in charge of communication for agricultural projects in East and West Africa.\n\nNadia Traoré holds a bachelor's degree in digital communication from the Institut supérieur de la communication et du multimédia and a DEUG (two-year university diploma) in modern literature from Norbert Zongo University."
+      "parcours": "Nadia Traoré directs the digital programmes of Synergie Sahel. She led the two seasons of the Karima animated series (25 episodes) and the HUB JEUNE learning platform (10 modules), from production to the evaluation of results. She coordinated the Zottle platform (data collection and visualisation) and C-VIT (Chad Conflict and Violence Tracker).\n\nBefore joining Synergie Sahel, she was in charge of communication for agricultural projects in East and West Africa.\n\nNadia Traoré holds a bachelor's degree in digital communication from the Institut supérieur de la communication et du multimédia and a DEUG (two-year university diploma) in modern literature from Norbert Zongo University."
      }
     ]
    },
@@ -2242,7 +2293,7 @@ export default {
      {
       "fonction": "Advisory Board member",
       "nom": "Walendom Koulamnodji Abel",
-      "parcours": "Architect and urban planner, with more than thirty years in urban planning and infrastructure. Former Secretary General of the ministry in charge of urban planning, former UN-Habitat country programme manager in the Democratic Republic of the Congo. Urban development expert for the N'Djaména markets study for Swiss cooperation."
+      "parcours": "Architect and urban planner, with more than thirty years' experience in urban planning and infrastructure. Former Secretary General of the ministry in charge of urban planning, former UN-Habitat country programme manager in the Democratic Republic of the Congo. Urban development expert for the N'Djaména markets study for the Swiss Agency for Development and Cooperation (SDC)."
      },
      {
       "fonction": "Advisory Board member",
@@ -2262,7 +2313,7 @@ export default {
      {
       "fonction": "Senior Consultant",
       "nom": "Hamid Kiram Kou",
-      "parcours": "State-certified agricultural engineer from the National School of Agriculture in Meknes. More than ten years on projects funded by IFAD and the World Bank in Chad: PRAPS, PARSAT, RePER, RENFORT and ProAGRI.",
+      "parcours": "Agronomist (state engineering degree) from the National School of Agriculture in Meknes. More than ten years on projects funded by IFAD and the World Bank in Chad: PRAPS, PARSAT, RePER, RENFORT and ProAGRI.",
       "linkedin": "https://www.linkedin.com/in/kiram-hamid-961176101/",
       "photo": "hamid-kiram-kou.jpg"
      },
@@ -2282,7 +2333,7 @@ export default {
      {
       "fonction": "Management Control and Finance",
       "nom": "Hapsita Kabo Gari",
-      "parcours": "Master's degree in audit and management control from CESAG, Dakar. In charge of internal control and budget at Inclusive World from 2022 to 2024.",
+      "parcours": "Master's degree in audit and management control from CESAG, Dakar. In charge of internal control and the budget at Inclusive World from 2022 to 2024.",
       "linkedin": "https://www.linkedin.com/in/hapsita-kabo-gari-aa5459336/"
      },
      {
@@ -2311,7 +2362,7 @@ export default {
     "profils": [
      {
       "nom": "Seid Ahmat Djarma",
-      "specialite": "Rural development engineer and agricultural economist, twenty years in agricultural value chains",
+      "specialite": "Rural development engineer and agricultural economist, twenty years' experience in agricultural value chains",
       "mission": "SDC study 2026"
      },
      {
@@ -2321,7 +2372,7 @@ export default {
      },
      {
       "nom": "Damba Todou",
-      "specialite": "Agricultural engineer in plant protection, trainer in agroecology",
+      "specialite": "Agronomist specialising in plant protection, trainer in agroecology",
       "mission": "SDC study 2026"
      },
      {
@@ -2406,7 +2457,7 @@ export default {
      },
      {
       "nom": "Hubert Nadjingar",
-      "specialite": "Hydrologist and hydrogeologist, mapping of water-related risks"
+      "specialite": "Hydrologist and hydrogeologist, mapping of hydrological risks"
      },
      {
       "nom": "Hounsala Djonmbe",
@@ -2414,7 +2465,7 @@ export default {
      },
      {
       "nom": "Eliav Mbaiadoum",
-      "specialite": "Senior IT technician"
+      "specialite": "IT technician (higher technical diploma)"
      }
     ]
    },
@@ -2423,7 +2474,7 @@ export default {
     "profils": [
      {
       "nom": "Benjamin Morbé",
-      "specialite": "Urban planner, urban development and market infrastructure"
+      "specialite": "Urban planning specialist, urban development and market infrastructure"
      },
      {
       "nom": "Josué Kidwang",
@@ -2515,7 +2566,7 @@ export default {
     "slug": "marches-ndjamena",
     "publie": true,
     "titre": "In the markets of N'Djaména, fresh produce prices are measured by the kilo, scale in hand",
-    "chapo": "For the Swiss Cooperation Office in Chad, we are carrying out a diagnostic and forward-looking study of markets for fresh vegetables and processed food products in N'Djaména. From 2 to 5 December 2026, our teams interviewed 253 people and weighed 56 lots of produce to establish real prices.",
+    "chapo": "For the Swiss Cooperation Office in Chad, we are carrying out a diagnostic and forward-looking study of markets for fresh vegetables and processed food products in N'Djaména. From 2 to 5 December 2026, our teams interviewed 253 people and weighed 56 lots of produce to establish actual prices.",
     "programme": "Study of local produce markets",
     "partenaires": "Swiss Agency for Development and Cooperation (SDC)",
     "zone": "N'Djaména and surrounding area",
@@ -2523,6 +2574,36 @@ export default {
     "une": {
      "n": "253",
      "l": "traders, consumers, producers, transporters and women food processors interviewed over four days in the markets of N'Djaména"
+    },
+    "points": {
+     "n": "253",
+     "u": "One dot per person interviewed",
+     "g": [
+      [
+       101,
+       "Fresh produce traders"
+      ],
+      [
+       74,
+       "Consumers"
+      ],
+      [
+       26,
+       "Drivers and wholesalers at delivery points"
+      ],
+      [
+       24,
+       "Producers"
+      ],
+      [
+       22,
+       "Women fruit sellers"
+      ],
+      [
+       6,
+       "Women food processors"
+      ]
+     ]
     },
     "chiffres": [
      {
@@ -2543,7 +2624,7 @@ export default {
     ],
     "sections": [
      {
-      "h": "What the Office wants to know",
+      "h": "Which improvements would be viable",
       "p": [
        "The Swiss Cooperation Office wants to know how the markets for fresh vegetables and locally processed products work, what traders lose for lack of storage, and which improvements would be viable. The study compares three development scenarios over three to five years."
       ]
@@ -2594,7 +2675,7 @@ export default {
      {
       "h": "First findings",
       "p": [
-       "These findings relate to the data collected from 2 to 5 December 2026 and delivered to the Office on 7 December. They will be completed and checked as data collection continues.",
+       "These findings relate to the data collected from 2 to 5 December 2026 and delivered to the Office on 7 December. They will be supplemented and checked as data collection continues.",
        "Over the three days before the interview, 80% of traders were unable to sell all their goods at the normal price, and 30% lost at least a fifth of their stock. A typical trader loses 8% of their goods in three days: 12.5% for roots and tubers such as taro or sweet potato, 3% for leafy vegetables such as sorrel. Heat and a lack of customers are each mentioned by 60% of traders. A room where produce could be left overnight, 100 m from the stall, would interest 83% of them, and more than half of those traders would pay at least XAF 300 per crate per night.",
        "Among traders, 87% pay a pitch fee, most often XAF 100 per day, mainly to the collector of the municipality or the central city hall. With cleaning, security and water, half of them pay at least XAF 150 per day. Yet 83% have no document guaranteeing their pitch, 48% say they receive nothing in return for what they pay, and 36% have been moved or evicted from a place of sale in the past two years. Outside the markets, 72% of traders say they set up there because there was no space inside.",
        "Per-kilogram prices come from the 56 purchases weighed from 2 to 4 December 2026. Tomatoes commonly sell for XAF 664 per kilo, onions for XAF 775 and sorrel for XAF 281."
@@ -2602,7 +2683,7 @@ export default {
       "table": {
        "head": [
         "Product",
-        "Common price",
+        "Typical price",
         "Usual range"
        ],
        "rows": [
@@ -2645,7 +2726,7 @@ export default {
       }
      },
      {
-      "h": "Next steps",
+      "h": "Data collection continues",
       "p": [
        "Surveys in small supermarkets, at the Dombolo wholesale depot and among producers in the surrounding area complete the December data collection. The results will feed into the calculation of the three scenarios, one of which is a storage service paid per crate in existing markets."
       ]
@@ -2666,6 +2747,24 @@ export default {
      "n": "400",
      "l": "conflict and violence events geolocated in Logone Oriental, Mandoul and Moyen-Chari"
     },
+    "points": {
+     "n": "400",
+     "u": "One dot per event recorded",
+     "g": [
+      [
+       220,
+       "Between herders and farmers"
+      ],
+      [
+       98,
+       "Community conflicts"
+      ],
+      [
+       82,
+       "Other events"
+      ]
+     ]
+    },
     "chiffres": [
      {
       "n": "400",
@@ -2685,14 +2784,14 @@ export default {
     ],
     "sections": [
      {
-      "h": "What the platform does",
+      "h": "Events validated before publication",
       "p": [
        "C-VIT takes the historical series of the Centre for Research in Anthropology and Human Sciences (CRASH) and presents it as a map, a dashboard and event records. Gender-based violence is tracked on the same footing as other conflicts, together with a map of the services available to survivors.",
        "Field relays enter new cases, even without a connection: the record is sent when the network returns. No case is published before it has been validated by the platform administrator."
       ]
      },
      {
-      "h": "What the data shows",
+      "h": "More than half of the events in Logone Oriental",
       "p": [
        "Logone Oriental accounts for more than half of the recorded events. The tolls reported in the records add up to 385 deaths, 219 people injured and 2,259 people displaced over the period."
       ],
@@ -2722,9 +2821,9 @@ export default {
       }
      },
      {
-      "h": "What changes in 2027",
+      "h": "Nationwide monitoring from 2027",
       "p": [
-       "From 1 January 2027, C-VIT collects its own data and extends its monitoring to the country's 23 provinces. Community radio stations and associations working against violence become the relays for this national coverage. The platform can be viewed at www.cvit.synergiesahel.org."
+       "From 1 January 2027, C-VIT will collect its own data and extend its monitoring to the country's 23 provinces. Community radio stations and associations working against violence will become the relays for this national coverage. The platform can be viewed at www.cvit.synergiesahel.org."
       ]
      }
     ],
@@ -2743,16 +2842,34 @@ export default {
      "n": "18",
      "l": "action plans prepared with the management of companies in N'Djaména, Moundou and Sarh"
     },
+    "points": {
+     "n": "18",
+     "u": "One dot per company",
+     "g": [
+      [
+       11,
+       "N'Djaména"
+      ],
+      [
+       3,
+       "Moundou"
+      ],
+      [
+       4,
+       "Sarh"
+      ]
+     ]
+    },
     "chiffres": [
      {
       "n": "160",
-      "l": "employees interviewed about the quality of their job.",
+      "l": "employees interviewed about the quality of their jobs.",
       "d": "Income, material conditions, working time, social protection, voice and representation, satisfaction: each dimension is scored out of 10."
      },
      {
       "n": "0.8 out of 10",
       "l": "average score for social protection in the project's companies.",
-      "d": "This is the lowest dimension in the survey and an area of work shared by all the companies supported."
+      "d": "This is the lowest-scoring dimension in the survey and an area of work shared by all the companies supported."
      },
      {
       "n": "107",
@@ -2764,31 +2881,31 @@ export default {
      {
       "h": "Companies that volunteered",
       "p": [
-       "The project's companies chose to take up a social responsibility approach. They work in construction, agro-industry, digital services, solar energy, mechanics, hairdressing or vocational training. Eleven are based in N'Djaména, three in Moundou and four in Sarh."
+       "The project's companies chose to commit to a social responsibility process. They work in construction, agro-industry, digital services, solar energy, mechanics, hairdressing and vocational training. Eleven are based in N'Djaména, three in Moundou and four in Sarh."
       ]
      },
      {
-      "h": "What we did",
+      "h": "An assessment for each company, then an action plan",
       "p": [
        "In October and November 2026, the team held an interview with the management of each of the eighteen companies and interviewed 160 employees. Each company received an assessment based on the seven core subjects of the ISO 26000 standard, with four levels of maturity, from \"to be started\" to \"consolidated\".",
        "From 16 November to 2 December 2026, a trainer held a session in each company combining management training, staff awareness-raising and a workshop to draw up the action plan together. Seventeen sessions took place; the eighteenth is to be rescheduled."
       ]
      },
      {
-      "h": "What employees say",
+      "h": "Social protection, a shared weak point",
       "p": [
        "Across the project, 91% of the employees interviewed consider their company to be honest, and the same share feel that everyone there is treated fairly. Social protection remains the shared weak point, with an average score of 0.8 out of 10."
       ]
      },
      {
-      "h": "What changes",
+      "h": "Eighteen draft plans sent to management",
       "p": [
        "Each management team receives a draft action plan within three working days of the session. By 3 December 2026, all eighteen drafts had been sent and two had already been approved by management.",
        "A second survey, at the end of the project, will measure what has changed for employees, using the same questions."
       ]
      }
     ],
-    "source": "Monitoring table of the support assignment, position at 3 December 2026; summary of the coverage of the job quality survey; CSR assessments based on the ISO 26000 standard, October and November 2026."
+    "source": "Monitoring table of the support assignment, status as at 3 December 2026; summary of the coverage of the job quality survey; CSR assessments based on the ISO 26000 standard, October and November 2026."
    },
    {
     "slug": "femmes-et-paix",
@@ -2803,6 +2920,27 @@ export default {
      "n": "18.0%",
      "l": "of the women interviewed take an active part in conflict prevention mechanisms"
     },
+    "points": {
+     "n": "18.0%",
+     "u": "One dot per woman interviewed",
+     "g": [
+      [
+       433,
+       "Active participation",
+       "18.0%"
+      ],
+      [
+       1022,
+       "Marginal role",
+       "42.5%"
+      ],
+      [
+       950,
+       "No participation",
+       "39.6%"
+      ]
+     ]
+    },
     "chiffres": [
      {
       "n": "18.0%",
@@ -2815,14 +2953,14 @@ export default {
       "d": "Women manage tensions every day, but this role is still rarely recognised."
      },
      {
-      "n": "1.2 billion",
-      "l": "XAF over three years, the indicative amount for the five recommended investments.",
+      "n": "XAF 1.2 billion",
+      "l": "over three years, the indicative amount for the five recommended investments.",
       "d": "A corps of women mediators, mixed committees, literacy, early warning led by women, and monitoring of the National Action Plan on Resolution 1325."
      }
     ],
     "sections": [
      {
-      "h": "What the survey measured",
+      "h": "Recent crises, starting within families",
       "p": [
        "The questionnaire was administered to 2,405 women aged 18 to 49, with a margin of error of 2 points at the 95% confidence level. Interviews with institutions, focus group discussions and a document review complement the answers.",
        "Domestic and family violence is reported most often (63.0%), ahead of inter-community (55.0%), pastoral (51.1%) and land conflicts (40.5%). In 62.8% of cases, the most recent crisis reported dates back less than two years."
@@ -2838,7 +2976,7 @@ export default {
      {
       "h": "The obstacles women mention",
       "p": [
-       "The obstacles are of different kinds, cultural, institutional and political, and call for different responses."
+       "The obstacles are of different kinds (cultural, institutional and political) and call for different responses."
       ],
       "table": {
        "head": [
@@ -2874,7 +3012,7 @@ export default {
       }
      },
      {
-      "h": "What the survey makes possible",
+      "h": "A baseline for measuring progress",
       "p": [
        "The values measured serve as the project's baseline: the same indicators, measured again, will show whether the place of women in mediation is growing, province by province.",
        "The recommendations are ranked by level of responsibility and costed at about XAF 1.2 billion over three years. The report sets one condition for their sustainability: the gradual inclusion of this expenditure in public budgets."
@@ -2887,21 +3025,30 @@ export default {
     "slug": "renfort-salamat",
     "publie": true,
     "titre": "In Salamat, agripreneurs are coached on their own farms",
-    "chapo": "The RENFORT project, funded by the Government of Chad and IFAD, aims to raise rural incomes by supporting young people and women who produce and process. From Am Timan, our incubation centre supports 480 agripreneurs in Salamat. A first cohort of 58 entrepreneurs was assessed, then coached close to where they work.",
+    "chapo": "The RENFORT project, funded by IFAD, the GEF and the European Union, aims to raise rural incomes by supporting young people and women working in production and processing. From Am-Timan, our incubation centre supports 480 agripreneurs in Salamat. A first cohort of 60 entrepreneurs, 58 of whom completed the assessment, was then coached close to where they work.",
     "programme": "RENFORT",
-    "partenaires": "IFAD, Government of Chad",
+    "partenaires": "IFAD, GEF, European Union",
     "zone": "Salamat province",
     "periode": "Since January 2026",
     "une": {
      "n": "480",
-     "l": "agripreneurs supported in Salamat by our incubation centre in Am Timan"
+     "l": "agripreneurs supported in Salamat by our incubation centre in Am-Timan"
+    },
+    "points": {
+     "n": "480",
+     "u": "One dot per agripreneur",
+     "g": [
+      [
+       58,
+       "Assessed in January 2026, first cohort"
+      ],
+      [
+       422,
+       "Other agripreneurs supported"
+      ]
+     ]
     },
     "chiffres": [
-     {
-      "n": "67%",
-      "l": "women among the 58 entrepreneurs of the first cohort.",
-      "d": "Women are strongly represented in market gardening but are less often formally registered than men: 3.4% against 10.3%."
-     },
      {
       "n": "72%",
       "l": "of entrepreneurs had no administrative documents at the start.",
@@ -2909,30 +3056,30 @@ export default {
      },
      {
       "n": "8 pairs",
-      "l": "of coaches, in technical and agribusiness skills, led by 2 supervisors based in Am Timan.",
+      "l": "of coaches, combining technical and agribusiness skills, led by 2 supervisors based in Am-Timan.",
       "d": "\"See, do, analyse\" method and GPS tracking of visits."
      }
     ],
     "sections": [
      {
-      "h": "What the assessment showed",
+      "h": "Financial management, a common weak point",
       "p": [
        "In January 2026, 58 of the 60 entrepreneurs in the first cohort answered a full questionnaire. On average they are 33.8 years old and have 6.5 years of experience. Livestock (47%) and market gardening (43%) dominate, far ahead of processing (5%).",
        "Financial management is the shared weak point: 24% have a dedicated account, with a bank or mobile money service, and 96.6% finance their activity from their own funds. Mixing household and business finances prevents them from building up working capital for the next season."
       ]
      },
      {
-      "h": "What we did",
+      "h": "One shared module and support for each value chain",
       "p": [
        "Coaching takes place on the farm, so that women who cannot be away from home can benefit from it.",
        "A module taken by everyone covers business registration, with help in preparing the file and going to the registration desk; management, with a picture-based cash book designed for people with low literacy; and digital tools, with the set-up of WhatsApp Business.",
-       "Market gardeners work on irrigation, storing onions in ventilated huts and selling jointly to Am Timan. Livestock farmers work on vaccination, feed rations and timing sales around Tabaski (Eid al-Adha) and Ramadan."
+       "Market gardeners work on irrigation, storing onions in ventilated huts and selling jointly to Am-Timan. Livestock farmers work on vaccination, feed rations and timing sales around Tabaski (Eid al-Adha) and Ramadan."
       ]
      },
      {
-      "h": "What changes",
+      "h": "Monthly monitoring until the end of each cohort",
       "p": [
-       "The second cohort, in Am Timan and the department of Aboudeïa, follows the same path. The indicators tracked each month, broken down by sex and age, count the entrepreneurs supported, the support plans approved, the coaching sessions and the business plans produced. At the end of each cohort, they will show what the coaching has achieved."
+       "The second cohort, in Am-Timan and the department of Aboudeïa, follows the same path. The indicators tracked each month, broken down by sex and age, count the entrepreneurs supported, the support plans approved, the coaching sessions and the business plans produced. At the end of each cohort, they will show what the coaching has achieved."
       ]
      }
     ],
@@ -2941,21 +3088,33 @@ export default {
    {
     "slug": "swedd-communication",
     "publie": true,
-    "titre": "SWEDD+ messages reached 536,394 people on Facebook in five months",
-    "chapo": "We run digital communication for the SWEDD+ project in Chad. From January to May 2026, with no advertising budget, the project's Facebook page recorded nearly 1.2 million views on girls' schooling, women's economic empowerment and reproductive health.",
+    "titre": "SWEDD+ messages drew 1.2 million views on Facebook in five months, with no advertising",
+    "chapo": "We run digital communication for the SWEDD+ project in Chad. From January to May 2026, with no advertising budget, the project's Facebook page published content on girls' schooling, women's economic empowerment and reproductive health.",
     "programme": "SWEDD+",
     "partenaires": "World Bank, Government of Chad",
     "zone": "Chad",
     "periode": "January to October 2026",
     "une": {
-     "n": "536,394",
-     "l": "people reached in five months by SWEDD+ messages on Facebook, with no paid advertising"
+     "n": "1,196,637",
+     "l": "views in five months for SWEDD+ messages on Facebook, with no paid advertising",
+     "p": "January to May 2026"
+    },
+    "points": {
+     "n": "1,196,637",
+     "u": "One dot for every 1,000 views",
+     "g": [
+      [
+       1197,
+       "Views, with no paid advertising",
+       "1,196,637"
+      ]
+     ]
     },
     "chiffres": [
      {
-      "n": "536,394",
-      "l": "unique viewers on Facebook, from 1 January to 23 May 2026.",
-      "d": "With 1,196,637 views and 20,759 reactions, comments and shares, and no sponsored posts."
+      "n": "1,196,637",
+      "l": "views on Facebook, from 1 January to 23 May 2026.",
+      "d": "With 20,759 reactions, comments and shares, and no sponsored posts."
      },
      {
       "n": "32,043",
@@ -2965,7 +3124,7 @@ export default {
      {
       "n": "38.2%",
       "l": "female audience on Instagram.",
-      "d": "Launched as a secondary channel, Instagram targets connected young people and a more mixed audience than Facebook's."
+      "d": "Launched as a secondary channel, the Instagram account targets connected young people and a more mixed audience than Facebook's."
      }
     ],
     "sections": [
@@ -2983,10 +3142,10 @@ export default {
       ]
      },
      {
-      "h": "What we take from this",
+      "h": "An audience with too few women",
       "p": [
        "The Facebook audience remains mostly male, and links to external resources were clicked only five times between January and May.",
-       "Since 24 May 2026, three campaigns of sponsored posts have been launched for the first time, with a total budget of USD 66.10. Reaching more women is one of the priorities set for the next phase."
+       "Since 24 May 2026, three campaigns of sponsored posts have been launched, the project's first, with a total budget of USD 66.10. Reaching more women is one of the priorities set for the next phase."
       ]
      }
     ],
@@ -2996,7 +3155,7 @@ export default {
     "slug": "serie-karima",
     "publie": true,
     "titre": "In the Karima series, a Chadian teenager stands up for her right to choose",
-    "chapo": "Karima is 12 in the first season and 16 in the second. With the SWEDD+ project, we produced the 25 animated episodes that tell the story of her life in the village of Illalsalam, to open a dialogue about school and early marriage between teenagers and their families.",
+    "chapo": "Karima is 12 in the first season and 16 in the second. With the SWEDD+ project, we produced the 25 animated episodes that tell the story of her life in the village of Illalsalam, to open a dialogue between teenagers and their families about school and early marriage.",
     "programme": "SWEDD+",
     "partenaires": "World Bank, Government of Chad, Green Concept",
     "zone": "Chad",
@@ -3004,6 +3163,20 @@ export default {
     "une": {
      "n": "25",
      "l": "animated episodes produced over two seasons for the SWEDD+ project in Chad"
+    },
+    "points": {
+     "n": "25",
+     "u": "One dot per episode",
+     "g": [
+      [
+       10,
+       "Season 1"
+      ],
+      [
+       15,
+       "Season 2, \"Choisir pour Demain\" (Choosing for Tomorrow)"
+      ]
+     ]
     },
     "chiffres": [
      {
@@ -3038,17 +3211,29 @@ export default {
       ]
      },
      {
-      "h": "Scripts discussed with the project and the administration",
+      "h": "The series as seen by SWEDD Africa",
       "p": [
-       "We carried out season 2 in a consortium with Green Concept, from January to July 2026. The scripts, characters, drawings, voices and then the episodes were submitted step by step to a committee made up of the SWEDD+ project management unit and officials from the ministry in charge of planning.",
-       "These sessions shaped the story. In June 2026, the committee recommended that Karima consult a village dignitary before renovating the Safe Space, so that the young people's initiative would respect community customs."
+       "In May 2025, SWEDD Africa, the regional website of the SWEDD+ initiative, published an article about the series. It introduces Karima, who questions tradition while respecting her culture; her aunt Adjiné, pregnant and exhausted; and her classmate Geneviève, whose father announces her arranged marriage.",
+       "The article quotes a question Karima asks her mother: \"In our community, tradition is a source of pride... but is it always fair?\""
+      ],
+      "lien": [
+       "Read article",
+       "https://www.sweddafrica.org/en/karima-new-animated-series-sparks-dialogue-girls-rights-chad",
+       "Read article from SWEDD Africa about the Karima series, new tab"
       ]
      },
      {
-      "h": "Broadcasting has begun, the effect remains to be measured",
+      "h": "Scripts discussed with the project and the administration",
       "p": [
-       "Season 2 episodes have been released on the project's YouTube channel since August 2026. We also recommended broadcasting on television and community radio, and screenings in villages.",
-       "We do not yet know whether the series is changing opinions. Our closing report proposes tracking its audience, then the knowledge and attitudes reported by viewers. The series belongs to the SWEDD+ project in Chad, which can go on broadcasting it after our work ends."
+       "We carried out season 2 in a consortium with Green Concept, from January to July 2026. The scripts, characters, drawings, voices and then the episodes were submitted step by step to a committee made up of the SWEDD+ project management unit and officials from the ministry in charge of planning.",
+       "These discussions shaped the story. In June 2026, the committee recommended that Karima consult a village dignitary before renovating the Safe Space, so that the young people's initiative would respect community customs."
+      ]
+     },
+     {
+      "h": "Broadcasting has begun; the effect remains to be measured",
+      "p": [
+       "The series has been broadcast on television and online, where the project's YouTube channel has been releasing season 2 episodes since August 2026. We also recommended broadcasts on community radio and screenings in villages.",
+       "We do not yet know whether the series is changing opinions. Our closing report proposes tracking the series' audience, then the knowledge and attitudes reported by viewers. The series belongs to the SWEDD+ project in Chad, which can go on broadcasting it after our work ends."
       ]
      }
     ],
@@ -3057,20 +3242,38 @@ export default {
    {
     "slug": "hub-jeune-salamat",
     "publie": true,
-    "titre": "In Salamat, every woman with a phone was able to use HUB JEUNE on her own",
-    "chapo": "In October 2026, 48 women in Am Timan discovered HUB JEUNE, the SWEDD+ project's learning platform. Within two weeks, 17 of them had completed a course and passed the final test. Nineteen others could not register because they had no Android phone.",
+    "titre": "In Salamat, 23 women were able to use HUB JEUNE on their own",
+    "chapo": "In October 2026, 48 women in Am-Timan were introduced to HUB JEUNE, the SWEDD+ project's learning platform. Within two weeks, 17 of them had completed a course and passed the final test. Nineteen others could not register because they had no Android phone.",
     "programme": "SWEDD+",
     "partenaires": "World Bank, Government of Chad, Hub Jeune Consortium, AJRPS-BADIA",
     "zone": "Salamat province",
     "periode": "October 2026",
     "une": {
      "n": "48",
-     "l": "women trained on the HUB JEUNE platform in Am Timan in October 2026"
+     "l": "women trained on the HUB JEUNE platform in Am-Timan in October 2026"
+    },
+    "points": {
+     "n": "48",
+     "u": "One dot per participant",
+     "g": [
+      [
+       17,
+       "Certificate of completion earned"
+      ],
+      [
+       12,
+       "Account opened, no certificate"
+      ],
+      [
+       19,
+       "No Android phone"
+      ]
+     ]
     },
     "chiffres": [
      {
       "n": "48",
-      "l": "women trained, out of the 50 members of two groups in Am Timan.",
+      "l": "women trained, out of the 50 members of two groups in Am-Timan.",
       "d": "Four groups, two days each, from 12 to 22 October 2026."
      },
      {
@@ -3086,21 +3289,21 @@ export default {
     ],
     "sections": [
      {
-      "h": "A platform designed for basic phones",
+      "h": "Lessons to download, then follow offline",
       "p": [
-       "Online since August 2026, HUB JEUNE offers ten modules: literacy, financial education, digital skills, violence prevention and four vocational tracks, from market gardening to small ruminant farming. Lessons can be downloaded, then followed offline.",
+       "Online since August 2026, HUB JEUNE offers ten modules: literacy, financial education, digital skills, violence prevention and four vocational tracks, from market gardening to small-ruminant farming. Lessons can be downloaded, then followed offline.",
        "The platform was built for the SWEDD+ project management unit by the Hub Jeune Consortium, of which Synergie Sahel is a member."
       ]
      },
      {
       "h": "Learning by imitation",
       "p": [
-       "The pilot took place from 6 to 29 October 2026 with the local partner AJRPS-BADIA, among two women's groups running income-generating activities.",
+       "The pilot took place from 6 to 29 October 2026 with the local partner AJRPS-BADIA, for two women's groups running income-generating activities.",
        "Each group watched a video guide on the first day, then used the platform on a phone on the second, with a trainer. The session ended with an unaided exercise, projector off. All 23 women with a phone completed it, out of 43 present on those days. One week after the last training session, the participants who came to the follow-up presented the platform to the group themselves."
       ]
      },
      {
-      "h": "The shortage of phones weighs on the results",
+      "h": "The shortage of phones held back the results",
       "p": [
        "Nineteen of the 48 participants had no Android phone. They followed the lessons on a neighbour's device, without being able to open an account. Of the numerical targets set at the start, only the one for completed courses was met."
       ],
@@ -3140,9 +3343,9 @@ export default {
       }
      },
      {
-      "h": "Literacy draws more interest than economic gain",
+      "h": "Literacy draws more interest than the prospect of an income",
       "p": [
-       "We expected the prospect of an income to be the main motivation. Of the 23 registrations made during the training, 18 were for literacy and five for the vocational tracks. The trainers link this choice to the participants' level of education.",
+       "We expected the prospect of an income to be the main motivation. Of the 23 registrations made during the training, 18 were for literacy and 5 for the vocational tracks. The trainers link this choice to the participants' level of education.",
        "The pilot measures use of the platform. It does not yet tell us what the participants have retained, or whether their income has changed.",
        "The report recommends extending the roll-out to the project's other provinces on three conditions: equipping participants, funding connectivity during sessions and giving local facilitators time for follow-up. The decision rests with the SWEDD+ project."
       ]
