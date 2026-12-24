@@ -13,6 +13,36 @@
         "n": "253",
         "l": "vendeurs, consommateurs, producteurs, transporteurs et transformatrices interrogés en quatre jours sur les marchés de N'Djaména"
       },
+      "points": {
+        "n": "253",
+        "u": "Un point par personne interrogée",
+        "g": [
+          [
+            101,
+            "Vendeurs de produits frais"
+          ],
+          [
+            74,
+            "Consommateurs"
+          ],
+          [
+            26,
+            "Chauffeurs et grossistes aux arrivages"
+          ],
+          [
+            24,
+            "Producteurs"
+          ],
+          [
+            22,
+            "Vendeuses de fruits"
+          ],
+          [
+            6,
+            "Transformatrices"
+          ]
+        ]
+      },
       "chiffres": [
         {
           "n": "253",
@@ -32,7 +62,7 @@
       ],
       "sections": [
         {
-          "h": "Ce que le Bureau veut savoir",
+          "h": "Quels aménagements seraient viables",
           "p": [
             "Le Bureau de la coopération suisse veut savoir comment fonctionnent les marchés où se vendent les légumes frais et les produits transformés localement, ce que perdent les vendeurs faute de stockage, et quels aménagements seraient viables. L'étude compare trois scénarios d'évolution à trois à cinq ans."
           ]
@@ -134,7 +164,7 @@
           }
         },
         {
-          "h": "Ce qui suit",
+          "h": "La collecte se poursuit",
           "p": [
             "Les relevés en supérette, au dépôt de gros de Dombolo et chez les producteurs des alentours complètent la collecte de décembre. Les résultats nourriront le calcul des trois scénarios, dont un service de stockage payé à la caisse dans les marchés existants."
           ]
@@ -155,6 +185,24 @@
         "n": "400",
         "l": "événements de conflit et de violence géolocalisés au Logone Oriental, au Mandoul et au Moyen-Chari"
       },
+      "points": {
+        "n": "400",
+        "u": "Un point par événement recensé",
+        "g": [
+          [
+            220,
+            "Entre éleveurs et agriculteurs"
+          ],
+          [
+            98,
+            "Conflits communautaires"
+          ],
+          [
+            82,
+            "Autres événements"
+          ]
+        ]
+      },
       "chiffres": [
         {
           "n": "400",
@@ -174,14 +222,14 @@
       ],
       "sections": [
         {
-          "h": "Ce que fait la plateforme",
+          "h": "Des événements validés avant publication",
           "p": [
             "Le C-VIT reprend la série historique du Centre de recherches en anthropologie et sciences humaines (CRASH) et la présente sous forme de carte, de tableau de bord et de fiches d'événements. Les violences basées sur le genre y sont suivies au même rang que les autres conflits, avec la cartographie des services de prise en charge.",
             "Des relais de terrain saisissent les nouveaux cas, y compris sans connexion : la fiche part au retour du réseau. Aucun cas n'est publié avant sa validation par l'administrateur de la plateforme."
           ]
         },
         {
-          "h": "Ce que montrent les données",
+          "h": "Plus de la moitié des événements au Logone Oriental",
           "p": [
             "Le Logone Oriental concentre plus de la moitié des événements recensés. Les bilans rapportés dans les fiches totalisent 385 morts, 219 blessés et 2 259 personnes déplacées sur la période."
           ],
@@ -211,7 +259,7 @@
           }
         },
         {
-          "h": "Ce qui change en 2027",
+          "h": "Une veille nationale à partir de 2027",
           "p": [
             "À partir du 1er janvier 2027, le C-VIT collecte lui-même ses données et étend sa veille aux 23 provinces du pays. Les radios communautaires et les associations de lutte contre les violences deviennent les relais de cette couverture nationale. La plateforme est consultable sur www.cvit.synergiesahel.org."
           ]
@@ -231,6 +279,24 @@
       "une": {
         "n": "18",
         "l": "plans d'action préparés avec les directions d'entreprises de N'Djaména, Moundou et Sarh"
+      },
+      "points": {
+        "n": "18",
+        "u": "Un point par entreprise",
+        "g": [
+          [
+            11,
+            "N'Djaména"
+          ],
+          [
+            3,
+            "Moundou"
+          ],
+          [
+            4,
+            "Sarh"
+          ]
+        ]
       },
       "chiffres": [
         {
@@ -257,20 +323,20 @@
           ]
         },
         {
-          "h": "Ce que nous avons fait",
+          "h": "Un diagnostic par entreprise, puis un plan d'action",
           "p": [
             "En octobre et en novembre 2026, l'équipe a mené un entretien avec la direction de chacune des dix-huit entreprises et interrogé 160 employés. Chaque entreprise a reçu un diagnostic établi sur les sept questions centrales de la norme ISO 26000, avec quatre niveaux de maturité, de « à initier » à « consolidé ».",
             "Du 16 novembre au 2 décembre 2026, un formateur a tenu dans chaque entreprise une séance qui associe formation managériale, sensibilisation des équipes et atelier de co-construction du plan d'action. Dix-sept séances ont eu lieu ; la dix-huitième est à replanifier."
           ]
         },
         {
-          "h": "Ce que disent les employés",
+          "h": "La protection sociale, point faible partagé",
           "p": [
             "Dans l'ensemble du projet, 91 % des employés interrogés jugent leur entreprise intègre et autant estiment que chacun y est traité équitablement. La protection sociale reste le point faible partagé, avec une note moyenne de 0,8 sur 10."
           ]
         },
         {
-          "h": "Ce qui change",
+          "h": "Dix-huit projets de plan envoyés aux directions",
           "p": [
             "Chaque direction reçoit un projet de plan d'action dans les trois jours ouvrés qui suivent la séance. Au 3 décembre 2026, les dix-huit projets ont été envoyés et deux ont déjà été validés par les directions.",
             "Une seconde enquête, en fin de projet, mesurera ce qui a changé pour les employés, avec les mêmes questions."
@@ -292,6 +358,27 @@
         "n": "18,0 %",
         "l": "des femmes interrogées ont une participation active aux mécanismes de prévention des conflits"
       },
+      "points": {
+        "n": "18,0 %",
+        "u": "Un point par femme interrogée",
+        "g": [
+          [
+            433,
+            "Participation active",
+            "18,0 %"
+          ],
+          [
+            1022,
+            "Rôle marginal",
+            "42,5 %"
+          ],
+          [
+            950,
+            "Aucune participation",
+            "39,6 %"
+          ]
+        ]
+      },
       "chiffres": [
         {
           "n": "18,0 %",
@@ -311,7 +398,7 @@
       ],
       "sections": [
         {
-          "h": "Ce que l'enquête a mesuré",
+          "h": "Des crises récentes, d'abord dans les familles",
           "p": [
             "Le questionnaire a été administré à 2 405 femmes de 18 à 49 ans, avec une marge d'erreur de 2 points au seuil de confiance de 95 %. Des entretiens avec les institutions, des groupes de discussion et une revue documentaire complètent les réponses.",
             "Les violences domestiques et familiales dominent les signalements (63,0 %), devant les conflits intercommunautaires (55,0 %), pastoraux (51,1 %) et fonciers (40,5 %). Dans 62,8 % des cas, la dernière crise rapportée date de moins de deux ans."
@@ -363,7 +450,7 @@
           }
         },
         {
-          "h": "Ce que l'enquête rend possible",
+          "h": "Une référence pour mesurer les progrès",
           "p": [
             "Les valeurs mesurées servent de référence au projet : les mêmes indicateurs, mesurés à nouveau, montreront si la place des femmes dans la médiation progresse, province par province.",
             "Les recommandations sont classées par niveau de responsabilité et chiffrées à environ 1,2 milliard de FCFA sur trois ans. Le rapport pose une condition à leur durabilité : l'inscription progressive de ces dépenses dans les budgets publics."
@@ -385,6 +472,20 @@
         "n": "480",
         "l": "agri-preneurs accompagnés au Salamat par notre centre d'incubation d'Am Timan"
       },
+      "points": {
+        "n": "480",
+        "u": "Un point par agri-preneur",
+        "g": [
+          [
+            58,
+            "Diagnostiqués en janvier 2026, première cohorte"
+          ],
+          [
+            422,
+            "Autres agri-preneurs accompagnés"
+          ]
+        ]
+      },
       "chiffres": [
         {
           "n": "67 %",
@@ -404,14 +505,14 @@
       ],
       "sections": [
         {
-          "h": "Ce que le diagnostic a montré",
+          "h": "La gestion financière, point faible commun",
           "p": [
             "En janvier 2026, 58 des 60 entrepreneurs de la première cohorte ont répondu à un questionnaire complet. Ils ont 33,8 ans en moyenne et 6,5 ans d'expérience. L'élevage (47 %) et le maraîchage (43 %) dominent, loin devant la transformation (5 %).",
             "La gestion financière est le point faible commun : 24 % ont un compte dédié, en banque ou en mobile money, et 96,6 % financent leur activité sur fonds propres. Le mélange des finances du ménage et de l'entreprise empêche de constituer un fonds de roulement pour la campagne suivante."
           ]
         },
         {
-          "h": "Ce que nous avons fait",
+          "h": "Des modules communs et un appui par filière",
           "p": [
             "Le coaching se tient sur l'exploitation, ce qui permet aux femmes qui ne peuvent pas s'absenter du foyer d'en bénéficier.",
             "Un module suivi par tous porte sur la formalisation, avec le montage du dossier et l'accompagnement au guichet, sur la gestion, avec un cahier de caisse en images conçu pour les personnes peu lettrées, et sur le numérique, avec la configuration de WhatsApp Business.",
@@ -419,7 +520,7 @@
           ]
         },
         {
-          "h": "Ce qui change",
+          "h": "Un suivi mensuel jusqu'à la fin de chaque cohorte",
           "p": [
             "La deuxième cohorte, à Am Timan et dans le département d'Aboudeïa, suit le même parcours. Les indicateurs suivis chaque mois, ventilés par sexe et par âge, comptent les entrepreneurs accompagnés, les plans d'appui validés, les séances de coaching et les plans d'affaires produits. Ils diront, à la fin de chaque cohorte, ce que le coaching a produit."
           ]
@@ -440,6 +541,17 @@
         "n": "536 394",
         "l": "personnes touchées en cinq mois par les messages du SWEDD+ sur Facebook, sans publicité payante",
         "p": "Janvier à mai 2026"
+      },
+      "points": {
+        "n": "536 394",
+        "u": "Un point pour 1 000 personnes",
+        "g": [
+          [
+            536,
+            "Personnes touchées, sans publicité payante",
+            "536 394"
+          ]
+        ]
       },
       "chiffres": [
         {
@@ -473,7 +585,7 @@
           ]
         },
         {
-          "h": "Ce que nous en tirons",
+          "h": "Une audience à féminiser",
           "p": [
             "L'audience Facebook reste majoritairement masculine, et les liens vers les ressources externes n'ont été cliqués que cinq fois entre janvier et mai.",
             "Depuis le 24 mai 2026, trois campagnes de publications sponsorisées ont été lancées pour la première fois, pour un budget total de 66,10 dollars US. La féminisation de l'audience fait partie des axes retenus pour la suite."
@@ -494,6 +606,20 @@
       "une": {
         "n": "25",
         "l": "épisodes animés produits en deux saisons pour le projet SWEDD+ Tchad"
+      },
+      "points": {
+        "n": "25",
+        "u": "Un point par épisode",
+        "g": [
+          [
+            10,
+            "Saison 1"
+          ],
+          [
+            15,
+            "Saison 2, « Choisir pour Demain »"
+          ]
+        ]
       },
       "chiffres": [
         {
@@ -556,6 +682,24 @@
       "une": {
         "n": "48",
         "l": "femmes formées à la plateforme HUB JEUNE à Am Timan en octobre 2026"
+      },
+      "points": {
+        "n": "48",
+        "u": "Un point par participante",
+        "g": [
+          [
+            17,
+            "Attestation de réussite obtenue"
+          ],
+          [
+            12,
+            "Compte ouvert, sans attestation"
+          ],
+          [
+            19,
+            "Sans téléphone Android"
+          ]
+        ]
       },
       "chiffres": [
         {

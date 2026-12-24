@@ -101,7 +101,7 @@ ${zone("chapo", "Chapô", a.chapo, 4, "Deux ou trois phrases qui nomment la miss
 <div class="deux">${champ("programme", "Programme", a.programme)}${champ("partenaires", "Partenaires", a.partenaires)}${champ("zone", "Zone", a.zone)}${champ("periode", "Période", a.periode)}</div>
 </fieldset>
 <fieldset><legend>Chiffre à la une</legend>
-<p class="aide">Les quatre premiers récits de la liste donnent les chiffres affichés en tête de la page Impact et sur l'accueil.</p>
+<p class="aide">Les quatre premiers récits de la liste donnent les chiffres de l'accueil. La page Impact montre celui de chaque récit affiché. Si vous changez la valeur, le dessin en points qui l'accompagne n'est plus affiché, jusqu'à la mise à jour de ses groupes dans src/data/impact.json.</p>
 <div class="trois">${champ("une_n", "Valeur", (a.une || {}).n)}${champ("une_l", "Ce que mesure le chiffre", (a.une || {}).l)}</div>
 </fieldset>
 <fieldset><legend>Chiffres clés du récit</legend>
@@ -137,6 +137,7 @@ function lire() {
       if (lignes.length > 1) s.table = { head: lignes[0], rows: lignes.slice(1) };
       return s;
     }).filter(s => s.h || s.p.length),
+    ...(ancien.points ? { points: ancien.points } : {}),
     source: v(f, "source")
   };
 }

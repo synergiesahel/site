@@ -13,7 +13,7 @@ const TONS = [
   /* Autres grilles de blocs de couleur (Impact) : jointives avec une section sombre, comme sur Expertises. */
   [/^blocs\b/, "chaine"],
   [/band--rouille/, "rouille"],
-  [/hero--sombre|\bdiapo\b|band--sombre|cta-band|tete-motion--sombre/, "sombre"],
+  [/hero--sombre|band--sombre|cta-band|tete-motion--sombre/, "sombre"],
   [/band--sable/, "sable"],
   [/band--tint|tete-motion--clair/, "creme"]
 ];
@@ -122,13 +122,11 @@ const VERS = {
 const SUITES = {
   expertises: ["projets", "impact", "cartographie"],
   cartographie: ["projets", "plateformes", "impact"],
-  impact: ["projets", "expertises", "histoire"],
   plateformes: ["cartographie", "projets", "impact"],
   equipe: ["candidature", "histoire", "projets"],
   candidature: ["equipe", "histoire", "projets"],
   contact: ["projets", "impact", "expertises"],
-  "expertises/*": ["projets", "impact", "equipe"],
-  "impact/*": ["impact", "projets", "expertises"]
+  "expertises/*": ["projets", "impact", "equipe"]
 };
 const blocSuite = k => {
   const l = SUITES[k] || SUITES[k.split("/")[0] + "/*"];
@@ -150,7 +148,6 @@ export const MOTIONS_PAGES = {
   expertises: "sombre",
   cartographie: "sombre",
   plateformes: "sombre",
-  impact: "clair",
   equipe: "clair",
   candidature: "sombre",
   contact: "sombre",

@@ -1,6 +1,7 @@
 // Page « Notre histoire » : la carte de points suit la lecture ; à chaque étape, ses provinces s'allument.
 // Navigateur seulement ; les étapes gardent leur carte fixe sur écran étroit (site.css).
 import { cartePoints, foyer, poserTete } from "./carte-points.js";
+import { suivreLecture } from "./lecture.js";
 import { MAP } from "./carte-tchad.js";
 import { $ } from "./outils.js";
 
@@ -34,7 +35,7 @@ export function lancerParcours() {
     montree: () => grand.matches,
     pret() {
       active = -1;
-      suivre();
+      lecture.relire();
     }
   });
   if (!carte) return () => {};
@@ -49,29 +50,11 @@ export function lancerParcours() {
     etapes.forEach((x, k) => x.classList.toggle("est-la", k === i));
     carte.montrer(vues[i]);
   }
-  /* Étape lue : la dernière dont le haut a passé le milieu de l'écran. */
-  function suivre() {
-    if (!grand.matches) return;
-    let i = 0;
-    etapes.forEach((e, k) => {
-      if (e.getBoundingClientRect().top < innerHeight * 0.55) i = k;
-    });
-    choisir(i);
-  }
-  let attente = 0;
-  const defil = () => {
-    if (!attente)
-      attente = requestAnimationFrame(() => {
-        attente = 0;
-        suivre();
-      });
-  };
-  addEventListener("scroll", defil, { passive: true });
+  const lecture = suivreLecture(etapes, () => grand.matches, choisir);
   addEventListener("resize", tete);
   return () => {
     carte.arreter();
-    removeEventListener("scroll", defil);
+    lecture.arreter();
     removeEventListener("resize", tete);
-    cancelAnimationFrame(attente);
   };
 }

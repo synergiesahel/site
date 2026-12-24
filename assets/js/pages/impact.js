@@ -1,8 +1,12 @@
 // Rubrique Impact (/impact/ et /impact/<slug>/) : récits de mission chiffrés, lus dans src/data/impact.json
 // et modifiables depuis /admin/. Les espaces insécables du français sont ajoutés ici (typoTout).
+// Chaque récit porte son chiffre et la figure en points qui le décompose (champ « points ») : dessinée dans la page
+// pour écran étroit et sans JavaScript, reprise par recits.js sur grand écran.
 import { RECITS, PHOTOS } from "../donnees.js";
-import { bande, tete, diaporama, ligne } from "../composants.js";
-import { esc, typo, typoTout, sourceWebp } from "../outils.js";
+import { lienFleche } from "../composants.js";
+import { esc, typoTout, ARR } from "../outils.js";
+import { mots, trame } from "./accueil.js";
+import { titre, figure, finDePage } from "./blocs.js";
 
 /** Récits publiés, dans l'ordre du fichier. Mis à jour par chargerImpact() ; pages.js en tire une page par récit. */
 export let IMPACT = [];
@@ -16,7 +20,9 @@ const recitComplet = a => ({
   ...a,
   une: a.une || { n: "", l: "" },
   chiffres: Array.isArray(a.chiffres) ? a.chiffres : [],
-  sections: Array.isArray(a.sections) ? a.sections : []
+  sections: Array.isArray(a.sections) ? a.sections : [],
+  /* La figure ne vaut que pour le chiffre qu'elle décompose : s'il change dans /admin/, elle disparaît. */
+  points: a.points && Array.isArray(a.points.g) && a.une && a.points.n === a.une.n ? a.points : null
 });
 export function preparerImpact(d) {
   IMPACT = ((d && d.recits) || [])
@@ -33,157 +39,114 @@ const lecture = a =>
         .split(/\s+/).length / 200
     )
   );
-function chiffresImpact(list, cls) {
-  return `<div class="im-figs${cls ? " " + cls : ""}">${(list || [])
-    .filter(c => c && c.n)
+
+/* ===== Figure en points : un point par personne, par événement ou par entreprise ===== */
+const nombre = n => n.toLocaleString("fr-FR");
+/* Colonnes de la trame : assez de points par ligne pour que la figure tienne dans un écran de téléphone. */
+const colonnes = n => (n > 1000 ? 60 : n > 400 ? 40 : n > 200 ? 26 : n > 20 ? 12 : 9);
+/** Groupes de points d'un récit ; repere : préfixe des motifs SVG, unique dans la page. */
+function pointsFixes(a, repere) {
+  if (!a.points) return "";
+  const { u, g } = a.points,
+    c = colonnes(g.reduce((s, x) => s + x[0], 0));
+  return `<div class="pt-fig pt-fig--${g.length > 3 ? "n" : g.length}"><p class="pt-un">${esc(u)}</p><ul>${g
+    .map(
+      ([n, l, v], i) =>
+        `<li><p class="pt-g"><b>${esc(v || nombre(n))}</b> ${esc(l)}</p>${trame(`${repere}-${i}`, n, c, "pt-tr")}</li>`
+    )
+    .join("")}</ul></div>`;
+}
+const photosDe = a => PHOTOS["impact/" + a.slug] || [];
+
+/* ===== Page Impact ===== */
+/* Missions achevées d'abord ; celles qui se poursuivent (« Depuis … ») ensuite, dans l'ordre du fichier. */
+const enOrdre = () => {
+  const enCours = a => /^Depuis/.test(a.periode);
+  return [...IMPACT.filter(a => !enCours(a)), ...IMPACT.filter(enCours)];
+};
+const teteImpact = l => `<section class="ac hh"><div class="ac-in">
+<h1 class="oz-titre hh-titre page-title-anchor" tabindex="-1">${mots("Des\u00a0résultats mesurés sur\u00a0le\u00a0terrain, source à\u00a0l'appui")}</h1>
+<p class="oz-lede">Chaque récit part d'un chiffre relevé en mission, explique comment il a été obtenu et cite son document source.</p>
+<ul class="ip">${l.map((a, i) => `<li style="--i:${i}"><a href="/impact/${a.slug}/"><span class="ip-n">${esc(a.une.n)}</span><span class="ip-l">${esc(a.une.l)}</span><span class="ip-s">${esc(a.programme)}&nbsp;${ARR}</span></a></li>`).join("")}</ul>
+</div></section>`;
+const recits = l => `<section class="ac hi ir">
+<ol class="hi-etapes">${l
+  .map(a => {
+    const p = photosDe(a)[0];
+    return `<li class="hi-etape" data-slug="${a.slug}">
+<p class="hi-lieu"><b>${esc(a.une.n)}</b> <span>${esc(a.une.l)}</span></p>
+<div class="hi-fig">${pointsFixes(a, "p-" + a.slug)}</div>
+<div class="hi-txt"><p class="ir-ou">${[a.programme, a.zone, a.periode].filter(Boolean).map(esc).join(" · ")}</p>
+${titre(a.titre)}
+<p class="ac-p">${esc(a.chapo)}</p>
+<p>${lienFleche(`Lire le récit, ${lecture(a)} min`, `/impact/${a.slug}/`)}</p>
+${p ? figure(p.f, "hi-photo", "(max-width: 899px) calc(100vw - 40px), 46vw") : ""}</div></li>`;
+  })
+  .join("")}</ol>
+<div class="hi-panneau" aria-hidden="true"><div class="hi-scene ir-scene"><canvas></canvas>
+<p class="hi-p-an"></p><p class="hi-p-lieu"></p><div class="ir-groupes"></div><p class="ir-un"></p></div></div>
+</section>`;
+const SUITES = [
+  ["Projets", "Nos mandats au Tchad, par partenaire et par domaine.", "/projets/"],
+  ["Expertises", "Nos métiers, de l'enquête de terrain à l'incubation d'entreprises.", "/expertises/"],
+  ["Notre histoire", "Nos mandats depuis 2019, lieu par lieu.", "/histoire/"]
+];
+const fin = () => finDePage("Faire mesurer les résultats d'un programme au Tchad", SUITES);
+export function pageImpact() {
+  const l = enOrdre().filter(a => a.une.n);
+  return [teteImpact(l), l.length ? recits(l) : "", fin()].join("\n");
+}
+
+/* ===== Page d'un récit ===== */
+/* Une colonne de pourcentages se lit aussi en longueur : la barre a la valeur de la case. */
+const part = c => (/^\d+(,\d+)?\s%$/.test(c) ? parseFloat(c.replace(",", ".")) : null);
+function table(t) {
+  if (!t || !Array.isArray(t.head) || !Array.isArray(t.rows)) return "";
+  const barres = t.head.length === 2 && t.rows.every(r => part(r[1]) !== null);
+  return `<table class="ra-table${barres ? " ra-table--barres" : ""}"><thead><tr>${t.head.map(h => `<th scope="col">${esc(h)}</th>`).join("")}</tr></thead><tbody>${t.rows
+    .map(
+      r =>
+        `<tr${barres ? ` style="--v:${part(r[1])}"` : ""}>${r.map((c, i) => (i ? `<td>${esc(c)}</td>` : `<th scope="row">${esc(c)}</th>`)).join("")}</tr>`
+    )
+    .join("")}</tbody></table>`;
+}
+export function pageArticle(a) {
+  const faits = [
+      ["Programme", a.programme],
+      ["Partenaires", a.partenaires],
+      ["Zone", a.zone],
+      ["Période", a.periode]
+    ].filter(f => f[1]),
+    /* Le chiffre à la une ouvre la page, avec son détail ; il n'est pas répété dessous. */
+    tous = a.chiffres.filter(c => c && c.n),
+    une = tous.find(c => c.n === a.une.n) || a.une,
+    chiffres = tous.filter(c => c !== une),
+    l = enOrdre(),
+    i = l.indexOf(a),
+    autres = l.length > 3 ? [1, 2, 3].map(k => l[(i + k) % l.length]) : l.filter(x => x !== a),
+    photos = photosDe(a).slice(0, 2);
+  return `<article class="ac ra">
+<header class="ra-tete"><div class="ac-in ra-grille">
+<div><p class="ra-fil"><a href="/impact/">Impact</a></p>
+<h1 class="ra-titre page-title-anchor" tabindex="-1">${mots(esc(a.titre))}</h1>
+<p class="ra-chapo">${esc(a.chapo)}</p>
+${faits.length ? `<dl class="ra-faits">${faits.map(f => `<div><dt>${f[0]}</dt><dd>${esc(f[1])}</dd></div>`).join("")}</dl>` : ""}</div>
+${une.n ? `<div class="ra-une"><p class="ra-n">${esc(une.n)}</p><p class="ra-l">${esc(une.l)}</p>${une.d ? `<p class="ra-ld">${esc(une.d)}</p>` : ""}${pointsFixes(a, "p")}</div>` : ""}
+</div></header>
+<div class="ac-in">
+<ul class="ra-chiffres ra-chiffres--${chiffres.length}">${chiffres
     .map(
       c =>
-        `<div class="im-fig"><p class="im-num">${esc(c.n)}</p><p class="im-lab">${esc(c.l || "")}</p>${c.d ? `<p class="im-det">${esc(c.d)}</p>` : ""}${c.href ? `<a class="im-more" href="${c.href}">Lire le récit</a>` : ""}</div>`
+        `<li><p class="ra-cn">${esc(c.n)}</p><p class="ra-cl">${esc(c.l || "")}</p>${c.d ? `<p class="ra-cd">${esc(c.d)}</p>` : ""}</li>`
     )
-    .join("")}</div>`;
-}
-function listeImpact(list) {
-  return `<div class="rows">${list.map(a => ligne({ h: `/impact/${a.slug}/`, meta: [a.programme, a.zone, lecture(a) + " min de lecture"].filter(Boolean).map(esc).join(" · "), titre: esc(a.titre), desc: esc(a.chapo) })).join("")}</div>`;
-}
-/* Couleur des blocs : brun sombre vers brun clair pour les chiffres, crème en damier pour les récits (modèle C-VIT). */
-function blocsUnes(list) {
-  return `<section class="blocs meca" aria-label="Chiffres clés des récits"><div class="blocs-grille blocs-grille--4">${list.map((a, i) => `<a class="bloc bloc--chiffre bloc--${i + 1}" style="--d:${i * 130}ms" href="/impact/${a.slug}/"><span class="bloc-n" data-compteur="${esc(a.une.n)}">${esc(a.une.n)}</span><p class="bloc-d">${esc(a.une.l)}</p><p class="bloc-tags">${esc(a.programme)}</p><span class="bloc-l" aria-hidden="true">&#8594;</span></a>`).join("")}</div></section>`;
-}
-function blocsRecits(list) {
-  const teinte = i => ((Math.floor(i / 2) + i) % 2 ? 5 : 6);
-  return `<section class="blocs meca"><div class="blocs-grille blocs-grille--2">${list.map((a, i) => `<a class="bloc bloc--recit bloc--${teinte(i)}" style="--d:${(i % 2) * 150}ms" href="/impact/${a.slug}/"><h3 class="bloc-t">${esc(a.titre)}</h3><p class="bloc-d">${esc(a.chapo)}</p><p class="bloc-tags">${[a.programme, a.zone, lecture(a) + " min de lecture"].filter(Boolean).map(esc).join(" · ")}</p><span class="bloc-l" aria-hidden="true">&#8594;</span></a>`).join("")}</div></section>`;
-}
-/* Photos de terrain de la page Impact : chaque diapositive ouvre le récit correspondant, s'il est publié. */
-const DIAPOS_IMPACT = [
-  {
-    slug: "marches-ndjamena",
-    f: "marches-pesee-tomates",
-    w: 1000,
-    k: "Coopération suisse · N'Djaména",
-    t: "253 personnes interrogées et 56 lots pesés en quatre jours",
-    alt: "Un enquêteur accroupi devant des tas de tomates étalés sur une bâche, une balance électronique posée près des paniers",
-    c: "Pesée des tomates sur un marché de N'Djaména."
-  },
-  {
-    slug: "qualite-emploi-entreprises",
-    f: "tadrib-seance-entreprise",
-    w: 1000,
-    k: "Tadrib & Khidmè · N'Djaména",
-    t: "17 séances de formation tenues dans les entreprises",
-    alt: "Un formateur debout dans une salle de réunion, devant un écran qui affiche une diapositive du projet Tadrib & Khidmè",
-    c: "Séance en entreprise chez Challenger BTP."
-  },
-  {
-    slug: "marches-ndjamena",
-    f: "marches-oranges-arrivage",
-    w: 1000,
-    k: "Coopération suisse · N'Djaména",
-    t: "Les arrivages relevés à l'aube, chargement par chargement",
-    alt: "Un amas d'oranges déversé d'un camion sur une bâche, des acheteurs penchés sur les fruits",
-    c: "Arrivage d'oranges sur un marché de N'Djaména."
-  },
-  {
-    slug: "renfort-salamat",
-    f: "groupe-pilier-agro-pastoral",
-    w: 1600,
-    k: "RENFORT · Salamat",
-    t: "480 agri-preneurs accompagnés au Salamat",
-    alt: "Des bénéficiaires et des encadrants posent autour d'une bannière « Pilier de l'entrepreneuriat agro-pastoral au Salamat »",
-    c: "Bénéficiaires du centre d'incubation et de formation agro-pastoral du Salamat."
-  },
-  {
-    slug: "femmes-et-paix",
-    f: "swedd-entretien-terrain",
-    w: 1600,
-    k: "SWEDD+ · Dix provinces",
-    t: "2 405 femmes interrogées sur leur place dans la prévention des conflits",
-    alt: "Une bénéficiaire du SWEDD Tchad en tenue de chantier répond à un entretien, son casque posé sur les genoux",
-    c: "Entretien avec une bénéficiaire du SWEDD Tchad."
-  },
-  {
-    slug: "renfort-salamat",
-    f: "demonstration-couveuse",
-    w: 1600,
-    k: "RENFORT · Salamat",
-    t: "Le coaching se tient sur l'exploitation",
-    alt: "Des coachs en gilet Synergie Sahel montrent une couveuse et des abreuvoirs à des bénéficiaires, en plein air",
-    c: "Démonstration d'une couveuse avec les aviculteurs."
-  },
-  {
-    slug: "swedd-communication",
-    f: "semaine-swedd-salle",
-    w: 1600,
-    k: "SWEDD+ · Communication",
-    t: "536 394 personnes touchées en cinq mois sur Facebook",
-    alt: "Participants assis dans une salle de conférence, écharpes de la Semaine d'informations du projet SWEDD",
-    c: "Semaine d'informations sur les résultats du projet SWEDD."
-  },
-  {
-    slug: "renfort-salamat",
-    f: "accompagnement-incubation",
-    w: 1600,
-    k: "RENFORT · Am Timan",
-    t: "8 binômes de coachs, en technique et en agribusiness",
-    alt: "Des coachs de dos, gilets marqués « Leader dans l'incubation et l'accélération au Salamat », face à une table de participants",
-    c: "Séance d'accompagnement des coachs du centre d'incubation du Salamat."
-  }
-];
-const diaposImpact = () =>
-  DIAPOS_IMPACT.filter(x => IMPACT.some(a => a.slug === x.slug)).map(x => ({
-    ...x,
-    l: "Lire le récit",
-    h: "/impact/" + x.slug + "/"
-  }));
-export function pageImpact() {
-  return (
-    tete(
-      "Résultats de nos missions.",
-      "Chaque récit part d'un chiffre mesuré sur le terrain, explique comment il a été obtenu et ce qu'il change pour les personnes et les institutions concernées. Le document source figure au bas de chaque récit.",
-      18
-    ) +
-    (IMPACT.length
-      ? `
-${diaporama(diaposImpact(), "Photos de terrain des missions")}
-${blocsUnes(IMPACT.filter(a => a.une.n).slice(0, 4))}
-<section class="sec pt-page"><h2 class="h2 h2--sec">Tous les récits</h2></section>
-${blocsRecits(IMPACT)}`
-      : `
-<section class="sec pb-xl"><p class="page-lede">Les récits sont en cours de mise à jour.</p></section>`) +
-    `
-${bande("Faire mesurer les résultats d'un programme au Tchad", "Nous contacter", "/contact/")}`
-  );
-}
-/* Photos du récit (src/data/photos.json, clé "impact/<slug>") : placées sous les chiffres clés, avant le corps du texte. */
-const photosArticle = slug => {
-  const l = (PHOTOS["impact/" + slug] || []).slice(0, 2);
-  return l.length
-    ? `<div class="shots shots--${l.length} im-shots">${l.map(x => `<figure class="shot"><picture>${sourceWebp("photos", x.f, x.w, `${l.length > 1 ? "(max-width: 760px) calc(100vw - 40px), 600px" : "(max-width: 760px) calc(100vw - 40px), 1000px"}`)}<img src="/assets/photos/${esc(x.f)}" alt="${esc(x.alt)}" width="${x.w}" height="${x.h}" loading="lazy" decoding="async"></picture><figcaption>${esc(typo(x.l))} <span>${esc(x.c)}</span></figcaption></figure>`).join("")}</div>`
-    : "";
-};
-export function pageArticle(a) {
-  const autres = IMPACT.filter(x => x !== a);
-  const faits = [
-    ["Programme", a.programme],
-    ["Partenaires", a.partenaires],
-    ["Zone", a.zone],
-    ["Période", a.periode]
-  ].filter(f => f[1]);
-  const table = t =>
-    t && Array.isArray(t.head) && Array.isArray(t.rows)
-      ? `<table class="im-table"><thead><tr>${t.head.map(h => `<th scope="col">${esc(h)}</th>`).join("")}</tr></thead><tbody>${t.rows.map(r => `<tr>${r.map(c => `<td>${esc(c)}</td>`).join("")}</tr>`).join("")}</tbody></table>`
-      : "";
-  return `<article class="sec pt-page pb-xl im-art">
-<p class="im-crumb"><a href="/impact/">Impact</a></p>
-<h1 class="im-art-title page-title-anchor" tabindex="-1">${esc(a.titre)}</h1>
-${a.chapo ? `<p class="im-art-chapo">${esc(a.chapo)}</p>` : ""}
-${faits.length ? `<dl class="im-facts">${faits.map(f => `<div><dt>${f[0]}</dt><dd>${esc(f[1])}</dd></div>`).join("")}</dl>` : ""}
-${chiffresImpact(a.chiffres)}
-${photosArticle(a.slug)}
-<div class="im-body">${a.sections.map(s => `${s.h ? `<h2>${esc(s.h)}</h2>` : ""}${(s.p || []).map(t => `<p>${esc(t)}</p>`).join("")}${table(s.table)}`).join("")}</div>
-${a.source ? `<p class="im-source">Source : ${esc(a.source)}</p>` : ""}
+    .join("")}</ul>
+${photos.length ? `<div class="ra-photos ra-photos--${photos.length}">${photos.map(p => figure(p.f, "hg-photo", photos.length > 1 ? "(max-width: 759px) calc(100vw - 40px), 580px" : "(max-width: 1023px) calc(100vw - 40px), 780px")).join("")}</div>` : ""}
+<div class="ra-corps">${a.sections.map(s => `<section>${s.h ? `<h2>${esc(s.h)}</h2>` : ""}<div>${(s.p || []).map(t => `<p>${esc(t)}</p>`).join("")}${table(s.table)}</div></section>`).join("")}
+${a.source ? `<section class="ra-source"><h2>Source</h2><div><p>${esc(a.source)}</p></div></section>` : ""}</div>
+</div>
 </article>
-${autres.length ? `<section class="sec pb-xl"><h2 class="h2 h2--sec">Autres récits</h2>${listeImpact(autres)}</section>` : ""}
-${bande("Faire mesurer les résultats d'un programme au Tchad", "Nous contacter", "/contact/")}`;
+${autres.length ? `<section class="ac ra-autres"><div class="ac-in">${titre("Autres récits de mission")}<ul>${autres.map(x => `<li><a href="/impact/${x.slug}/"><span class="ra-an">${esc(x.une.n)}</span><span class="ra-at">${esc(x.titre)}</span><span class="ra-ap">${[x.programme, x.zone].filter(Boolean).map(esc).join(" · ")}</span>${ARR}</a></li>`).join("")}</ul></div></section>` : ""}
+${fin()}`;
 }
 
 /* Récits de la dernière génération, disponibles tout de suite (et seuls utilisés par outils/generer.mjs). */

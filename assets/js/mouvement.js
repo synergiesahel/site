@@ -5,6 +5,7 @@ import { $, calme } from "./outils.js";
 import { lancerScene } from "./scene.js";
 import { lancerParcours } from "./parcours.js";
 import { lancerReferences } from "./references.js";
+import { lancerRecits } from "./recits.js";
 
 let nettoyer = [];
 
@@ -320,7 +321,7 @@ function lancerOuverture() {
   };
 }
 
-/** Débranche les mouvements de l'accueil, de Notre histoire ou de Projets ; appelé par routeur.js avant chaque changement de page. */
+/** Débranche les mouvements de la page composée affichée ; appelé par routeur.js avant chaque changement de page. */
 export function quitterAccueil() {
   nettoyer.forEach(f => f());
   nettoyer = [];
@@ -353,4 +354,17 @@ export function lieProjets(q) {
   document.documentElement.classList.add("mvt");
   guetter("[data-mots]", "0px 0px -6% 0px");
   guetter(".hg-photo", "0px 0px -10% 0px");
+}
+export function lieImpact() {
+  nettoyer.push(lancerRecits());
+  if (calme() || !("IntersectionObserver" in window)) return;
+  document.documentElement.classList.add("mvt");
+  guetter("[data-mots]", "0px 0px -6% 0px");
+  guetter(".hi-photo, .hi-fig .tr", "0px 0px -10% 0px");
+}
+export function lieRecit() {
+  if (calme() || !("IntersectionObserver" in window)) return;
+  document.documentElement.classList.add("mvt");
+  guetter("[data-mots]", "0px 0px -6% 0px");
+  guetter(".hg-photo, .ra-une .tr, .ra-table--barres", "0px 0px -10% 0px");
 }

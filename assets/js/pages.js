@@ -17,7 +17,7 @@ import { blocPhotos } from "./composants.js";
 import { resume } from "./outils.js";
 import { avecTransitions, avecSuite, avecMotion, MOTIONS_PAGES } from "./habillage.js";
 import { pageHome } from "./pages/accueil.js";
-import { lieAccueil, lieHistoire, lieProjets } from "./mouvement.js";
+import { lieAccueil, lieHistoire, lieProjets, lieImpact, lieRecit } from "./mouvement.js";
 import { pageExpertises, pageExpertise } from "./pages/expertises.js";
 import { pageProjets } from "./pages/projets.js";
 import { IMPACT, pageImpact, pageArticle } from "./pages/impact.js";
@@ -55,6 +55,7 @@ export const PAGES = {
   },
   impact: {
     r: pageImpact,
+    b: lieImpact,
     nav: "impact",
     nom: "Impact",
     t: "Impact · Résultats mesurés de nos missions au Tchad",
@@ -125,7 +126,7 @@ DATA.expertises.forEach(e => {
 });
 
 /* Pages composées en entier par leur module : pas de photos, de bloc « Voir aussi » ni de transitions ajoutés. */
-const COMPOSEES = new Set(["", "histoire", "projets"]);
+const COMPOSEES = new Set(["", "histoire", "projets", "impact"]);
 
 /* Photos d'action (src/data/photos.json) : insérées après la première section des pages concernées. */
 const avecPhotos = (k, r0) =>
@@ -152,7 +153,8 @@ export function majPagesImpact() {
   });
   IMPACT.forEach(a => {
     PAGES["impact/" + a.slug] = {
-      r: avecTransitions(avecSuite("impact/" + a.slug, () => pageArticle(a))),
+      r: () => pageArticle(a),
+      b: lieRecit,
       nav: "impact",
       nom: a.titre,
       parent: "impact",
