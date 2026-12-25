@@ -361,7 +361,7 @@ export default {
     "Tandjilé",
     "Wadi Fira"
    ],
-   "d": "Deux saisons d'une série animée sur les droits des filles, l'école et le mariage précoce, diffusée à la télévision et en ligne. Les saisons 3 et 4 s'y ajoutent jusqu'en 2027.",
+   "d": "Deux saisons d'une série animée sur les droits des filles, l'école et le mariage précoce, diffusée à la télévision et en ligne. Les saisons 3 et 4, de 12 épisodes chacune, s'y ajoutent jusqu'en 2027.",
    "recit": "/impact/serie-karima/",
    "re": "25 épisodes produits en deux saisons, 24 de plus prévus pour les saisons 3 et 4",
    "u": [
@@ -2881,6 +2881,7 @@ export default {
      {
       "h": "Des entreprises volontaires",
       "p": [
+       "Le projet prévoit d'accompagner 20 entreprises ; toutes y participent à ce jour. Les chiffres de ce récit portent sur les dix-huit premières, diagnostiquées en octobre et en novembre 2026.",
        "Les entreprises du projet se sont engagées d'elles-mêmes dans une démarche de responsabilité sociale. Elles travaillent dans le bâtiment, l'agro-industrie, les services numériques, l'énergie solaire, la mécanique, la coiffure ou la formation professionnelle. Onze sont installées à N'Djaména, trois à Moundou et quatre à Sarh."
       ]
      },
@@ -2888,7 +2889,7 @@ export default {
       "h": "Un diagnostic par entreprise, puis un plan d'action",
       "p": [
        "En octobre et en novembre 2026, l'équipe a mené un entretien avec la direction de chacune des dix-huit entreprises et interrogé 160 employés. Chaque entreprise a reçu un diagnostic établi sur les sept questions centrales de la norme ISO 26000, avec quatre niveaux de maturité, de « à initier » à « consolidé ».",
-       "Du 16 novembre au 2 décembre 2026, un formateur a tenu dans chaque entreprise une séance qui associe formation managériale, sensibilisation des équipes et atelier de co-construction du plan d'action. Dix-sept séances ont eu lieu ; la dix-huitième est à replanifier."
+       "Du 16 novembre au 2 décembre 2026, un formateur a tenu dans chaque entreprise une séance qui associe formation managériale, sensibilisation des équipes et atelier de co-construction du plan d'action. Dix-sept séances ont eu lieu ; la dix-huitième a commencé à distance le 11 décembre."
       ]
      },
      {
