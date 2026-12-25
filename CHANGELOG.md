@@ -4,6 +4,7 @@ Une ligne par changement visible sur le site, la plus récente en haut.
 
 ## 25 décembre 2026
 
+- Impact, récit Tadrib & Khidmè : les 20 entreprises participent, les chiffres portent sur les dix-huit premières, et la dix-huitième séance a commencé (français et anglais).
 - Contact et Rejoindre le vivier : le bloc des coordonnées est resserré, son titre tient sur deux lignes et la photo s'aligne dessus.
 - Bas des pages intérieures : le bandeau sombre (invitation et « Voir aussi ») est deux fois moins haut. Celui de l'accueil ne change pas.
 - Blocs avec photo sur fond sable : moins de vide au-dessus et au-dessous.

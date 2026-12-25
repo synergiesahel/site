@@ -2881,6 +2881,7 @@ export default {
      {
       "h": "Companies that volunteered",
       "p": [
+       "The project is set to support 20 companies; all of them are now taking part. The figures in this story cover the first eighteen, assessed in October and November 2026.",
        "The project's companies chose to commit to a social responsibility process. They work in construction, agro-industry, digital services, solar energy, mechanics, hairdressing and vocational training. Eleven are based in N'Djaména, three in Moundou and four in Sarh."
       ]
      },
@@ -2888,7 +2889,7 @@ export default {
       "h": "An assessment for each company, then an action plan",
       "p": [
        "In October and November 2026, the team held an interview with the management of each of the eighteen companies and interviewed 160 employees. Each company received an assessment based on the seven core subjects of the ISO 26000 standard, with four levels of maturity, from \"to be started\" to \"consolidated\".",
-       "From 16 November to 2 December 2026, a trainer held a session in each company combining management training, staff awareness-raising and a workshop to draw up the action plan together. Seventeen sessions took place; the eighteenth is to be rescheduled."
+       "From 16 November to 2 December 2026, a trainer held a session in each company combining management training, staff awareness-raising and a workshop to draw up the action plan together. Seventeen sessions took place; the eighteenth began remotely on 11 December."
       ]
      },
      {
