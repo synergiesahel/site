@@ -339,7 +339,7 @@ export default {
   {
    "t": "Série animée Karima",
    "th": "Numérique",
-   "an": "2024-2026",
+   "an": "2024-2027",
    "cl": "SWEDD II et SWEDD+ · Banque mondiale",
    "zo": "17 provinces d'intervention du SWEDD+",
    "prov": [
@@ -361,9 +361,9 @@ export default {
     "Tandjilé",
     "Wadi Fira"
    ],
-   "d": "Deux saisons d'une série animée sur les droits des filles, l'école et le mariage précoce, diffusée à la télévision et en ligne.",
+   "d": "Deux saisons d'une série animée sur les droits des filles, l'école et le mariage précoce, diffusée à la télévision et en ligne. Les saisons 3 et 4, de 12 épisodes chacune, s'y ajoutent jusqu'en 2027.",
    "recit": "/impact/serie-karima/",
-   "re": "25 épisodes produits en deux saisons",
+   "re": "25 épisodes produits en deux saisons, 24 de plus prévus pour les saisons 3 et 4",
    "u": [
     "Lire l'article",
     "https://www.sweddafrica.org/karima-une-nouvelle-serie-animee-ouvre-le-dialogue-sur-les-droits-des-filles-au-tchad"
@@ -2283,7 +2283,7 @@ export default {
      {
       "fonction": "Directrice des programmes numériques",
       "nom": "Nadia Traoré",
-      "parcours": "Nadia Traoré dirige les programmes numériques de Synergie Sahel. Elle a piloté les deux saisons de la série animée Karima (25 épisodes) et la plateforme d'apprentissage HUB JEUNE (10 modules), de la production jusqu'à l'évaluation des résultats. Elle a coordonné les plateformes Zottle (pour la collecte et la visualisation des données) et C-VIT (Chad Conflict and Violence Tracker).\n\nAvant de rejoindre Synergie Sahel, elle a été responsable de la communication de projets agricoles en Afrique de l'Est et de l'Ouest.\n\nNadia Traoré est titulaire d'une licence en communication numérique de l'Institut supérieur de la communication et du multimédia et d'un DEUG en lettres modernes de l'Université Norbert Zongo."
+      "parcours": "Nadia Traoré dirige les programmes numériques de Synergie Sahel. Elle a piloté les deux premières saisons de la série animée Karima (25 épisodes) et la plateforme d'apprentissage HUB JEUNE (10 modules), de la production jusqu'à l'évaluation des résultats. Elle a coordonné les plateformes Zottle (pour la collecte et la visualisation des données) et C-VIT (Chad Conflict and Violence Tracker).\n\nAvant de rejoindre Synergie Sahel, elle a été responsable de la communication de projets agricoles en Afrique de l'Est et de l'Ouest.\n\nNadia Traoré est titulaire d'une licence en communication numérique de l'Institut supérieur de la communication et du multimédia et d'un DEUG en lettres modernes de l'Université Norbert Zongo."
      }
     ]
    },
@@ -3156,7 +3156,7 @@ export default {
     "slug": "serie-karima",
     "publie": true,
     "titre": "Dans la série Karima, une adolescente tchadienne défend son droit de choisir",
-    "chapo": "Karima a 12 ans dans la première saison et 16 dans la seconde. Avec le projet SWEDD+, nous avons produit les 25 épisodes animés qui racontent sa vie au village d'Illalsalam, pour ouvrir, entre les adolescents et leurs familles, le dialogue sur l'école et le mariage précoce.",
+    "chapo": "Karima a 12 ans dans la première saison et 16 dans la seconde. Avec le projet SWEDD+, nous avons produit les 25 premiers épisodes animés qui racontent sa vie au village d'Illalsalam, pour ouvrir, entre les adolescents et leurs familles, le dialogue sur l'école et le mariage précoce.",
     "programme": "SWEDD+",
     "partenaires": "Banque mondiale, Gouvernement du Tchad, Green Concept",
     "zone": "Tchad",

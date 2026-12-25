@@ -288,7 +288,7 @@ const karima = () => {
     u = DATA.projets.map(x => x.u || []).find(x => /sweddafrica\.org/.test(x[1]));
   return `<section class="ac hg"><div class="ac-in hg-grille">
 <div>${titre("Karima, une\u00a0série sur l'école et le\u00a0mariage précoce")}
-<p class="ac-p">Nous avons produit les 25 épisodes de cette série animée pour le projet SWEDD+. Karima y grandit, de 12 à 16 ans, dans le village d'Illalsalam. SWEDD Africa, le site régional de l'initiative SWEDD+, lui a consacré un article en mai 2025.</p>
+<p class="ac-p">Nous avons produit les 25 premiers épisodes de cette série animée pour le projet SWEDD+. Karima y grandit, de 12 à 16 ans, dans le village d'Illalsalam. SWEDD Africa, le site régional de l'initiative SWEDD+, lui a consacré un article en mai 2025.</p>
 <p class="hg-liens">${lienFleche(u[0], u[1], { externe: true, nom: `${u[0]} de SWEDD Africa sur la série Karima, nouvel onglet` })}${lienFleche("Le récit", "/impact/serie-karima/", { nom: "Le récit de la série Karima" })}</p></div>
 <figure class="hg-photo">${photo(p.f, p.w, p.h, p.alt, "(max-width: 899px) calc(100vw - 40px), 640px")}<figcaption>${esc(typo(p.l))} ${esc(p.c)}</figcaption></figure>
 </div></section>`;
