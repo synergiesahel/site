@@ -339,7 +339,7 @@ export default {
   {
    "t": "Karima animated series",
    "th": "Digital",
-   "an": "2024-2026",
+   "an": "2024-2027",
    "cl": "SWEDD II and SWEDD+ · World Bank",
    "zo": "The 17 SWEDD+ provinces",
    "prov": [
@@ -361,9 +361,9 @@ export default {
     "Tandjilé",
     "Wadi Fira"
    ],
-   "d": "Two seasons of an animated series on girls' rights, school and early marriage, broadcast on television and online.",
+   "d": "Two seasons of an animated series on girls' rights, school and early marriage, broadcast on television and online. Seasons 3 and 4 will follow through 2027.",
    "recit": "/en/impact/karima-series/",
-   "re": "25 episodes produced over two seasons",
+   "re": "25 episodes produced over two seasons, 24 more planned for seasons 3 and 4",
    "u": [
     "Read article",
     "https://www.sweddafrica.org/en/karima-new-animated-series-sparks-dialogue-girls-rights-chad"
@@ -2283,7 +2283,7 @@ export default {
      {
       "fonction": "Director of Digital Programmes",
       "nom": "Nadia Traoré",
-      "parcours": "Nadia Traoré directs the digital programmes of Synergie Sahel. She led the two seasons of the Karima animated series (25 episodes) and the HUB JEUNE learning platform (10 modules), from production to the evaluation of results. She coordinated the Zottle platform (data collection and visualisation) and C-VIT (Chad Conflict and Violence Tracker).\n\nBefore joining Synergie Sahel, she was in charge of communication for agricultural projects in East and West Africa.\n\nNadia Traoré holds a bachelor's degree in digital communication from the Institut supérieur de la communication et du multimédia and a DEUG (two-year university diploma) in modern literature from Norbert Zongo University."
+      "parcours": "Nadia Traoré directs the digital programmes of Synergie Sahel. She led the first two seasons of the Karima animated series (25 episodes) and the HUB JEUNE learning platform (10 modules), from production to the evaluation of results. She coordinated the Zottle platform (data collection and visualisation) and C-VIT (Chad Conflict and Violence Tracker).\n\nBefore joining Synergie Sahel, she was in charge of communication for agricultural projects in East and West Africa.\n\nNadia Traoré holds a bachelor's degree in digital communication from the Institut supérieur de la communication et du multimédia and a DEUG (two-year university diploma) in modern literature from Norbert Zongo University."
      }
     ]
    },
@@ -3155,7 +3155,7 @@ export default {
     "slug": "serie-karima",
     "publie": true,
     "titre": "In the Karima series, a Chadian teenager stands up for her right to choose",
-    "chapo": "Karima is 12 in the first season and 16 in the second. With the SWEDD+ project, we produced the 25 animated episodes that tell the story of her life in the village of Illalsalam, to open a dialogue between teenagers and their families about school and early marriage.",
+    "chapo": "Karima is 12 in the first season and 16 in the second. With the SWEDD+ project, we produced the first 25 animated episodes that tell the story of her life in the village of Illalsalam, to open a dialogue between teenagers and their families about school and early marriage.",
     "programme": "SWEDD+",
     "partenaires": "World Bank, Government of Chad, Green Concept",
     "zone": "Chad",
