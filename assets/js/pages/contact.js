@@ -30,7 +30,7 @@ export function pageContact() {
       note: "Le bouton ouvre votre messagerie avec le message prérempli. Aucune donnée n'est stockée sur ce site.",
       panneau: DEPART.contact
     }) +
-    `<section class="ac hg"><div class="ac-in hg-grille"><div>${titre("Un siège à N'Djaména, des bureaux en province")}
+    `<section class="ac hg hg--infos"><div class="ac-in hg-grille"><div>${titre("Un siège à N'Djaména, des bureaux en province")}
 ${infos([
   ["Siège", "Chari Mongo, km 1, EET14, N'Djaména, Tchad"],
   ["Bureaux provinciaux", "Sarh, Abéché et Am-Timan"],

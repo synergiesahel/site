@@ -36,7 +36,7 @@ export function pageCandidature() {
       note: "The button opens your email application with your application already filled in; please attach your CV. No data is stored on this site.",
       panneau: DEPART.candidature
     }) +
-    `<section class="ac hg"><div class="ac-in hg-grille"><div>${titre("Your profile, ready for the right assignment")}
+    `<section class="ac hg hg--infos"><div class="ac-in hg-grille"><div>${titre("Your profile, ready for the right assignment")}
 ${infos([
   ["What to attach", "Your CV, to be attached to the email before you send it."],
   [

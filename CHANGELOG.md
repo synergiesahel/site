@@ -2,6 +2,12 @@
 
 Une ligne par changement visible sur le site, la plus récente en haut.
 
+## 25 décembre 2026
+
+- Contact et Rejoindre le vivier : le bloc des coordonnées est resserré, son titre tient sur deux lignes et la photo s'aligne dessus.
+- Bas des pages intérieures : le bandeau sombre (invitation et « Voir aussi ») est deux fois moins haut. Celui de l'accueil ne change pas.
+- Blocs avec photo sur fond sable : moins de vide au-dessus et au-dessous.
+
 ## 24 décembre 2026
 
 - Contact et Rejoindre le vivier : deux phrases relues.

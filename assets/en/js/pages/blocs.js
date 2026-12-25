@@ -22,7 +22,7 @@ export const finDePage = (
   suites,
   [l, h] = ["Contact us", "/en/contact/"]
 ) => `<section class="ac fin"><div class="ac-in">
-<div class="fi-appel">${titre(appel, " ac-t--xl")}<a class="ac-bouton" href="${h}">${l} ${ARR}</a></div>
+<div class="fi-appel">${titre(appel)}<a class="ac-bouton" href="${h}">${l} ${ARR}</a></div>
 <h3 class="fi-sous">See also</h3>
 <div class="fi-suites fi-suites--3">${suites.map(([t, d, a]) => `<a href="${a}"><span class="fi-t">${t} ${ARR}</span><span class="fi-d">${esc(typo(d))}</span></a>`).join("")}</div>
 </div></section>`;

@@ -2396,27 +2396,41 @@ body {
   }
 }
 
-/* Fin de page */
+/* Fin de page : un bandeau court sur les pages intérieures, plus ample à l'accueil (.fin--grand) */
 .fin {
-  padding-block: clamp(88px, 11vw, 170px) clamp(56px, 6vw, 88px);
+  padding-block: clamp(52px, 5.4vw, 88px) clamp(44px, 4.4vw, 72px);
   background: var(--noir);
   color: #fff;
 }
-.ac-t--xl {
-  font-size: clamp(38px, 6.4vw, 92px);
-  max-width: 13ch;
+.fin .ac-t {
+  font-size: clamp(28px, 3.2vw, 48px);
+  max-width: 24ch;
 }
 .fi-appel {
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
+  align-items: center;
+  gap: 28px 36px;
+}
+.fi-sous {
+  margin: clamp(44px, 4.6vw, 72px) 0 18px;
+  font-size: var(--t-20);
+  font-weight: 700;
+}
+.fin--grand {
+  padding-block: clamp(88px, 11vw, 170px) clamp(56px, 6vw, 88px);
+}
+.fin--grand .ac-t {
+  font-size: clamp(38px, 6.4vw, 92px);
+  max-width: 13ch;
+}
+.fin--grand .fi-appel {
   align-items: end;
   gap: 36px;
 }
-.fi-sous {
+.fin--grand .fi-sous {
   margin: clamp(72px, 9vw, 140px) 0 22px;
-  font-size: var(--t-20);
-  font-weight: 700;
 }
 .fi-suites {
   display: grid;
@@ -3187,7 +3201,7 @@ body {
 
 .hg {
   background: var(--creme);
-  padding-block: clamp(72px, 9vw, 140px);
+  padding-block: clamp(52px, 5.4vw, 88px);
 }
 .hg-grille {
   display: grid;
@@ -6471,8 +6485,16 @@ body {
     transform: translateY(10px);
   }
 }
+/* Coordonnées et suite donnée : le titre accompagne la liste, il ne la domine pas */
+.hg--infos .hg-grille {
+  align-items: start;
+}
+.hg--infos .ac-t {
+  font-size: clamp(28px, 2.9vw, 37px);
+  max-width: 24ch;
+}
 .fo-infos div {
-  padding: 18px 0;
+  padding: 14px 0;
   border-top: 1px solid var(--sable-ombre);
 }
 .fo-infos dt {
