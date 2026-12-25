@@ -4457,8 +4457,8 @@ body {
 }
 @media (min-width: 900px) {
   .xs .hi-etapes {
-    --g: var(--retrait);
-    --d: clamp(32px, 5vw, 88px);
+    --g: clamp(28px, 3.4vw, 60px);
+    --d: clamp(28px, 4vw, 72px);
     padding: 0;
   }
   .xs .xs-e {
@@ -4592,8 +4592,296 @@ body {
   left: clamp(24px, 3vw, 48px);
   right: clamp(24px, 3vw, 48px);
   bottom: clamp(20px, 4vh, 40px);
-  font-size: var(--t-15);
-  color: var(--on-dark-muted);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 26px;
+  min-height: 1.5em;
+  font-size: var(--t-16);
+  line-height: 1.5;
+  color: var(--on-dark);
+}
+/* Les méthodes s'inscrivent une à une, au rythme de la lecture. */
+.xs-outils span {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  transition:
+    opacity 0.45s var(--ease),
+    transform 0.45s var(--ease);
+}
+.xs-outils span::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--orange-clair);
+}
+.xs-outils span:not(.est-dit) {
+  opacity: 0;
+  transform: translateY(12px);
+}
+.mvt .xs-nom .mot > span {
+  animation: mot-monte 0.7s var(--ease);
+}
+
+/* Trait de points entre deux sections (trait.js). Le bloc prend toute la largeur ; un panneau peut passer dessus. */
+.tc {
+  --tc-repos: var(--sable-moyen);
+  --tc-vif: var(--orange);
+  position: relative;
+  height: clamp(220px, 34vh, 330px);
+}
+.tc canvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+.xa > .tc {
+  margin-top: calc(-1 * clamp(80px, 10vw, 160px));
+}
+.xm > .tc {
+  margin-top: calc(-1 * clamp(80px, 10vw, 160px));
+  height: clamp(200px, 30vh, 290px);
+}
+
+/* Échelle de lecture (.xe) : le trait descend la page à gauche des étapes ; --lu va de 0 à n avec la lecture. */
+.xe {
+  --xe-x: 28px;
+}
+.xe ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.xe-l,
+.xe-l i {
+  position: absolute;
+  background: radial-gradient(circle, var(--sable-moyen) 1.7px, transparent 2.2px) center top / 13px 13px;
+}
+.xe-l i {
+  inset: 0;
+  background-image: radial-gradient(circle, var(--orange) 2.6px, transparent 3.1px);
+}
+.xe-p i {
+  position: absolute;
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  background: var(--orange);
+}
+.xe:not(.est-lue) .xe-p {
+  visibility: hidden;
+}
+@media (min-width: 900px) {
+  .xs {
+    --tc-x: 28px;
+    grid-template-columns: 56px minmax(0, 1fr) 42%;
+  }
+  .xs > .tc {
+    grid-area: 1 / 1 / 2 / 4;
+  }
+  .xs > .xe {
+    grid-area: 2 / 1;
+  }
+  .xs > .hi-etapes {
+    grid-area: 2 / 2;
+  }
+  /* Le panneau commence avec le trait, qui passe derrière lui. */
+  .xs > .hi-panneau {
+    grid-area: 1 / 3 / 3 / 4;
+    z-index: 2;
+  }
+  .xa {
+    --tc-x: 28px;
+  }
+  .xe-lu {
+    display: none;
+  }
+  .xe-in {
+    position: sticky;
+    top: var(--tete);
+    height: calc(100vh - var(--tete));
+    height: calc(100svh - var(--tete));
+  }
+  .xe-l {
+    top: 0;
+    bottom: 0;
+    left: calc(var(--xe-x) - 7px);
+    width: 13px;
+  }
+  .xe-l i {
+    clip-path: inset(0 0 calc(100% - var(--lu, 0) / var(--n) * 100%) 0);
+  }
+  .xe-p {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    pointer-events: none;
+    transform: translateY(calc(var(--lu, 0) / var(--n) * 100%));
+  }
+  .xe-p i {
+    top: -7px;
+    left: calc(var(--xe-x) - 8px);
+  }
+  .xe ol {
+    position: relative;
+    z-index: 1;
+    display: grid;
+    grid-template-rows: repeat(var(--n), 1fr);
+    height: 100%;
+  }
+  .xe li {
+    display: grid;
+    align-items: center;
+  }
+  .xe a {
+    position: relative;
+    display: block;
+    height: 32px;
+    overflow: hidden;
+    font-size: var(--t-14);
+    line-height: 1.3;
+    color: var(--text-muted);
+    text-indent: 100px;
+    white-space: nowrap;
+  }
+  /* Marque de l'expertise, sur le trait */
+  .xe a::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: calc(var(--xe-x) - 6px);
+    width: 11px;
+    height: 11px;
+    margin-top: -5.5px;
+    border: 2px solid var(--orange);
+    border-radius: 50%;
+    background: var(--bg);
+  }
+  .xe a[aria-current] {
+    font-weight: 700;
+    color: var(--text);
+  }
+}
+@media (min-width: 1200px) {
+  .xs {
+    grid-template-columns: 196px minmax(0, 1fr) 38%;
+  }
+  .xe a {
+    display: grid;
+    align-content: center;
+    height: 56px;
+    padding: 0 12px 0 calc(var(--xe-x) + 18px);
+    overflow: visible;
+    text-indent: 0;
+    white-space: normal;
+    transition: color 0.3s var(--ease);
+  }
+  .xe a:hover {
+    color: var(--orange);
+  }
+}
+@media (max-width: 899px) {
+  .xs > .tc {
+    --tc-x: 28px;
+    height: 150px;
+  }
+  .xa > .tc,
+  .xm > .tc {
+    height: 170px;
+  }
+  /* Sous l'en-tête : le nom de l'expertise lue et le trait, couché. */
+  .xe {
+    position: sticky;
+    top: var(--tete, 0px);
+    z-index: 3;
+    background: var(--noir);
+    color: #fff;
+  }
+  .xe-in {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    height: 44px;
+    padding-inline: var(--gutter);
+  }
+  .xe ol {
+    display: none;
+  }
+  .xe-lu {
+    flex: 1;
+    font-size: var(--t-14);
+    font-weight: 600;
+    white-space: nowrap;
+  }
+  .xe-l {
+    position: relative;
+    width: 104px;
+    height: 13px;
+    background-image: radial-gradient(circle, var(--sable-ombre) 1.7px, transparent 2.2px);
+    background-position: left center;
+  }
+  .xe-l i {
+    background-image: radial-gradient(circle, var(--orange-clair) 2.4px, transparent 2.9px);
+    background-position: left center;
+    clip-path: inset(0 calc(100% - var(--lu, 0) / var(--n) * 100%) 0 0);
+  }
+  .xe-p {
+    position: absolute;
+    right: var(--gutter);
+    width: 104px;
+    height: 13px;
+    transform: translateX(calc(var(--lu, 0) / var(--n) * 100%));
+  }
+  .xe-p i {
+    top: 0;
+    left: -6px;
+    width: 13px;
+    height: 13px;
+    background: var(--orange-clair);
+  }
+  .xs .hi-etape {
+    scroll-margin-top: calc(var(--tete, 0px) + 44px);
+  }
+  /* Le dessin au coin de la photo se remplit quand la photo s'ouvre. */
+  .mvt .xs-photo:has(picture.vu) + .xs-fig .est-vif {
+    animation: xp-geste 1.8s var(--ease) 0.4s backwards;
+  }
+}
+/* Geste des petits dessins : chacun se remplit dans son sens. */
+@keyframes xp-geste {
+  from {
+    clip-path: var(--geste);
+  }
+}
+.xp li,
+.xs-e {
+  --geste: inset(0 100% 0 0);
+}
+.xp li:nth-child(1),
+.xp li:nth-child(3),
+.xs-e:nth-child(1),
+.xs-e:nth-child(3) {
+  --geste: inset(0 0 100% 0);
+}
+.xp li:nth-child(2),
+.xs-e:nth-child(2) {
+  --geste: inset(100% 0 0 0);
+}
+.xp li:nth-child(6),
+.xs-e:nth-child(6) {
+  --geste: circle(0%);
+}
+.mvt .xo.suit .xp li.est-la .est-vif {
+  animation: xp-geste 1.8s var(--ease);
+}
+@media (scripting: none) {
+  .tc,
+  .xe {
+    display: none;
+  }
 }
 
 /* Mandats : une ligne par mandat, groupés par expertise, sur l'échelle des années (.md) */
