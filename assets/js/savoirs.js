@@ -11,6 +11,8 @@ import { $, calme, esc, typo } from "./outils.js";
 
 const DUREE = 900,
   RETARD = 320,
+  /* Étape suivante appelée avant la fin de la précédente : le dessin se place d'un trait, sans rester entre deux formes. */
+  VITE = 260,
   /* Le geste est complet aux deux tiers de l'étape ; les méthodes s'inscrivent dans sa seconde moitié. */
   FIN = 0.62,
   AMORCE = 0.5;
@@ -47,7 +49,8 @@ export function lancerSavoirs() {
     L = 0,
     H = 0,
     dpr = 1,
-    t0 = 0,
+    t0 = -Infinity,
+    duree = DUREE,
     tPrec = 0,
     geste = 1,
     vise = 1,
@@ -65,7 +68,7 @@ export function lancerSavoirs() {
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     ctx.clearRect(0, 0, L, H);
     for (const p of points) {
-      const q = borne((t - t0 - p.d) / DUREE),
+      const q = borne((t - t0 - p.d) / duree),
         k = doux(q),
         f = taille(geste, p.o);
       if (q < 1) encore = true;
@@ -93,7 +96,9 @@ export function lancerSavoirs() {
       r = (rayon(e.s) * cote) / 100,
       rangs = ordre(e.s),
       cibles = forme(e.s).map(([x, y, v], i) => [x0 + (x * cote) / 100, y0 + (y * cote) / 100, r, v, rangs[i]]),
-      avant = points.length;
+      avant = points.length,
+      vite = performance.now() - t0 < DUREE + RETARD;
+    duree = vite ? VITE : DUREE;
     t0 = performance.now();
     /* Points en trop : ils se réduisent sur place. Points manquants : ils naissent là où un autre se trouve. */
     points = Array.from({ length: Math.max(avant, cibles.length) }, (_, i) => {
@@ -116,7 +121,7 @@ export function lancerSavoirs() {
         r1,
         o,
         vif: v,
-        d: net ? -DUREE : ((i * 61) % 97) * (RETARD / 97)
+        d: net ? -duree : vite ? 0 : ((i * 61) % 97) * (RETARD / 97)
       };
     });
   }

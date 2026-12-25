@@ -4615,7 +4615,7 @@ body {
   --tc-repos: var(--sable-moyen);
   --tc-vif: var(--orange);
   position: relative;
-  height: clamp(260px, 46vh, 440px);
+  height: clamp(220px, 34vh, 330px);
 }
 .tc canvas {
   position: absolute;
@@ -4629,7 +4629,7 @@ body {
 }
 .xm > .tc {
   margin-top: calc(-1 * clamp(80px, 10vw, 160px));
-  height: clamp(220px, 36vh, 340px);
+  height: clamp(200px, 30vh, 290px);
 }
 
 /* Échelle de lecture (.xe) : le trait descend la page à gauche des étapes ; --lu va de 0 à n avec la lecture. */
@@ -4703,6 +4703,7 @@ body {
   .xe-p {
     position: absolute;
     inset: 0;
+    z-index: 2;
     pointer-events: none;
     transform: translateY(calc(var(--lu, 0) / var(--n) * 100%));
   }
@@ -4738,8 +4739,8 @@ body {
     position: absolute;
     top: 50%;
     left: calc(var(--xe-x) - 6px);
-    width: 7px;
-    height: 7px;
+    width: 11px;
+    height: 11px;
     margin-top: -5.5px;
     border: 2px solid var(--orange);
     border-radius: 50%;
@@ -4771,11 +4772,11 @@ body {
 @media (max-width: 899px) {
   .xs > .tc {
     --tc-x: 28px;
-    height: 190px;
+    height: 150px;
   }
   .xa > .tc,
   .xm > .tc {
-    height: 210px;
+    height: 170px;
   }
   /* Sous l'en-tête : le nom de l'expertise lue et le trait, couché. */
   .xe {
