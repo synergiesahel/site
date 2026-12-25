@@ -4,6 +4,7 @@ Une ligne par changement visible sur le site, la plus récente en haut.
 
 ## 25 décembre 2026
 
+- Impact, récit Tadrib & Khidmè : les 20 entreprises participent, les chiffres portent sur les dix-huit premières, et la dix-huitième séance a commencé (français et anglais).
 - Impact, récit HUB JEUNE : les dix modules sont tous cités, avec les trois niveaux d'alphabétisation (français et anglais).
 - Partage : les images d'aperçu de Contact et du vivier portent le titre actuel de ces pages, en français et en anglais.
 - Expertises : le panneau de droite devient une scène qui avance avec la lecture : le dessin se remplit point par point, puis les méthodes s'inscrivent une à une. La page anglaise suit.
