@@ -308,8 +308,8 @@ const SUITES = [
   ["Our stories", "Figures recorded on our assignments, with the method used.", "/en/impact/"],
   ["Join us", "Enumerators, supervisors, coaches and consultants across Chad.", "/en/join-our-roster/"]
 ];
-const fin = () => `<section class="ac fin"><div class="ac-in">
-<div class="fi-appel">${titre("Commission a study or an evaluation", "ac-t--xl")}<a class="ac-bouton" href="/en/contact/">Contact us ${ARR}</a></div>
+const fin = () => `<section class="ac fin fin--grand"><div class="ac-in">
+<div class="fi-appel">${titre("Commission a study or an evaluation")}<a class="ac-bouton" href="/en/contact/">Contact us ${ARR}</a></div>
 <h3 class="fi-sous">Find out more</h3>
 <div class="fi-suites">${SUITES.map(([t, d, h]) => `<a href="${h}"><span class="fi-t">${t} ${ARR}</span><span class="fi-d">${esc(d)}</span></a>`).join("")}</div>
 </div></section>`;

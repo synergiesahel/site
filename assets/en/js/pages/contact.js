@@ -30,7 +30,7 @@ export function pageContact() {
       note: "The button opens your email application with the message already filled in. No data is stored on this site.",
       panneau: DEPART.contact
     }) +
-    `<section class="ac hg"><div class="ac-in hg-grille"><div>${titre("A head office in N'Djaména, offices in the provinces")}
+    `<section class="ac hg hg--infos"><div class="ac-in hg-grille"><div>${titre("A head office in N'Djaména, offices in the provinces")}
 ${infos([
   ["Head office", "Chari Mongo, km 1, EET14, N'Djaména, Chad"],
   ["Provincial offices", "Sarh, Abéché and Am-Timan"],
