@@ -2198,7 +2198,7 @@ export default {
     "f": "marches-pertes-oranges-1000.jpg",
     "alt": "Un enquêteur accroupi parmi des oranges abîmées répandues au sol interroge une jeune vendeuse",
     "l": "Relevé des pertes : les fruits invendus sont comptés sur place.",
-    "c": "Photo Ludovic Failler",
+    "c": "Photo Synergie Sahel",
     "w": 1000,
     "h": 750
    }
@@ -2226,7 +2226,7 @@ export default {
     "f": "marches-arrivage-bananes-1000.jpg",
     "alt": "Des manutentionnaires déchargent un camion rempli de régimes de bananes ; un enquêteur au badge orange observe l'arrivage",
     "l": "Étude des marchés de N'Djaména : relevé des arrivages de bananes à l'aube.",
-    "c": "Photo Ludovic Failler",
+    "c": "Photo Synergie Sahel",
     "w": 1000,
     "h": 750
    },
@@ -2234,7 +2234,7 @@ export default {
     "f": "marches-pesee-marche-couvert-1000.jpg",
     "alt": "Trois enquêteurs au badge orange se tiennent près d'un étal en béton d'un marché couvert, une balance posée devant eux",
     "l": "Pesée des lots dans un marché couvert, pour établir le prix au kilogramme.",
-    "c": "Photo Ludovic Failler",
+    "c": "Photo Synergie Sahel",
     "w": 1000,
     "h": 750
    }

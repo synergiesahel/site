@@ -2198,7 +2198,7 @@ export default {
     "f": "marches-pertes-oranges-1000.jpg",
     "alt": "An enumerator crouching among spoiled oranges scattered on the ground interviews a young trader",
     "l": "Recording losses: unsold fruit is counted on the spot.",
-    "c": "Photo: Ludovic Failler",
+    "c": "Photo: Synergie Sahel",
     "w": 1000,
     "h": 750
    }
@@ -2226,7 +2226,7 @@ export default {
     "f": "marches-arrivage-bananes-1000.jpg",
     "alt": "Porters unload a truck full of banana bunches; an enumerator with an orange badge observes the delivery",
     "l": "N'Djaména markets study: recording banana deliveries at dawn.",
-    "c": "Photo: Ludovic Failler",
+    "c": "Photo: Synergie Sahel",
     "w": 1000,
     "h": 750
    },
@@ -2234,7 +2234,7 @@ export default {
     "f": "marches-pesee-marche-couvert-1000.jpg",
     "alt": "Three enumerators with orange badges stand by a concrete stall in a covered market, a scale in front of them",
     "l": "Weighing lots in a covered market to establish the price per kilogram.",
-    "c": "Photo: Ludovic Failler",
+    "c": "Photo: Synergie Sahel",
     "w": 1000,
     "h": 750
    }
