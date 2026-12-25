@@ -3291,7 +3291,7 @@ export default {
      {
       "h": "Des leçons à télécharger, puis à suivre hors connexion",
       "p": [
-       "En ligne depuis août 2026, HUB JEUNE propose dix modules : alphabétisation, éducation financière, compétences numériques, prévention des violences et quatre filières professionnelles, du maraîchage à l'élevage de petits ruminants. Les leçons peuvent être téléchargées puis suivies hors connexion.",
+       "En ligne depuis août 2026, HUB JEUNE propose dix modules : trois niveaux d'alphabétisation, l'éducation financière, les compétences numériques, la prévention des violences et quatre filières professionnelles, du maraîchage à l'élevage de petits ruminants. Les leçons peuvent être téléchargées puis suivies hors connexion.",
        "La plateforme a été réalisée pour l'unité de gestion du projet SWEDD+ par le Consortium Hub Jeune, dont Synergie Sahel est membre."
       ]
      },
