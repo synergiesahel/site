@@ -2,6 +2,10 @@
 
 Une ligne par changement visible sur le site, la plus récente en haut.
 
+## 25 décembre 2026
+
+- Impact, récit HUB JEUNE : les dix modules sont tous cités, avec les trois niveaux d'alphabétisation (français et anglais).
+
 ## 24 décembre 2026
 
 - Contact et Rejoindre le vivier : deux phrases relues.
