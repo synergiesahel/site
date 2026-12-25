@@ -3291,7 +3291,7 @@ export default {
      {
       "h": "Lessons to download, then follow offline",
       "p": [
-       "Online since August 2026, HUB JEUNE offers ten modules: literacy, financial education, digital skills, violence prevention and four vocational tracks, from market gardening to small-ruminant farming. Lessons can be downloaded, then followed offline.",
+       "Online since August 2026, HUB JEUNE offers ten modules: three levels of literacy, financial education, digital skills, violence prevention and four vocational tracks, from market gardening to small-ruminant farming. Lessons can be downloaded, then followed offline.",
        "The platform was built for the SWEDD+ project management unit by the Hub Jeune Consortium, of which Synergie Sahel is a member."
       ]
      },
