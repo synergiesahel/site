@@ -2,6 +2,10 @@
 
 Une ligne par changement visible sur le site, la plus récente en haut.
 
+## 25 décembre 2026
+
+- Partage : les images d'aperçu de Contact et du vivier portent le titre actuel de ces pages, en français et en anglais.
+
 ## 24 décembre 2026
 
 - Contact et Rejoindre le vivier : deux phrases relues.
