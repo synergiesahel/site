@@ -1,5 +1,6 @@
 // Rubrique Expertises (/expertises/) et page détaillée de chaque expertise (/expertises/<slug>/).
 // Chaque expertise a son dessin en points (formes.js) : fixe dans la page générée, animé par savoirs.js sur grand écran.
+// Un trait de points relie les sections (trait.js) et devient l'échelle de lecture des six expertises.
 // L'ouverture (relais.js), le chiffre en points, l'échelle des années et le défilé reprennent les blocs de l'accueil.
 import { DATA, PHOTOS } from "../donnees.js";
 import { dessin } from "../formes.js";
@@ -152,11 +153,22 @@ function resultat(s, { r, v }) {
 <p class="xs-cle">${esc(a.points.u)}. ${esc(v.replace("{n}", vif.toLocaleString("fr-FR")))}</p>
 <p class="xs-src">${esc(typo(p.cl))} · ${esc(p.an)} ${lienFleche("Le mandat", `/projets/?projet=${rang}`, { nom: `Le mandat : ${p.t}` })}</p></div>`;
 }
+/* Trait de points entre deux sections (trait.js) ; décor, rien à lire. */
+const trait = (t, relais) =>
+  `<div class="tc" data-trait="${t}"${relais ? " data-relais" : ""} aria-hidden="true"><canvas></canvas></div>`;
+/* Échelle de lecture : une marque par expertise, et le point vif que savoirs.js fait avancer. Sur petit écran, une barre. */
+const echelle =
+  () => `<nav class="xe" aria-label="Expertises de la page" style="--n:${DATA.expertises.length}"><div class="xe-in">
+<p class="xe-lu" aria-hidden="true">${esc(typo(DATA.expertises[0].k))}</p>
+<ol>${DATA.expertises.map(e => `<li><a href="#${e.s}">${esc(typo(e.k))}</a></li>`).join("")}</ol>
+<span class="xe-l" aria-hidden="true"><i></i></span><span class="xe-p" aria-hidden="true"><i></i></span></div></nav>`;
 const etapes = () => `<section class="ac hi xs">
+${trait("aller", true)}
+${echelle()}
 <ol class="hi-etapes">${DATA.expertises
   .map(e => {
     const x = etapeDe(e);
-    return `<li class="hi-etape xs-e xs-e--${x.c}" data-slug="${e.s}">
+    return `<li class="hi-etape xs-e xs-e--${x.c}" id="${e.s}" data-slug="${e.s}">
 ${FICHES[x.f] ? `<figure class="xs-photo">${image(x.f, x.c === "cote" ? "(max-width: 899px) 100vw, 28vw" : "(max-width: 899px) 100vw, 56vw", { pos: x.pos })}<figcaption>${legende(x.f)}</figcaption></figure>` : ""}
 <div class="xs-fig">${dessin(e.s, "xs-d")}</div>
 <div class="xs-h">${titre(x.t)}<p class="xs-k">${esc(typo(e.k))}</p></div>
@@ -185,7 +197,7 @@ function mandats() {
       cote = f - d > 3 ? "dans" : d > n - f ? "avant" : "apres";
     return `<li><a class="xa-ligne${recitDe(p) ? " a-recit" : ""}" href="/projets/?projet=${i}"><span class="xa-t">${esc(typo(p.t))}</span><span class="xa-m">${esc(typo(p.cl))} · ${esc(p.an)}</span><span class="md-axe" aria-hidden="true"><span class="xa-barre est-${cote}" style="grid-column:${d + 1}/${f + 1}"><i></i><span>${esc(typo(p.cl))}</span></span></span></a></li>`;
   };
-  return `<section class="ac xa"><div class="ac-in">
+  return `<section class="ac xa">${trait("retour")}<div class="ac-in">
 <div class="ac-tete">${titre(`Nos mandats depuis ${a0}, expertise par expertise`)}${lienFleche("Nos références", "/projets/")}</div>
 <div class="md" style="--n:${n}" data-debut="${a0}"><p class="xa-cle"><i></i>En orange, les mandats dont vous pouvez lire le récit.</p><div class="md-ans" aria-hidden="true">${Array.from({ length: n }, (_, i) => `<span style="grid-column:${i + 1}">${a0 + i}</span>`).join("")}</div>
 ${groupes.map(({ e, l }) => `<div class="xa-g"><h3 class="xa-k"><a href="/expertises/${e.s}/">${esc(typo(e.k))}</a></h3><ul>${l.map(ligne).join("")}</ul></div>`).join("")}</div></div></section>`;
@@ -213,7 +225,7 @@ function defile() {
 </section>`;
 }
 
-const methode = () => `<section class="ac xm"><div class="ac-in">
+const methode = () => `<section class="ac xm">${trait("lacet")}<div class="ac-in">
 <div class="ac-tete">${titre("Le\u00a0terrain d'abord, les\u00a0données en\u00a0une\u00a0semaine")}</div>
 <dl class="xm-g">${DATA.how.map(h => `<div class="xm-e"><dt>${engagement(h.b)}<span class="xm-n">${esc(h.b)}</span><span class="xm-t">${esc(typo(h.t))}</span></dt><dd>${esc(typo(h.d))}</dd></div>`).join("")}</dl>
 </div></section>`;
