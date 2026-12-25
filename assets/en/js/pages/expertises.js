@@ -158,7 +158,7 @@ const trait = (t, relais) =>
   `<div class="tc" data-trait="${t}"${relais ? " data-relais" : ""} aria-hidden="true"><canvas></canvas></div>`;
 /* Échelle de lecture : une marque par expertise, et le point vif que savoirs.js fait avancer. Sur petit écran, une barre. */
 const echelle =
-  () => `<nav class="xe" aria-label="Expertises de la page" style="--n:${DATA.expertises.length}"><div class="xe-in">
+  () => `<nav class="xe" aria-label="Areas of expertise on this page" style="--n:${DATA.expertises.length}"><div class="xe-in">
 <p class="xe-lu" aria-hidden="true">${esc(typo(DATA.expertises[0].k))}</p>
 <ol>${DATA.expertises.map(e => `<li><a href="#${e.s}">${esc(typo(e.k))}</a></li>`).join("")}</ol>
 <span class="xe-l" aria-hidden="true"><i></i></span><span class="xe-p" aria-hidden="true"><i></i></span></div></nav>`;
