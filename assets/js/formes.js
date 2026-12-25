@@ -112,3 +112,28 @@ export function dessin(s, cls) {
       .join("");
   return `<svg class="${cls}" viewBox="0 0 100 100" style="--ep:${(rayon(s) * 2).toFixed(2)}" aria-hidden="true" focusable="false"><path d="${trait(0)}"/><path class="est-vif" d="${trait(1)}"/></svg>`;
 }
+
+/* Ordre dans lequel un dessin se remplit, de 0 à 1 : le geste de chaque expertise. */
+const TOUR = 2 * Math.PI;
+const ORDRES = {
+  /* Du nord au sud, comme une équipe qui avance d'une localité à l'autre. */
+  "etudes-et-enquetes": (x, y) => y / 100,
+  /* Un palier après l'autre, chacun de bas en haut. */
+  "entrepreneuriat-et-incubation": (x, y) => {
+    const m = Math.floor(((x - 50) / PAS + 14.2) / 6);
+    return (m + (1 - (y - 9) / 82)) / 5;
+  },
+  /* Ligne à ligne, de gauche à droite. */
+  "assistance-technique": (x, y) => (Math.round((y - 5) / PAS) + x / 100) / 27,
+  /* Relevé après relevé. */
+  "suivi-evaluation": x => x / 100,
+  /* La leçon démarre, puis le texte se lit. */
+  "numerique-et-formation": (x, y, v) => (v ? (0.45 * (x - 30)) / 40 : y < 60 ? 0.1 : 0.45 + (0.55 * (y - 60)) / 40),
+  /* Un tour de parole. */
+  "genre-et-cohesion-sociale": (x, y) => ((Math.atan2(y - 50, x - 50) + TOUR * 1.25) % TOUR) / TOUR
+};
+/** Rang de chaque point dans le geste de l'expertise, de 0 (premier) à 1 (dernier). */
+export function ordre(s) {
+  const f = ORDRES[s] || ORDRES["etudes-et-enquetes"];
+  return forme(s).map(p => Math.min(1, Math.max(0, f(...p))));
+}

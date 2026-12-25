@@ -5,6 +5,8 @@ Une ligne par changement visible sur le site, la plus récente en haut.
 ## 25 décembre 2026
 
 - Partage : les images d'aperçu de Contact et du vivier portent le titre actuel de ces pages, en français et en anglais.
+- Expertises : le panneau de droite devient une scène qui avance avec la lecture : le dessin se remplit point par point, puis les méthodes s'inscrivent une à une. La page anglaise suit.
+- Expertises : une échelle, à gauche, montre l'expertise en cours et mène à chacune ; sur téléphone, une barre sous l'en-tête. Un trait de points relie les sections.
 
 ## 24 décembre 2026
 

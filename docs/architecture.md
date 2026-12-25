@@ -33,8 +33,9 @@ Navigateur : <adresse>/index.html ──► assets/js/main.js ──► chargerI
 | `carte-points.js` | Carte du Tchad en points, sur canevas, commune à « Notre histoire », à « Projets », à la « Cartographie », à « Contact » et au vivier. |
 | `parcours.js` | « Notre histoire » : la carte de points suit la lecture. |
 | `references.js` | « Projets » : filtres des références, et carte de points de la référence ou du domaine lu. |
-| `savoirs.js` | « Expertises » : à côté du texte, les mêmes points dessinent chaque expertise à son tour. |
-| `formes.js` | Les six dessins en points des expertises, calculés une fois : figure fixe dans les pages générées, points de départ de `savoirs.js`. |
+| `savoirs.js` | « Expertises » : à côté du texte, une scène fixe avance avec la lecture (dessin, geste, méthodes) ; l'échelle de gauche porte un point d'une expertise à l'autre. |
+| `trait.js` | Trait de points entre deux sections, allumé par le défilement ; réutilisable sur toute page (`<div class="tc" data-trait="…">`). |
+| `formes.js` | Les six dessins en points des expertises, calculés une fois : figure fixe dans les pages générées, points de départ de `savoirs.js` ; `ordre()` donne le geste qui remplit chaque dessin. |
 | `relais.js` | « Expertises » : à l'ouverture, une photo par expertise, six secondes chacune ; le survol ou le clavier choisit la photo, un bouton arrête le relais. |
 | `engagements.js` | Les quatre scènes en points de la méthode, calculées une fois dans les pages générées ; la feuille de style les anime à l'entrée dans l'écran. |
 | `reseau.js` | « Plateformes » : des fiches attendent dans quatre téléphones, puis rejoignent la base au retour du réseau. |
