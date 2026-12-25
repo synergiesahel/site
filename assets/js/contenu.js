@@ -2190,7 +2190,7 @@ export default {
     "f": "marches-enqueteur-tablette-1000.jpg",
     "alt": "Un enquêteur accroupi saisit un questionnaire sur sa tablette auprès d'une vendeuse qui dispose ses légumes sur une bâche",
     "l": "Entretien avec une vendeuse installée au bord de la route, réponses saisies sur tablette.",
-    "c": "Photo Ludovic Failler",
+    "c": "Photo Synergie Sahel",
     "w": 1000,
     "h": 750
    },

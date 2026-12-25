@@ -2190,7 +2190,7 @@ export default {
     "f": "marches-enqueteur-tablette-1000.jpg",
     "alt": "A crouching enumerator fills in a questionnaire on a tablet with a trader who is laying out her vegetables on a tarpaulin",
     "l": "Interview with a trader by the roadside, answers entered on a tablet.",
-    "c": "Photo: Ludovic Failler",
+    "c": "Photo: Synergie Sahel",
     "w": 1000,
     "h": 750
    },

@@ -4,6 +4,7 @@ Une ligne par changement visible sur le site, la plus récente en haut.
 
 ## 25 décembre 2026
 
+- Photo de l'entretien avec une vendeuse au bord de la route : créditée à Synergie Sahel sur toutes les pages (français et anglais).
 - Projets, série Karima : la période va jusqu'en 2027 et les 24 épisodes prévus pour les saisons 3 et 4 sont annoncés ; Accueil, Équipe et récit d'impact parlent des 25 premiers épisodes ou des deux premières saisons (français et anglais).
 - Impact, récit Tadrib & Khidmè : les 20 entreprises participent, les chiffres portent sur les dix-huit premières, et la dix-huitième séance a commencé (français et anglais).
 - Contact et Rejoindre le vivier : le bloc des coordonnées est resserré, son titre tient sur deux lignes et la photo s'aligne dessus.
