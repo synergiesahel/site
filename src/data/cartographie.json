@@ -45,7 +45,7 @@
       "dm": ["Secteur privé", "Finance et microfinance"],
       "s": "Projet MPME",
       "t": "Projet de développement et d'accès au financement des micro, petites et moyennes entreprises",
-      "b": ["Banque mondiale (IDA)"],
+      "b": ["Banque mondiale"],
       "op": "",
       "m": "100 millions de dollars US (don)",
       "an": "Approuvé le 31 octobre 2025",
@@ -142,10 +142,7 @@
         ],
         ["Évaluation du projet, AFD", "https://www.afd.fr/fr/ressources/evaluation-du-projet-bab-al-amal-tchad-ctd1190"]
       ],
-      "ct": [
-        "Agence AFD de N'Djaména, afdndjamena@afd.fr",
-        "https://www.afd.fr/fr/projets/projet-jeunesse-vers-emploi-durable"
-      ]
+      "ct": ["Agence AFD de N'Djaména", "https://www.afd.fr/fr/projets/projet-jeunesse-vers-emploi-durable"]
     },
     {
       "dm": ["Formation et emploi", "Jeunes et femmes"],
@@ -252,7 +249,7 @@
       ],
       "ss": true,
       "ct": [
-        "Youssouf Aware Neïssa, coordonnateur national ; unité de gestion : (+235) 22 53 10 56, sweddtchad@gmail.com",
+        "Youssouf Aware Neïssa, coordonnateur national",
         "https://www.gtai.de/de/trade/tschad/ausschreibungen-projekte/consulting-kommunikationsdienstleistungen-frauenfoerderung--2022158"
       ]
     },
@@ -497,7 +494,7 @@
         ]
       ],
       "ct": [
-        "Léonard Soulgan, directeur général de Job Booster Tchad",
+        "Léonard Soulgan, directeur général de Job Booster Chad",
         "https://www.alwihdainfo.com/tchad-yali-tchad-et-job-booster-lancent-un-programme-de-formation-pour-l-auto-emploi-des-jeunes-a142122/"
       ]
     },
@@ -614,7 +611,7 @@
       "d": "Multiplication de semences par les exploitations familiales, source d'auto-emploi pour les femmes et les jeunes.",
       "src": [["Fiche projet de la DDC", "https://www.eda.admin.ch/dezaprojects/SDC/en/2013/7F08691/phase2.html"]],
       "ct": [
-        "Bureau de la coopération suisse au Tchad, +235 22 51 73 14, ndjamena@eda.admin.ch",
+        "Bureau de la coopération suisse au Tchad",
         "https://www.dfae.admin.ch/dam/countries/countries-content/chad/fr/Fiches_de_projets.pdf"
       ]
     },
@@ -622,7 +619,7 @@
       "dm": ["Agriculture et agroalimentaire", "Secteur privé", "Réfugiés et résilience"],
       "s": "ProAGRI",
       "t": "Projet d'agrobusiness et de transformation rurale inclusive au Tchad",
-      "b": ["Banque mondiale (IDA)"],
+      "b": ["Banque mondiale"],
       "op": "Gouvernement du Tchad, avec le PAM et l'UNOPS pour certains volets",
       "m": "150 millions de dollars US",
       "an": "Approuvé le 25 avril 2024, durée de 6 ans",
@@ -655,7 +652,7 @@
       "dm": ["Agriculture et agroalimentaire", "Réfugiés et résilience"],
       "s": "PRSA",
       "t": "Programme de résilience du système alimentaire en Afrique de l'Ouest, phase 2",
-      "b": ["Banque mondiale (IDA)"],
+      "b": ["Banque mondiale"],
       "op": "Ministère chargé de l'Agriculture, avec l'UNOPS",
       "m": "315 millions de dollars US pour trois pays (Tchad, Ghana, Sierra Leone)",
       "an": "Approuvé le 29 juillet 2022",
@@ -697,7 +694,7 @@
       "dm": ["Élevage et pastoralisme", "Secteur privé"],
       "s": "PRAPS-2",
       "t": "Projet régional d'appui au pastoralisme au Sahel, phase 2",
-      "b": ["Banque mondiale (IDA)"],
+      "b": ["Banque mondiale"],
       "op": "Ministère de l'Élevage et des Productions animales",
       "m": "100 millions de dollars US pour le Tchad, sur 375 millions pour six pays",
       "an": "Lancé le 10 janvier 2023, durée de 6 ans",
@@ -818,7 +815,7 @@
       "dm": ["Agriculture et agroalimentaire"],
       "s": "ProPAD",
       "t": "Projet de renforcement de la résilience climatique et de la productivité agricole durable",
-      "b": ["Banque mondiale (IDA)"],
+      "b": ["Banque mondiale"],
       "op": "Ministère chargé de l'Agriculture",
       "m": "41 millions de dollars US (don)",
       "an": "2018-2023, clôture opérationnelle en décembre 2023",

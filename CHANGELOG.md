@@ -4,6 +4,10 @@ Une ligne par changement visible sur le site, la plus récente en haut.
 
 ## 25 décembre 2026
 
+- Équipe : le directeur des programmes est nommé Ibrahim Kabo (français et anglais).
+- Projets, Notre histoire, Équipe et Expertises : titre exact de la Politique nationale de l'entrepreneuriat des jeunes ; étude GraduJeunes, formation de 225 jeunes et biographie de la directrice générale précisées (français et anglais).
+- Impact : RENFORT est daté d'octobre 2025, Tadrib & Khidmè de juillet 2026 (français et anglais).
+- Cartographie : la Banque mondiale est comptée une seule fois, soit 21 bailleurs ; téléphones et courriels se lisent sur les pages sources (français et anglais).
 - Photos de l'étude des marchés : toutes créditées à Synergie Sahel (français et anglais).
 - Projets, série Karima : la période va jusqu'en 2027 et les 24 épisodes prévus pour les saisons 3 et 4 sont annoncés ; Accueil, Équipe et récit d'impact parlent des 25 premiers épisodes ou des deux premières saisons (français et anglais).
 - Impact, récit Tadrib & Khidmè : les 20 entreprises participent, les chiffres portent sur les dix-huit premières, et la dix-huitième séance a commencé (français et anglais).
@@ -126,7 +130,7 @@ Une ligne par changement visible sur le site, la plus récente en haut.
 - Projets : jointures mécaniques comme sur Expertises. Des engrenages sont posés à cheval sur la frontière entre les blocs de domaines et la liste des références, puis entre les références et « Voir aussi » ; la jointure suit la couleur des derniers blocs sur ordinateur, tablette et téléphone.
 - Expertises : la section Méthode passe en quatre blocs de couleur, du brun sombre au brun clair (70/30, 23, J+7, 1:1), comme les chiffres clés de la page Impact.
 - Transitions : entre deux sections de même fond, une transition mécanique (deux engrenages qui tournent sur une crémaillère) remplace le fil et les points, sur toutes les pages. Les vagues de couleur restent aux changements de fond.
-- Équipe : nouvelles biographies d'Ibrahim Kabo Gari Togbao et de Nadia Traoré (formation de Nadia Traoré ajoutée) ; les biographies s'affichent désormais en plusieurs paragraphes.
+- Équipe : nouvelles biographies d'Ibrahim Kabo et de Nadia Traoré (formation de Nadia Traoré ajoutée) ; les biographies s'affichent désormais en plusieurs paragraphes.
 
 ## 10 décembre 2026
 
@@ -134,7 +138,7 @@ Une ligne par changement visible sur le site, la plus récente en haut.
 - Plateformes : la gamme est présentée dans une scène à barre latérale. Sur grand écran, la scène reste fixe et chaque plateforme prend le relais au défilement, avec une jauge par plateforme ; un clic dans la barre y mène directement. Chaque fiche est un bloc de couleur avec ses trois chiffres en blocs. Sur mobile, la barre devient horizontale (clic ou glissé du doigt).
 - Équipe : la liste verticale est remplacée par quatre blocs de couleur servant d'onglets (Direction, Board consultatif, Équipe, Consultants associés). Une barre horizontale de profils choisit la fiche affichée dans un panneau de la même couleur ; les fiches défilent seules (jauge de progression), s'arrêtent au survol et au premier clic, et se pilotent aussi au clavier. Les consultants associés se parcourent par domaine.
 - Impact, récit RENFORT Salamat : 480 agri-preneurs accompagnés au Salamat (le chiffre de 58 correspond à la première cohorte diagnostiquée) ; chiffre clé, chapô et carrousel corrigés.
-- Équipe : nouvelles biographies de la direction (Kadidja Kadi Kriga, directrice générale ; Ibrahim Kabo Gari Togbao, directeur des programmes ; Nadia Traoré, directrice des programmes numériques). Le site parle désormais de Synergie Sahel comme d'une « organisation » et non plus d'un « cabinet » (titres, descriptions, image de partage, fiches de l'équipe).
+- Équipe : nouvelles biographies de la direction (Kadidja Kadi Kriga, directrice générale ; Ibrahim Kabo, directeur des programmes ; Nadia Traoré, directrice des programmes numériques). Le site parle désormais de Synergie Sahel comme d'une « organisation » et non plus d'un « cabinet » (titres, descriptions, image de partage, fiches de l'équipe).
 - Impact : carrousel de photos de terrain (chaque photo ouvre son récit), chiffres clés en quatre blocs de couleur et récits en blocs sur deux colonnes, sur le modèle du C-VIT. Photo retirée de la page Équipe.
 - Photos de terrain de Synergie Sahel ajoutées : carrousel de l'accueil (formation en aviculture), récit RENFORT Salamat, page Impact, expertises Entrepreneuriat et incubation, Numérique et formation, Genre et cohésion sociale, pages Histoire et Équipe.
 - Photos : quatre photos des ateliers de dissémination OTFIP de 2024 (Pala, Bol, Faya), deux sur la page Études et enquêtes et deux sur la page Assistance technique, au format portrait et avec des légendes construites comme celles des autres photos du site.
