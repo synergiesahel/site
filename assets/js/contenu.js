@@ -400,10 +400,10 @@ export default {
    "th": "Études et enquêtes",
    "an": "2025",
    "cl": "BOMA",
-   "zo": "Zones d'accueil et de réfugiés",
+   "zo": "Zones d'accueil des réfugiés",
    "prov": [],
    "d": "Étude de base complémentaire sur les dynamiques économiques, le genre et l'accès aux services.",
-   "re": "24 groupes de discussion, 10 entretiens clés, rapport livré"
+   "re": "24 groupes de discussion, 10 entretiens avec des informateurs clés, rapport livré"
   },
   {
    "t": "Renforcement de 216 associations villageoises",
@@ -416,13 +416,13 @@ export default {
    "re": "216 associations renforcées"
   },
   {
-   "t": "Politique nationale d'entrepreneuriat des jeunes",
+   "t": "Politique nationale de l'entrepreneuriat des jeunes",
    "th": "Assistance technique",
    "an": "2024",
    "cl": "SWEDD II · Banque mondiale",
    "zo": "Nationale",
    "nat": true,
-   "d": "Coordination de l'équipe d'experts et rédaction du document de politique nationale visant 500 000 entreprises.",
+   "d": "Coordination de l'équipe d'experts et rédaction du document de politique nationale 2025-2029.",
    "re": "Politique validée en atelier en 2024 ; plan d'action et note de plaidoyer rédigés"
   },
   {
@@ -671,7 +671,7 @@ export default {
     "s": "Projet MPME",
     "t": "Projet de développement et d'accès au financement des micro, petites et moyennes entreprises",
     "b": [
-     "Banque mondiale (IDA)"
+     "Banque mondiale"
     ],
     "op": "",
     "m": "100 millions de dollars US (don)",
@@ -801,7 +801,7 @@ export default {
      ]
     ],
     "ct": [
-     "Agence AFD de N'Djaména, afdndjamena@afd.fr",
+     "Agence AFD de N'Djaména",
      "https://www.afd.fr/fr/projets/projet-jeunesse-vers-emploi-durable"
     ]
    },
@@ -990,7 +990,7 @@ export default {
     ],
     "ss": true,
     "ct": [
-     "Youssouf Aware Neïssa, coordonnateur national ; unité de gestion : (+235) 22 53 10 56, sweddtchad@gmail.com",
+     "Youssouf Aware Neïssa, coordonnateur national",
      "https://www.gtai.de/de/trade/tschad/ausschreibungen-projekte/consulting-kommunikationsdienstleistungen-frauenfoerderung--2022158"
     ]
    },
@@ -1311,7 +1311,7 @@ export default {
      ]
     ],
     "ct": [
-     "Léonard Soulgan, directeur général de Job Booster Tchad",
+     "Léonard Soulgan, directeur général de Job Booster Chad",
      "https://www.alwihdainfo.com/tchad-yali-tchad-et-job-booster-lancent-un-programme-de-formation-pour-l-auto-emploi-des-jeunes-a142122/"
     ]
    },
@@ -1471,7 +1471,7 @@ export default {
      ]
     ],
     "ct": [
-     "Bureau de la coopération suisse au Tchad, +235 22 51 73 14, ndjamena@eda.admin.ch",
+     "Bureau de la coopération suisse au Tchad",
      "https://www.dfae.admin.ch/dam/countries/countries-content/chad/fr/Fiches_de_projets.pdf"
     ]
    },
@@ -1484,7 +1484,7 @@ export default {
     "s": "ProAGRI",
     "t": "Projet d'agrobusiness et de transformation rurale inclusive au Tchad",
     "b": [
-     "Banque mondiale (IDA)"
+     "Banque mondiale"
     ],
     "op": "Gouvernement du Tchad, avec le PAM et l'UNOPS pour certains volets",
     "m": "150 millions de dollars US",
@@ -1528,7 +1528,7 @@ export default {
     "s": "PRSA",
     "t": "Programme de résilience du système alimentaire en Afrique de l'Ouest, phase 2",
     "b": [
-     "Banque mondiale (IDA)"
+     "Banque mondiale"
     ],
     "op": "Ministère chargé de l'Agriculture, avec l'UNOPS",
     "m": "315 millions de dollars US pour trois pays (Tchad, Ghana, Sierra Leone)",
@@ -1578,7 +1578,7 @@ export default {
     "s": "PRAPS-2",
     "t": "Projet régional d'appui au pastoralisme au Sahel, phase 2",
     "b": [
-     "Banque mondiale (IDA)"
+     "Banque mondiale"
     ],
     "op": "Ministère de l'Élevage et des Productions animales",
     "m": "100 millions de dollars US pour le Tchad, sur 375 millions pour six pays",
@@ -1730,7 +1730,7 @@ export default {
     "s": "ProPAD",
     "t": "Projet de renforcement de la résilience climatique et de la productivité agricole durable",
     "b": [
-     "Banque mondiale (IDA)"
+     "Banque mondiale"
     ],
     "op": "Ministère chargé de l'Agriculture",
     "m": "41 millions de dollars US (don)",
@@ -1895,7 +1895,7 @@ export default {
     "+15 %",
     "de chiffre d'affaires pour 450 producteurs"
    ],
-   "tx": "Pendant quatre ans, 450 producteurs maraîchers et avicoles sont suivis pour Job Booster (Woord en Daad). À la fin du mandat, leur chiffre d'affaires a progressé de 15 %. Sur la même période, 225 jeunes sont formés ou accompagnés vers l'emploi."
+   "tx": "Pendant quatre ans, 450 producteurs maraîchers et avicoles sont suivis pour Job Booster (Woord en Daad). À la fin du mandat, leur chiffre d'affaires a progressé de 15 %. Sur la même période, dans tout le pays, 225 jeunes sont formés ou accompagnés vers l'emploi."
   },
   {
    "an": "2024-2025",
@@ -1904,14 +1904,14 @@ export default {
    "nat": true,
    "reunies": true,
    "refs": [
-    "Politique nationale d'entrepreneuriat des jeunes",
+    "Politique nationale de l'entrepreneuriat des jeunes",
     "Opérationnalisation de la SNEF et du CNEF"
    ],
    "ch": [
     "23",
     "provinces réunies en atelier national"
    ],
-   "tx": "La Politique nationale d'entrepreneuriat des jeunes est validée en atelier en 2024 ; nous rédigeons aussi son plan d'action et une note de plaidoyer. En 2025, l'atelier national sur l'entrepreneuriat féminin réunit les 23 provinces. Il en sort une note conceptuelle validée et une feuille de route pour 2026-2030."
+   "tx": "La Politique nationale de l'entrepreneuriat des jeunes est validée en atelier en 2024 ; nous rédigeons aussi son plan d'action et une note de plaidoyer. En 2025, l'atelier national sur l'entrepreneuriat féminin réunit les 23 provinces. Il en sort une note conceptuelle validée et une feuille de route pour 2026-2030."
   },
   {
    "an": "2024-2026",
@@ -2190,7 +2190,7 @@ export default {
     "f": "marches-enqueteur-tablette-1000.jpg",
     "alt": "Un enquêteur accroupi saisit un questionnaire sur sa tablette auprès d'une vendeuse qui dispose ses légumes sur une bâche",
     "l": "Entretien avec une vendeuse installée au bord de la route, réponses saisies sur tablette.",
-    "c": "Photo Ludovic Failler",
+    "c": "Photo Synergie Sahel",
     "w": 1000,
     "h": 750
    },
@@ -2198,7 +2198,7 @@ export default {
     "f": "marches-pertes-oranges-1000.jpg",
     "alt": "Un enquêteur accroupi parmi des oranges abîmées répandues au sol interroge une jeune vendeuse",
     "l": "Relevé des pertes : les fruits invendus sont comptés sur place.",
-    "c": "Photo Ludovic Failler",
+    "c": "Photo Synergie Sahel",
     "w": 1000,
     "h": 750
    }
@@ -2226,7 +2226,7 @@ export default {
     "f": "marches-arrivage-bananes-1000.jpg",
     "alt": "Des manutentionnaires déchargent un camion rempli de régimes de bananes ; un enquêteur au badge orange observe l'arrivage",
     "l": "Étude des marchés de N'Djaména : relevé des arrivages de bananes à l'aube.",
-    "c": "Photo Ludovic Failler",
+    "c": "Photo Synergie Sahel",
     "w": 1000,
     "h": 750
    },
@@ -2234,7 +2234,7 @@ export default {
     "f": "marches-pesee-marche-couvert-1000.jpg",
     "alt": "Trois enquêteurs au badge orange se tiennent près d'un étal en béton d'un marché couvert, une balance posée devant eux",
     "l": "Pesée des lots dans un marché couvert, pour établir le prix au kilogramme.",
-    "c": "Photo Ludovic Failler",
+    "c": "Photo Synergie Sahel",
     "w": 1000,
     "h": 750
    }
@@ -2269,14 +2269,14 @@ export default {
      {
       "fonction": "Directrice générale",
       "nom": "Kadidja Kadi Kriga",
-      "parcours": "Juriste spécialisée en gestion des risques et des crises, Kadidja Kadi Kriga dirige Synergie Sahel depuis octobre 2024 et représente l'organisation auprès de ses partenaires. Titulaire d'un master en gestion globale des risques et des crises de l'Université Senghor d'Alexandrie, elle a été instructrice à l'École de maintien de la paix Alioune Blondin Beye de Bamako, après des débuts dans les télécommunications et l'immobilier. Elle coordonne les enquêtes de terrain de l'organisation et les projets que Synergie Sahel met en œuvre avec la Banque mondiale (SWEDD+, SWEDD II, PRSA), l'Union européenne (Coginta), l'AFD (AT EDIFIS) et le FIDA (RENFORT).",
+      "parcours": "Juriste spécialisée en gestion des risques et des crises, Kadidja Kadi Kriga dirige Synergie Sahel depuis octobre 2024 et représente l'organisation auprès de ses partenaires. Titulaire d'un master en gestion globale des risques et des crises de l'Université Senghor d'Alexandrie, elle a été instructrice à l'École de maintien de la paix Alioune Blondin Beye de Bamako, après des débuts dans les télécommunications et l'immobilier. Elle coordonne les enquêtes de terrain de l'organisation et les projets que Synergie Sahel met en œuvre avec la Banque mondiale (SWEDD+, SWEDD II), l'Union européenne (Coginta), l'AFD (AT EDIFIS) et le FIDA (RENFORT).",
       "linkedin": "https://www.linkedin.com/in/kadidja-kadi-kriga-46375b16b/",
       "photo": "kadidja-kadi-kriga.jpg"
      },
      {
       "fonction": "Directeur des programmes",
-      "nom": "Ibrahim Kabo Gari Togbao",
-      "parcours": "Ibrahim Kabo Gari Togbao dirige les programmes de Synergie Sahel. Il apporte une expérience des politiques publiques, des projets numériques et du développement du secteur privé au Sahel et en Afrique centrale.\n\nÀ la Delivery Unit du ministère de la Santé publique du Tchad, il a appuyé des programmes d'amélioration du système de santé. Avant cela, il a coordonné pour le gouvernement le développement des zones économiques, élaboré la Politique nationale d'entrepreneuriat des jeunes et mis à jour la Stratégie nationale de l'entrepreneuriat.\n\nÉconomiste-statisticien, il est diplômé de l'Université Cheikh Anta Diop de Dakar en économétrie et en banque et finance.",
+      "nom": "Ibrahim Kabo",
+      "parcours": "Ibrahim Kabo dirige les programmes de Synergie Sahel. Il apporte une expérience des politiques publiques, des projets numériques et du développement du secteur privé au Sahel et en Afrique centrale.\n\nÀ la Delivery Unit du ministère de la Santé publique du Tchad, il a appuyé des programmes d'amélioration du système de santé. Avant cela, il a coordonné pour le gouvernement le développement des zones économiques, élaboré la Politique nationale de l'entrepreneuriat des jeunes et mis à jour la Stratégie nationale de l'entrepreneuriat.\n\nÉconomiste-statisticien, il est diplômé de l'Université Cheikh Anta Diop de Dakar en économétrie et en banque et finance.",
       "linkedin": "https://www.linkedin.com/in/ibrahim-kabo-b36235108/",
       "photo": "ibrahim-kabo-gari.jpg"
      },
@@ -2837,7 +2837,7 @@ export default {
     "programme": "Tadrib & Khidmè",
     "partenaires": "AICS, Fondation ACRA, BECK SARL, Tanalah Monitoring",
     "zone": "N'Djaména, Moundou, Sarh",
-    "periode": "Juillet à décembre 2026",
+    "periode": "Depuis juillet 2026",
     "une": {
      "n": "18",
      "l": "plans d'action préparés avec les directions d'entreprises de N'Djaména, Moundou et Sarh"
@@ -3030,7 +3030,7 @@ export default {
     "programme": "RENFORT",
     "partenaires": "FIDA, FEM, Union européenne",
     "zone": "Province du Salamat",
-    "periode": "Depuis janvier 2026",
+    "periode": "Depuis octobre 2025",
     "une": {
      "n": "480",
      "l": "agri-preneurs accompagnés au Salamat par notre centre d'incubation d'Am-Timan"

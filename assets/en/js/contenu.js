@@ -400,7 +400,7 @@ export default {
    "th": "Studies and surveys",
    "an": "2025",
    "cl": "BOMA",
-   "zo": "Host and refugee areas",
+   "zo": "Refugee-hosting areas",
    "prov": [],
    "d": "Supplementary baseline study on economic dynamics, gender and access to services.",
    "re": "24 focus group discussions, 10 key informant interviews, report delivered"
@@ -422,7 +422,7 @@ export default {
    "cl": "SWEDD II · World Bank",
    "zo": "National",
    "nat": true,
-   "d": "Coordination of the team of experts and drafting of the national policy document, which targets 500,000 businesses.",
+   "d": "Coordination of the team of experts and drafting of the 2025-2029 national policy document.",
    "re": "Policy validated at a workshop in 2024; action plan and advocacy brief drafted"
   },
   {
@@ -671,7 +671,7 @@ export default {
     "s": "MSME Project",
     "t": "Micro, Small and Medium Enterprises (MSME) Development and Access to Finance Project",
     "b": [
-     "World Bank (IDA)"
+     "World Bank"
     ],
     "op": "",
     "m": "USD 100 million (grant)",
@@ -801,7 +801,7 @@ export default {
      ]
     ],
     "ct": [
-     "AFD office in N'Djaména, afdndjamena@afd.fr",
+     "AFD office in N'Djaména",
      "https://www.afd.fr/fr/projets/projet-jeunesse-vers-emploi-durable"
     ]
    },
@@ -990,7 +990,7 @@ export default {
     ],
     "ss": true,
     "ct": [
-     "Youssouf Aware Neïssa, national coordinator; project management unit: (+235) 22 53 10 56, sweddtchad@gmail.com",
+     "Youssouf Aware Neïssa, national coordinator",
      "https://www.gtai.de/de/trade/tschad/ausschreibungen-projekte/consulting-kommunikationsdienstleistungen-frauenfoerderung--2022158"
     ]
    },
@@ -1471,7 +1471,7 @@ export default {
      ]
     ],
     "ct": [
-     "Swiss Cooperation Office in Chad, +235 22 51 73 14, ndjamena@eda.admin.ch",
+     "Swiss Cooperation Office in Chad",
      "https://www.dfae.admin.ch/dam/countries/countries-content/chad/fr/Fiches_de_projets.pdf"
     ]
    },
@@ -1484,7 +1484,7 @@ export default {
     "s": "ProAGRI",
     "t": "Chad Agribusiness and Rural Transformation Project",
     "b": [
-     "World Bank (IDA)"
+     "World Bank"
     ],
     "op": "Government of Chad, with WFP and UNOPS for some components",
     "m": "USD 150 million",
@@ -1528,7 +1528,7 @@ export default {
     "s": "FSRP (PRSA)",
     "t": "West Africa Food System Resilience Program (FSRP), phase 2",
     "b": [
-     "World Bank (IDA)"
+     "World Bank"
     ],
     "op": "Ministry in charge of agriculture, with UNOPS",
     "m": "USD 315 million for three countries (Chad, Ghana, Sierra Leone)",
@@ -1578,7 +1578,7 @@ export default {
     "s": "PRAPS-2",
     "t": "Second Regional Sahel Pastoralism Support Project",
     "b": [
-     "World Bank (IDA)"
+     "World Bank"
     ],
     "op": "Ministry of Livestock and Animal Production",
     "m": "USD 100 million for Chad, out of USD 375 million for six countries",
@@ -1730,7 +1730,7 @@ export default {
     "s": "ProPAD",
     "t": "Climate Resilient Agriculture and Productivity Enhancement Project",
     "b": [
-     "World Bank (IDA)"
+     "World Bank"
     ],
     "op": "Ministry in charge of agriculture",
     "m": "USD 41 million (grant)",
@@ -1895,7 +1895,7 @@ export default {
     "+15%",
     "in turnover for 450 producers"
    ],
-   "tx": "For four years, 450 vegetable and poultry producers received support under Job Booster (Woord en Daad). By the end of the assignment, their turnover had grown by 15%. Over the same period, 225 young people were trained or supported into employment."
+   "tx": "For four years, 450 vegetable and poultry producers received support under Job Booster (Woord en Daad). By the end of the assignment, their turnover had grown by 15%. Over the same period, 225 young people across the country were trained or supported into employment."
   },
   {
    "an": "2024-2025",
@@ -2190,7 +2190,7 @@ export default {
     "f": "marches-enqueteur-tablette-1000.jpg",
     "alt": "A crouching enumerator fills in a questionnaire on a tablet with a trader who is laying out her vegetables on a tarpaulin",
     "l": "Interview with a trader by the roadside, answers entered on a tablet.",
-    "c": "Photo: Ludovic Failler",
+    "c": "Photo: Synergie Sahel",
     "w": 1000,
     "h": 750
    },
@@ -2198,7 +2198,7 @@ export default {
     "f": "marches-pertes-oranges-1000.jpg",
     "alt": "An enumerator crouching among spoiled oranges scattered on the ground interviews a young trader",
     "l": "Recording losses: unsold fruit is counted on the spot.",
-    "c": "Photo: Ludovic Failler",
+    "c": "Photo: Synergie Sahel",
     "w": 1000,
     "h": 750
    }
@@ -2226,7 +2226,7 @@ export default {
     "f": "marches-arrivage-bananes-1000.jpg",
     "alt": "Porters unload a truck full of banana bunches; an enumerator with an orange badge observes the delivery",
     "l": "N'Djaména markets study: recording banana deliveries at dawn.",
-    "c": "Photo: Ludovic Failler",
+    "c": "Photo: Synergie Sahel",
     "w": 1000,
     "h": 750
    },
@@ -2234,7 +2234,7 @@ export default {
     "f": "marches-pesee-marche-couvert-1000.jpg",
     "alt": "Three enumerators with orange badges stand by a concrete stall in a covered market, a scale in front of them",
     "l": "Weighing lots in a covered market to establish the price per kilogram.",
-    "c": "Photo: Ludovic Failler",
+    "c": "Photo: Synergie Sahel",
     "w": 1000,
     "h": 750
    }
@@ -2269,14 +2269,14 @@ export default {
      {
       "fonction": "Executive Director",
       "nom": "Kadidja Kadi Kriga",
-      "parcours": "A legal expert specialising in risk and crisis management, Kadidja Kadi Kriga has led Synergie Sahel since October 2024 and represents the organisation in its dealings with partners. She holds a master's degree in global risk and crisis management from Senghor University in Alexandria and was an instructor at the Alioune Blondin Beye Peacekeeping School in Bamako, after starting her career in telecommunications and real estate. She coordinates the organisation's field surveys and the projects that Synergie Sahel implements with the World Bank (SWEDD+, SWEDD II, FSRP), the European Union (Coginta), AFD (AT EDIFIS) and IFAD (RENFORT).",
+      "parcours": "A legal expert specialising in risk and crisis management, Kadidja Kadi Kriga has led Synergie Sahel since October 2024 and represents the organisation in its dealings with partners. She holds a master's degree in global risk and crisis management from Senghor University in Alexandria and was an instructor at the Alioune Blondin Beye Peacekeeping School in Bamako, after starting her career in telecommunications and real estate. She coordinates the organisation's field surveys and the projects that Synergie Sahel implements with the World Bank (SWEDD+, SWEDD II), the European Union (Coginta), AFD (AT EDIFIS) and IFAD (RENFORT).",
       "linkedin": "https://www.linkedin.com/in/kadidja-kadi-kriga-46375b16b/",
       "photo": "kadidja-kadi-kriga.jpg"
      },
      {
       "fonction": "Director of Programmes",
-      "nom": "Ibrahim Kabo Gari Togbao",
-      "parcours": "Ibrahim Kabo Gari Togbao directs the programmes of Synergie Sahel. He brings experience of public policy, digital projects and private sector development in the Sahel and Central Africa.\n\nAt the Delivery Unit of Chad's Ministry of Public Health, he supported programmes to improve the health system. Before that, he coordinated the development of economic zones for the government, drew up the National Policy on Youth Entrepreneurship and updated the National Entrepreneurship Strategy.\n\nAn economist and statistician, he holds degrees in econometrics and in banking and finance from Cheikh Anta Diop University in Dakar.",
+      "nom": "Ibrahim Kabo",
+      "parcours": "Ibrahim Kabo directs the programmes of Synergie Sahel. He brings experience of public policy, digital projects and private sector development in the Sahel and Central Africa.\n\nAt the Delivery Unit of Chad's Ministry of Public Health, he supported programmes to improve the health system. Before that, he coordinated the development of economic zones for the government, drew up the National Policy on Youth Entrepreneurship and updated the National Entrepreneurship Strategy.\n\nAn economist and statistician, he holds degrees in econometrics and in banking and finance from Cheikh Anta Diop University in Dakar.",
       "linkedin": "https://www.linkedin.com/in/ibrahim-kabo-b36235108/",
       "photo": "ibrahim-kabo-gari.jpg"
      },
@@ -2837,7 +2837,7 @@ export default {
     "programme": "Tadrib & Khidmè",
     "partenaires": "AICS, ACRA Foundation, BECK SARL, Tanalah Monitoring",
     "zone": "N'Djaména, Moundou, Sarh",
-    "periode": "July to December 2026",
+    "periode": "Since July 2026",
     "une": {
      "n": "18",
      "l": "action plans prepared with the management of companies in N'Djaména, Moundou and Sarh"
@@ -3030,7 +3030,7 @@ export default {
     "programme": "RENFORT",
     "partenaires": "IFAD, GEF, European Union",
     "zone": "Salamat province",
-    "periode": "Since January 2026",
+    "periode": "Since October 2025",
     "une": {
      "n": "480",
      "l": "agripreneurs supported in Salamat by our incubation centre in Am-Timan"

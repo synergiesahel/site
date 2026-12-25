@@ -15,7 +15,7 @@
     "prov": ["Tandjilé", "Logone Occidental"],
     "refs": ["Accompagnement de 450 producteurs, maraîchage et aviculture"],
     "ch": ["+15 %", "de chiffre d'affaires pour 450 producteurs"],
-    "tx": "Pendant quatre ans, 450 producteurs maraîchers et avicoles sont suivis pour Job Booster (Woord en Daad). À la fin du mandat, leur chiffre d'affaires a progressé de 15 %. Sur la même période, 225 jeunes sont formés ou accompagnés vers l'emploi."
+    "tx": "Pendant quatre ans, 450 producteurs maraîchers et avicoles sont suivis pour Job Booster (Woord en Daad). À la fin du mandat, leur chiffre d'affaires a progressé de 15 %. Sur la même période, dans tout le pays, 225 jeunes sont formés ou accompagnés vers l'emploi."
   },
   {
     "an": "2024-2025",
@@ -23,9 +23,9 @@
     "lieu": "Les 23 provinces, réunies en atelier national",
     "nat": true,
     "reunies": true,
-    "refs": ["Politique nationale d'entrepreneuriat des jeunes", "Opérationnalisation de la SNEF et du CNEF"],
+    "refs": ["Politique nationale de l'entrepreneuriat des jeunes", "Opérationnalisation de la SNEF et du CNEF"],
     "ch": ["23", "provinces réunies en atelier national"],
-    "tx": "La Politique nationale d'entrepreneuriat des jeunes est validée en atelier en 2024 ; nous rédigeons aussi son plan d'action et une note de plaidoyer. En 2025, l'atelier national sur l'entrepreneuriat féminin réunit les 23 provinces. Il en sort une note conceptuelle validée et une feuille de route pour 2026-2030."
+    "tx": "La Politique nationale de l'entrepreneuriat des jeunes est validée en atelier en 2024 ; nous rédigeons aussi son plan d'action et une note de plaidoyer. En 2025, l'atelier national sur l'entrepreneuriat féminin réunit les 23 provinces. Il en sort une note conceptuelle validée et une feuille de route pour 2026-2030."
   },
   {
     "an": "2024-2026",
