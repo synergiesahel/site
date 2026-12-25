@@ -36,7 +36,7 @@ export function pageCandidature() {
       note: "Le bouton ouvre votre messagerie avec la candidature préremplie ; joignez-y votre CV. Aucune donnée n'est stockée sur ce site.",
       panneau: DEPART.candidature
     }) +
-    `<section class="ac hg"><div class="ac-in hg-grille"><div>${titre("Votre profil attend le mandat qui lui correspond")}
+    `<section class="ac hg hg--infos"><div class="ac-in hg-grille"><div>${titre("Votre profil attend le mandat qui lui correspond")}
 ${infos([
   ["Pièce à joindre", "Votre CV, à ajouter au courriel avant l'envoi."],
   [

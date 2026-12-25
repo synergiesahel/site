@@ -4,6 +4,9 @@ Une ligne par changement visible sur le site, la plus récente en haut.
 
 ## 25 décembre 2026
 
+- Contact et Rejoindre le vivier : le bloc des coordonnées est resserré, son titre tient sur deux lignes et la photo s'aligne dessus.
+- Bas des pages intérieures : le bandeau sombre (invitation et « Voir aussi ») est deux fois moins haut. Celui de l'accueil ne change pas.
+- Blocs avec photo sur fond sable : moins de vide au-dessus et au-dessous.
 - Impact, récit HUB JEUNE : les dix modules sont tous cités, avec les trois niveaux d'alphabétisation (français et anglais).
 - Partage : les images d'aperçu de Contact et du vivier portent le titre actuel de ces pages, en français et en anglais.
 - Expertises : le panneau de droite devient une scène qui avance avec la lecture : le dessin se remplit point par point, puis les méthodes s'inscrivent une à une. La page anglaise suit.
