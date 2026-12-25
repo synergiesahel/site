@@ -308,8 +308,8 @@ const SUITES = [
   ["Nos récits", "Les chiffres relevés en mission, avec leur méthode.", "/impact/"],
   ["Nous rejoindre", "Enquêteurs, superviseurs, coachs et consultants dans tout le Tchad.", "/candidature/"]
 ];
-const fin = () => `<section class="ac fin"><div class="ac-in">
-<div class="fi-appel">${titre("Confier une étude ou une évaluation à Synergie Sahel", "ac-t--xl")}<a class="ac-bouton" href="/contact/">Nous contacter ${ARR}</a></div>
+const fin = () => `<section class="ac fin fin--grand"><div class="ac-in">
+<div class="fi-appel">${titre("Confier une étude ou une évaluation à Synergie Sahel")}<a class="ac-bouton" href="/contact/">Nous contacter ${ARR}</a></div>
 <h3 class="fi-sous">Pour aller plus loin</h3>
 <div class="fi-suites">${SUITES.map(([t, d, h]) => `<a href="${h}"><span class="fi-t">${t} ${ARR}</span><span class="fi-d">${esc(d)}</span></a>`).join("")}</div>
 </div></section>`;
