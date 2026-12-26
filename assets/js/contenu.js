@@ -371,7 +371,7 @@ export default {
    "feat": true
   },
   {
-   "t": "Opérationnalisation de la SNEF et du CNEF",
+   "t": "Opérationnalisation de la SNEF et de la CNEF",
    "th": "Assistance technique",
    "an": "2025",
    "cl": "Expertise France · AFD (AT EDIFIS)",
@@ -1905,13 +1905,14 @@ export default {
    "reunies": true,
    "refs": [
     "Politique nationale de l'entrepreneuriat des jeunes",
-    "Opérationnalisation de la SNEF et du CNEF"
+    "Opérationnalisation de la SNEF et de la CNEF"
    ],
    "ch": [
     "23",
     "provinces réunies en atelier national"
    ],
-   "tx": "La Politique nationale de l'entrepreneuriat des jeunes est validée en atelier en 2024 ; nous rédigeons aussi son plan d'action et une note de plaidoyer. En 2025, l'atelier national sur l'entrepreneuriat féminin réunit les 23 provinces. Il en sort une note conceptuelle validée et une feuille de route pour 2026-2030."
+   "tx": "La Politique nationale de l'entrepreneuriat des jeunes est validée en atelier en 2024 ; nous rédigeons aussi son plan d'action et une note de plaidoyer. En 2025, l'atelier national sur l'entrepreneuriat féminin réunit les 23 provinces. Il en sort une note conceptuelle validée et une feuille de route pour 2026-2030.",
+   "photo": "cnef-ouverture-officielle-1600.jpg"
   },
   {
    "an": "2024-2026",
@@ -2077,20 +2078,20 @@ export default {
   ],
   "expertises/assistance-technique": [
    {
-    "f": "otfip-faya-salle.jpg",
-    "alt": "Une salle de réunion remplie de participants, hommes et femmes, pendant un atelier",
-    "l": "Atelier de dissémination : les acteurs de Faya examinent les résultats sur le natron.",
-    "c": "Photo OTFIP",
-    "w": 750,
-    "h": 1000
+    "f": "cnef-atelier-pleniere-1600.jpg",
+    "alt": "Une intervenante debout, micro en main, s'adresse à des participantes assises autour de longues tables en U",
+    "l": "Atelier de lancement de la CNEF, N'Djaména, juin 2025.",
+    "c": "Photo Synergie Sahel",
+    "w": 1600,
+    "h": 1066
    },
    {
-    "f": "otfip-pala-intervenant.jpg",
-    "alt": "Un intervenant en tenue traditionnelle, un document à la main, s'adresse à la salle",
-    "l": "Animation des travaux : un intervenant ouvre la séance de l'atelier de Pala.",
-    "c": "Photo OTFIP",
-    "w": 750,
-    "h": 1000
+    "f": "cnef-restitution-groupe-1000.jpg",
+    "alt": "Une rapporteuse, micro en main, présente les notes de son groupe écrites sur une grande feuille",
+    "l": "Atelier de la CNEF : restitution du groupe de travail sur la transformation des produits locaux.",
+    "c": "Photo Synergie Sahel",
+    "w": 1000,
+    "h": 563
    }
   ],
   "impact/renfort-salamat": [
@@ -2151,12 +2152,12 @@ export default {
   ],
   "expertises/genre-et-cohesion-sociale": [
    {
-    "f": "formation-gestion-tableau-1000.jpg",
-    "alt": "Un formateur écrit au tableau à côté d'une bannière « Autonomisation des jeunes et des femmes au Tchad »",
-    "l": "Formation en gestion pour l'autonomisation des jeunes et des femmes.",
+    "f": "cnef-atelier-participantes-1600.jpg",
+    "alt": "Des participantes vues de dos, assises autour d'une table, suivent les échanges en salle plénière",
+    "l": "Entrepreneures réunies en plénière pour l'atelier de la CNEF, N'Djaména, juin 2025.",
     "c": "Photo Synergie Sahel",
-    "w": 1000,
-    "h": 450
+    "w": 1600,
+    "h": 1066
    },
    {
     "f": "femme-eleveuse-ovins-1000.jpg",
@@ -2183,6 +2184,14 @@ export default {
     "c": "Photo Synergie Sahel",
     "w": 1000,
     "h": 749
+   },
+   {
+    "f": "cnef-ouverture-officielle-1600.jpg",
+    "alt": "Quatre personnes assises à la tribune, sous la banderole de l'atelier de la Chambre nationale de l'entrepreneuriat féminin",
+    "l": "Ouverture officielle de l'atelier de la CNEF, sous le patronage du ministère du Commerce et de l'Industrie.",
+    "c": "Photo Synergie Sahel",
+    "w": 1600,
+    "h": 1015
    }
   ],
   "impact/marches-ndjamena": [
