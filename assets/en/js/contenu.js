@@ -1911,7 +1911,8 @@ export default {
     "23",
     "provinces gathered at a national workshop"
    ],
-   "tx": "The National Policy on Youth Entrepreneurship was validated at a workshop in 2024; we also drafted its action plan and an advocacy brief. In 2025, the national workshop on women's entrepreneurship brought the 23 provinces together. It produced a validated concept note and a roadmap for 2026-2030."
+   "tx": "The National Policy on Youth Entrepreneurship was validated at a workshop in 2024; we also drafted its action plan and an advocacy brief. In 2025, the national workshop on women's entrepreneurship brought the 23 provinces together. It produced a validated concept note and a roadmap for 2026-2030.",
+   "photo": "cnef-ouverture-officielle-1600.jpg"
   },
   {
    "an": "2024-2026",
@@ -2077,20 +2078,20 @@ export default {
   ],
   "expertises/assistance-technique": [
    {
-    "f": "otfip-faya-salle.jpg",
-    "alt": "A meeting room filled with participants, men and women, during a workshop",
-    "l": "Dissemination workshop: stakeholders in Faya examine the findings on natron.",
-    "c": "Photo: OTFIP",
-    "w": 750,
-    "h": 1000
+    "f": "cnef-atelier-pleniere-1600.jpg",
+    "alt": "A speaker standing, microphone in hand, addresses participants seated along tables set in a U shape",
+    "l": "Launch workshop of the CNEF, N'Djaména, June 2025.",
+    "c": "Photo: Synergie Sahel",
+    "w": 1600,
+    "h": 1066
    },
    {
-    "f": "otfip-pala-intervenant.jpg",
-    "alt": "A speaker in traditional dress, document in hand, addresses the room",
-    "l": "Leading the discussions: a speaker opens the session at the Pala workshop.",
-    "c": "Photo: OTFIP",
-    "w": 750,
-    "h": 1000
+    "f": "cnef-restitution-groupe-1000.jpg",
+    "alt": "A rapporteur, microphone in hand, presents her group's notes written on a large sheet of paper",
+    "l": "CNEF workshop: report-back from the working group on processing local products.",
+    "c": "Photo: Synergie Sahel",
+    "w": 1000,
+    "h": 563
    }
   ],
   "impact/renfort-salamat": [
@@ -2151,12 +2152,12 @@ export default {
   ],
   "expertises/genre-et-cohesion-sociale": [
    {
-    "f": "formation-gestion-tableau-1000.jpg",
-    "alt": "A trainer writing on the board next to a banner reading \"Autonomisation des jeunes et des femmes au Tchad\"",
-    "l": "Management training for the empowerment of young people and women.",
+    "f": "cnef-atelier-participantes-1600.jpg",
+    "alt": "Participants seen from behind, seated around a table, follow the plenary discussions",
+    "l": "Women entrepreneurs in plenary at the CNEF workshop, N'Djaména, June 2025.",
     "c": "Photo: Synergie Sahel",
-    "w": 1000,
-    "h": 450
+    "w": 1600,
+    "h": 1066
    },
    {
     "f": "femme-eleveuse-ovins-1000.jpg",
@@ -2183,6 +2184,14 @@ export default {
     "c": "Photo: Synergie Sahel",
     "w": 1000,
     "h": 749
+   },
+   {
+    "f": "cnef-ouverture-officielle-1600.jpg",
+    "alt": "Four people seated on the podium under the banner of the National Chamber of Women's Entrepreneurship workshop",
+    "l": "Official opening of the CNEF workshop, under the patronage of the Ministry of Trade and Industry.",
+    "c": "Photo: Synergie Sahel",
+    "w": 1600,
+    "h": 1015
    }
   ],
   "impact/marches-ndjamena": [

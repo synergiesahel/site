@@ -2,6 +2,11 @@
 
 Une ligne par changement visible sur le site, la plus récente en haut.
 
+## 26 décembre 2026
+
+- Assistance technique, Genre et cohésion sociale, Notre histoire : quatre photos de l'atelier de lancement de la CNEF, juin 2025 (français et anglais).
+- Projets, Expertises et Notre histoire : « de la CNEF », la Chambre nationale de l'entrepreneuriat féminin.
+
 ## 25 décembre 2026
 
 - Équipe : le directeur des programmes est nommé Ibrahim Kabo (français et anglais).
