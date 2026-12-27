@@ -111,7 +111,7 @@ export const PAGES = {
     nom: "Application",
     parent: "equipe",
     t: "Join our roster · Enumerators, coaches and consultants in Chad",
-    d: "Application form for the Synergie Sahel roster: enumerators, supervisors, coaches, analysts and consultants across Chad."
+    d: "Application form for the Synergie Sahel roster: enumerators, supervisors, coaches, analysts and consultants, in Chad and internationally."
   },
   contact: {
     r: pageContact,

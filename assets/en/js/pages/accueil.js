@@ -306,7 +306,7 @@ const SUITES = [
     "/en/project-map/"
   ],
   ["Our stories", "Figures recorded on our assignments, with the method used.", "/en/impact/"],
-  ["Join us", "Enumerators, supervisors, coaches and consultants across Chad.", "/en/join-our-roster/"]
+  ["Join us", "Enumerators, supervisors, coaches and consultants, in Chad and internationally.", "/en/join-our-roster/"]
 ];
 const fin = () => `<section class="ac fin fin--grand"><div class="ac-in">
 <div class="fi-appel">${titre("Commission a study or an evaluation")}<a class="ac-bouton" href="/en/contact/">Contact us ${ARR}</a></div>

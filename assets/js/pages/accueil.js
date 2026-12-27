@@ -306,7 +306,7 @@ const SUITES = [
     "/cartographie/"
   ],
   ["Nos récits", "Les chiffres relevés en mission, avec leur méthode.", "/impact/"],
-  ["Nous rejoindre", "Enquêteurs, superviseurs, coachs et consultants dans tout le Tchad.", "/candidature/"]
+  ["Nous rejoindre", "Enquêteurs, superviseurs, coachs et consultants, au Tchad et à l'international.", "/candidature/"]
 ];
 const fin = () => `<section class="ac fin fin--grand"><div class="ac-in">
 <div class="fi-appel">${titre("Confier une étude ou une évaluation à Synergie Sahel")}<a class="ac-bouton" href="/contact/">Nous contacter ${ARR}</a></div>
