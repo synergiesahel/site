@@ -1,8 +1,8 @@
 // Contact (/contact/) et vivier (/candidature/) : la carte de points répond au choix fait dans le formulaire, puis le
-// bouton prépare un courriel. Rien n'est transmis ni gardé par le site. Navigateur seulement.
+// bouton prépare un courriel, à envoyer depuis la messagerie choisie. Rien n'est transmis ni gardé par le site. Navigateur seulement.
 import { DATA } from "./donnees.js";
 import { cartePoints, foyer, poserTete } from "./carte-points.js";
-import { DEPART, MANDATS, PHARES, lignesLiens, liensMandats } from "./pages/blocs.js";
+import { DEPART, HORS_TCHAD, MANDATS, PHARES, lignesLiens, liensMandats } from "./pages/blocs.js";
 import { $, typo } from "./outils.js";
 
 const COURRIEL = "salamat@synergiesahel.org";
@@ -68,19 +68,36 @@ function lancerPanneau(choix, vue, choisir) {
   };
 }
 
-/** Le bouton ouvre la messagerie avec le message prêt ; pour qui n'en a pas, le même message se copie. */
+/* Messageries proposées : une adresse mailto seule ne fait rien sur un ordinateur sans messagerie installée. */
+const BOITES = {
+  gmail: (o, c) => `https://mail.google.com/mail/?view=cm&fs=1&to=${COURRIEL}&su=${o}&body=${c}`,
+  outlook: (o, c) => `https://outlook.live.com/mail/0/deeplink/compose?to=${COURRIEL}&subject=${o}&body=${c}`,
+  application: (o, c) => `mailto:${COURRIEL}?subject=${o}&body=${c}`
+};
+
+/** Le bouton prépare le message, puis chacun l'ouvre dans sa messagerie ou le copie. Sur téléphone, l'application
+ * de messagerie s'ouvre aussitôt. */
 function lierEnvoi(message) {
   const f = $(".fo-form"),
     suite = f.querySelector(".fo-suite"),
     copie = suite.querySelector("button"),
-    dit = suite.querySelector("[role=status]");
+    dit = suite.querySelector("[role=status]"),
+    boites = [...suite.querySelectorAll("[data-boite]")];
+  const preparer = () => {
+    const [objet, corps] = message().map(t => encodeURIComponent(t.replace(/\n/g, "\r\n")));
+    boites.forEach(a => (a.href = BOITES[a.dataset.boite](objet, corps)));
+  };
   f.addEventListener("submit", e => {
     e.preventDefault();
-    const [objet, corps] = message();
+    preparer();
     suite.hidden = false;
     dit.textContent = "";
-    location.href = `mailto:${COURRIEL}?subject=${encodeURIComponent(objet)}&body=${encodeURIComponent(corps)}`;
+    suite.focus();
+    if (matchMedia("(pointer: coarse)").matches)
+      location.href = boites.find(a => a.dataset.boite === "application").href;
   });
+  /* Un champ corrigé après coup : les liens suivent. */
+  f.addEventListener("input", () => suite.hidden || preparer());
   copie.addEventListener("click", async () => {
     try {
       await navigator.clipboard.writeText(message().join("\n\n"));
@@ -147,6 +164,7 @@ export function lancerContact() {
 /* ===== Vivier ===== */
 function vueProvince(n) {
   if (!n) return ensemble(...DEPART.candidature);
+  if (n === HORS_TCHAD) return ensemble("Consultants internationaux", "Nos mandats se déroulent dans tout le Tchad.");
   const l = MANDATS.filter(m => provs(m.p).includes(n)),
     b = DATA.offices.find(o => o.prov === n),
     lieu = !b ? "" : b.p === "Siège" ? "Notre siège s'y trouve. " : `Nous avons un bureau à ${b.c}. `;
@@ -157,24 +175,41 @@ function vueProvince(n) {
     carte: { force: x => (x === n ? 1 : 0), de: foyer([n]), noms: [n] }
   };
 }
+/** Le pays n'est demandé qu'aux personnes qui résident hors du Tchad. */
+function demanderPays(n) {
+  const bloc = $(".fo-pays"),
+    pays = $("#k-pays");
+  bloc.hidden = n !== HORS_TCHAD;
+  pays.required = !bloc.hidden;
+}
 export function lancerCandidature() {
   lierEnvoi(() => {
     const langues = [...document.querySelectorAll('input[name="k-l"]:checked')]
       .map(x => x.value)
       .concat(v("k-la") || [])
       .join(", ");
+    const lieu = v("k-p") === HORS_TCHAD ? v("k-pays") : v("k-p");
     return [
-      `Candidature au vivier : ${v("k-pr")}, ${v("k-p")}`,
+      `Candidature au vivier : ${v("k-pr")}, ${lieu}`,
       `${lignes([
         ["Nom et prénom", "k-n"],
         ["Téléphone", "k-tel"],
         ["Courriel", "k-e"],
-        ["Province de résidence", "k-p"],
+        ["Lieu de résidence", "k-p"],
+        ...(v("k-p") === HORS_TCHAD ? [["Pays", "k-pays"]] : []),
         ["Profil", "k-pr"],
         ["Années d'expérience", "k-a"],
         ["Diplôme", "k-d"]
       ])}\nLangues : ${langues}\nOutils : ${v("k-o")}\n\nExpériences récentes :\n${v("k-m")}\n\nCV en pièce jointe.`
     ];
   });
-  return lancerPanneau($("#k-p"), vueProvince, true);
+  demanderPays(v("k-p"));
+  return lancerPanneau(
+    $("#k-p"),
+    n => {
+      demanderPays($("#k-p").value);
+      return vueProvince(n);
+    },
+    true
+  );
 }

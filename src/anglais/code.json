@@ -53,8 +53,8 @@
       "Join our roster · Enumerators, coaches and consultants in Chad"
     ],
     [
-      "Formulaire de candidature au vivier de Synergie Sahel : enquêteurs, superviseurs, coachs, analystes et consultants dans tout le Tchad.",
-      "Application form for the Synergie Sahel roster: enumerators, supervisors, coaches, analysts and consultants across Chad."
+      "Formulaire de candidature au vivier de Synergie Sahel : enquêteurs, superviseurs, coachs, analystes et consultants, au Tchad et à l'international.",
+      "Application form for the Synergie Sahel roster: enumerators, supervisors, coaches, analysts and consultants, in Chad and internationally."
     ],
     [
       "Écrivez à Synergie Sahel pour une étude, une enquête, un suivi-évaluation ou un programme d'incubation au Tchad. Siège à N'Djaména.",
@@ -143,8 +143,8 @@
       "Projects supporting entrepreneurship in Chad, which you can filter by sector and by province."
     ],
     [
-      "Enquêteurs, superviseurs, coachs et consultants dans tout le Tchad.",
-      "Enumerators, supervisors, coaches and consultants across Chad."
+      "Enquêteurs, superviseurs, coachs et consultants, au Tchad et à l'international.",
+      "Enumerators, supervisors, coaches and consultants, in Chad and internationally."
     ],
     [
       "Présents dans tout le Tchad, depuis nos bureaux provinciaux",
@@ -1583,8 +1583,8 @@
       "Context, area, timeline, funder"
     ],
     [
-      "Le bouton ouvre votre messagerie avec le message prérempli. Aucune donnée n'est stockée sur ce site.",
-      "The button opens your email application with the message already filled in. No data is stored on this site."
+      "Le bouton prépare le message ; vous l'envoyez ensuite depuis Gmail, Outlook ou votre application de messagerie. Aucune donnée n'est stockée sur ce site.",
+      "The button prepares the message; you then send it from Gmail, Outlook or your email application. No data is stored on this site."
     ],
     [
       "Proposer sa candidature comme enquêteur, superviseur ou consultant",
@@ -1753,8 +1753,8 @@
       "Email"
     ],
     [
-      "Province de résidence",
-      "Province of residence"
+      "Lieu de résidence",
+      "Place of residence"
     ],
     [
       "Profil<",
@@ -1789,8 +1789,8 @@
       "Surveys, projects, employers, years"
     ],
     [
-      "Le bouton ouvre votre messagerie avec la candidature préremplie ; joignez-y votre CV. Aucune donnée n'est stockée sur ce site.",
-      "The button opens your email application with your application already filled in; please attach your CV. No data is stored on this site."
+      "Le bouton prépare votre candidature ; vous l'envoyez ensuite depuis Gmail, Outlook ou votre application de messagerie, avec votre CV en pièce jointe. Aucune donnée n'est stockée sur ce site.",
+      "The button prepares your application; you then send it from Gmail, Outlook or your email application, with your CV attached. No data is stored on this site."
     ],
     [
       "Confier un mandat à Synergie Sahel",
@@ -1805,28 +1805,28 @@
       "Ngambay"
     ],
     [
-      "Enquêteurs, superviseurs, coachs, analystes et consultants : indiquez votre profil et votre province. Nous vous contactons quand un mandat correspond à votre profil.",
-      "Enumerators, supervisors, coaches, analysts and consultants: tell us your profile and your province. We will contact you when an assignment matches your profile."
+      "Enquêteurs, superviseurs, coachs, analystes et consultants, au Tchad comme à l'international : indiquez votre profil et votre lieu de résidence. Nous vous contactons quand un mandat correspond à votre profil.",
+      "Enumerators, supervisors, coaches, analysts and consultants, in Chad and internationally: tell us your profile and where you live. We will contact you when an assignment matches your profile."
     ],
     [
-      "Votre profil est enregistré dans la base des consultants et des enquêteurs. Nous vous contactons à l'ouverture d'un mandat dans votre province ou votre domaine.",
-      "Your profile is added to our database of consultants and enumerators. We will contact you when an assignment opens in your province or your field."
+      "Votre profil est enregistré dans la base des consultants et des enquêteurs. Nous vous contactons à l'ouverture d'un mandat dans votre domaine ou votre province.",
+      "Your profile is added to our database of consultants and enumerators. We will contact you when an assignment opens in your field or your province."
     ],
     [
-      "Choisir une province",
-      "Choose a province"
+      "Choisir un lieu",
+      "Choose a place"
     ],
     [
       "Choisir un profil",
       "Choose a profile"
     ],
     [
-      "Travailler avec\\u00a0nous, depuis votre\\u00a0province",
-      "Work with\\u00a0us from your\\u00a0province"
+      "Travailler avec\\u00a0nous, au\\u00a0Tchad ou à\\u00a0l'international",
+      "Work with\\u00a0us, in\\u00a0Chad or\\u00a0internationally"
     ],
     [
-      "Le vivier est ouvert à toute personne qui réside au Tchad, quelle que soit sa province, et qui a une expérience de collecte, de supervision, de coaching ou d'analyse.",
-      "The roster is open to anyone living in Chad, in any province, with experience in data collection, supervision, coaching or analysis."
+      "Le vivier est ouvert aux personnes qui résident au Tchad, quelle que soit leur province, et aux consultants internationaux. Une expérience de collecte, de supervision, de coaching, d'analyse ou d'expertise thématique est demandée.",
+      "The roster is open to people living in Chad, in any province, and to international consultants. We ask for experience in data collection, supervision, coaching, analysis or thematic expertise."
     ],
     [
       "<legend>Votre profil",
@@ -1871,6 +1871,14 @@
     [
       "Nos mandats au Tchad, province par province.",
       "Our assignments in Chad, province by province."
+    ],
+    [
+      "Provinces du Tchad",
+      "Provinces of Chad"
+    ],
+    [
+      "Pays de résidence",
+      "Country of residence"
     ]
   ],
   "assets/js/pages/introuvable.js": [
@@ -2155,8 +2163,8 @@
       "Prepare email ${ARR}"
     ],
     [
-      "Votre messagerie ne s'ouvre pas\\u00a0? Envoyez le message à salamat@synergiesahel.org.",
-      "If your email application does not open, send the message to salamat@synergiesahel.org."
+      "Votre message est prêt. Avec quelle messagerie l'envoyer\\u00a0?",
+      "Your message is ready. Which email service would you like to use?"
     ],
     [
       "aria-label=\"Copier le message\">Copier<",
@@ -2177,6 +2185,22 @@
     [
       "Choisissez-la sur la carte ou dans le formulaire.",
       "Choose it on the map or in the form."
+    ],
+    [
+      "Avec une autre messagerie, copiez le message et envoyez-le à salamat@synergiesahel.org.",
+      "With another email service, copy the message and send it to salamat@synergiesahel.org."
+    ],
+    [
+      "Envoyer le message",
+      "Send the message"
+    ],
+    [
+      "Application de messagerie",
+      "Email application"
+    ],
+    [
+      "\"Hors du Tchad\"",
+      "\"Outside Chad\""
     ]
   ],
   "assets/js/references.js": [
@@ -2549,8 +2573,8 @@
       "\"Telephone\""
     ],
     [
-      "\"Province de résidence\"",
-      "\"Province of residence\""
+      "\"Lieu de résidence\"",
+      "\"Place of residence\""
     ],
     [
       "\"Profil\"",
@@ -2579,6 +2603,18 @@
     [
       "CV en pièce jointe.",
       "CV attached."
+    ],
+    [
+      "\"Pays\"",
+      "\"Country\""
+    ],
+    [
+      "Consultants internationaux",
+      "International consultants"
+    ],
+    [
+      "Nos mandats se déroulent dans tout le Tchad.",
+      "Our assignments take place across Chad."
     ]
   ]
 }

@@ -4,6 +4,8 @@ Une ligne par changement visible sur le site, la plus récente en haut.
 
 ## 27 décembre 2026
 
+- Nous rejoindre : le vivier s'ouvre aux consultants internationaux, avec le choix « Hors du Tchad » et le pays de résidence (français et anglais) ; l'accueil et l'image de partage suivent.
+- Contact et Nous rejoindre : le message préparé s'ouvre dans Gmail, Outlook ou l'application de messagerie, au choix ; il ne dépend plus d'une messagerie installée sur l'ordinateur (français et anglais).
 - Notre histoire : la note conceptuelle et la feuille de route 2026-2030 sont rattachées au mandat sur l'entrepreneuriat féminin, et non au seul atelier de 2025 (français et anglais).
 - Impact, récit Karima : les saisons 3 et 4, de 12 épisodes chacune, sont annoncées jusqu'en 2027, avec une section sur la suite du parcours de Karima ; les chiffres restent ceux des 25 épisodes produits (français et anglais).
 

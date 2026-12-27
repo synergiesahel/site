@@ -111,7 +111,7 @@ export const PAGES = {
     nom: "Candidature",
     parent: "equipe",
     t: "Rejoindre le vivier · Enquêteurs, coachs et consultants au Tchad",
-    d: "Formulaire de candidature au vivier de Synergie Sahel : enquêteurs, superviseurs, coachs, analystes et consultants dans tout le Tchad."
+    d: "Formulaire de candidature au vivier de Synergie Sahel : enquêteurs, superviseurs, coachs, analystes et consultants, au Tchad et à l'international."
   },
   contact: {
     r: pageContact,

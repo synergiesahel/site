@@ -6690,15 +6690,43 @@ body {
   font-family: inherit;
   cursor: pointer;
 }
-.fo-suite button {
-  padding: 4px 0;
-  border: 0;
-  border-bottom: 2px solid currentColor;
-  background: none;
-  color: var(--accent);
+.fo-suite {
+  display: grid;
+  gap: 12px;
+}
+.fo-suite[hidden],
+.fo-form .fo-pays[hidden] {
+  display: none;
+}
+.fo-suite:focus {
+  outline: none;
+}
+.fo-suite p:first-child {
+  font-weight: 600;
+  color: var(--text);
+}
+.fo-boites {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.fo-boites :is(a, button) {
+  display: inline-flex;
+  align-items: center;
+  min-height: 48px;
+  padding: 10px 18px;
+  border: 1px solid var(--text);
+  border-radius: var(--r-champ);
+  background: #fff;
+  color: var(--text);
   font: inherit;
   font-weight: 600;
+  text-decoration: none;
   cursor: pointer;
+}
+.fo-boites :is(a, button):hover {
+  background: var(--text);
+  color: #fff;
 }
 .fo-cases {
   display: flex;

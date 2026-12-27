@@ -46,6 +46,9 @@ export const DEPART = {
   candidature: ["Your province", "Choose it on the map or in the form."]
 };
 
+/** Choix « Lieu de résidence » du vivier pour les consultants internationaux. */
+export const HORS_TCHAD = "Outside Chad";
+
 /** Ouverture des pages à formulaire (Contact, vivier) : titre et champs à gauche, panneau et carte à droite. */
 export const pageFormulaire = ({ h1, lede, direct, champs, bouton, note, panneau }) => `<section class="ac fo">
 <div class="fo-g"><div class="fo-tete"><h1 class="oz-titre page-title-anchor" tabindex="-1">${mots(typo(h1))}</h1>
@@ -53,7 +56,9 @@ export const pageFormulaire = ({ h1, lede, direct, champs, bouton, note, panneau
 <form class="fo-form">${champs}
 <div><button class="ac-bouton" type="submit" aria-label="${esc(typo(bouton))}">Prepare email ${ARR}</button></div>
 <p class="fo-note">${esc(typo(note))}</p>
-<p class="fo-suite" hidden>If your email application does not open, send the message to salamat@synergiesahel.org. <button type="button" aria-label="Copy message">Copy</button> <span role="status"></span></p></form></div>
+<div class="fo-suite" role="group" aria-label="Send the message" tabindex="-1" hidden><p>Your message is ready. Which email service would you like to use?</p>
+<p class="fo-boites"><a data-boite="gmail" href="mailto:salamat@synergiesahel.org" target="_blank" rel="noopener">Gmail</a><a data-boite="outlook" href="mailto:salamat@synergiesahel.org" target="_blank" rel="noopener">Outlook</a><a data-boite="application" href="mailto:salamat@synergiesahel.org">Email application</a><button type="button" aria-label="Copy message">Copy</button></p>
+<p>With another email service, copy the message and send it to salamat@synergiesahel.org. <span role="status"></span></p></div></form></div>
 <div class="hi-panneau"><div class="hi-scene"><canvas aria-hidden="true"></canvas>
 <div aria-live="polite"><p class="hi-p-an">${esc(typo(panneau[0]))}</p><p class="hi-p-lieu">${esc(typo(panneau[1]))}</p><ul class="fo-liens">${lignesLiens(liensMandats(PHARES))}</ul></div></div></div>
 </section>`;
