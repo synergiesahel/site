@@ -2,6 +2,10 @@
 
 Une ligne par changement visible sur le site, la plus récente en haut.
 
+## 28 décembre 2026
+
+- Impact, récit Karima, et Projets : les saisons 3 et 4 sont présentées comme en production, avec IMAGINN parmi les partenaires ; la dernière section porte sur la diffusion, « De l'écran aux villages » (français et anglais).
+
 ## 27 décembre 2026
 
 - Nous rejoindre : le vivier s'ouvre aux consultants internationaux, avec le choix « Hors du Tchad » et le pays de résidence (français et anglais) ; l'accueil et l'image de partage suivent.

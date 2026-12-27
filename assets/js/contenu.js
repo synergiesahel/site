@@ -361,9 +361,9 @@ export default {
     "Tandjilé",
     "Wadi Fira"
    ],
-   "d": "Deux saisons d'une série animée sur les droits des filles, l'école et le mariage précoce, diffusée à la télévision et en ligne. Les saisons 3 et 4, de 12 épisodes chacune, s'y ajoutent jusqu'en 2027.",
+   "d": "Série animée sur les droits des filles, l'école et le mariage précoce, diffusée à la télévision et en ligne. Après deux saisons, nous produisons les saisons 3 et 4, de 12 épisodes chacune, jusqu'en 2027.",
    "recit": "/impact/serie-karima/",
-   "re": "25 épisodes produits en deux saisons, 24 de plus prévus pour les saisons 3 et 4",
+   "re": "25 épisodes produits en deux saisons, 24 en production pour les saisons 3 et 4",
    "u": [
     "Lire l'article",
     "https://www.sweddafrica.org/karima-une-nouvelle-serie-animee-ouvre-le-dialogue-sur-les-droits-des-filles-au-tchad"
@@ -3165,9 +3165,9 @@ export default {
     "slug": "serie-karima",
     "publie": true,
     "titre": "Dans la série Karima, une adolescente tchadienne défend son droit de choisir",
-    "chapo": "Karima a 12 ans dans la première saison et 16 dans la deuxième. Avec le projet SWEDD+, nous avons produit les 25 premiers épisodes animés qui racontent sa vie au village d'Illalsalam, pour ouvrir, entre les adolescents et leurs familles, le dialogue sur l'école et le mariage précoce. Les saisons 3 et 4, de 12 épisodes chacune, sont prévues jusqu'en 2027.",
+    "chapo": "Karima a 12 ans dans la première saison et 16 dans la deuxième. Avec le projet SWEDD+, nous avons créé son univers, le village d'Illalsalam, et produit 25 épisodes animés qui ouvrent le dialogue entre les adolescents et leurs familles sur l'école et le mariage précoce. Nous produisons maintenant les saisons 3 et 4, de 12 épisodes chacune, jusqu'en 2027.",
     "programme": "SWEDD+",
-    "partenaires": "Banque mondiale, Gouvernement du Tchad, Green Concept",
+    "partenaires": "Banque mondiale, Gouvernement du Tchad, Green Concept, IMAGINN",
     "zone": "Tchad",
     "periode": "Depuis décembre 2023",
     "une": {
@@ -3242,19 +3242,18 @@ export default {
      {
       "h": "Dans les saisons 3 et 4, Karima entre dans la vie adulte",
       "p": [
-       "Deux autres saisons, de 12 épisodes chacune, sont prévues jusqu'en 2027 et porteront la série à 49 épisodes. Dans la saison 3, Karima termine sa formation, choisit son orientation et résiste aux pressions de son entourage sur le mariage. La saison 4 la suit jeune femme, quand elle cherche sa place dans la vie active et prend des responsabilités dans sa communauté.",
-       "Ces orientations sont celles des termes de référence du projet SWEDD+. Aucun épisode de ces deux saisons n'est encore produit."
+       "Le projet SWEDD+ nous a confié, avec IMAGINN, la suite de la série. Dans la saison 3, dont l'écriture a commencé en novembre 2026, Karima termine sa formation, choisit son orientation et résiste aux pressions de son entourage sur le mariage. La saison 4 la suit jeune femme, quand elle cherche sa place dans la vie active et prend des responsabilités dans sa communauté. Avec ces 24 nouveaux épisodes, la série en comptera 49."
       ]
      },
      {
-      "h": "La diffusion a commencé, l'effet reste à mesurer",
+      "h": "De l'écran aux villages",
       "p": [
-       "La série a été diffusée à la télévision et en ligne, où la chaîne YouTube du projet publie les épisodes de la saison 2 depuis août 2026. Nous avons aussi recommandé une diffusion sur les radios communautaires et lors de projections dans les villages.",
-       "Nous ne savons pas encore si la série fait évoluer les opinions. Notre rapport de clôture propose de suivre l'audience de la série, puis les connaissances et les attitudes déclarées par le public. La série appartient au projet SWEDD+ Tchad, qui peut continuer à la diffuser après la fin de nos travaux."
+       "La série a été diffusée à la télévision et en ligne, où la chaîne YouTube du projet publie la saison 2 depuis août 2026. Pour toucher les familles sans connexion, nous avons recommandé les radios communautaires et des projections dans les villages.",
+       "Nous avons aussi proposé au projet de mesurer l'audience, puis l'évolution des connaissances et des attitudes du public. La série appartient au projet SWEDD+ Tchad."
       ]
      }
     ],
-    "source": "Rapports d'activité de la saison 1 (2024) et de la saison 2 (4 juillet 2026) de la série Karima ; rapport de performance de la communication digitale du SWEDD+ Tchad, 1er janvier au 31 octobre 2026 ; termes de référence des saisons 3 et 4, projet SWEDD+ Tchad, janvier 2026."
+    "source": "Rapports d'activité de la saison 1 (2024) et de la saison 2 (4 juillet 2026) de la série Karima ; rapport de performance de la communication digitale du SWEDD+ Tchad, 1er janvier au 31 octobre 2026."
    },
    {
     "slug": "hub-jeune-salamat",
