@@ -1911,7 +1911,7 @@ export default {
     "23",
     "provinces gathered at a national workshop"
    ],
-   "tx": "The National Policy on Youth Entrepreneurship was validated at a workshop in 2024; we also drafted its action plan and an advocacy brief. In 2025, the national workshop on women's entrepreneurship brought the 23 provinces together. It produced a validated concept note and a roadmap for 2026-2030.",
+   "tx": "The National Policy on Youth Entrepreneurship was validated at a workshop in 2024; we also drafted its action plan and an advocacy brief. In 2025, the national workshop on women's entrepreneurship brought the 23 provinces together. The assignment resulted in a validated concept note and a roadmap for 2026-2030.",
    "photo": "cnef-ouverture-officielle-1600.jpg"
   },
   {
