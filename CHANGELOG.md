@@ -4,7 +4,7 @@ Une ligne par changement visible sur le site, la plus récente en haut.
 
 ## 28 décembre 2026
 
-- Impact, récit Karima, et Projets : les saisons 3 et 4 sont présentées comme en production, avec IMAGINN parmi les partenaires ; la dernière section porte sur la diffusion, « De l'écran aux villages » (français et anglais).
+- Accueil, Projets, Impact et récit Karima : la série est racontée sur ses quatre saisons, soit 49 épisodes, dont 25 produits et 24 en préparation ; IMAGINN est ajouté aux partenaires et la dernière section porte sur la diffusion (français et anglais).
 
 ## 27 décembre 2026
 

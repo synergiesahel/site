@@ -594,17 +594,17 @@
       "slug": "serie-karima",
       "publie": true,
       "titre": "Dans la série Karima, une adolescente tchadienne défend son droit de choisir",
-      "chapo": "Karima a 12 ans dans la première saison et 16 dans la deuxième. Avec le projet SWEDD+, nous avons créé son univers, le village d'Illalsalam, et produit 25 épisodes animés qui ouvrent le dialogue entre les adolescents et leurs familles sur l'école et le mariage précoce. Nous produisons maintenant les saisons 3 et 4, de 12 épisodes chacune, jusqu'en 2027.",
+      "chapo": "Karima a 12 ans au début de la série et sera une jeune femme à la fin. En quatre saisons et 49 épisodes animés, elle grandit au village d'Illalsalam, défend sa place à l'école, refuse le mariage précoce, puis choisit son métier. Conçue pour le projet SWEDD+, la série ouvre le dialogue entre les adolescents et leurs familles. Nous avons produit les 25 premiers épisodes et travaillons aux 24 suivants, jusqu'en 2027.",
       "programme": "SWEDD+",
       "partenaires": "Banque mondiale, Gouvernement du Tchad, Green Concept, IMAGINN",
       "zone": "Tchad",
       "periode": "Depuis décembre 2023",
       "une": {
-        "n": "25",
-        "l": "épisodes animés produits en deux saisons pour le projet SWEDD+ Tchad"
+        "n": "49",
+        "l": "épisodes animés en quatre saisons pour le projet SWEDD+ Tchad, dont 25 déjà produits"
       },
       "points": {
-        "n": "25",
+        "n": "49",
         "u": "Un point par épisode",
         "g": [
           [
@@ -614,14 +614,22 @@
           [
             15,
             "Saison 2, « Choisir pour Demain »"
+          ],
+          [
+            12,
+            "Saison 3, en préparation"
+          ],
+          [
+            12,
+            "Saison 4, en préparation"
           ]
         ]
       },
       "chiffres": [
         {
-          "n": "25",
-          "l": "épisodes animés produits en deux saisons, entre décembre 2023 et juillet 2026.",
-          "d": "Dix pour la première saison et quinze pour la deuxième, « Choisir pour Demain »."
+          "n": "49",
+          "l": "épisodes animés en quatre saisons, de décembre 2023 à 2027.",
+          "d": "Les 25 épisodes des saisons 1 et 2 sont produits, les 24 des saisons 3 et 4 sont en préparation."
         },
         {
           "n": "3",
@@ -638,8 +646,16 @@
         {
           "h": "Illalsalam, un village pour parler de sujets difficiles",
           "p": [
-            "La campagne de communication du projet SWEDD+ s'adresse d'abord aux jeunes de 12 à 18 ans. La série leur donne des personnages à suivre : Karima, ses amis et les adultes qui les entourent, dans un village du Sahel tchadien.",
-            "La première saison aborde la scolarisation des filles, le mariage précoce et les violences basées sur le genre autour d'une héroïne de 12 ans. La deuxième la retrouve quatre ans plus tard, avec un espace sûr que les jeunes veulent rénover et une émission de radio, « Illalsalam Debout », où ils prennent la parole."
+            "La campagne de communication du projet SWEDD+ s'adresse d'abord aux jeunes de 12 à 18 ans. La série leur donne des personnages à suivre : Karima, ses amis et les adultes qui les entourent, dans un village du Sahel tchadien."
+          ]
+        },
+        {
+          "h": "Karima grandit d'une saison à l'autre",
+          "p": [
+            "Au début de l'histoire, Karima a 12 ans. Autour d'elle, des filles quittent l'école, se marient trop tôt ou subissent des violences. Elle respecte sa culture, mais commence à interroger la tradition.",
+            "Quatre ans plus tard, dans la saison 2, elle n'est plus seule. Avec ses amis, elle veut rénover l'espace sûr du village et prend la parole à la radio, dans l'émission « Illalsalam Debout ».",
+            "La saison 3 la retrouvera en fin de formation, au moment de choisir son orientation, alors que son entourage la presse de se marier. Dans la saison 4, devenue une jeune femme, elle cherchera sa place dans la vie active et prendra des responsabilités dans sa communauté.",
+            "Le projet SWEDD+ nous a confié, avec IMAGINN, la suite de la série. L'écriture de la saison 3 a commencé en novembre 2026."
           ]
         },
         {
@@ -666,12 +682,6 @@
           "p": [
             "Nous avons conduit la saison 2 en consortium avec Green Concept, de janvier à juillet 2026. Les scénarios, les personnages, les dessins, les voix puis les épisodes ont été soumis étape par étape à un comité qui réunit l'unité de gestion du SWEDD+ et des cadres du ministère chargé du Plan.",
             "Ces échanges ont pesé sur l'histoire. En juin 2026, le comité a recommandé que Karima consulte un notable du village avant de rénover l'espace sûr, afin que l'initiative des jeunes respecte les usages de la communauté."
-          ]
-        },
-        {
-          "h": "Dans les saisons 3 et 4, Karima entre dans la vie adulte",
-          "p": [
-            "Le projet SWEDD+ nous a confié, avec IMAGINN, la suite de la série. Dans la saison 3, dont l'écriture a commencé en novembre 2026, Karima termine sa formation, choisit son orientation et résiste aux pressions de son entourage sur le mariage. La saison 4 la suit jeune femme, quand elle cherche sa place dans la vie active et prend des responsabilités dans sa communauté. Avec ces 24 nouveaux épisodes, la série en comptera 49."
           ]
         },
         {
