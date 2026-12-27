@@ -2,6 +2,10 @@
 
 Une ligne par changement visible sur le site, la plus récente en haut.
 
+## 28 décembre 2026
+
+- Accueil, Projets, Impact et récit Karima : la série est racontée sur ses quatre saisons, soit 49 épisodes, dont 25 produits et 24 en préparation ; IMAGINN est ajouté aux partenaires et la dernière section porte sur la diffusion (français et anglais).
+
 ## 27 décembre 2026
 
 - Nous rejoindre : le vivier s'ouvre aux consultants internationaux, avec le choix « Hors du Tchad » et le pays de résidence (français et anglais) ; l'accueil et l'image de partage suivent.
