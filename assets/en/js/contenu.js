@@ -3165,11 +3165,11 @@ export default {
     "slug": "serie-karima",
     "publie": true,
     "titre": "In the Karima series, a Chadian teenager stands up for her right to choose",
-    "chapo": "Karima is 12 in the first season and 16 in the second. With the SWEDD+ project, we produced the first 25 animated episodes that tell the story of her life in the village of Illalsalam, to open a dialogue between teenagers and their families about school and early marriage.",
+    "chapo": "Karima is 12 in the first season and 16 in the second. With the SWEDD+ project, we produced the first 25 animated episodes that tell the story of her life in the village of Illalsalam, to open a dialogue between teenagers and their families about school and early marriage. Seasons 3 and 4, with 12 episodes each, are planned through 2027.",
     "programme": "SWEDD+",
     "partenaires": "World Bank, Government of Chad, Green Concept",
     "zone": "Chad",
-    "periode": "December 2023 to July 2026",
+    "periode": "Since December 2023",
     "une": {
      "n": "25",
      "l": "animated episodes produced over two seasons for the SWEDD+ project in Chad"
@@ -3240,6 +3240,13 @@ export default {
       ]
      },
      {
+      "h": "In seasons 3 and 4, Karima enters adult life",
+      "p": [
+       "Two more seasons, with 12 episodes each, are planned through 2027 and will bring the series to 49 episodes. In season 3, Karima completes her training, chooses her path and resists pressure from those around her over marriage. Season 4 follows her as a young woman, as she finds her place in working life and takes on responsibilities in her community.",
+       "These storylines come from the SWEDD+ project's terms of reference. No episode of these two seasons has been produced yet."
+      ]
+     },
+     {
       "h": "Broadcasting has begun; the effect remains to be measured",
       "p": [
        "The series has been broadcast on television and online, where the project's YouTube channel has been releasing season 2 episodes since August 2026. We also recommended broadcasts on community radio and screenings in villages.",
@@ -3247,7 +3254,7 @@ export default {
       ]
      }
     ],
-    "source": "Activity reports for season 1 (2024) and season 2 (4 July 2026) of the Karima series; performance report on SWEDD+ Chad digital communication, 1 January to 31 October 2026."
+    "source": "Activity reports for season 1 (2024) and season 2 (4 July 2026) of the Karima series; performance report on SWEDD+ Chad digital communication, 1 January to 31 October 2026; terms of reference for seasons 3 and 4, SWEDD+ Chad project, January 2026."
    },
    {
     "slug": "hub-jeune-salamat",

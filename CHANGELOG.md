@@ -2,6 +2,10 @@
 
 Une ligne par changement visible sur le site, la plus récente en haut.
 
+## 27 décembre 2026
+
+- Impact, récit Karima : les saisons 3 et 4, de 12 épisodes chacune, sont annoncées jusqu'en 2027, avec une section sur la suite du parcours de Karima ; les chiffres restent ceux des 25 épisodes produits (français et anglais).
+
 ## 26 décembre 2026
 
 - Assistance technique, Genre et cohésion sociale, Notre histoire : quatre photos de l'atelier de lancement de la CNEF, juin 2025 (français et anglais).

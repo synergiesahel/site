@@ -3165,11 +3165,11 @@ export default {
     "slug": "serie-karima",
     "publie": true,
     "titre": "Dans la série Karima, une adolescente tchadienne défend son droit de choisir",
-    "chapo": "Karima a 12 ans dans la première saison et 16 dans la seconde. Avec le projet SWEDD+, nous avons produit les 25 premiers épisodes animés qui racontent sa vie au village d'Illalsalam, pour ouvrir, entre les adolescents et leurs familles, le dialogue sur l'école et le mariage précoce.",
+    "chapo": "Karima a 12 ans dans la première saison et 16 dans la deuxième. Avec le projet SWEDD+, nous avons produit les 25 premiers épisodes animés qui racontent sa vie au village d'Illalsalam, pour ouvrir, entre les adolescents et leurs familles, le dialogue sur l'école et le mariage précoce. Les saisons 3 et 4, de 12 épisodes chacune, sont prévues jusqu'en 2027.",
     "programme": "SWEDD+",
     "partenaires": "Banque mondiale, Gouvernement du Tchad, Green Concept",
     "zone": "Tchad",
-    "periode": "Décembre 2023 à juillet 2026",
+    "periode": "Depuis décembre 2023",
     "une": {
      "n": "25",
      "l": "épisodes animés produits en deux saisons pour le projet SWEDD+ Tchad"
@@ -3192,7 +3192,7 @@ export default {
      {
       "n": "25",
       "l": "épisodes animés produits en deux saisons, entre décembre 2023 et juillet 2026.",
-      "d": "Dix pour la première saison et quinze pour la seconde, « Choisir pour Demain »."
+      "d": "Dix pour la première saison et quinze pour la deuxième, « Choisir pour Demain »."
      },
      {
       "n": "3",
@@ -3210,7 +3210,7 @@ export default {
       "h": "Illalsalam, un village pour parler de sujets difficiles",
       "p": [
        "La campagne de communication du projet SWEDD+ s'adresse d'abord aux jeunes de 12 à 18 ans. La série leur donne des personnages à suivre : Karima, ses amis et les adultes qui les entourent, dans un village du Sahel tchadien.",
-       "La première saison aborde la scolarisation des filles, le mariage précoce et les violences basées sur le genre autour d'une héroïne de 12 ans. La seconde la retrouve quatre ans plus tard, avec un espace sûr que les jeunes veulent rénover et une émission de radio, « Illalsalam Debout », où ils prennent la parole."
+       "La première saison aborde la scolarisation des filles, le mariage précoce et les violences basées sur le genre autour d'une héroïne de 12 ans. La deuxième la retrouve quatre ans plus tard, avec un espace sûr que les jeunes veulent rénover et une émission de radio, « Illalsalam Debout », où ils prennent la parole."
       ]
      },
      {
@@ -3240,6 +3240,13 @@ export default {
       ]
      },
      {
+      "h": "Dans les saisons 3 et 4, Karima entre dans la vie adulte",
+      "p": [
+       "Deux autres saisons, de 12 épisodes chacune, sont prévues jusqu'en 2027 et porteront la série à 49 épisodes. Dans la saison 3, Karima termine sa formation, choisit son orientation et résiste aux pressions de son entourage sur le mariage. La saison 4 la suit jeune femme, quand elle cherche sa place dans la vie active et prend des responsabilités dans sa communauté.",
+       "Ces orientations sont celles des termes de référence du projet SWEDD+. Aucun épisode de ces deux saisons n'est encore produit."
+      ]
+     },
+     {
       "h": "La diffusion a commencé, l'effet reste à mesurer",
       "p": [
        "La série a été diffusée à la télévision et en ligne, où la chaîne YouTube du projet publie les épisodes de la saison 2 depuis août 2026. Nous avons aussi recommandé une diffusion sur les radios communautaires et lors de projections dans les villages.",
@@ -3247,7 +3254,7 @@ export default {
       ]
      }
     ],
-    "source": "Rapports d'activité de la saison 1 (2024) et de la saison 2 (4 juillet 2026) de la série Karima ; rapport de performance de la communication digitale du SWEDD+ Tchad, 1er janvier au 31 octobre 2026."
+    "source": "Rapports d'activité de la saison 1 (2024) et de la saison 2 (4 juillet 2026) de la série Karima ; rapport de performance de la communication digitale du SWEDD+ Tchad, 1er janvier au 31 octobre 2026 ; termes de référence des saisons 3 et 4, projet SWEDD+ Tchad, janvier 2026."
    },
    {
     "slug": "hub-jeune-salamat",
