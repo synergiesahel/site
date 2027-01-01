@@ -45,8 +45,8 @@ export const PAGES = {
     b: lieAccueil,
     nav: "",
     nom: "Home",
-    t: "Synergie Sahel · Consulting and research organisation in Chad",
-    d: "Sahelian consulting organisation based in Chad: field surveys, monitoring and evaluation, business incubation and data platforms across the country."
+    t: "Synergie Sahel · Sahelian think tank based in Chad",
+    d: "Sahelian think tank based in Chad: field surveys, monitoring and evaluation, business incubation and data platforms across the country."
   },
   expertises: {
     r: pageExpertises,
@@ -118,7 +118,7 @@ export const PAGES = {
     b: lieContact,
     nav: "contact",
     nom: "Contact",
-    t: "Contact · Synergie Sahel, consulting organisation in Chad",
+    t: "Contact · Synergie Sahel, Sahelian think tank based in Chad",
     d: "Write to Synergie Sahel for a study, a survey, monitoring and evaluation or an incubation programme in Chad. Head office in N'Djaména."
   }
 };

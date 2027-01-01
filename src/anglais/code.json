@@ -1,8 +1,8 @@
 {
   "assets/js/pages.js": [
     [
-      "Synergie Sahel · Organisation de conseil et d'études au Tchad",
-      "Synergie Sahel · Consulting and research organisation in Chad"
+      "Synergie Sahel · Think tank sahélien basé au Tchad",
+      "Synergie Sahel · Sahelian think tank based in Chad"
     ],
     [
       "Expertises · Études, suivi-évaluation et incubation au Tchad",
@@ -109,8 +109,8 @@
       "Measured results of our assignments in Chad, story by story: the figure obtained in the field, the method used, the effects observed and the source document."
     ],
     [
-      "Organisation de conseil sahélienne, basée au Tchad : enquêtes de terrain, suivi-évaluation, incubation d'entreprises et plateformes de données dans tout le Tchad.",
-      "Sahelian consulting organisation based in Chad: field surveys, monitoring and evaluation, business incubation and data platforms across the country."
+      "Think tank sahélien basé au Tchad : enquêtes de terrain, suivi-évaluation, incubation d'entreprises et plateformes de données dans tout le Tchad.",
+      "Sahelian think tank based in Chad: field surveys, monitoring and evaluation, business incubation and data platforms across the country."
     ],
     [
       "Zottle (compatible avec ODK, interopérable avec DHIS2), HUB JEUNE et le Chad Conflict and Violence Tracker : collecte hors ligne, tableaux de bord et e-learning conçus au Tchad, pour les réalités du Sahel.",
@@ -121,8 +121,8 @@
       "Permanent staff in Chad, present in the provinces, with a roster of enumerators, coaches and supervisors across the country."
     ],
     [
-      "Contact · Synergie Sahel, organisation de conseil au Tchad",
-      "Contact · Synergie Sahel, consulting organisation in Chad"
+      "Contact · Synergie Sahel, think tank sahélien basé au Tchad",
+      "Contact · Synergie Sahel, Sahelian think tank based in Chad"
     ]
   ],
   "assets/js/pages/accueil.js": [
@@ -471,8 +471,8 @@
       "At a market, under a shelter of woven straw, an enumerator crouches to record a trader's answers on a tablet; the answers become a chart, which the participants in a meeting then use to tick off their decisions."
     ],
     [
-      "Synergie Sahel porte les données de terrain jusqu'aux décisions : études et enquêtes, incubation, assistance technique et plateformes de données, dans tout le Tchad.",
-      "Synergie Sahel carries field data through to decisions: studies and surveys, incubation, technical assistance and data platforms across Chad."
+      "Synergie Sahel est un think tank sahélien basé au Tchad. Il porte les données de terrain jusqu'aux décisions : études et enquêtes, incubation, assistance technique et plateformes de données.",
+      "Synergie Sahel is a Sahelian think tank based in Chad. It carries field data through to decisions: studies and surveys, incubation, technical assistance and data platforms."
     ],
     [
       "Nous accompagnons vos programmes, du diagnostic à l'évaluation",
@@ -1567,8 +1567,8 @@
       "Four rooms at head office for training courses and workshops"
     ],
     [
-      "Organisation tchadienne · RCCM TC-MOU-2024/A-0282 · NIF 9052382V",
-      "Chadian organisation · Trade register (RCCM) TC-MOU-2024/A-0282 · Tax ID (NIF) 9052382V"
+      "RCCM TC-MOU-2024/A-0282 · NIF 9052382V",
+      "Trade register (RCCM) TC-MOU-2024/A-0282 · Tax ID (NIF) 9052382V"
     ],
     [
       "Type de besoin",
@@ -1675,8 +1675,8 @@
       "Sarh, Abéché and Am-Timan"
     ],
     [
-      "\"Statut\"",
-      "\"Legal status\""
+      "\"Immatriculation\"",
+      "\"Registration\""
     ],
     [
       "[\"Projets\"",
@@ -1975,8 +1975,8 @@
   ],
   "src/composants/pied-de-page.html": [
     [
-      "N'Djaména, Tchad",
-      "N'Djaména, Chad"
+      "Think tank sahélien basé au Tchad",
+      "Sahelian think tank based in Chad"
     ],
     [
       ">RCCM TC-MOU-2024/A-0282 · NIF 9052382V<",

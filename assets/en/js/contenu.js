@@ -2278,7 +2278,7 @@ export default {
      {
       "fonction": "Executive Director",
       "nom": "Kadidja Kadi Kriga",
-      "parcours": "A legal expert specialising in risk and crisis management, Kadidja Kadi Kriga has led Synergie Sahel since October 2024 and represents the organisation in its dealings with partners. She holds a master's degree in global risk and crisis management from Senghor University in Alexandria and was an instructor at the Alioune Blondin Beye Peacekeeping School in Bamako, after starting her career in telecommunications and real estate. She coordinates the organisation's field surveys and the projects that Synergie Sahel implements with the World Bank (SWEDD+, SWEDD II), the European Union (Coginta), AFD (AT EDIFIS) and IFAD (RENFORT).",
+      "parcours": "A legal expert specialising in risk and crisis management, Kadidja Kadi Kriga has led Synergie Sahel since October 2024 and represents the think tank in its dealings with partners. She holds a master's degree in global risk and crisis management from Senghor University in Alexandria and was an instructor at the Alioune Blondin Beye Peacekeeping School in Bamako, after starting her career in telecommunications and real estate. She coordinates the think tank's field surveys and the projects that Synergie Sahel implements with the World Bank (SWEDD+, SWEDD II), the European Union (Coginta), AFD (AT EDIFIS) and IFAD (RENFORT).",
       "linkedin": "https://www.linkedin.com/in/kadidja-kadi-kriga-46375b16b/",
       "photo": "kadidja-kadi-kriga.jpg"
      },
@@ -2348,7 +2348,7 @@ export default {
      {
       "fonction": "Data Consultant",
       "nom": "Mitterand Mbayamnoudji",
-      "parcours": "Consultant to the organisation, trained at Toulouse 1 Capitole University.",
+      "parcours": "Consultant to the think tank, trained at Toulouse 1 Capitole University.",
       "linkedin": "https://www.linkedin.com/in/mitterand-mbayamnoudji-5748111b4/",
       "photo": "mitterand-mbayamnoudji.jpg"
      },

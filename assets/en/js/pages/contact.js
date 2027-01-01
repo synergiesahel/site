@@ -35,7 +35,7 @@ ${infos([
   ["Head office", "Chari Mongo, km 1, EET14, N'Djaména, Chad"],
   ["Provincial offices", "Sarh, Abéché and Am-Timan"],
   ["Training rooms", "Four rooms at head office for training courses and workshops"],
-  ["Legal status", "Chadian organisation · Trade register (RCCM) TC-MOU-2024/A-0282 · Tax ID (NIF) 9052382V"]
+  ["Registration", "Trade register (RCCM) TC-MOU-2024/A-0282 · Tax ID (NIF) 9052382V"]
 ])}</div>
 ${figure("rencontre-partenaires-autorites-1000.jpg", "hg-photo", "(max-width: 899px) calc(100vw - 40px), 640px")}
 </div></section>` +
