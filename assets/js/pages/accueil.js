@@ -122,7 +122,7 @@ const ouverture = () => `<section class="ac ouv">
 <ol class="oz-regle">${ETAPES.map(e => `<li>${e.n}</li>`).join("")}</ol></div></div>
 <div class="oz-hero"><div class="oz-hero-in">
 <h1 class="oz-titre page-title-anchor" tabindex="-1">${mots("Au\u00a0Sahel, décider sur\u00a0des\u00a0faits")}</h1>
-<p class="oz-lede">Synergie Sahel porte les données de terrain jusqu'aux décisions : études et enquêtes, incubation, assistance technique et plateformes de données, dans tout le Tchad.</p>
+<p class="oz-lede">Synergie Sahel est un think tank sahélien basé au Tchad. Il porte les données de terrain jusqu'aux décisions : études et enquêtes, incubation, assistance technique et plateformes de données.</p>
 <a class="ac-bouton" href="/contact/">Confier un mandat ${ARR}</a>
 </div>
 <div class="oz-photos">${RELEVES.map((r, i) => `<figure class="oz-photo${i ? "" : " est-la"}" data-ville="${esc(r.v)}"><div class="oz-cache">${photo(r.f, r.w, r.h, r.alt, "(max-width: 899px) 33vw, 20vw", { tot: !i, pos: r.pos })}</div><figcaption><b>${esc(r.v === "Am-Timan" ? "Salamat" : r.v)}</b> ${esc(typo(r.c))}</figcaption></figure>`).join("")}</div>

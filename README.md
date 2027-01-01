@@ -1,6 +1,6 @@
 # Site de Synergie Sahel
 
-Code source de https://www.synergiesahel.org. Le site est statique et publié par GitHub Pages depuis la branche `main`. Chaque page est écrite en HTML à l'avance par `outils/generer.mjs`, à partir du gabarit de `src/gabarit/`, des composants de `src/composants/` et des contenus de `src/data/`. Dans le navigateur, un module JavaScript ajoute ensuite la navigation sans rechargement, les filtres et les cartes.
+Code source de https://www.synergiesahel.org, le site de Synergie Sahel, think tank sahélien basé au Tchad. Le site est statique et publié par GitHub Pages depuis la branche `main`. Chaque page est écrite en HTML à l'avance par `outils/generer.mjs`, à partir du gabarit de `src/gabarit/`, des composants de `src/composants/` et des contenus de `src/data/`. Dans le navigateur, un module JavaScript ajoute ensuite la navigation sans rechargement, les filtres et les cartes.
 
 Le site lui-même n'utilise aucune bibliothèque. Les outils de contrôle (ESLint, Prettier, linkinator) sont des dépendances de développement, avec des versions fixées par `package-lock.json`.
 

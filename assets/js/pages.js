@@ -45,8 +45,8 @@ export const PAGES = {
     b: lieAccueil,
     nav: "",
     nom: "Accueil",
-    t: "Synergie Sahel · Organisation de conseil et d'études au Tchad",
-    d: "Organisation de conseil sahélienne, basée au Tchad : enquêtes de terrain, suivi-évaluation, incubation d'entreprises et plateformes de données dans tout le Tchad."
+    t: "Synergie Sahel · Think tank sahélien basé au Tchad",
+    d: "Think tank sahélien basé au Tchad : enquêtes de terrain, suivi-évaluation, incubation d'entreprises et plateformes de données dans tout le Tchad."
   },
   expertises: {
     r: pageExpertises,
@@ -118,7 +118,7 @@ export const PAGES = {
     b: lieContact,
     nav: "contact",
     nom: "Contact",
-    t: "Contact · Synergie Sahel, organisation de conseil au Tchad",
+    t: "Contact · Synergie Sahel, think tank sahélien basé au Tchad",
     d: "Écrivez à Synergie Sahel pour une étude, une enquête, un suivi-évaluation ou un programme d'incubation au Tchad. Siège à N'Djaména."
   }
 };

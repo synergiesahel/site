@@ -2,6 +2,11 @@
 
 Une ligne par changement visible sur le site, la plus récente en haut.
 
+## 1er janvier 2027
+
+- Toutes les pages : Synergie Sahel se présente comme un think tank sahélien basé au Tchad, et non plus comme une organisation de conseil (ouverture de l'accueil, pied de page, titres et descriptions de l'accueil et de Contact, biographies de l'équipe ; français et anglais).
+- Image de partage générale (`assets/partage.png`) : « Think tank sahélien basé au Tchad » remplace « Cabinet de conseil et bureau d'études au Tchad ».
+
 ## 27 décembre 2026
 
 - Nous rejoindre : le vivier s'ouvre aux consultants internationaux, avec le choix « Hors du Tchad » et le pays de résidence (français et anglais) ; l'accueil et l'image de partage suivent.
