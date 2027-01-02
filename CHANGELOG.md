@@ -2,6 +2,10 @@
 
 Une ligne par changement visible sur le site, la plus récente en haut.
 
+## 2 janvier 2027
+
+- Pied de page de toutes les pages et Contact : les numéros RCCM et NIF sont retirés (français et anglais).
+
 ## 1er janvier 2027
 
 - Toutes les pages : Synergie Sahel se présente comme un think tank sahélien basé au Tchad, et non plus comme une organisation de conseil (ouverture de l'accueil, pied de page, titres et descriptions de l'accueil et de Contact, biographies de l'équipe ; français et anglais).
