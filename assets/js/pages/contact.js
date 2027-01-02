@@ -34,8 +34,7 @@ export function pageContact() {
 ${infos([
   ["Siège", "Chari Mongo, km 1, EET14, N'Djaména, Tchad"],
   ["Bureaux provinciaux", "Sarh, Abéché et Am-Timan"],
-  ["Salles de formation", "Quatre salles au siège pour les formations et les ateliers"],
-  ["Immatriculation", "RCCM TC-MOU-2024/A-0282 · NIF 9052382V"]
+  ["Salles de formation", "Quatre salles au siège pour les formations et les ateliers"]
 ])}</div>
 ${figure("rencontre-partenaires-autorites-1000.jpg", "hg-photo", "(max-width: 899px) calc(100vw - 40px), 640px")}
 </div></section>` +
